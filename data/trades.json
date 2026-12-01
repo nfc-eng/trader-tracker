@@ -1617,6 +1617,665 @@
      "impact": ""
     }
    ]
+  },
+  {
+   "time": "2026-11-30T09:36:48-05:00",
+   "date": "2026-11-30",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.662501,
+   "price": 50.415,
+   "notional": 33.4,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "ENTRY. Engine score +0.39, size x0.62 -> BUY TQQQ $33.40 market, filled 0.662501 sh @ 50.415. Stopplan: <1 whole share -> software stop only at 49.66 (1.5%), TP 3%. NQ fut +0.69%, 6/8 leaders, VIX 23.68. News (X since 09:32): Lagarde measured approach, inflation upside risks; Tom Lee S&P 8,900…",
+   "why": "Bought a fractional slice of TQQQ after the open because the tactical score turned positive (+0.39) with Nasdaq futures up about 0.7% and 6 of 8 mega-cap leaders rising",
+   "logged": {
+    "reason": "score +0.386; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.40 (41.4 min old) -> size x1.00 TQQQ / x1.00 SQQQ; TACTICAL entry TQQQ: score +0.39, size x0.62",
+    "plain": "Bought a fractional slice of TQQQ after the open because the tactical score turned positive (+0.39) with Nasdaq futures up about 0.7% and 6 of 8 mega-cap leaders rising",
+    "score": 0.386,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.4,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": 0.691,
+     "leaders_breadth": 0.75,
+     "vix9d_vix": 1.018,
+     "trend15m": 0.008,
+     "vwap": 0.003,
+     "orb30": 0.0,
+     "rsi2_15m": 95.391,
+     "intraday_mom": 0.004
+    },
+    "news": [
+     {
+      "headline": "Anthropic delays next AI model training to January, calls for stricter safety regulation",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127397025582821770",
+      "time": "2026-11-30T08:39:10-05:00"
+     },
+     {
+      "headline": "Canada Q3 GDP 2.2% annualized vs 1.5% est",
+      "source": "LiveSquawk",
+      "url": "https://x.com/LiveSquawk/status/2127395048816062693",
+      "time": "2026-11-30T08:31:19-05:00"
+     },
+     {
+      "headline": "Oil price forecasts cut as analysts warn of 2027 supply surplus",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127395580234039499",
+      "time": "2026-11-30T08:33:26-05:00"
+     },
+     {
+      "headline": "German 10Y yield falls 2bp to 3.25% after softer CPI",
+      "source": "FirstSquawk",
+      "url": "https://x.com/FirstSquawk/status/2127388923009831076",
+      "time": "2026-11-30T08:06:58-05:00"
+     },
+     {
+      "headline": "US officials fear Israel could launch new strikes on Iran (Semafor)",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127373410581831811",
+      "time": "2026-11-30T07:05:20-05:00"
+     },
+     {
+      "headline": "US closes chip loophole for China AI models",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "time": "2026-11-30T04:51:29-05:00"
+     }
+    ]
+   },
+   "n": 43,
+   "news": [
+    {
+     "time": "08:02",
+     "text": "ET, DeItaone: Strategy (MSTR) buys 1,195 BTC at about $59.8k. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "08:48",
+     "text": "ET: an EU/NATO delegation is in Kyiv on peace talks. Mild risk-on, low impact",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Fed: nothing new; no Timiraos post. No new Israel/Iran headlines since the 07:05 ET Semafor report",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-11-30T10:34:12-05:00",
+   "date": "2026-11-30",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 0.662501,
+   "price": 49.5823,
+   "notional": 32.85,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "STOP HIT. TQQQ bid 49.45 <= software stop 49.66 (-1.9% vs 50.415 avg). 56), placed SELL TQQQ 0.662501 market gfd regular, order filled @ 49.5823 ($32.85). Tactical P&L -0.55 (1 loss today). Now flat; Engine score -0.26. QQQ 653.66. NQ fut +0.94%, VIX 23.4. News: Dallas Fed mfg 6.8 vs 10.5 miss.…",
+   "why": "Sold the whole TQQQ position because its 1.5% software stop was hit (bid 49.45 vs the 49.66 stop) as QQQ slipped and the tactical score turned negative (-0.26) after a weak Dallas Fed manufacturing print (6.8 vs 10.5 expected)",
+   "logged": {
+    "reason": "score -0.257; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.45 (34.8 min old) -> size x1.11 TQQQ / x0.73 SQQQ; TACTICAL stop: TQQQ -1.90% <= -1.50%",
+    "plain": "Sold the whole TQQQ position because its 1.5% software stop was hit (bid 49.45 vs the 49.66 stop) as QQQ slipped and the tactical score turned negative (-0.26) after a weak Dallas Fed manufacturing print (6.8 vs 10.5 expected)",
+    "score": -0.257,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.45,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": 0.942,
+     "leaders_breadth": 0.75,
+     "vix9d_vix": 1.067,
+     "trend15m": 0.01,
+     "vwap": -0.003,
+     "orb30": -1.0,
+     "rsi2_15m": 73.579,
+     "intraday_mom": -0.003
+    },
+    "news": [
+     {
+      "headline": "US MNI Chicago PMI Nov 57.4 vs 55.0 est",
+      "source": "FirstSquawk",
+      "url": "https://x.com/FirstSquawk/status/2127414580070773113",
+      "time": "2026-11-30T09:48:55-05:00"
+     },
+     {
+      "headline": "US Treasuries extend declines; 2-year yield rises 5bp to 4.76%",
+      "source": "FirstSquawk",
+      "url": "https://x.com/FirstSquawk/status/2127415574473163070",
+      "time": "2026-11-30T09:52:53-05:00"
+     },
+     {
+      "headline": "VIX hits one-week low at 23.18",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127415891831001417",
+      "time": "2026-11-30T09:54:08-05:00"
+     },
+     {
+      "headline": "Musk comment fuels fears of AI breaking RSA-2048 encryption (unverified)",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127415494512669092",
+      "time": "2026-11-30T09:52:34-05:00"
+     },
+     {
+      "headline": "Nvidia expands national security and export-control measures",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127402720801775807",
+      "time": "2026-11-30T09:01:48-05:00"
+     },
+     {
+      "headline": "Hedge funds return to buying US stocks for first time in a month",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127411556321251580",
+      "time": "2026-11-30T09:36:55-05:00"
+     }
+    ]
+   },
+   "n": 44,
+   "result": {
+    "pnl": -0.55,
+    "pnl_pct": -1.65,
+    "rt": 21
+   },
+   "news": [
+    {
+     "time": "09:33-09:35",
+     "text": "ET: ECB's Lagarde says policy stays measured, with inflation risks to the upside. Low QQQ impact",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:40",
+     "text": "ET, FirstSquawk (Politico): US tariffs on about half of EU metal exports exceed the agreed cap. Minor trade friction",
+     "source": "Politico",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Fed: nothing new; no Timiraos post",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-11-30T11:20:01-05:00",
+   "date": "2026-11-30",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.991392,
+   "price": 50.6056,
+   "notional": 50.17,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "ENTRY. Engine score +0.53 (size x0.62). 17 market gfd regular, order filled 0.991392 @ 50.6056. Software stop 49.85 (1.5%); <1 sh so no broker stop (stopplan). QQQ 658.89. NQ fut +0.97%, 5/8 leaders, VIX 23.29. News: NDX session high +1.3%; no shock. Rule D OFF",
+   "why": "Bought about $50 of TQQQ as the tactical score climbed to +0.53 and the Nasdaq 100 hit a session high (+1.3%), with NQ futures up about 1% and 5 of 8 mega-cap leaders rising",
+   "logged": {
+    "reason": "score +0.529; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.40 (19.7 min old) -> size x1.10 TQQQ / x0.76 SQQQ; TACTICAL entry TQQQ: score +0.53, size x0.62",
+    "plain": "Bought about $50 of TQQQ as the tactical score climbed to +0.53 and the Nasdaq 100 hit a session high (+1.3%), with NQ futures up about 1% and 5 of 8 mega-cap leaders rising",
+    "score": 0.529,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.4,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": 0.97,
+     "leaders_breadth": 0.625,
+     "vix9d_vix": 1.061,
+     "trend15m": 0.01,
+     "vwap": 0.005,
+     "orb30": 1.0,
+     "rsi2_15m": 95.587,
+     "intraday_mom": 0.005
+    },
+    "news": [
+     {
+      "headline": "US Dallas Fed manufacturing Nov 6.8 (est 10.5; prev 13.4)",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/FirstSquawk/status/2127425187226460310",
+      "time": "2026-11-30T10:31:04-05:00"
+     },
+     {
+      "headline": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+      "time": "2026-11-30T10:57:44-05:00"
+     },
+     {
+      "headline": "The U.S. shut a chip loophole. Could China's AI momentum stall?",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "time": "2026-11-30T10:09:23-05:00"
+     },
+     {
+      "headline": "Anthropic expected to announce potential post-quantum encryption vulnerability",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/DeItaone/status/2127423297486753825",
+      "time": "2026-11-30T10:23:34-05:00"
+     },
+     {
+      "headline": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+      "time": "2026-11-30T09:40:45-05:00"
+     },
+     {
+      "headline": "Nasdaq 100 extends gain to session-high 1.3%",
+      "source": "X squawk",
+      "url": "https://x.com/search?q=NASDAQ%20100%20EXTENDS%20GAIN%20TO%20SESSION-HIGH",
+      "time": "2026-11-30T11:19:01-05:00"
+     }
+    ]
+   },
+   "n": 45,
+   "news": [
+    {
+     "time": "09:40",
+     "text": "ET, CNBC: oil set for its first monthly decline since June amid OPEC+ rifts. Mildly supportive (lower inflation pressure). https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "ECB's Lagarde (10:08-10:39 ET): TPI, swap lines, \"new tools if needed\". Low QQQ impact",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Fed: nothing new",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-11-30T12:18:46-05:00",
+   "date": "2026-11-30",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.204956,
+   "price": 50.645,
+   "notional": 10.38,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "ADD-ON. Engine score +0.65 (ORB30 break, NQ fut +1.17%, 6/8 leaders, VIX 22.73). 38 market gfd regular, order filled 0.204956 @ 50.645. Now 1.196348 sh avg 50.61. Stopplan -> placed broker sell-stop 1 sh @ 49.85 gfd regular, order (confirmed); software stop 49.85 covers 0.196 remainder. News: MS…",
+   "why": "Adding about $10 to the TQQQ position because the tactical score rose to +0.65 as the Nasdaq broke above its opening range, with Nasdaq futures up about 1.2% and 6 of 8 mega-cap leaders higher",
+   "logged": {
+    "reason": "score +0.646; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.35 (23.3 min old) -> size x1.09 TQQQ / x0.79 SQQQ",
+    "plain": "Adding about $10 to the TQQQ position because the tactical score rose to +0.65 as the Nasdaq broke above its opening range, with Nasdaq futures up about 1.2% and 6 of 8 mega-cap leaders higher",
+    "score": 0.646,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.35,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": 1.17,
+     "leaders_breadth": 0.75,
+     "vix9d_vix": 1.046,
+     "trend15m": 0.008,
+     "vwap": 0.003,
+     "orb30": 1,
+     "rsi2_15m": 87.113,
+     "intraday_mom": 0.004
+    },
+    "news": [
+     {
+      "headline": "Nvidia weighs expanding or replacing board amid criticism - Semafor",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/FirstSquawk/status/2127436524035952643",
+      "time": "2026-11-30T11:16:07-05:00"
+     },
+     {
+      "headline": "Nasdaq 100 extends gain to session-high 1.3%",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/FirstSquawk/status/2127437252506931350",
+      "time": "2026-11-30T11:19:01-05:00"
+     },
+     {
+      "headline": "Fed hike odds hit 95% as Wall Street eyes 2027 rally",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/DeItaone/status/2127438208778530944",
+      "time": "2026-11-30T11:22:49-05:00"
+     },
+     {
+      "headline": "US says it struck Iranian sea drone in Hormuz yesterday",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/FirstSquawk/status/2127439030732390632",
+      "time": "2026-11-30T11:26:05-05:00"
+     },
+     {
+      "headline": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+      "time": "2026-11-30T11:01:13-05:00"
+     },
+     {
+      "headline": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+      "time": "2026-11-30T11:50:21-05:00"
+     }
+    ]
+   },
+   "n": 46,
+   "news": [
+    {
+     "time": "11:26",
+     "text": "ET, FirstSquawk: US says it struck an Iranian sea drone in Hormuz yesterday. Geopolitical tail risk; oil is calm so far. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:21-11:50",
+     "text": "ET: Iraq denies it plans to leave OPEC; the Saudi energy minister says OPEC is not breaking up. Oil stability; low QQQ impact. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:31",
+     "text": "ET: US NATO ambassador says a Russia-Ukraine deal \"does not seem as promising right now\". 11:43 ET: Bitcoin ETFs post 8 straight days of outflows ($3.4B). 11:53 ET: Amundi urges patience after a 12% AI-led drawdown",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-11-30T13:18:52-05:00",
+   "date": "2026-11-30",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.084444,
+   "price": 51.1576,
+   "notional": 4.32,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "ADD-ON. Engine score +0.66 (ORB30, VWAP, NQ fut +1.62%, 6/8 leaders, VIX 22.04, research bullish 0.55). 32 market gfd regular, order filled 0.084444 @ 51.1576. Now 1.280792 sh avg 50.65. Stopplan stop 49.89 (vs broker stop 49.85, 1 sh): kept broker stop unchanged (4c difference not worth…",
+   "why": "Adding $4.32 to the TQQQ position: the tactical score rose to +0.66 with Nasdaq futures up 1.6% and 6 of 8 mega-cap leaders higher, plus a bullish research brief",
+   "logged": {
+    "reason": "score +0.664; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.55 (26.5 min old) -> size x1.14 TQQQ / x0.67 SQQQ",
+    "plain": "Adding $4.32 to the TQQQ position: the tactical score rose to +0.66 with Nasdaq futures up 1.6% and 6 of 8 mega-cap leaders higher, plus a bullish research brief",
+    "score": 0.664,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": 1.615,
+     "leaders_breadth": 0.75,
+     "vix9d_vix": 1.036,
+     "trend15m": 0.007,
+     "vwap": 0.006,
+     "orb30": 1,
+     "rsi2_15m": 52.25,
+     "intraday_mom": 0.008
+    },
+    "news": [
+     {
+      "headline": "Nvidia announces massive 200,000+ GPU AI buildout in Israel",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/DeItaone/status/2127448635785072839",
+      "time": "2026-11-30T12:04:15-05:00"
+     },
+     {
+      "headline": "Nvidia CEO Huang still set to testify before House committee leaders - Politico",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/FirstSquawk/status/2127458738789605668",
+      "time": "2026-11-30T12:44:24-05:00"
+     },
+     {
+      "headline": "Anthropic surges 9%, reclaims $100",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/DeItaone/status/2127449589368185274",
+      "time": "2026-11-30T12:08:02-05:00"
+     },
+     {
+      "headline": "Nasdaq 100 extends gain to session-high 1.3%",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/FirstSquawk/status/2127437252506931350",
+      "time": "2026-11-30T11:19:01-05:00"
+     },
+     {
+      "headline": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+      "time": "2026-11-30T11:01:13-05:00"
+     },
+     {
+      "headline": "Fed hike odds hit 95% as Wall Street eyes 2027 rally",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/DeItaone/status/2127438208778530944",
+      "time": "2026-11-30T11:22:49-05:00"
+     }
+    ]
+   },
+   "n": 47,
+   "news": [
+    {
+     "time": "12:23",
+     "text": "ET, LiveSquawk (Politico): House Intel Committee dropped from the Huang hearing. 12:44 ET: Huang is still set to testify before House committee leaders. Mixed; the export-control overhang persists. https:/",
+     "source": "Politico",
+     "impact": ""
+    },
+    {
+     "time": "12:08",
+     "text": "ET, DeItaone: Anthropic shares surge 9% and reclaim $100. AI risk appetite is improving. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:59",
+     "text": "ET: the Saudi minister says OPEC may delay its decision beyond June. ECB warns on Italy's bank tax. Netflix hires former Warner execs. Low QQQ impact",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-11-30T15:50:17-05:00",
+   "date": "2026-11-30",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 1.0,
+   "price": 51.055,
+   "notional": 51.05,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "(regular, EOD run): cancelled broker sell-stop (recorded). Engine EOD flatten (rule D OFF): SOLD TQQQ 1 sh limit 50.91 -> filled 51.055 (-91e9) + 0.280792 sh market -> filled 51.0644 (-635c); APPROVED, Flat, Day: 7 orders, tactical 2 round trips, day -0.02 vs open 103.61. News (X since 15:42):…",
+   "why": "End-of-day exit: sold the whole TQQQ tactical position at about $50.9–51.0 (bought at $50.65) because rule D is OFF, so TQQQ isn't held overnight. Nasdaq futures were +1.4% with 6 of 8 mega-cap leaders up into the close",
+   "logged": {
+    "reason": "score +0.546; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias +1 conf 0.40 (57.5 min old) -> size x1.10 TQQQ / x0.76 SQQQ; EOD: tactical TQQQ flattened (core OFF or overnight event)",
+    "plain": "End-of-day exit: sold the whole TQQQ tactical position at about $50.9–51.0 (bought at $50.65) because rule D is OFF, so TQQQ isn't held overnight. Nasdaq futures were +1.4% with 6 of 8 mega-cap leaders up into the close",
+    "score": 0.546,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.4,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": 1.419,
+     "leaders_breadth": 0.75,
+     "vix9d_vix": 1.037,
+     "trend15m": 0.003,
+     "vwap": 0.003,
+     "orb30": 1,
+     "rsi2_15m": 91.936,
+     "intraday_mom": 0.006
+    },
+    "news": [
+     {
+      "headline": "Russian cargo ship Baltic Leader likely sank, struck by small attack craft and drones - Reuters",
+      "source": "LiveSquawk (X)",
+      "url": "https://x.com/LiveSquawk/status/2127482318981886460",
+      "time": "2026-11-30T14:18:06-05:00"
+     },
+     {
+      "headline": "White House AI czar Sacks: there's a gap between Amodei and his political operatives",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/FirstSquawk/status/2127484908973314468",
+      "time": "2026-11-30T14:28:23-05:00"
+     },
+     {
+      "headline": "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/11/30/whats-behind-the-surge-in-cybersecurity-stocks-plus-chip-names-extend-their-rebound.html",
+      "time": "2026-11-30T14:25:53-05:00"
+     },
+     {
+      "headline": "Nvidia board not planning sweeping changes at this time - person familiar",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/DeItaone/status/2127463386527216008",
+      "time": "2026-11-30T13:02:52-05:00"
+     },
+     {
+      "headline": "Anthropic set to announce it has broken encryption meant to against quantum computers",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/FirstSquawk/status/2127473192327639374",
+      "time": "2026-11-30T13:41:50-05:00"
+     },
+     {
+      "headline": "SpaceX, other firms cut from Golden Dome space missile defense - BBG",
+      "source": "LiveSquawk (X)",
+      "url": "https://x.com/LiveSquawk/status/2127489225507344615",
+      "time": "2026-11-30T14:45:32-05:00"
+     }
+    ]
+   },
+   "n": 48,
+   "result": {
+    "pnl": 0.52,
+    "pnl_pct": 0.81,
+    "rt": 22
+   },
+   "news": [
+    {
+     "time": "14:25",
+     "text": "ET, CNBC: cybersecurity stocks surge and chip names extend their rebound (ties to the Anthropic encryption story). https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "14:45-14:49",
+     "text": "ET, LiveSquawk/FirstSquawk (BBG): SpaceX, Booz Allen, Firefly and others cut from the Golden Dome missile-defense program. Low QQQ impact. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:01",
+     "text": "ET: OpenAI blog on superintelligence limits. Low impact",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-11-30T15:50:17-05:00",
+   "date": "2026-11-30",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 0.280792,
+   "price": 51.0644,
+   "notional": 14.34,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "(regular, EOD run): cancelled broker sell-stop (recorded). Engine EOD flatten (rule D OFF): SOLD TQQQ 1 sh limit 50.91 -> filled 51.055 (-91e9) + 0.280792 sh market -> filled 51.0644 (-635c); APPROVED, Flat, Day: 7 orders, tactical 2 round trips, day -0.02 vs open 103.61. News (X since 15:42):…",
+   "why": "End-of-day exit: sold the whole TQQQ tactical position at about $50.9–51.0 (bought at $50.65) because rule D is OFF, so TQQQ isn't held overnight. Nasdaq futures were +1.4% with 6 of 8 mega-cap leaders up into the close",
+   "logged": {
+    "reason": "score +0.546; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias +1 conf 0.40 (57.5 min old) -> size x1.10 TQQQ / x0.76 SQQQ; EOD: tactical TQQQ flattened (core OFF or overnight event)",
+    "plain": "End-of-day exit: sold the whole TQQQ tactical position at about $50.9–51.0 (bought at $50.65) because rule D is OFF, so TQQQ isn't held overnight. Nasdaq futures were +1.4% with 6 of 8 mega-cap leaders up into the close",
+    "score": 0.546,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.4,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": 1.419,
+     "leaders_breadth": 0.75,
+     "vix9d_vix": 1.037,
+     "trend15m": 0.003,
+     "vwap": 0.003,
+     "orb30": 1,
+     "rsi2_15m": 91.936,
+     "intraday_mom": 0.006
+    },
+    "news": [
+     {
+      "headline": "Russian cargo ship Baltic Leader likely sank, struck by small attack craft and drones - Reuters",
+      "source": "LiveSquawk (X)",
+      "url": "https://x.com/LiveSquawk/status/2127482318981886460",
+      "time": "2026-11-30T14:18:06-05:00"
+     },
+     {
+      "headline": "White House AI czar Sacks: there's a gap between Amodei and his political operatives",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/FirstSquawk/status/2127484908973314468",
+      "time": "2026-11-30T14:28:23-05:00"
+     },
+     {
+      "headline": "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/11/30/whats-behind-the-surge-in-cybersecurity-stocks-plus-chip-names-extend-their-rebound.html",
+      "time": "2026-11-30T14:25:53-05:00"
+     },
+     {
+      "headline": "Nvidia board not planning sweeping changes at this time - person familiar",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/DeItaone/status/2127463386527216008",
+      "time": "2026-11-30T13:02:52-05:00"
+     },
+     {
+      "headline": "Anthropic set to announce it has broken encryption meant to against quantum computers",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/FirstSquawk/status/2127473192327639374",
+      "time": "2026-11-30T13:41:50-05:00"
+     },
+     {
+      "headline": "SpaceX, other firms cut from Golden Dome space missile defense - BBG",
+      "source": "LiveSquawk (X)",
+      "url": "https://x.com/LiveSquawk/status/2127489225507344615",
+      "time": "2026-11-30T14:45:32-05:00"
+     }
+    ]
+   },
+   "n": 49,
+   "result": {
+    "pnl": 0.52,
+    "pnl_pct": 0.81,
+    "rt": 22
+   },
+   "news": [
+    {
+     "time": "14:25",
+     "text": "ET, CNBC: cybersecurity stocks surge and chip names extend their rebound (ties to the Anthropic encryption story). https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "14:45-14:49",
+     "text": "ET, LiveSquawk/FirstSquawk (BBG): SpaceX, Booz Allen, Firefly and others cut from the Golden Dome missile-defense program. Low QQQ impact. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:01",
+     "text": "ET: OpenAI blog on superintelligence limits. Low impact",
+     "source": "",
+     "impact": ""
+    }
+   ]
   }
  ],
  "round_trips": [
@@ -2049,6 +2708,51 @@
    "date": "2026-11-27",
    "entry_why": "Bought 1 share of TQQQ in premarket because Nasdaq futures are up about 2% on a rebound in AI and chip stocks and the tactical score is +0.56 with a bullish research brief. Small 1-share size because VIX is elevated and the half-day session could fade",
    "exit_why": "Sold the 1 TQQQ share at the open because it hit the engine's 1.5% stop: the premarket rally faded and TQQQ opened about 2.7% below the premarket buy price"
+  },
+  {
+   "symbol": "TQQQ",
+   "entry_time": "2026-11-30T09:36:48-05:00",
+   "exit_time": "2026-11-30T10:34:12-05:00",
+   "shares": 0.662501,
+   "cost": 33.4,
+   "proceeds": 32.85,
+   "entry_n": [
+    43
+   ],
+   "exit_n": [
+    44
+   ],
+   "id": 21,
+   "pnl": -0.55,
+   "pnl_pct": -1.65,
+   "hold_min": 57,
+   "date": "2026-11-30",
+   "entry_why": "Bought a fractional slice of TQQQ after the open because the tactical score turned positive (+0.39) with Nasdaq futures up about 0.7% and 6 of 8 mega-cap leaders rising",
+   "exit_why": "Sold the whole TQQQ position because its 1.5% software stop was hit (bid 49.45 vs the 49.66 stop) as QQQ slipped and the tactical score turned negative (-0.26) after a weak Dallas Fed manufacturing print (6.8 vs 10.5 expected)"
+  },
+  {
+   "symbol": "TQQQ",
+   "entry_time": "2026-11-30T11:20:01-05:00",
+   "exit_time": "2026-11-30T15:50:17-05:00",
+   "shares": 1.280792,
+   "cost": 64.87,
+   "proceeds": 65.39,
+   "entry_n": [
+    45,
+    46,
+    47
+   ],
+   "exit_n": [
+    48,
+    49
+   ],
+   "id": 22,
+   "pnl": 0.52,
+   "pnl_pct": 0.81,
+   "hold_min": 270,
+   "date": "2026-11-30",
+   "entry_why": "Bought about $50 of TQQQ as the tactical score climbed to +0.53 and the Nasdaq 100 hit a session high (+1.3%), with NQ futures up about 1% and 5 of 8 mega-cap leaders rising",
+   "exit_why": "End-of-day exit: sold the whole TQQQ tactical position at about $50.9–51.0 (bought at $50.65) because rule D is OFF, so TQQQ isn't held overnight. Nasdaq futures were +1.4% with 6 of 8 mega-cap leaders up into the close"
   }
  ],
  "open_positions": [],
@@ -5288,6 +5992,486 @@
      "source": "",
      "impact": "",
      "seen": 660
+    }
+   ]
+  },
+  "2026-11-30": {
+   "bot": [
+    {
+     "time": "05:52",
+     "text": "ET, FirstSquawk: UKMTO reports a tanker struck by an unknown projectile in Hormuz (Nov 28). Oil is muted: CL=F 83.72, +0.8%. Mild risk-off tail. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "05:44",
+     "text": "ET, FirstSquawk: Trump to Axios: Israel shouldn't attack Iran before a new government is formed. De-escalatory, mildly supportive. https:/",
+     "source": "Axios",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "04:57",
+     "text": "ET, FirstSquawk: White House officials are split on how to proceed with Iran (Semafor). Uncertainty. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "05:12",
+     "text": "ET, CNBC: oil is set for its first monthly decline since June as rifts emerge at the OPEC+ meeting. Lower oil is supportive. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "04:51",
+     "text": "ET, CNBC: the US shut a chip loophole, which may slow China's AI momentum. Negative for NVDA and semis on the margin. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "03:01",
+     "text": "ET, CNBC: Amazon unveils AI word-processor and spreadsheet apps to challenge Microsoft. AMZN positive, MSFT slightly negative. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "04:36",
+     "text": "ET, FirstSquawk: Anthropic is in talks to lease a Goldman AI data center in Korea. AI capex is intact. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "",
+     "text": "Europe: Italy's November CPI came in slightly soft (-0.3% m/m vs -0.2% est). UK credit data was in line. Spain's Sánchez resigned as party leader. Low QQQ impact",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "",
+     "text": "Fed and Fed speakers: nothing new in the feed this morning. No Timiraos post since Friday",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "06:12",
+     "text": "ET, FirstSquawk: Trump to Axios: \"I did not give Netanyahu the green light to attack Iran.\" De-escalatory, consistent with the earlier comment. https:/",
+     "source": "Axios",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:04",
+     "text": "ET, FirstSquawk: the EU Commission accepts Meta's commitments under the DSA. Mildly positive for META. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:35",
+     "text": "ET, FirstSquawk: Volkswagen and Accenture form an AI engineering joint venture. Neutral. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:06",
+     "text": "ET, CNBC: India's GDP grew 7.9%. Low QQQ impact. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "",
+     "text": "Carried over from 05:58 ET:",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "",
+     "text": "Fed: nothing new; no Timiraos post. Italy's October PPI was 20.6% y/y (Europe energy). Low QQQ impact",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "08:00",
+     "text": "ET, LiveSquawk/FirstSquawk: Germany Nov prelim CPI -0.5% m/m (est -0.3%), 2.6% y/y (est 2.7%). Soft European inflation, mildly supportive for yields/risk. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 484
+    },
+    {
+     "time": "07:43",
+     "text": "ET, FirstSquawk: CoreWeave launches sale of a $4.3B chip loan tied to Meta. AI capex financing; neutral to mildly positive for AI names. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 484
+    },
+    {
+     "time": "07:33",
+     "text": "ET, DeItaone: Morgan Stanley's Wilson says the correction is over and the next leg of the bull market is beginning. Supportive sentiment. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 484
+    },
+    {
+     "time": "07:30",
+     "text": "ET, DeItaone: Deutsche Bank warns AI stocks are entering a \"critical phase\" (NVDA, MSFT, GOOGL, AMZN). Mild negative sentiment. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 484
+    },
+    {
+     "time": "07:27",
+     "text": "ET, FirstSquawk: Adobe sees Cyber Monday online spend of $15.2-15.7B, above its $15.1B forecast. Mildly positive for AMZN/consumer. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 484
+    },
+    {
+     "time": "07:05",
+     "text": "ET, DeItaone (Semafor): US officials fear Israel could launch new unilateral strikes on Iran. Geopolitical tail risk; would hit QQQ and lift oil if it happens. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 484
+    },
+    {
+     "time": "",
+     "text": "Carried over: Trump says he did not green-light an Israeli attack on Iran (06:12 ET); US closed a China chip loophole (negative NVDA) https:/; oil heading for a monthly decline (CL=F 83.76) https:/; Amazon unveils AI office apps vs Microsof",
+     "source": "",
+     "impact": "",
+     "seen": 484
+    },
+    {
+     "time": "",
+     "text": "Fed: nothing new; no Timiraos post this hour",
+     "source": "",
+     "impact": "",
+     "seen": 484
+    },
+    {
+     "time": "08:37-08:46",
+     "text": "ET, DeItaone/LiveSquawk: Anthropic delays next-gen model training at least 6 weeks (Nov to Jan), postpones frontier launches, and calls for stricter AI regulation. This is AI-capex sentiment risk; mildly negative for NVDA and semis if read ",
+     "source": "",
+     "impact": "",
+     "seen": 535
+    },
+    {
+     "time": "08:31",
+     "text": "ET, LiveSquawk: Canada Q3 GDP 2.2% annualized (est 1.5%); September -0.3% m/m. Low QQQ impact. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 535
+    },
+    {
+     "time": "08:33",
+     "text": "ET, DeItaone: analysts cut oil forecasts on a 2027 surplus warning. CL=F is 84.28 (up slightly). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 535
+    },
+    {
+     "time": "08:38-08:45",
+     "text": "ET, DeItaone: M6.8 earthquake in Chiapas, Mexico; seismic alarm in Mexico City. Low QQQ impact unless damage is large. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 535
+    },
+    {
+     "time": "08:06",
+     "text": "ET, FirstSquawk: German 10-year yield falls 2bp to 3.25% after softer CPI. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 535
+    },
+    {
+     "time": "08:02",
+     "text": "ET, DeItaone: Strategy (MSTR) buys 1,195 BTC at about $59.8k. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 535
+    },
+    {
+     "time": "08:48",
+     "text": "ET: an EU/NATO delegation is in Kyiv on peace talks. Mild risk-on, low impact",
+     "source": "",
+     "impact": "",
+     "seen": 535
+    },
+    {
+     "time": "",
+     "text": "Fed: nothing new; no Timiraos post. No new Israel/Iran headlines since the 07:05 ET Semafor report",
+     "source": "",
+     "impact": "",
+     "seen": 535
+    },
+    {
+     "time": "09:46-09:48",
+     "text": "ET, DeItaone/FirstSquawk: Chicago PMI Nov 57.4 (est 55.0-55.1, prev 55.3). Hot growth data; yields up. Mildly negative for QQQ through rates. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:50-09:52",
+     "text": "ET: Treasuries extend declines; the 2-year yield is up 5bp at 4.76%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:54",
+     "text": "ET, DeItaone: VIX hits a one-week low, down 0.63 at 23.18. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "08:54-09:52",
+     "text": "ET, DeItaone: a rumor that an AI lab cracked RSA-2048 is circulating after a Musk comment (\"I've heard this from a few people\"). There is no public evidence; Germany's BSI is reviewing it. Anthropic is reportedly planning a post-quantum-enc",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:01-09:05",
+     "text": "ET: Nvidia expands its national-security and export-control compliance programs. Likely aimed at the chip-curb pressure. Rep. Mast (09:45 ET) says Huang \"has done everything to get around export controls.\" Mixed for NVDA. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:36",
+     "text": "ET, DeItaone: hedge funds turned net buyers of US stocks last week for the first time in a month. 09:22 ET: insider buying is at an 18-month high. 09:34 ET: Tom Lee sees the S&P at 8,900 by end-2027. Supportive sentiment. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:33-09:35",
+     "text": "ET: ECB's Lagarde says policy stays measured, with inflation risks to the upside. Low QQQ impact",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:40",
+     "text": "ET, FirstSquawk (Politico): US tariffs on about half of EU metal exports exceed the agreed cap. Minor trade friction",
+     "source": "Politico",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "",
+     "text": "Fed: nothing new; no Timiraos post",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "10:30",
+     "text": "ET, FirstSquawk/DeItaone: Dallas Fed manufacturing Nov 6.8 (est 10.5, prev 13.4); new orders contract. Soft data, mildly helpful for yields. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 660
+    },
+    {
+     "time": "10:57-10:59",
+     "text": "ET, CNBC/FirstSquawk: Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress. 10:14 ET, Semafor: Huang not expected at GTC DC events. Mixed or slightly negative for NVDA, while semis overall are strong. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 660
+    },
+    {
+     "time": "10:09",
+     "text": "ET, CNBC: the US shut a chip loophole; question whether China's AI momentum stalls. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 660
+    },
+    {
+     "time": "10:23",
+     "text": "ET, DeItaone: Anthropic is expected to announce a potential post-quantum encryption vulnerability (ties to the unverified RSA-2048 rumor). 10:32 ET, CNBC: Anthropic delays its next model's pretraining to January. Tail risk for cybersecurity",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 660
+    },
+    {
+     "time": "09:40",
+     "text": "ET, CNBC: oil set for its first monthly decline since June amid OPEC+ rifts. Mildly supportive (lower inflation pressure). https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 660
+    },
+    {
+     "time": "",
+     "text": "ECB's Lagarde (10:08-10:39 ET): TPI, swap lines, \"new tools if needed\". Low QQQ impact",
+     "source": "",
+     "impact": "",
+     "seen": 660
+    },
+    {
+     "time": "",
+     "text": "Fed: nothing new",
+     "source": "",
+     "impact": "",
+     "seen": 660
+    },
+    {
+     "time": "11:16",
+     "text": "ET, FirstSquawk (Semafor): Nvidia weighs expanding or replacing its board amid criticism. NVDA governance and leadership headline; watch NVDA. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:19",
+     "text": "ET, FirstSquawk: Nasdaq 100 extends its gain to a session-high 1.3%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:22",
+     "text": "ET, DeItaone: prediction markets price a 95% chance of a 25bp Fed hike on Dec 9. Already priced (Kalshi.94/.95). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:26",
+     "text": "ET, FirstSquawk: US says it struck an Iranian sea drone in Hormuz yesterday. Geopolitical tail risk; oil is calm so far. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:21-11:50",
+     "text": "ET: Iraq denies it plans to leave OPEC; the Saudi energy minister says OPEC is not breaking up. Oil stability; low QQQ impact. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:31",
+     "text": "ET: US NATO ambassador says a Russia-Ukraine deal \"does not seem as promising right now\". 11:43 ET: Bitcoin ETFs post 8 straight days of outflows ($3.4B). 11:53 ET: Amundi urges patience after a 12% AI-led drawdown",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "12:04-12:42",
+     "text": "ET, DeItaone/FirstSquawk: Nvidia announces a 200,000+ GPU AI infrastructure buildout in Israel (with Crusoe, Highrise AI, Nebius and SDS AI). Positive for NVDA and semis. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "12:23",
+     "text": "ET, LiveSquawk (Politico): House Intel Committee dropped from the Huang hearing. 12:44 ET: Huang is still set to testify before House committee leaders. Mixed; the export-control overhang persists. https:/",
+     "source": "Politico",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "12:08",
+     "text": "ET, DeItaone: Anthropic shares surge 9% and reclaim $100. AI risk appetite is improving. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "11:59",
+     "text": "ET: the Saudi minister says OPEC may delay its decision beyond June. ECB warns on Italy's bank tax. Netflix hires former Warner execs. Low QQQ impact",
+     "source": "",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "13:02-13:04",
+     "text": "ET, DeItaone/LiveSquawk (Reuters): the Nvidia board is not planning sweeping changes at this time. Removes this morning's Semafor overhang; NVDA positive. https:/",
+     "source": "Reuters",
+     "impact": "",
+     "seen": 832
+    },
+    {
+     "time": "13:41",
+     "text": "ET, FirstSquawk: Anthropic is set to announce it has broken encryption meant to against quantum computers. Tail risk for cybersecurity, crypto and payments; no broad QQQ reaction yet. Watch for the announcement. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 832
+    },
+    {
+     "time": "13:47",
+     "text": "ET, LiveSquawk: the NY Fed accepted $16.918B at the Standing Repo Facility. Large month-end funding draw; a sign of repo-market tightness; low direct QQQ impact unless it grows. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 832
+    },
+    {
+     "time": "13:51",
+     "text": "ET, DeItaone: OpenAI blog proposes limits on superintelligence (\"people must remain in control\"). Low impact",
+     "source": "",
+     "impact": "",
+     "seen": 832
+    },
+    {
+     "time": "12:56",
+     "text": "ET, CNBC: Anthropic climbs above $100 for the first time since its debut. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 832
+    },
+    {
+     "time": "13:22-13:25",
+     "text": "ET: Zelensky says a US general's team visits Ukraine Monday. Low impact",
+     "source": "",
+     "impact": "",
+     "seen": 832
+    },
+    {
+     "time": "14:18-14:28",
+     "text": "ET, LiveSquawk/FirstSquawk (Reuters): Russian cargo ship Baltic Leader likely sank after being struck by small attack craft and drones. 14:23-14:41 ET: Houthi drone attack on a Saudi gas facility (limited fire, no operational impact). Geopo",
+     "source": "Reuters",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:28",
+     "text": "ET, FirstSquawk: White House AI czar Sacks says \"there's a gap between Amodei and his political operatives\". Anthropic and policy noise. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:25",
+     "text": "ET, CNBC: cybersecurity stocks surge and chip names extend their rebound (ties to the Anthropic encryption story). https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:45-14:49",
+     "text": "ET, LiveSquawk/FirstSquawk (BBG): SpaceX, Booz Allen, Firefly and others cut from the Golden Dome missile-defense program. Low QQQ impact. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:01",
+     "text": "ET: OpenAI blog on superintelligence limits. Low impact",
+     "source": "",
+     "impact": "",
+     "seen": 892
     }
    ]
   }
