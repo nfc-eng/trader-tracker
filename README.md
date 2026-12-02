@@ -30,7 +30,7 @@ notes seen before the trade) and, when the bot logs it, `logged` (`reason, plain
 signals, news[{headline, source, url, time}]`).
 
 ## Brand
-Seesaw mark (`logo.svg`, `favicon.svg`, `brand/`). The page is set in Public Sans (`fonts/`).
+Seesaw mark (`logo.svg`, `favicon.svg`, `brand/`). The page is set in Newsreader and Hanken Grotesk (`fonts/`).
 `vercel.json` installs `package.json` (including `sharp`) and runs `node scripts/og.mjs`, which
 draws `og.png` and the share text from `data/equity.json`. If that step fails, the build keeps
 the stored image in `brand/og.png.b64` so a data push still deploys.
