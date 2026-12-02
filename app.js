@@ -91,6 +91,46 @@ function pathD(points, g) {
   return points.map((p, i) => (i ? 'L' : 'M') + g.x(i).toFixed(1) + ',' + g.y(Number(p.v)).toFixed(1)).join('');
 }
 
+const motionOff = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let sparkDrawn = '', chartDrawn = '';
+
+function revealLine(svg, tokenRef) {
+  const token = ++tokenRef.n;
+  const path = svg.querySelector('path.line');
+  const marks = [...svg.querySelectorAll('g.mk')];
+  if (!path || typeof path.getTotalLength !== 'function') return tokenRef;
+  let len = 0;
+  try { len = path.getTotalLength(); } catch (e) { len = 0; }
+  if (!len) return tokenRef;
+  path.style.strokeDasharray = String(len);
+  if (motionOff) {
+    path.style.strokeDashoffset = '0';
+    return tokenRef;
+  }
+  path.style.strokeDashoffset = String(len);
+  marks.forEach(m => { m.style.opacity = '0'; });
+  const t0 = performance.now();
+  const dur = 1600;
+  function frame(now) {
+    if (tokenRef.n !== token) return;
+    const t = Math.min(1, (now - t0) / dur);
+    const e = 1 - Math.pow(1 - t, 3);
+    path.style.strokeDashoffset = String(len * (1 - e));
+    marks.forEach(m => {
+      const at = Number(m.getAttribute('data-x')) / 640;
+      if (e < at) { m.style.opacity = '0'; return; }
+      const age = Math.min(1, ((e - at) * dur) / 220);
+      const s = 0.4 + 0.6 * age;
+      m.style.opacity = '1';
+      m.style.transform = 'scale(' + s.toFixed(3) + ')';
+    });
+    if (t < 1) requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+  return tokenRef;
+}
+const sparkTok = { n: 0 }, chartTok = { n: 0 };
+
 function drawSpark(rep) {
   const svg = $('#spark');
   const btn = $('#sparkBtn');
@@ -110,9 +150,11 @@ function drawSpark(rep) {
   } else {
     svg.setAttribute('preserveAspectRatio', 'none');
     const g = geometry(pts, base, w, h);
+    const d = pathD(pts, g);
     svg.innerHTML = '<line class="base" x1="0" x2="640" y1="' + g.y0.toFixed(1) + '" y2="' + g.y0.toFixed(1) + '" stroke-dasharray="2 4" stroke-width="1" vector-effect="non-scaling-stroke"/>' +
-      '<path d="' + pathD(pts, g) + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>';
+      '<path class="line" d="' + d + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>';
     $('#caption').hidden = true;
+    if (d !== sparkDrawn) { sparkDrawn = d; revealLine(svg, sparkTok); }
   }
   const end = rep.last ? dayLabel(rep.last.date) : 'the latest price';
   const start = rep.first ? dayLabel(rep.first.date) : 'the start';
@@ -151,8 +193,8 @@ function drawChart() {
       const dAttr = up
         ? 'M' + x.toFixed(1) + ',' + (y - 8).toFixed(1) + ' l4.5,7 h-9 z'
         : 'M' + x.toFixed(1) + ',' + (y + 8).toFixed(1) + ' l4.5,-7 h-9 z';
-      marks += '<circle data-n="' + t.n + '" cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="22" fill="transparent"/>';
-      marks += '<path data-n="' + t.n + '" d="' + dAttr + '" fill="' + col + '"/>';
+      marks += '<g class="mk" data-x="' + x.toFixed(1) + '" data-n="' + t.n + '"><circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="22" fill="transparent"/>' +
+        '<path d="' + dAttr + '" fill="' + col + '"/></g>';
     });
   }
   if (pts.length < 2) {
@@ -161,8 +203,10 @@ function drawChart() {
     svg.setAttribute('aria-label', 'One price so far, ' + T.fmtDol(pts.length ? pts[0].v : spec.baseline) + '.');
   } else {
     svg.setAttribute('preserveAspectRatio', 'none');
+    const line = pathD(pts, g);
     svg.innerHTML = '<line class="base" x1="0" x2="640" y1="' + g.y0.toFixed(1) + '" y2="' + g.y0.toFixed(1) + '" stroke-dasharray="3 5" stroke-width="1" vector-effect="non-scaling-stroke"/>' +
-      '<path d="' + pathD(pts, g) + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>' + marks;
+      '<path class="line" d="' + line + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>' + marks;
+    if (line !== chartDrawn) { chartDrawn = line; revealLine(svg, chartTok); }
     const baseWord = spec.kind === 'all' ? 'Dotted line is the $100 start.' : 'Dotted line is the open of this view, ' + T.fmtDol(spec.baseline) + '.';
     svg.setAttribute('aria-label', 'Account value, ' + pts.length + ' prices, from ' + T.fmtDol(pts[0].v) + ' to ' + T.fmtDol(pts[pts.length - 1].v) + '. ' + baseWord);
   }
