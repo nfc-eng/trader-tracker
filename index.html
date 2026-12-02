@@ -3,156 +3,134 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Teeter: an AI bot trading $100 of real money</title>
-<meta name="description" content="An AI bot trades $100 of real money on the Nasdaq using TQQQ and SQQQ. See each trade, what it made or lost, and the reason the bot gave, in plain English.">
+<title>Teeter: up 6.0% on $100</title>
+<meta name="description" content="Teeter logs a $100 account that trades only TQQQ and SQQQ. Value $106.01. Since Nov 16 +$6.01 (+6.0%). Tue Dec 1 +$2.42 (+2.3%).">
 <link rel="canonical" href="https://trader-tracker-murex.vercel.app/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Teeter">
-<meta property="og:title" content="Teeter: an AI bot trading $100 of real money">
-<meta property="og:description" content="An AI bot bets $100 on the Nasdaq rising or falling. See each trade and the reason it gave.">
+<meta property="og:title" content="Teeter: up 6.0% on $100">
+<meta property="og:description" content="Teeter logs a $100 account that trades only TQQQ and SQQQ. Value $106.01. Since Nov 16 +$6.01 (+6.0%). Tue Dec 1 +$2.42 (+2.3%).">
 <meta property="og:url" content="https://trader-tracker-murex.vercel.app/">
 <meta property="og:image" content="https://trader-tracker-murex.vercel.app/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Teeter logo, a small seesaw, with the line: An AI bot trades $100 of real money on the Nasdaq and writes down why it makes each trade.">
+<meta property="og:image:alt" content="Teeter account at $106.01. Tue Dec 1 +$2.42 (+2.3%). Since Nov 16 +$6.01 (+6.0%).">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Teeter: an AI bot trading $100 of real money">
-<meta name="twitter:description" content="An AI bot bets $100 on the Nasdaq rising or falling. See each trade and the reason it gave.">
+<meta name="twitter:title" content="Teeter: up 6.0% on $100">
+<meta name="twitter:description" content="Teeter logs a $100 account that trades only TQQQ and SQQQ. Value $106.01. Since Nov 16 +$6.01 (+6.0%). Tue Dec 1 +$2.42 (+2.3%).">
 <meta name="twitter:image" content="https://trader-tracker-murex.vercel.app/og.png">
-<meta name="theme-color" content="#f4f5f2">
+<meta name="theme-color" content="#f3f6f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101614" media="(prefers-color-scheme: dark)">
+<link rel="preload" href="/fonts/public-sans-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/public-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
+<a class="skip" href="#trades">Skip to trades</a>
 <main>
-  <header class="masthead">
-    <div class="brand">
-      <p class="lockup"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 19.5 27 11.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><path d="M16 17.2 21.6 26.5H10.4Z" fill="currentColor"/></svg><span class="word">Teeter</span></p>
-      <h1>An AI bot trades $100 of real money on the Nasdaq and writes down why it makes each trade.</h1>
+  <header class="hero">
+    <div class="hero-copy">
+      <p class="name"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 19.5 27 11.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><path d="M16 17.2 21.6 26.5H10.4Z" fill="currentColor"/></svg><span>Teeter: an AI bot trading $100 of real money</span></p>
+      <p class="value" id="value" aria-label="Account value $106.01">$106.01</p>
+      <p class="delta up" id="sessionLine">Tue Dec 1 +$2.42 (+2.3%)</p>
+      <p class="delta up" id="lifeLine">Since Nov 16 +$6.01 (+6.0%)</p>
+      <div class="status">
+        <p class="dotline" id="statusText"><i class="dot closed" id="dot" aria-hidden="true"></i><span id="sentence">Market closed. Holding cash. Back at 7:00 am ET.</span></p>
+        <p class="updated" id="updated" data-dow="Tue">Updated Tue 3:58 pm ET</p>
+        <p class="updated" id="loadNote" hidden></p>
+        <button type="button" class="more" id="retry" hidden>Try again</button>
+      </div>
+      <p class="caption" id="caption" hidden></p>
     </div>
-    <div class="account" aria-live="polite">
-      <p class="kicker">The $100 is now worth</p>
-      <p class="value" id="value">&nbsp;</p>
-      <p class="verdict" id="verdict"></p>
-      <p class="today" id="today"></p>
-      <p class="asof muted" id="asof"></p>
+    <div class="hero-chart">
+      <button type="button" class="sparkbtn up" id="sparkBtn" disabled aria-expanded="false" aria-controls="chartPanel" aria-label="Equity from Nov 16 to Dec 1, $100.00 to $106.01. Dotted line is the $100 start. Open the chart.">
+        <span class="chartcue"><span id="chartCue">Chart</span><svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5 6 8l4-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+        <svg id="spark" viewBox="0 0 640 76" preserveAspectRatio="none" aria-hidden="true"></svg>
+      </button>
+      <div id="chartPanel" class="panel" hidden>
+        <div class="seg" role="group" aria-label="Account value: one day, one week, or since Nov 16">
+          <button type="button" data-range="1d" aria-pressed="false">1D</button>
+          <button type="button" data-range="1w" aria-pressed="false">1W</button>
+          <button type="button" data-range="all" aria-pressed="true">Since start</button>
+        </div>
+        <div class="chartbox" id="chartBox">
+          <svg id="chart" viewBox="0 0 640 260" preserveAspectRatio="none" role="img" aria-label="Teeter account value since Nov 16"></svg>
+        </div>
+        <p class="readout" id="readout"></p>
+        <ul class="chart-trades" id="chartTrades"></ul>
+        <table class="series" id="seriesTable"></table>
+      </div>
     </div>
   </header>
+  <p class="sr" id="live" aria-live="polite"></p>
 
-  <section class="about" aria-labelledby="about-h">
-    <h2 id="about-h">The experiment</h2>
-    <p class="lead">We gave an AI agent $100 and a Robinhood account, and it trades through Robinhood&rsquo;s MCP connection. The agent picks each trade itself. This site logs them with the reason the agent wrote down.</p>
-    <p class="sofar" id="sofar"></p>
-    <dl class="facts-grid">
-      <div><dt>The money</dt><dd>It started with $100 on Monday, Nov 16, 2026. It can&rsquo;t add money or borrow more.</dd></div>
-      <div><dt>How it decides</dt><dd>Every 5 minutes from 7:00 am ET to the close, it pulls fresh prices and scores the market&rsquo;s trend and momentum. It also reads its own news research, which it updates about once an hour.</dd></div>
-      <div><dt>Risk rules</dt><dd>Each short-term trade gets a 1.5% stop-loss, and the bot sells half once it&rsquo;s up 3%. After 3 losing trades it stops for the day. It buys less when prices swing hard.</dd></div>
-      <div><dt>Guardrails</dt><dd>A separate script checks each order before it goes out and blocks anything besides TQQQ or SQQQ, including options and crypto. Robinhood reviews the order after that. Only the account owner can loosen these limits.</dd></div>
-      <div><dt>Before the open</dt><dd>From 7:00 am ET it can trade before the market opens, using limit orders for 1 or 2 whole shares.</dd></div>
-      <div><dt>Learning</dt><dd>It writes a review after each trading day. It can change its own strategy if the new version does better in a backtest without making its worst drop deeper, and passes its tests.</dd></div>
-    </dl>
-  </section>
-
-  <section class="how" aria-labelledby="how-h">
-    <h2 id="how-h">How it works</h2>
-    <div class="how-grid">
-      <p><b>The funds</b> The bot buys only <span class="sym tq">TQQQ</span> or <span class="sym sq">SQQQ</span>. TQQQ moves about 3% when the Nasdaq-100 moves 1%. SQQQ moves about 3% the other way, so buying it is a bet that the market falls.</p>
-      <p><b>The trades</b> Most trades here are <dfn title="Short trades that usually last minutes to hours and close the same day.">tactical</dfn>. The bot sets a <dfn title="An automatic sale if the trade loses a set amount, usually 1.5%.">stop-loss</dfn> and a <dfn title="A sale of part of the position once it gains a set amount, usually 3%.">profit target</dfn> before it buys, and it sells any SQQQ before the close.</p>
-      <p><b>The slow rule</b> A separate <dfn title="The bot's long-term rule: hold TQQQ only when the Nasdaq is above its 200-day average and calm. Otherwise hold cash. Never SQQQ.">core</dfn> rule would hold TQQQ for weeks when the Nasdaq is above its 200-day average and calm. The Nasdaq has been falling, so that rule has held cash since day one.</p>
-    </div>
-  </section>
-
-  <section class="replay" aria-labelledby="replay-h">
-    <h2 id="replay-h">Watch it trade</h2>
-    <div class="replay-head">
-      <div class="seg" role="group" aria-label="Replay range">
-        <button class="on" data-mode="day" aria-pressed="true">Day</button>
-        <button data-mode="week" aria-pressed="false">Week</button>
-      </div>
-      <div class="tabs" id="chips" role="group" aria-label="Choose a period"></div>
-    </div>
-    <div class="readout">
-      <span class="rtime" id="rtime"></span>
-      <span class="rvalue" id="rvalue"></span>
-      <span class="rdelta" id="rdelta"></span>
-    </div>
-    <div class="chart-wrap" id="chartWrap">
-      <canvas id="chart" role="img" aria-label="Account value over time with each trade marked"></canvas>
-    </div>
-    <div class="controls">
-      <button class="play" id="play" aria-label="Play replay"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="playIcon" d="M8 5v14l11-7z"/></svg></button>
-      <input type="range" id="scrub" min="0" max="1000" value="1000" aria-label="Replay position">
-      <button class="speed" id="speed" aria-label="Playback speed">1&times;</button>
-    </div>
-    <p class="legend">
-      <span><i class="tri up tq"></i>Buy TQQQ</span>
-      <span><i class="tri dn tq"></i>Sell TQQQ</span>
-      <span><i class="tri up sq"></i>Buy SQQQ</span>
-      <span><i class="tri dn sq"></i>Sell SQQQ</span>
-    </p>
-
-    <div class="trade" id="trade" aria-live="polite">
-      <div class="trade-nav">
-        <span class="trade-count" id="tcount"></span>
-        <span class="trade-btns">
-          <button id="tprev" aria-label="Previous trade">&lsaquo; Previous</button>
-          <button id="tnext" aria-label="Next trade">Next &rsaquo;</button>
-        </span>
-      </div>
-      <div class="trade-body" id="tbody"></div>
-    </div>
-  </section>
-
-  <section class="summary" aria-labelledby="sum-h">
-    <h2 id="sum-h">Scorecard</h2>
-    <dl id="stats"></dl>
-  </section>
-
-  <section class="rts" aria-labelledby="rt-h">
-    <div class="sec-head">
-      <h2 id="rt-h">Best and worst trades</h2>
-      <p class="muted">We match each sale to the buys it closed out, oldest first. Tap a row to see why the bot bought and sold.</p>
-    </div>
-    <div class="rt-tools">
-      <div class="seg" id="rtFilter" role="group" aria-label="Show">
-        <button data-f="all" class="on" aria-pressed="true">All</button>
-        <button data-f="best" aria-pressed="false">Best 5</button>
-        <button data-f="worst" aria-pressed="false">Worst 5</button>
-      </div>
-      <div class="sort" id="rtSort" role="group" aria-label="Sort by">
-        <span class="muted">Sort</span>
-        <button data-k="pnl">Profit <i></i></button>
-        <button data-k="pct">% <i></i></button>
-        <button data-k="date">Date <i></i></button>
-        <button data-k="hold">Time held <i></i></button>
-        <button data-k="sym">Fund <i></i></button>
+  <section id="trades" aria-labelledby="trades-h">
+    <div class="sec-top">
+      <h2 id="trades-h">MCP's latest trades</h2>
+      <div class="seg" id="tradeFilter" role="group" aria-label="Show recent, best, or worst trades">
+        <button type="button" data-f="recent" aria-pressed="true">Recent</button>
+        <button type="button" data-f="best" aria-pressed="false">Best</button>
+        <button type="button" data-f="worst" aria-pressed="false">Worst</button>
       </div>
     </div>
-    <div class="rt-cols" aria-hidden="true"><span>Trade</span><span>Held</span><span>%</span><span>Profit</span></div>
-    <div id="rtList"></div>
-    <p class="rt-open" id="rtOpen"></p>
+    <div class="rows" id="tradeRows"></div>
+    <details class="fold" id="dayLog">
+      <summary>Every fill, day by day</summary>
+      <div class="body" id="days"></div>
+    </details>
   </section>
 
-  <section aria-labelledby="pnl-h">
-    <h2 id="pnl-h">Profit and loss by day</h2>
-    <div class="bars" id="bars"></div>
+  <section aria-labelledby="doing-h">
+    <h2 id="doing-h">What the bot is doing</h2>
+    <div id="doing"></div>
   </section>
 
-  <section aria-labelledby="log-h">
-    <h2 id="log-h">All trades by day</h2>
-    <div id="days"></div>
+  <section aria-labelledby="notes-h">
+    <h2 id="notes-h">Notes MCP wrote</h2>
+    <p class="lede">Research notes from the bot, unedited. These are only the notes MCP logged.</p>
+    <div class="note-tools">
+      <button type="button" class="more" id="moreNotes" hidden>Show MCP's earlier notes</button>
+      <button type="button" class="more" id="fewerNotes" hidden>Show only the latest 3</button>
+    </div>
+    <ul class="notes" id="notes"></ul>
+  </section>
+
+  <section aria-labelledby="how-h">
+    <h2 id="how-h">How MCP trades the $100</h2>
+    <details class="fold">
+      <summary>It started with $100 on Nov 16 and cannot add more.</summary>
+      <div class="body"><p>The account opened Monday, Nov 16, 2026 with $100. The bot cannot put more money in or borrow.</p></div>
+    </details>
+    <details class="fold">
+      <summary>It buys only TQQQ or SQQQ.</summary>
+      <div class="body"><p>TQQQ moves about 3% when the Nasdaq-100 moves 1%. SQQQ moves about 3% the other way, so a share of SQQQ is a bet the Nasdaq falls.</p></div>
+    </details>
+    <details class="fold">
+      <summary>From 7:00 am ET it scores the market every 5 minutes.</summary>
+      <div class="body"><p>Until the close, it pulls prices and scores trend and momentum. About once an hour it rewrites its own news notes and reads those too. It can also trade before the open, from 7:00 am ET, with limit orders for 1 or 2 whole shares.</p></div>
+    </details>
+    <details class="fold">
+      <summary>Each trade has a 1.5% stop and takes half off at 3%.</summary>
+      <div class="body"><p>The stop sells the trade if it loses 1.5%. The bot sells half once it is up 3%. After 3 losing trades it stops for the day. It buys less when prices are swinging hard. Most of these trades are closed the same day. It sells SQQQ before the close.</p></div>
+    </details>
+    <details class="fold">
+      <summary>A separate check blocks every order except those two funds.</summary>
+      <div class="body"><p>Before an order is sent, a separate script refuses options, crypto, and any symbol besides TQQQ or SQQQ. Only the account owner can loosen that check.</p></div>
+    </details>
+    <details class="fold">
+      <summary>The slow rule has held no shares since Nov 16.</summary>
+      <div class="body"><p>A core rule would hold TQQQ for weeks only when the Nasdaq is above its 200-day average and calm. Otherwise it holds no shares, and it never holds SQQQ for that rule. The Nasdaq has failed that test, so the rule has stayed out of the market since the first day.</p></div>
+    </details>
   </section>
 
   <footer>
-    <p><strong>Not financial advice.</strong> Teeter is a small experiment with about $100 of real money. TQQQ and SQQQ are 3&times; leveraged funds that can lose value fast, and most people shouldn&rsquo;t trade them. A few good days don&rsquo;t predict the next ones.</p>
-    <p>We translate the bot&rsquo;s notes into plain English. Tap &ldquo;Details&rdquo; to read the originals. The news comes only from the bot&rsquo;s own research notes, unedited. Times are US Eastern.</p>
-    <p class="muted" id="gen"></p>
+    <p><strong>Not financial advice.</strong> Teeter is a public log of a $100 account. TQQQ and SQQQ aim for about 3x the daily move of the Nasdaq-100, up or down, and can lose value fast. A good day does not predict the next one. The trade notes and research notes are the bot's own words, with account numbers and balances removed. Times are US Eastern.</p>
+    <p id="footstat"></p>
   </footer>
 </main>
+<script src="/logic.js"></script>
 <script src="/app.js"></script>
 </body>
 </html>
