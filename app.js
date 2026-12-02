@@ -93,43 +93,184 @@ function pathD(points, g) {
 
 const motionOff = matchMedia('(prefers-reduced-motion: reduce)').matches;
 let sparkDrawn = '', chartDrawn = '';
+const sparkTok = { n: 0 };
+const DAY_MS = 22000, WEEK_MS = 34000, ALL_MS = 22000, HOLD_MS = 4200, HOLD_CLOSE_MS = 2600;
+const SPEEDS = [1, 2, 4];
+const replay = {
+  playing: false, p: 1, hold: 0, next: 0, speed: 0, last: 0, token: 0,
+  marks: [], samples: [], baseline: 100, range: 'all', finalText: '', pinned: false, activeN: '',
+  looping: false
+};
 
-function revealLine(svg, tokenRef) {
-  const token = ++tokenRef.n;
-  const path = svg.querySelector('path.line');
-  const marks = [...svg.querySelectorAll('g.mk')];
-  if (!path || typeof path.getTotalLength !== 'function') return tokenRef;
-  let len = 0;
-  try { len = path.getTotalLength(); } catch (e) { len = 0; }
-  if (!len) return tokenRef;
-  path.style.strokeDasharray = String(len);
-  if (motionOff) {
-    path.style.strokeDashoffset = '0';
-    return tokenRef;
+function prefixD(samples, xLimit) {
+  if (!samples.length) return '';
+  let d = '';
+  for (let i = 0; i < samples.length; i++) {
+    const s = samples[i];
+    if (i && s.x > xLimit) {
+      const a = samples[i - 1];
+      const f = (xLimit - a.x) / ((s.x - a.x) || 1);
+      d += 'L' + xLimit.toFixed(1) + ',' + (a.y + (s.y - a.y) * f).toFixed(1);
+      break;
+    }
+    d += (i ? 'L' : 'M') + s.x.toFixed(1) + ',' + s.y.toFixed(1);
+    if (s.x >= xLimit) break;
   }
-  path.style.strokeDashoffset = String(len);
-  marks.forEach(m => { m.style.opacity = '0'; });
+  return d;
+}
+function sampleAt(samples, xLimit) {
+  if (!samples.length) return null;
+  if (xLimit <= samples[0].x) return samples[0];
+  for (let i = 1; i < samples.length; i++) {
+    const b = samples[i];
+    if (b.x >= xLimit) {
+      const a = samples[i - 1];
+      const f = (xLimit - a.x) / ((b.x - a.x) || 1);
+      return { x: xLimit, y: a.y + (b.y - a.y) * f, t: f < 0.5 ? a.t : b.t, v: a.v + (b.v - a.v) * f };
+    }
+  }
+  return samples[samples.length - 1];
+}
+function placeDot(el, s, viewH) {
+  if (!el || !s) return;
+  el.style.left = (s.x / 640 * 100) + '%';
+  el.style.top = (s.y / viewH * 100) + '%';
+  el.hidden = false;
+}
+function growSpark(path, samples, dot) {
+  const token = ++sparkTok.n;
+  const dur = 4200;
+  function apply(frac) {
+    const x = samples[0].x + (samples[samples.length - 1].x - samples[0].x) * frac;
+    path.setAttribute('d', prefixD(samples, x));
+    placeDot(dot, sampleAt(samples, x), 76);
+  }
+  if (motionOff || samples.length < 2) { apply(1); return; }
+  apply(0);
   const t0 = performance.now();
-  const dur = 1600;
   function frame(now) {
-    if (tokenRef.n !== token) return;
+    if (sparkTok.n !== token) return;
     const t = Math.min(1, (now - t0) / dur);
-    const e = 1 - Math.pow(1 - t, 3);
-    path.style.strokeDashoffset = String(len * (1 - e));
-    marks.forEach(m => {
-      const at = Number(m.getAttribute('data-x')) / 640;
-      if (e < at) { m.style.opacity = '0'; return; }
-      const age = Math.min(1, ((e - at) * dur) / 220);
-      const s = 0.4 + 0.6 * age;
-      m.style.opacity = '1';
-      m.style.transform = 'scale(' + s.toFixed(3) + ')';
-    });
+    apply(t);
     if (t < 1) requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);
-  return tokenRef;
 }
-const sparkTok = { n: 0 }, chartTok = { n: 0 };
+
+function setPlayIcon(playing) {
+  const icon = $('#playIcon');
+  const btn = $('#replayPlay');
+  if (icon) icon.setAttribute('d', playing ? 'M7 5h4v14H7zM13 5h4v14h-4z' : 'M8 5v14l11-7z');
+  if (btn) btn.setAttribute('aria-label', playing ? 'Pause replay' : 'Play replay');
+}
+function paintReplay(now) {
+  const path = $('#chart path.line');
+  const samples = replay.samples;
+  if (!path || samples.length < 2) return;
+  const x = samples[0].x + (samples[samples.length - 1].x - samples[0].x) * replay.p;
+  path.setAttribute('d', prefixD(samples, x));
+  placeDot($('#chartDot'), sampleAt(samples, x), 260);
+  replay.marks.forEach(m => {
+    if (m.x > x + 0.4) { m.el.style.opacity = '0'; m.el.classList.remove('on'); return; }
+    const age = m.born ? Math.min(1, ((now || performance.now()) - m.born) / 220) : 1;
+    const on = replay.activeN !== '' && String(m.n) === String(replay.activeN);
+    m.el.style.opacity = '1';
+    const tip = m.el.querySelector('path');
+    if (tip) tip.style.transform = 'scale(' + ((on ? 1.25 : 1) * (0.4 + 0.6 * age)).toFixed(3) + ')';
+    m.el.classList.toggle('on', on);
+  });
+  const scrub = $('#scrub');
+  if (scrub) {
+    scrub.value = String(Math.round(replay.p * 1000));
+    scrub.style.setProperty('--p', (replay.p * 100) + '%');
+  }
+  if (!replay.pinned) {
+    const s = sampleAt(samples, x);
+    if (s && replay.p < 0.999) {
+      const move = T.round2(s.v - replay.baseline);
+      const bit = Math.abs(move) < 0.005 ? '$0.00 flat' : T.fmtDol(move, true);
+      $('#readout').textContent = dayLabel(String(s.t).slice(0, 10)) + ', ' + (T.fmtTime(s.t) || '') + ' ET. ' + T.fmtDol(s.v) + ', ' + bit + '.';
+    } else if (replay.finalText) $('#readout').textContent = replay.finalText;
+  }
+}
+function replayFrame(now) {
+  if (replay.token === 0) { replay.looping = false; return; }
+  const alive = replay.playing || replay.marks.some(m => m.born && now - m.born < 240);
+  if (!alive) { replay.looping = false; return; }
+  requestAnimationFrame(replayFrame);
+  if (replay.playing) {
+    const dt = Math.min(now - replay.last, 100);
+    replay.last = now;
+    const sp = SPEEDS[replay.speed];
+    if (replay.hold > 0) replay.hold = Math.max(0, replay.hold - dt * sp);
+    else {
+      const dur = replay.range === '1d' ? DAY_MS : replay.range === '1w' ? WEEK_MS : ALL_MS;
+      let np = Math.min(1, replay.p + dt * sp / dur);
+      const mk = replay.marks[replay.next];
+      if (mk && replay.range !== 'all' && np >= mk.frac) {
+        np = mk.frac;
+        mk.born = now;
+        replay.activeN = mk.n;
+        replay.pinned = false;
+        replay.next++;
+        const nxt = replay.marks[replay.next];
+        const close = nxt && (nxt.frac - mk.frac) < (replay.range === '1d' ? 0.012 : 0.004);
+        replay.hold = close ? HOLD_CLOSE_MS : HOLD_MS;
+      }
+      replay.p = np;
+      if (replay.p >= 1 && !replay.hold) {
+        replay.playing = false;
+        replay.activeN = '';
+        setPlayIcon(false);
+      }
+    }
+  }
+  paintReplay(now);
+}
+function ensureLoop() {
+  if (replay.looping) return;
+  replay.looping = true;
+  replay.last = performance.now();
+  requestAnimationFrame(replayFrame);
+}
+function playReplay() {
+  if (replay.p >= 1) {
+    replay.p = 0; replay.hold = 0; replay.next = 0; replay.activeN = ''; replay.pinned = false;
+    replay.marks.forEach(m => { m.born = 0; });
+  }
+  replay.playing = true;
+  replay.last = performance.now();
+  setPlayIcon(true);
+  ensureLoop();
+}
+function pauseReplay() {
+  replay.playing = false;
+  setPlayIcon(false);
+}
+function armReplay(opts) {
+  const token = ++replay.token;
+  replay.playing = false;
+  replay.hold = 0;
+  replay.next = 0;
+  replay.pinned = false;
+  replay.activeN = '';
+  replay.marks.forEach(m => { m.born = 0; });
+  setPlayIcon(false);
+  if (motionOff) {
+    replay.p = 1;
+    replay.marks.forEach(m => { m.born = 1; });
+    if (replay.marks.length) replay.activeN = replay.marks[replay.marks.length - 1].n;
+    paintReplay(performance.now());
+    return;
+  }
+  replay.p = 0;
+  paintReplay(performance.now());
+  const delay = opts && opts.delay ? opts.delay : 0;
+  setTimeout(() => {
+    if (replay.token !== token || !chartOpen) return;
+    playReplay();
+  }, delay);
+}
 
 function drawSpark(rep) {
   const svg = $('#spark');
@@ -143,6 +284,7 @@ function drawSpark(rep) {
   if (!rep.life.ok || life.dot || pts.length < 2) {
     svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
     svg.innerHTML = '<circle cx="320" cy="38" r="4.5" fill="currentColor"/>';
+    if ($('#sparkDot')) $('#sparkDot').hidden = true;
     if (life.caption) {
       $('#caption').hidden = false;
       $('#caption').textContent = life.caption;
@@ -151,10 +293,14 @@ function drawSpark(rep) {
     svg.setAttribute('preserveAspectRatio', 'none');
     const g = geometry(pts, base, w, h);
     const d = pathD(pts, g);
-    svg.innerHTML = '<line class="base" x1="0" x2="640" y1="' + g.y0.toFixed(1) + '" y2="' + g.y0.toFixed(1) + '" stroke-dasharray="2 4" stroke-width="1" vector-effect="non-scaling-stroke"/>' +
-      '<path class="line" d="' + d + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>';
+    const samples = pts.map((p, i) => ({ x: g.x(i), y: g.y(Number(p.v)), t: p.t, v: Number(p.v) }));
     $('#caption').hidden = true;
-    if (d !== sparkDrawn) { sparkDrawn = d; revealLine(svg, sparkTok); }
+    if (d !== sparkDrawn || !svg.querySelector('path.line')) {
+      sparkDrawn = d;
+      svg.innerHTML = '<line class="base" x1="0" x2="640" y1="' + g.y0.toFixed(1) + '" y2="' + g.y0.toFixed(1) + '" stroke-dasharray="2 4" stroke-width="1" vector-effect="non-scaling-stroke"/>' +
+        '<path class="line" d="' + d + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>';
+      growSpark(svg.querySelector('path.line'), samples, $('#sparkDot'));
+    }
   }
   const end = rep.last ? dayLabel(rep.last.date) : 'the latest price';
   const start = rep.first ? dayLabel(rep.first.date) : 'the start';
@@ -170,9 +316,11 @@ function tradesIn(pack, dates) {
   return (pack.trades || []).filter(t => set[t.date]);
 }
 
+let replayDelay = 0;
 function drawChart() {
   if (!chartOpen || !EQ) return;
   const spec = T.rangePoints(EQ, range);
+  let rebuilt = false;
   const svg = $('#chart');
   const w = 640, h = 260;
   const pts = spec.points;
@@ -193,7 +341,8 @@ function drawChart() {
       const dAttr = up
         ? 'M' + x.toFixed(1) + ',' + (y - 8).toFixed(1) + ' l4.5,7 h-9 z'
         : 'M' + x.toFixed(1) + ',' + (y + 8).toFixed(1) + ' l4.5,-7 h-9 z';
-      marks += '<g class="mk" data-x="' + x.toFixed(1) + '" data-n="' + t.n + '"><circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="22" fill="transparent"/>' +
+      marks += '<g class="mk" data-x="' + x.toFixed(1) + '" data-n="' + t.n + '" style="opacity:0"><circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="22" fill="transparent"/>' +
+        '<circle class="ring" cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/>' +
         '<path d="' + dAttr + '" fill="' + col + '"/></g>';
     });
   }
@@ -204,9 +353,24 @@ function drawChart() {
   } else {
     svg.setAttribute('preserveAspectRatio', 'none');
     const line = pathD(pts, g);
-    svg.innerHTML = '<line class="base" x1="0" x2="640" y1="' + g.y0.toFixed(1) + '" y2="' + g.y0.toFixed(1) + '" stroke-dasharray="3 5" stroke-width="1" vector-effect="non-scaling-stroke"/>' +
-      '<path class="line" d="' + line + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>' + marks;
-    if (line !== chartDrawn) { chartDrawn = line; revealLine(svg, chartTok); }
+    const samples = pts.map((p, i) => ({ x: g.x(i), y: g.y(Number(p.v)), t: p.t, v: Number(p.v) }));
+    const rebuild = line !== chartDrawn || !svg.querySelector('path.line');
+    if (rebuild) {
+      chartDrawn = line;
+      svg.innerHTML = '<line class="base" x1="0" x2="640" y1="' + g.y0.toFixed(1) + '" y2="' + g.y0.toFixed(1) + '" stroke-dasharray="3 5" stroke-width="1" vector-effect="non-scaling-stroke"/>' +
+        '<path class="line" d="' + line + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>' + marks;
+      replay.samples = samples;
+      replay.baseline = Number(spec.baseline);
+      replay.range = range;
+      replay.marks = [...svg.querySelectorAll('g.mk')].map(el => ({
+        el: el,
+        n: el.getAttribute('data-n'),
+        x: Number(el.getAttribute('data-x')),
+        frac: Number(el.getAttribute('data-x')) / 640,
+        born: 0
+      })).sort((a, b) => a.x - b.x);
+      rebuilt = true;
+    }
     const baseWord = spec.kind === 'all' ? 'Dotted line is the $100 start.' : 'Dotted line is the open of this view, ' + T.fmtDol(spec.baseline) + '.';
     svg.setAttribute('aria-label', 'Account value, ' + pts.length + ' prices, from ' + T.fmtDol(pts[0].v) + ' to ' + T.fmtDol(pts[pts.length - 1].v) + '. ' + baseWord);
   }
@@ -218,10 +382,10 @@ function drawChart() {
     svg.style.color = dir === 'flat' ? 'var(--ink)' : dir === 'up' ? 'var(--up)' : 'var(--down)';
     const from = spec.kind === 'all' ? 'the $100 start' : 'the open';
     const bit = dir === 'flat' ? '$0.00 flat from ' + from : T.fmtDol(move, true) + ' from ' + from;
-    $('#readout').textContent = dayLabel(last.t.slice(0, 10)) + ', ' + (T.fmtTime(last.t) || '') + ' ET. ' + T.fmtDol(last.v) + ', ' + bit + '.';
-  } else {
-    $('#readout').textContent = 'No prices in this range.';
-  }
+    replay.finalText = dayLabel(last.t.slice(0, 10)) + ', ' + (T.fmtTime(last.t) || '') + ' ET. ' + T.fmtDol(last.v) + ', ' + bit + '.';
+  } else replay.finalText = 'No prices in this range.';
+  if (rebuilt) armReplay({ delay: replayDelay });
+  else if (!replay.playing && !replay.pinned) $('#readout').textContent = replay.finalText;
   const tradeList = $('#chartTrades');
   if (tradeList) {
     if (range === 'all') tradeList.innerHTML = '';
@@ -449,6 +613,8 @@ async function refresh(animate) {
 $('#sparkBtn').addEventListener('click', () => {
   if ($('#sparkBtn').disabled) return;
   chartOpen = !chartOpen;
+  if (chartOpen) { chartDrawn = ''; replayDelay = 600; }
+  else { replay.playing = false; replay.token++; setPlayIcon(false); }
   $('#chartPanel').hidden = !chartOpen;
   document.querySelector('.hero-chart').classList.toggle('is-open', chartOpen);
   $('#sparkBtn').setAttribute('aria-expanded', chartOpen ? 'true' : 'false');
@@ -459,6 +625,8 @@ $('#sparkBtn').addEventListener('click', () => {
 });
 document.querySelectorAll('#chartPanel .seg button').forEach(b => b.addEventListener('click', () => {
   range = b.dataset.range;
+  chartDrawn = '';
+  replayDelay = 0;
   document.querySelectorAll('#chartPanel .seg button').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
   drawChart();
 }));
@@ -466,16 +634,55 @@ function showTrade(n) {
   const t = tradeByN(Number(n));
   if (!t) return;
   $('#readout').textContent = (t.side === 'buy' ? 'Bought ' : 'Sold ') + t.symbol + ' at ' + T.fmtTime(t.time) + ' ET. ' + (t.why || '');
+  document.querySelectorAll('#chartTrades button').forEach(b => b.classList.toggle('on', b.getAttribute('data-n') === String(n)));
+}
+function seekTrade(n) {
+  const m = replay.marks.find(mk => String(mk.n) === String(n));
+  if (!m) { showTrade(n); return; }
+  pauseReplay();
+  replay.hold = 0;
+  replay.p = m.frac;
+  replay.next = replay.marks.indexOf(m) + 1;
+  replay.activeN = m.n;
+  replay.pinned = true;
+  if (!m.born) m.born = performance.now();
+  paintReplay(performance.now());
+  showTrade(n);
 }
 $('#chart').addEventListener('click', e => {
-  const mark = e.target.closest('[data-n]');
-  if (!mark || !PACK) return;
-  showTrade(mark.getAttribute('data-n'));
+  if (!PACK) return;
+  const svg = $('#chart');
+  const box = svg.getBoundingClientRect();
+  const x = e.clientX - box.left, y = e.clientY - box.top;
+  let best = null, bd = 28;
+  replay.marks.forEach(m => {
+    if (m.frac > replay.p + 0.002) return;
+    const sx = (m.x / 640) * box.width;
+    const sy = (Number(m.el.querySelector('circle').getAttribute('cy')) / 260) * box.height;
+    const d = Math.hypot(sx - x, sy - y);
+    if (d < bd) { bd = d; best = m; }
+  });
+  if (best) seekTrade(best.n);
 });
 const chartTrades = $('#chartTrades');
 if (chartTrades) chartTrades.addEventListener('click', e => {
   const b = e.target.closest('[data-n]');
-  if (b) showTrade(b.getAttribute('data-n'));
+  if (b) seekTrade(b.getAttribute('data-n'));
+});
+$('#replayPlay').addEventListener('click', () => { if (replay.playing) pauseReplay(); else playReplay(); });
+$('#replaySpeed').addEventListener('click', () => {
+  replay.speed = (replay.speed + 1) % SPEEDS.length;
+  $('#replaySpeed').textContent = SPEEDS[replay.speed] + '\u00d7';
+});
+$('#scrub').addEventListener('input', e => {
+  pauseReplay();
+  replay.pinned = false;
+  replay.hold = 0;
+  replay.p = Number(e.target.value) / 1000;
+  replay.next = replay.marks.findIndex(m => m.frac > replay.p + 1e-6);
+  if (replay.next < 0) replay.next = replay.marks.length;
+  replay.activeN = '';
+  paintReplay(performance.now());
 });
 $('#tradeFilter').addEventListener('click', e => {
   const b = e.target.closest('button');

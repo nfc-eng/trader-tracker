@@ -51,7 +51,10 @@
   <div class="hero-chart">
       <button type="button" class="sparkbtn up" id="sparkBtn" disabled aria-expanded="false" aria-controls="chartPanel" aria-label="Equity from Nov 16 to Dec 1, $100.00 to $106.01. Dotted line is the $100 start. Open the chart.">
         <span class="chartcue"><span id="chartCue">Chart</span><svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5 6 8l4-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
-        <svg id="spark" viewBox="0 0 640 76" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <span class="sparkframe">
+          <svg id="spark" viewBox="0 0 640 76" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <span class="playdot sparkdot" id="sparkDot" hidden></span>
+        </span>
       </button>
       <div id="chartPanel" class="panel" hidden>
         <div class="seg" role="group" aria-label="Account value: one day, one week, or since Nov 16">
@@ -61,6 +64,14 @@
         </div>
         <div class="chartbox" id="chartBox">
           <svg id="chart" viewBox="0 0 640 260" preserveAspectRatio="none" role="img" aria-label="Teeter account value since Nov 16"></svg>
+          <span class="playdot" id="chartDot" hidden></span>
+        </div>
+        <div class="replaybar">
+          <button type="button" class="play" id="replayPlay" aria-label="Play replay">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path id="playIcon" d="M8 5v14l11-7z"/></svg>
+          </button>
+          <button type="button" class="speed" id="replaySpeed" aria-label="Playback speed">1×</button>
+          <input type="range" id="scrub" min="0" max="1000" value="0" aria-label="Replay position" style="--p:0%">
         </div>
         <p class="readout" id="readout"></p>
         <ul class="chart-trades" id="chartTrades"></ul>
