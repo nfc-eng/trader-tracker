@@ -2276,6 +2276,946 @@
      "impact": ""
     }
    ]
+  },
+  {
+   "time": "2026-12-01T07:11:17-05:00",
+   "date": "2026-12-01",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 1.0,
+   "price": 51.97,
+   "notional": 51.97,
+   "order_type": "limit",
+   "session": "pre-market",
+   "sleeve": "tactical",
+   "details": "prior premarket buy (1 sh @ 51.87) unfilled -> CANCELLED (recorded). Engine score +0.56, NQ fut +0.94%, 6/8 leaders, VIX 20.49. PLACED BUY TQQQ 1 sh limit 51.97 extended_hours gfd, APPROVED,; state filled, filled 1.0000 @ 51.9700. News (X since 07:04): none new. Rule D OFF",
+   "why": "Premarket buy of 1 TQQQ share (limit 51.97), re-placed after the 51.87 order went unfilled; tactical score +0.56 with Nasdaq futures up about 0.9% and 6 of 8 mega-cap leaders higher",
+   "logged": {
+    "reason": "score +0.564; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.55 (8.9 min old) -> size x1.14 TQQQ / x0.67 SQQQ; PREMARKET session: tactical only, whole-share limit orders (extended_hours); core unchanged",
+    "plain": "Premarket buy of 1 TQQQ share (limit 51.97), re-placed after the 51.87 order went unfilled; tactical score +0.56 with Nasdaq futures up about 0.9% and 6 of 8 mega-cap leaders higher",
+    "score": 0.564,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": 0.938,
+     "leaders_breadth": 0.75,
+     "vix9d_vix": 1.117,
+     "trend15m": 0.004,
+     "rsi2_15m": 46.543,
+     "premarket_gap": 0.01,
+     "premarket_trend": 0.003,
+     "premarket_reaction": 0
+    },
+    "news": [
+     {
+      "headline": "Nasdaq 100 futures extend gain to session high, up 1%",
+      "source": "FirstSquawk",
+      "url": "https://x.com/FirstSquawk/status/2127728942228631642",
+      "time": "2026-12-01T06:38:05-05:00"
+     },
+     {
+      "headline": "Nvidia shares extend gains; last up 5.3% premarket",
+      "source": "FirstSquawk",
+      "url": "https://x.com/FirstSquawk/status/2127730164314624027",
+      "time": "2026-12-01T06:42:57-05:00"
+     },
+     {
+      "headline": "Trump raised idea of US government acquiring Nvidia stake (Semafor)",
+      "source": "FirstSquawk",
+      "url": "https://x.com/FirstSquawk/status/2127707418935329100",
+      "time": "2026-12-01T05:12:34-05:00"
+     },
+     {
+      "headline": "IRGC adviser: Tehran has plans to counter US blockade, will implement them soon (Fars)",
+      "source": "FirstSquawk",
+      "url": "https://x.com/FirstSquawk/status/2127721313947250936",
+      "time": "2026-12-01T06:07:47-05:00"
+     },
+     {
+      "headline": "Eurozone Nov flash CPI 3.7% y/y (est 3.8%), core 2.4% (est 2.6%)",
+      "source": "LiveSquawk",
+      "url": "https://x.com/LiveSquawk/status/2127704413213008209",
+      "time": "2026-12-01T05:00:37-05:00"
+     },
+     {
+      "headline": "South Korea exports more than double in November as chip shipments surge 265%",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+      "time": "2026-12-01T03:27:32-05:00"
+     }
+    ]
+   },
+   "n": 50,
+   "news": [
+    {
+     "time": "06:05",
+     "text": "ET, LiveSquawk: commentary that Anthropic needs to raise about $100B in Low impact",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Xi-Kim, NATO/Ukraine and BYD sales: low QQQ impact",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Still in play from earlier: Trump eyeing a US Nvidia stake (Semafor), NVDA's $500B US infra plan, soft euro-zone CPI, a third tanker mined near Hormuz, and NYT's NVDA chip-smuggling story",
+     "source": "NYT",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-01T08:37:31-05:00",
+   "date": "2026-12-01",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 1.0,
+   "price": 51.16,
+   "notional": 51.16,
+   "order_type": "limit",
+   "session": "pre-market",
+   "sleeve": "tactical",
+   "details": "STOP HIT TQQQ bid 51.13 <= 51.19 (-1.6%). PLACED SELL TQQQ 1 sh limit 51.13 extended_hours gfd, APPROVED,; filled 1 @ 51.16 (recorded). Tactical P&L -0.81, losses 1; 30-min re-entry cooldown. Now flat. Engine score +0.25. NQ fut +0.53%, 6/8 leaders, VIX 21.05. News (X since 08:33): French 10y…",
+   "why": "Sold the 1 TQQQ share in premarket after it fell 1.6%, through its 1.5% stop, as rising Treasury yields (10-year above 5%) and fading Nasdaq futures trimmed the early gain",
+   "logged": {
+    "reason": "score +0.245; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.45 (40.3 min old) -> size x1.11 TQQQ / x0.73 SQQQ; PREMARKET session: tactical only, whole-share limit orders (extended_hours); core unchanged",
+    "plain": "Sold the 1 TQQQ share in premarket after it fell 1.6%, through its 1.5% stop, as rising Treasury yields (10-year above 5%) and fading Nasdaq futures trimmed the early gain",
+    "score": 0.245,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.45,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": 0.534,
+     "leaders_breadth": 0.75,
+     "vix9d_vix": 1.087,
+     "trend15m": 0.002,
+     "rsi2_15m": 8.103,
+     "premarket_gap": 0.005,
+     "premarket_trend": -0.002,
+     "premarket_reaction": 0.0
+    },
+    "news": [
+     {
+      "headline": "Yield on 10-yr US Treasury notes rises back above 5%, up 7.5 bps",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127742601059258668",
+      "time": "2026-12-01T07:32:22-05:00"
+     },
+     {
+      "headline": "Netanyahu backed off Iran strike after US rebuff (AP)",
+      "source": "FirstSquawk",
+      "url": "https://x.com/FirstSquawk/status/2127740408327467482",
+      "time": "2026-12-01T07:23:39-05:00"
+     },
+     {
+      "headline": "Nvidia CEO Jensen Huang to testify under oath before Congress (closed-door)",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127743384764780611",
+      "time": "2026-12-01T07:35:29-05:00"
+     },
+     {
+      "headline": "Nvidia shares extend gains; last up 5.3% premarket",
+      "source": "FirstSquawk",
+      "url": "https://x.com/FirstSquawk/status/2127730164314624027",
+      "time": "2026-12-01T06:42:57-05:00"
+     },
+     {
+      "headline": "Trump raised idea of US government acquiring Nvidia stake (Semafor)",
+      "source": "FirstSquawk",
+      "url": "https://x.com/FirstSquawk/status/2127707418935329100",
+      "time": "2026-12-01T05:12:34-05:00"
+     },
+     {
+      "headline": "US Cyber Monday online spending hits record $15.6B, up 9.5%",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127742108177948842",
+      "time": "2026-12-01T07:30:24-05:00"
+     }
+    ]
+   },
+   "n": 51,
+   "result": {
+    "pnl": -0.81,
+    "pnl_pct": -1.56,
+    "rt": 23
+   },
+   "news": [
+    {
+     "time": "07:30",
+     "text": "ET, DeItaone: US Cyber Monday online spending hit a record $15.6B, +9.5% y/y. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "07:02",
+     "text": "ET, FirstSquawk: Amazon proposes a $13B convertible senior notes offering. Possible small AMZN drag. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Low impact: Kazakhstan oil output, Novo, J&J, VW/Ford",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-01T09:45:29-05:00",
+   "date": "2026-12-01",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.968127,
+   "price": 51.4395,
+   "notional": 49.8,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "ENTRY. Engine score +0.41 (trend15m, vwap, intraday_mom), orders BUY TQQQ $49.80 market. PLACED filled 0.968127 @ 51.4395 (recorded, tactical). <1 whole share -> no broker sell-stop; software stop 1.5% (~50.67), TP 3%. NQ fut +0.26%, 5/8 leaders, VIX 21.04. News: NVDA CFO says export controls…",
+   "why": "Bought about $50 of TQQQ after the open because the tactical score rose to +0.41 on a firm 15-minute trend and price above VWAP, with Nasdaq futures up about 0.3% and 5 of 8 mega-cap leaders higher. Software stop 1.5% under the entry",
+   "logged": {
+    "reason": "score +0.406; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.40 (49.1 min old) -> size x1.00 TQQQ / x1.00 SQQQ; TACTICAL entry TQQQ: score +0.41, size x0.88",
+    "plain": "Bought about $50 of TQQQ after the open because the tactical score rose to +0.41 on a firm 15-minute trend and price above VWAP, with Nasdaq futures up about 0.3% and 5 of 8 mega-cap leaders higher. Software stop 1.5% under the entry",
+    "score": 0.406,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.4,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": 0.263,
+     "leaders_breadth": 0.625,
+     "vix9d_vix": 1.088,
+     "trend15m": 0.003,
+     "vwap": 0.002,
+     "orb30": 0.0,
+     "rsi2_15m": 79.381,
+     "intraday_mom": 0.001
+    },
+    "news": [
+     {
+      "headline": "US 10-year Treasury yield tops 5% for first time since Nov 20, up 8.57 bps to 5.012%",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127751149767823652",
+      "time": "2026-12-01T08:06:20-05:00"
+     },
+     {
+      "headline": "Nvidia's Huang: I take full responsibility for mistakes; did not provide sensitive info",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127762832523476997",
+      "time": "2026-12-01T08:52:45-05:00"
+     },
+     {
+      "headline": "Nvidia has not sold restricted chips to China (Huang testimony)",
+      "source": "FirstSquawk",
+      "url": "https://x.com/FirstSquawk/status/2127761915514675684",
+      "time": "2026-12-01T08:49:07-05:00"
+     },
+     {
+      "headline": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
+      "time": "2026-12-01T08:19:09-05:00"
+     },
+     {
+      "headline": "Deutsche Bank says November selloff doesn't match economic fundamentals",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127760457486283165",
+      "time": "2026-12-01T08:43:19-05:00"
+     },
+     {
+      "headline": "Trump raised idea of US government acquiring Nvidia stake (Semafor)",
+      "source": "FirstSquawk",
+      "url": "https://x.com/FirstSquawk/status/2127707418935329100",
+      "time": "2026-12-01T05:12:34-05:00"
+     }
+    ]
+   },
+   "n": 52,
+   "news": [
+    {
+     "time": "08:43",
+     "text": "ET, DeItaone: Deutsche Bank says the November selloff doesn't match fundamentals. Mildly supportive. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "08:27-08:30",
+     "text": "ET: Rep. Meeks wants Lutnick and Rubio before the panel and hopes Huang discusses Commerce Dept actions. Policy noise",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "08:35",
+     "text": "ET: Saudi-led coalition intercepted drones. Geopolitical background; oil firming",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-01T09:56:31-05:00",
+   "date": "2026-12-01",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 0.968127,
+   "price": 52.255,
+   "notional": 50.59,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "engine first proposed TQQQ add-on $26.97 (score +0.63); ISM Manufacturing 10:00 ET was missing from events.json -> verified on ismworld.org and added (plus ISM Services 12-03 10:00). Rerun: event window -> tactical flat -> SELL TQQQ 0.968127 market, APPROVED,; filled @ 52.255 (+$0.79, recorded).…",
+   "why": "Sold the small TQQQ position for about a 1.4% gain to stay flat through the 10:00 ET ISM manufacturing release, as the event window rule requires; the engine can re-enter on the reaction afterward",
+   "logged": {
+    "reason": "score +0.626; flags tactical_flat; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.40 (60.2 min old) -> size x1.00 TQQQ / x1.00 SQQQ",
+    "plain": "Sold the small TQQQ position for about a 1.4% gain to stay flat through the 10:00 ET ISM manufacturing release, as the event window rule requires; the engine can re-enter on the reaction afterward",
+    "score": 0.626,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.4,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "flags": "tactical_flat",
+     "nq_fut_pct": 0.589,
+     "leaders_breadth": 0.625,
+     "vix9d_vix": 1.034,
+     "trend15m": 0.003,
+     "vwap": 0.004,
+     "orb30": 0.0,
+     "rsi2_15m": 79.381
+    },
+    "news": [
+     {
+      "headline": "US 10-year Treasury yield tops 5% for first time since Nov 20, up 8.57 bps to 5.012%",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127751149767823652",
+      "time": "2026-12-01T08:06:20-05:00"
+     },
+     {
+      "headline": "Nvidia's Huang: I take full responsibility for mistakes; did not provide sensitive info",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127762832523476997",
+      "time": "2026-12-01T08:52:45-05:00"
+     },
+     {
+      "headline": "Nvidia has not sold restricted chips to China (Huang testimony)",
+      "source": "FirstSquawk",
+      "url": "https://x.com/FirstSquawk/status/2127761915514675684",
+      "time": "2026-12-01T08:49:07-05:00"
+     },
+     {
+      "headline": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
+      "time": "2026-12-01T08:19:09-05:00"
+     },
+     {
+      "headline": "Deutsche Bank says November selloff doesn't match economic fundamentals",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127760457486283165",
+      "time": "2026-12-01T08:43:19-05:00"
+     },
+     {
+      "headline": "Trump raised idea of US government acquiring Nvidia stake (Semafor)",
+      "source": "FirstSquawk",
+      "url": "https://x.com/FirstSquawk/status/2127707418935329100",
+      "time": "2026-12-01T05:12:34-05:00"
+     }
+    ]
+   },
+   "n": 53,
+   "result": {
+    "pnl": 0.79,
+    "pnl_pct": 1.59,
+    "rt": 24
+   },
+   "news": [
+    {
+     "time": "08:43",
+     "text": "ET, DeItaone: Deutsche Bank says the November selloff doesn't match fundamentals. Mildly supportive. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "08:27-08:30",
+     "text": "ET: Rep. Meeks wants Lutnick and Rubio before the panel and hopes Huang discusses Commerce Dept actions. Policy noise",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "08:35",
+     "text": "ET: Saudi-led coalition intercepted drones. Geopolitical background; oil firming",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-01T10:37:10-05:00",
+   "date": "2026-12-01",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 1.0,
+   "price": 51.765,
+   "notional": 51.77,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "ENTRY. Engine score +0.43 (trend15m, vwap, intraday_mom), orders BUY TQQQ 0.40 (1 sh limit 51.79 +.61 market). filled 1 @ 51.765; filled 0.166136 @ 51.825 (both recorded, tactical). Held 1.166136 avg 51.77. Broker sell-stop 1 sh @ 51.00 gfd confirmed ( APPROVED, recorded); software stop ~51.00…",
+   "why": "Bought TQQQ (about $60) after the ISM window cleared: the tactical score rose to +0.43 on 15-minute trend, VWAP and intraday momentum, with Nasdaq futures up about 0.6% and 5 of 8 mega-cap leaders higher. The stop is 1.5% under the entry and the take-profit 3% above it",
+   "logged": {
+    "reason": "score +0.429; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.55 (36.8 min old) -> size x1.14 TQQQ / x0.67 SQQQ; TACTICAL entry TQQQ: score +0.43, size x0.88",
+    "plain": "Bought TQQQ (about $60) after the ISM window cleared: the tactical score rose to +0.43 on 15-minute trend, VWAP and intraday momentum, with Nasdaq futures up about 0.6% and 5 of 8 mega-cap leaders higher. The stop is 1.5% under the entry and the take-profit 3% above it",
+    "score": 0.429,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": 0.558,
+     "leaders_breadth": 0.625,
+     "vix9d_vix": 1.043,
+     "trend15m": 0.003,
+     "vwap": 0.002,
+     "orb30": 0.0,
+     "rsi2_15m": 50.491,
+     "intraday_mom": 0.004
+    },
+    "news": [
+     {
+      "headline": "Nvidia CFO: new US export controls have not changed growth forecast; demand still exceeding supply",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127775868101824833",
+      "time": "2026-12-01T09:44:19-05:00"
+     },
+     {
+      "headline": "Nvidia CFO says no evidence that AI spending is peaking",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127774542017745122",
+      "time": "2026-12-01T09:39:00-05:00"
+     },
+     {
+      "headline": "US S&P Global Manufacturing PMI Nov F: 53.8 (est 54.5; prev 54.5)",
+      "source": "LiveSquawk",
+      "url": "https://x.com/LiveSquawk/status/2127776136478507176",
+      "time": "2026-12-01T09:45:00-05:00"
+     },
+     {
+      "headline": "Iran's Qalibaf: if naval blockade continues, Iran will definitely take action (Fars)",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127778933953511629",
+      "time": "2026-12-01T09:56:00-05:00"
+     },
+     {
+      "headline": "US 10-year Treasury yield tops 5% for first time since Nov 20",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127751149767823652",
+      "time": "2026-12-01T08:06:20-05:00"
+     },
+     {
+      "headline": "Nvidia's Jensen Huang says he didn't believe Alice Huang was a Chinese spy",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+      "time": "2026-12-01T09:27:00-05:00"
+     }
+    ]
+   },
+   "n": 54,
+   "news": [
+    {
+     "time": "09:27-09:38",
+     "text": "ET: Trump told Israel's Eisenkot to be tougher on Iran (N13) and had a \"very good conversation\" with him (Axios). Geopolitical noise",
+     "source": "Axios",
+     "impact": ""
+    },
+    {
+     "time": "09:27",
+     "text": "ET, CNBC: Huang says he didn't believe Alice Huang was a spy. https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "08:56",
+     "text": "ET: Jeffries says House Democrats will move aggressively against Trump's tariffs. Low near-term impact",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-01T10:37:34-05:00",
+   "date": "2026-12-01",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.166136,
+   "price": 51.825,
+   "notional": 8.61,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "ENTRY. Engine score +0.43 (trend15m, vwap, intraday_mom), orders BUY TQQQ 0.40 (1 sh limit 51.79 +.61 market). filled 1 @ 51.765; filled 0.166136 @ 51.825 (both recorded, tactical). Held 1.166136 avg 51.77. Broker sell-stop 1 sh @ 51.00 gfd confirmed ( APPROVED, recorded); software stop ~51.00…",
+   "why": "Bought TQQQ (about $60) after the ISM window cleared: the tactical score rose to +0.43 on 15-minute trend, VWAP and intraday momentum, with Nasdaq futures up about 0.6% and 5 of 8 mega-cap leaders higher. The stop is 1.5% under the entry and the take-profit 3% above it",
+   "logged": {
+    "reason": "score +0.429; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.55 (36.8 min old) -> size x1.14 TQQQ / x0.67 SQQQ; TACTICAL entry TQQQ: score +0.43, size x0.88",
+    "plain": "Bought TQQQ (about $60) after the ISM window cleared: the tactical score rose to +0.43 on 15-minute trend, VWAP and intraday momentum, with Nasdaq futures up about 0.6% and 5 of 8 mega-cap leaders higher. The stop is 1.5% under the entry and the take-profit 3% above it",
+    "score": 0.429,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": 0.558,
+     "leaders_breadth": 0.625,
+     "vix9d_vix": 1.043,
+     "trend15m": 0.003,
+     "vwap": 0.002,
+     "orb30": 0.0,
+     "rsi2_15m": 50.491,
+     "intraday_mom": 0.004
+    },
+    "news": [
+     {
+      "headline": "Nvidia CFO: new US export controls have not changed growth forecast; demand still exceeding supply",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127775868101824833",
+      "time": "2026-12-01T09:44:19-05:00"
+     },
+     {
+      "headline": "Nvidia CFO says no evidence that AI spending is peaking",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127774542017745122",
+      "time": "2026-12-01T09:39:00-05:00"
+     },
+     {
+      "headline": "US S&P Global Manufacturing PMI Nov F: 53.8 (est 54.5; prev 54.5)",
+      "source": "LiveSquawk",
+      "url": "https://x.com/LiveSquawk/status/2127776136478507176",
+      "time": "2026-12-01T09:45:00-05:00"
+     },
+     {
+      "headline": "Iran's Qalibaf: if naval blockade continues, Iran will definitely take action (Fars)",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127778933953511629",
+      "time": "2026-12-01T09:56:00-05:00"
+     },
+     {
+      "headline": "US 10-year Treasury yield tops 5% for first time since Nov 20",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127751149767823652",
+      "time": "2026-12-01T08:06:20-05:00"
+     },
+     {
+      "headline": "Nvidia's Jensen Huang says he didn't believe Alice Huang was a Chinese spy",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+      "time": "2026-12-01T09:27:00-05:00"
+     }
+    ]
+   },
+   "n": 55,
+   "news": [
+    {
+     "time": "09:27-09:38",
+     "text": "ET: Trump told Israel's Eisenkot to be tougher on Iran (N13) and had a \"very good conversation\" with him (Axios). Geopolitical noise",
+     "source": "Axios",
+     "impact": ""
+    },
+    {
+     "time": "09:27",
+     "text": "ET, CNBC: Huang says he didn't believe Alice Huang was a spy. https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "08:56",
+     "text": "ET: Jeffries says House Democrats will move aggressively against Trump's tariffs. Low near-term impact",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-01T10:48:39-05:00",
+   "date": "2026-12-01",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.246804,
+   "price": 52.0656,
+   "notional": 12.85,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "ADD-ON. Engine score +0.52, BUY TQQQ $12.85 market, APPROVED,; filled 0.246804 @ 52.0656 (recorded). Held 1.41294 avg 51.82. Stop re-plan 51.00->51.05: cancelled (confirmed, recorded), placed sell-stop 1 sh @ 51.05 gfd (confirmed, APPROVED, recorded). QQQ 665.25, NQ fut +0.87%, 5/8 leaders, VIX…",
+   "why": "Added about $13 of TQQQ to the morning position as the tactical score firmed to +0.52, with Nasdaq futures up about 0.9% and job openings beating estimates. The stop stays 1.5% under the new average cost",
+   "logged": {
+    "reason": "score +0.521; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.55 (48.5 min old) -> size x1.14 TQQQ / x0.67 SQQQ",
+    "plain": "Added about $13 of TQQQ to the morning position as the tactical score firmed to +0.52, with Nasdaq futures up about 0.9% and job openings beating estimates. The stop stays 1.5% under the new average cost",
+    "score": 0.521,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": 0.873,
+     "leaders_breadth": 0.625,
+     "vix9d_vix": 1.032,
+     "trend15m": 0.004,
+     "vwap": 0.004,
+     "orb30": 0.0,
+     "rsi2_15m": 77.508,
+     "intraday_mom": 0.006
+    },
+    "news": [
+     {
+      "headline": "Nvidia CFO: new US export controls have not changed growth forecast; demand still exceeding supply",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127775868101824833",
+      "time": "2026-12-01T09:44:19-05:00"
+     },
+     {
+      "headline": "Nvidia CFO says no evidence that AI spending is peaking",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127774542017745122",
+      "time": "2026-12-01T09:39:00-05:00"
+     },
+     {
+      "headline": "US S&P Global Manufacturing PMI Nov F: 53.8 (est 54.5; prev 54.5)",
+      "source": "LiveSquawk",
+      "url": "https://x.com/LiveSquawk/status/2127776136478507176",
+      "time": "2026-12-01T09:45:00-05:00"
+     },
+     {
+      "headline": "Iran's Qalibaf: if naval blockade continues, Iran will definitely take action (Fars)",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127778933953511629",
+      "time": "2026-12-01T09:56:00-05:00"
+     },
+     {
+      "headline": "US 10-year Treasury yield tops 5% for first time since Nov 20",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127751149767823652",
+      "time": "2026-12-01T08:06:20-05:00"
+     },
+     {
+      "headline": "Nvidia's Jensen Huang says he didn't believe Alice Huang was a Chinese spy",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+      "time": "2026-12-01T09:27:00-05:00"
+     }
+    ]
+   },
+   "n": 56,
+   "news": [
+    {
+     "time": "09:27-09:38",
+     "text": "ET: Trump told Israel's Eisenkot to be tougher on Iran (N13) and had a \"very good conversation\" with him (Axios). Geopolitical noise",
+     "source": "Axios",
+     "impact": ""
+    },
+    {
+     "time": "09:27",
+     "text": "ET, CNBC: Huang says he didn't believe Alice Huang was a spy. https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "08:56",
+     "text": "ET: Jeffries says House Democrats will move aggressively against Trump's tariffs. Low near-term impact",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-01T10:58:45-05:00",
+   "date": "2026-12-01",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.449995,
+   "price": 52.645,
+   "notional": 23.69,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "ADD-ON. Engine score +0.69, BUY TQQQ $23.69 market, APPROVED,; filled 0.449995 @ 52.645 (recorded). Held 1.862935 avg 52.02. Stop re-plan 51.05->51.24: cancelled (confirmed, recorded), placed sell-stop 1 sh @ 51.24 gfd (confirmed, recorded). QQQ 667.73, NQ fut +1.03%, 5/8 leaders, VIX 19.83.…",
+   "why": "Added about $24 more TQQQ as the tactical score climbed to +0.69, with Nasdaq futures up about 1% and VIX slipping under 20. The stop stays 1.5% under the new average cost",
+   "logged": {
+    "reason": "score +0.689; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.55 (58.5 min old) -> size x1.14 TQQQ / x0.67 SQQQ",
+    "plain": "Added about $24 more TQQQ as the tactical score climbed to +0.69, with Nasdaq futures up about 1% and VIX slipping under 20. The stop stays 1.5% under the new average cost",
+    "score": 0.689,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": 1.03,
+     "leaders_breadth": 0.625,
+     "vix9d_vix": 1.024,
+     "trend15m": 0.004,
+     "vwap": 0.006,
+     "orb30": 1.0,
+     "rsi2_15m": 77.508,
+     "intraday_mom": 0.01
+    },
+    "news": [
+     {
+      "headline": "Nvidia CFO: new US export controls have not changed growth forecast; demand still exceeding supply",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127775868101824833",
+      "time": "2026-12-01T09:44:19-05:00"
+     },
+     {
+      "headline": "Nvidia CFO says no evidence that AI spending is peaking",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127774542017745122",
+      "time": "2026-12-01T09:39:00-05:00"
+     },
+     {
+      "headline": "US S&P Global Manufacturing PMI Nov F: 53.8 (est 54.5; prev 54.5)",
+      "source": "LiveSquawk",
+      "url": "https://x.com/LiveSquawk/status/2127776136478507176",
+      "time": "2026-12-01T09:45:00-05:00"
+     },
+     {
+      "headline": "Iran's Qalibaf: if naval blockade continues, Iran will definitely take action (Fars)",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127778933953511629",
+      "time": "2026-12-01T09:56:00-05:00"
+     },
+     {
+      "headline": "US 10-year Treasury yield tops 5% for first time since Nov 20",
+      "source": "DeItaone",
+      "url": "https://x.com/DeItaone/status/2127751149767823652",
+      "time": "2026-12-01T08:06:20-05:00"
+     },
+     {
+      "headline": "Nvidia's Jensen Huang says he didn't believe Alice Huang was a Chinese spy",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+      "time": "2026-12-01T09:27:00-05:00"
+     }
+    ]
+   },
+   "n": 57,
+   "news": [
+    {
+     "time": "09:27-09:38",
+     "text": "ET: Trump told Israel's Eisenkot to be tougher on Iran (N13) and had a \"very good conversation\" with him (Axios). Geopolitical noise",
+     "source": "Axios",
+     "impact": ""
+    },
+    {
+     "time": "09:27",
+     "text": "ET, CNBC: Huang says he didn't believe Alice Huang was a spy. https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "08:56",
+     "text": "ET: Jeffries says House Democrats will move aggressively against Trump's tariffs. Low near-term impact",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-01T15:47:42-05:00",
+   "date": "2026-12-01",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 1.0,
+   "price": 53.34,
+   "notional": 53.34,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "(regular, EOD run): cancelled broker sell-stop (confirmed cancelled, recorded). Engine EOD flatten (rule D OFF): SOLD TQQQ 1 sh limit 53.34 -> filled 53.34 + 0.862935 sh market -> filled 53.3329; APPROVED, both recorded with why. Flat, Day: 10 trades, tactical 3 round trips (1 loss), tactical…",
+   "why": "End-of-day exit: sold the tactical TQQQ position (bought at 52.03, up about 2.5%) because rule D is off and the tactical sleeve does not hold overnight. Nasdaq futures were up about 1.8% with 6 of 8 mega-cap leaders higher",
+   "logged": {
+    "reason": "score +0.550; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias +1 conf 0.58 (47.1 min old) -> size x1.15 TQQQ / x0.65 SQQQ; EOD: tactical TQQQ flattened (core OFF or overnight event)",
+    "plain": "End-of-day exit: sold the tactical TQQQ position (bought at 52.03, up about 2.5%) because rule D is off and the tactical sleeve does not hold overnight. Nasdaq futures were up about 1.8% with 6 of 8 mega-cap leaders higher",
+    "score": 0.55,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.58,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": 1.803,
+     "leaders_breadth": 0.75,
+     "vix9d_vix": 1.008,
+     "trend15m": 0.003,
+     "vwap": 0.006,
+     "orb30": 1.0,
+     "rsi2_15m": 99.924,
+     "intraday_mom": 0.014
+    },
+    "news": [
+     {
+      "headline": "US crude oil futures rise $4.01 to settle at $86.41 a barrel, up 4.87%",
+      "source": "FirstSquawk on X",
+      "url": "https://x.com/FirstSquawk/status/2127848446245867971",
+      "time": "2026-12-01T14:32:57-05:00"
+     },
+     {
+      "headline": "Brent crude futures settle at $94.79 a barrel, up $4.35 or 4.81%",
+      "source": "FirstSquawk on X",
+      "url": "https://x.com/FirstSquawk/status/2127854028663161321",
+      "time": "2026-12-01T14:55:08-05:00"
+     },
+     {
+      "headline": "Nearly 400 Nvidia servers with restricted chips found at China firms linked to Alice Huang - NYT",
+      "source": "LiveSquawk on X",
+      "url": "https://x.com/LiveSquawk/status/2127835006772949388",
+      "time": "2026-12-01T13:39:33-05:00"
+     },
+     {
+      "headline": "Rubio: Nvidia will fully cooperate with any chip-diversion investigation",
+      "source": "FirstSquawk on X",
+      "url": "https://x.com/FirstSquawk/status/2127838433733382451",
+      "time": "2026-12-01T13:53:10-05:00"
+     },
+     {
+      "headline": "OpenAI expects revenue to triple to about $105 bln next year - The Information",
+      "source": "LiveSquawk on X",
+      "url": "https://x.com/LiveSquawk/status/2127835508617187392",
+      "time": "2026-12-01T13:41:33-05:00"
+     },
+     {
+      "headline": "Nvidia's Jensen Huang says he didn't believe Alice Huang was a Chinese spy",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+      "time": "2026-12-01T14:51:17-05:00"
+     }
+    ]
+   },
+   "n": 58,
+   "result": {
+    "pnl": 2.45,
+    "pnl_pct": 2.53,
+    "rt": 25
+   },
+   "news": [
+    {
+     "time": "14:45",
+     "text": "ET LiveSquawk: Disney says Super Bowl ad revenue will hit a record. Not QQQ",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:55",
+     "text": "ET FirstSquawk: Brent settles $94.79, +4.81%. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:51",
+     "text": "ET CNBC: updated Huang testimony story. No new market impact. https:/",
+     "source": "CNBC",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-01T15:47:45-05:00",
+   "date": "2026-12-01",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 0.862935,
+   "price": 53.3329,
+   "notional": 46.02,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "(regular, EOD run): cancelled broker sell-stop (confirmed cancelled, recorded). Engine EOD flatten (rule D OFF): SOLD TQQQ 1 sh limit 53.34 -> filled 53.34 + 0.862935 sh market -> filled 53.3329; APPROVED, both recorded with why. Flat, Day: 10 trades, tactical 3 round trips (1 loss), tactical…",
+   "why": "End-of-day exit: sold the tactical TQQQ position (bought at 52.03, up about 2.5%) because rule D is off and the tactical sleeve does not hold overnight. Nasdaq futures were up about 1.8% with 6 of 8 mega-cap leaders higher",
+   "logged": {
+    "reason": "score +0.550; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias +1 conf 0.58 (47.1 min old) -> size x1.15 TQQQ / x0.65 SQQQ; EOD: tactical TQQQ flattened (core OFF or overnight event)",
+    "plain": "End-of-day exit: sold the tactical TQQQ position (bought at 52.03, up about 2.5%) because rule D is off and the tactical sleeve does not hold overnight. Nasdaq futures were up about 1.8% with 6 of 8 mega-cap leaders higher",
+    "score": 0.55,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.58,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": 1.803,
+     "leaders_breadth": 0.75,
+     "vix9d_vix": 1.008,
+     "trend15m": 0.003,
+     "vwap": 0.006,
+     "orb30": 1.0,
+     "rsi2_15m": 99.924,
+     "intraday_mom": 0.014
+    },
+    "news": [
+     {
+      "headline": "US crude oil futures rise $4.01 to settle at $86.41 a barrel, up 4.87%",
+      "source": "FirstSquawk on X",
+      "url": "https://x.com/FirstSquawk/status/2127848446245867971",
+      "time": "2026-12-01T14:32:57-05:00"
+     },
+     {
+      "headline": "Brent crude futures settle at $94.79 a barrel, up $4.35 or 4.81%",
+      "source": "FirstSquawk on X",
+      "url": "https://x.com/FirstSquawk/status/2127854028663161321",
+      "time": "2026-12-01T14:55:08-05:00"
+     },
+     {
+      "headline": "Nearly 400 Nvidia servers with restricted chips found at China firms linked to Alice Huang - NYT",
+      "source": "LiveSquawk on X",
+      "url": "https://x.com/LiveSquawk/status/2127835006772949388",
+      "time": "2026-12-01T13:39:33-05:00"
+     },
+     {
+      "headline": "Rubio: Nvidia will fully cooperate with any chip-diversion investigation",
+      "source": "FirstSquawk on X",
+      "url": "https://x.com/FirstSquawk/status/2127838433733382451",
+      "time": "2026-12-01T13:53:10-05:00"
+     },
+     {
+      "headline": "OpenAI expects revenue to triple to about $105 bln next year - The Information",
+      "source": "LiveSquawk on X",
+      "url": "https://x.com/LiveSquawk/status/2127835508617187392",
+      "time": "2026-12-01T13:41:33-05:00"
+     },
+     {
+      "headline": "Nvidia's Jensen Huang says he didn't believe Alice Huang was a Chinese spy",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+      "time": "2026-12-01T14:51:17-05:00"
+     }
+    ]
+   },
+   "n": 59,
+   "result": {
+    "pnl": 2.45,
+    "pnl_pct": 2.53,
+    "rt": 25
+   },
+   "news": [
+    {
+     "time": "14:45",
+     "text": "ET LiveSquawk: Disney says Super Bowl ad revenue will hit a record. Not QQQ",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:55",
+     "text": "ET FirstSquawk: Brent settles $94.79, +4.81%. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:51",
+     "text": "ET CNBC: updated Huang testimony story. No new market impact. https:/",
+     "source": "CNBC",
+     "impact": ""
+    }
+   ]
   }
  ],
  "round_trips": [
@@ -2753,6 +3693,73 @@
    "date": "2026-11-30",
    "entry_why": "Bought about $50 of TQQQ as the tactical score climbed to +0.53 and the Nasdaq 100 hit a session high (+1.3%), with NQ futures up about 1% and 5 of 8 mega-cap leaders rising",
    "exit_why": "End-of-day exit: sold the whole TQQQ tactical position at about $50.9–51.0 (bought at $50.65) because rule D is OFF, so TQQQ isn't held overnight. Nasdaq futures were +1.4% with 6 of 8 mega-cap leaders up into the close"
+  },
+  {
+   "symbol": "TQQQ",
+   "entry_time": "2026-12-01T07:11:17-05:00",
+   "exit_time": "2026-12-01T08:37:31-05:00",
+   "shares": 1.0,
+   "cost": 51.97,
+   "proceeds": 51.16,
+   "entry_n": [
+    50
+   ],
+   "exit_n": [
+    51
+   ],
+   "id": 23,
+   "pnl": -0.81,
+   "pnl_pct": -1.56,
+   "hold_min": 86,
+   "date": "2026-12-01",
+   "entry_why": "Premarket buy of 1 TQQQ share (limit 51.97), re-placed after the 51.87 order went unfilled; tactical score +0.56 with Nasdaq futures up about 0.9% and 6 of 8 mega-cap leaders higher",
+   "exit_why": "Sold the 1 TQQQ share in premarket after it fell 1.6%, through its 1.5% stop, as rising Treasury yields (10-year above 5%) and fading Nasdaq futures trimmed the early gain"
+  },
+  {
+   "symbol": "TQQQ",
+   "entry_time": "2026-12-01T09:45:29-05:00",
+   "exit_time": "2026-12-01T09:56:31-05:00",
+   "shares": 0.968127,
+   "cost": 49.8,
+   "proceeds": 50.59,
+   "entry_n": [
+    52
+   ],
+   "exit_n": [
+    53
+   ],
+   "id": 24,
+   "pnl": 0.79,
+   "pnl_pct": 1.59,
+   "hold_min": 11,
+   "date": "2026-12-01",
+   "entry_why": "Bought about $50 of TQQQ after the open because the tactical score rose to +0.41 on a firm 15-minute trend and price above VWAP, with Nasdaq futures up about 0.3% and 5 of 8 mega-cap leaders higher. Software stop 1.5% under the entry",
+   "exit_why": "Sold the small TQQQ position for about a 1.4% gain to stay flat through the 10:00 ET ISM manufacturing release, as the event window rule requires; the engine can re-enter on the reaction afterward"
+  },
+  {
+   "symbol": "TQQQ",
+   "entry_time": "2026-12-01T10:37:10-05:00",
+   "exit_time": "2026-12-01T15:47:42-05:00",
+   "shares": 1.862935,
+   "cost": 96.91,
+   "proceeds": 99.36,
+   "entry_n": [
+    54,
+    55,
+    56,
+    57
+   ],
+   "exit_n": [
+    58,
+    59
+   ],
+   "id": 25,
+   "pnl": 2.45,
+   "pnl_pct": 2.53,
+   "hold_min": 311,
+   "date": "2026-12-01",
+   "entry_why": "Bought TQQQ (about $60) after the ISM window cleared: the tactical score rose to +0.43 on 15-minute trend, VWAP and intraday momentum, with Nasdaq futures up about 0.6% and 5 of 8 mega-cap leaders higher. The stop is 1.5% under the entry and the take-profit 3% above it",
+   "exit_why": "End-of-day exit: sold the tactical TQQQ position (bought at 52.03, up about 2.5%) because rule D is off and the tactical sleeve does not hold overnight. Nasdaq futures were up about 1.8% with 6 of 8 mega-cap leaders higher"
   }
  ],
  "open_positions": [],
@@ -6472,6 +7479,549 @@
      "source": "",
      "impact": "",
      "seen": 892
+    }
+   ]
+  },
+  "2026-12-01": {
+   "bot": [
+    {
+     "time": "05:12",
+     "text": "ET, FirstSquawk/Semafor: Trump raised the idea of a US gov stake in Nvidia; NVDA +2.2% on the report. Bullish for NVDA/QQQ near term, though it adds policy uncertainty. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 363
+    },
+    {
+     "time": "05:07-05:12",
+     "text": "ET: Nvidia and partners to build up to $500B of US computing infra; Nemotron 4 launch (CNBC 05:00 ET: https:/). https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 363
+    },
+    {
+     "time": "05:00",
+     "text": "ET: Euro-zone flash CPI 3.7% y/y (est 3.8%), core 2.4% (est 2.6%). A mild global-rates positive. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 363
+    },
+    {
+     "time": "04:58",
+     "text": "ET, Politico: Nvidia won't lobby against US chip-export restrictions. https:/",
+     "source": "Politico",
+     "impact": "",
+     "seen": 363
+    },
+    {
+     "time": "05:21",
+     "text": "ET, NYT: Nvidia ignored warning signs as fears of Chinese chip smuggling rose. Negative for NVDA if it builds. https:/",
+     "source": "NYT",
+     "impact": "",
+     "seen": 363
+    },
+    {
+     "time": "05:42",
+     "text": "ET, IRGC Navy: a third tanker exploded after hitting a mine near Hormuz. Oil and risk-off tail. https:/; 05:17 ET: Qatar is working to revive US-Iran talks",
+     "source": "",
+     "impact": "",
+     "seen": 363
+    },
+    {
+     "time": "04:48",
+     "text": "ET: China warned funds against heavy selling after a stock rout. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 363
+    },
+    {
+     "time": "03:27",
+     "text": "ET, CNBC: South Korea November exports more than doubled; chip shipments +265%. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 363
+    },
+    {
+     "time": "21:56",
+     "text": "ET Mon, CNBC: China restricts exports of humanoid robots and the underlying tech. Low impact",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 363
+    },
+    {
+     "time": "",
+     "text": "Fed: no new speakers in the feed. Dec hike still ~94% priced",
+     "source": "",
+     "impact": "",
+     "seen": 363
+    },
+    {
+     "time": "06:38",
+     "text": "ET, FirstSquawk: Nasdaq 100 futures extend their gain to a session high, up 1%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 422
+    },
+    {
+     "time": "06:42",
+     "text": "ET, FirstSquawk: Nvidia shares extend gains, last up 5.3% premarket. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 422
+    },
+    {
+     "time": "06:07",
+     "text": "ET, FirstSquawk/Fars: an IRGC political adviser says Tehran has prepared operational plans to counter the US blockade and will carry them out soon. Bearish tail risk with oil. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 422
+    },
+    {
+     "time": "06:11",
+     "text": "ET: spot gold +~1% to $3,660.83. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 422
+    },
+    {
+     "time": "06:05",
+     "text": "ET, LiveSquawk: commentary that Anthropic needs to raise about $100B in Low impact",
+     "source": "",
+     "impact": "",
+     "seen": 422
+    },
+    {
+     "time": "",
+     "text": "Xi-Kim, NATO/Ukraine and BYD sales: low QQQ impact",
+     "source": "",
+     "impact": "",
+     "seen": 422
+    },
+    {
+     "time": "",
+     "text": "Still in play from earlier: Trump eyeing a US Nvidia stake (Semafor), NVDA's $500B US infra plan, soft euro-zone CPI, a third tanker mined near Hormuz, and NYT's NVDA chip-smuggling story",
+     "source": "NYT",
+     "impact": "",
+     "seen": 422
+    },
+    {
+     "time": "07:32",
+     "text": "ET, DeItaone: 10-yr Treasury yield rises back above 5%, last up 7.5bp. Bearish for QQQ. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:23-07:34",
+     "text": "ET, AP via FirstSquawk: Netanyahu sought US approval for an Iran strike this week, then backed off when the US rebuffed it. Mildly risk-on. https:/",
+     "source": "AP",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:35",
+     "text": "ET, DeItaone: Jensen Huang to testify under oath before House committees today (closed-door). Headline risk for NVDA/semis. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:30",
+     "text": "ET, DeItaone: US Cyber Monday online spending hit a record $15.6B, +9.5% y/y. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:02",
+     "text": "ET, FirstSquawk: Amazon proposes a $13B convertible senior notes offering. Possible small AMZN drag. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "",
+     "text": "Low impact: Kazakhstan oil output, Novo, J&J, VW/Ford",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "08:06",
+     "text": "ET, DeItaone: the US 10-yr yield tops 5% for the first time since Nov 20, up 8.57bp to 5.012%; 2-yr at its highest since Nov 20. Bearish for QQQ. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 536
+    },
+    {
+     "time": "08:48-08:53",
+     "text": "ET, DeItaone: Huang testimony headlines. https:/; https:/",
+     "source": "",
+     "impact": "",
+     "seen": 536
+    },
+    {
+     "time": "08:19",
+     "text": "ET, CNBC: \"Comeback quandary: Why this market bounce may have trouble keeping momentum\". https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 536
+    },
+    {
+     "time": "08:03-08:42",
+     "text": "ET: BoE's Breeden says a further hike is in play but not assured. ECB's Buch warns of sudden repricing. Hawkish global rates tone",
+     "source": "",
+     "impact": "",
+     "seen": 536
+    },
+    {
+     "time": "08:43",
+     "text": "ET, DeItaone: Deutsche Bank says the November selloff doesn't match fundamentals. Mildly supportive. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 536
+    },
+    {
+     "time": "08:27-08:30",
+     "text": "ET: Rep. Meeks wants Lutnick and Rubio before the panel and hopes Huang discusses Commerce Dept actions. Policy noise",
+     "source": "",
+     "impact": "",
+     "seen": 536
+    },
+    {
+     "time": "08:35",
+     "text": "ET: Saudi-led coalition intercepted drones. Geopolitical background; oil firming",
+     "source": "",
+     "impact": "",
+     "seen": 536
+    },
+    {
+     "time": "09:39",
+     "text": "and 09:44-09:47 ET, DeItaone/FirstSquawk: the Nvidia CFO sees no evidence AI capex is peaking in 2027-28, and says new US export controls haven't changed the growth forecast, with demand still above supply. Bullish NVDA/QQQ. https:/; https:",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:45",
+     "text": "ET: US S&P Global manufacturing PMI final 53.8 (est 54.5, prev 54.5). Mild miss; softer data also takes some pressure off yields. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:42",
+     "text": "and 09:56 ET, FirstSquawk/DeItaone (Fars): Iran's Qalibaf says \"if Iran cannot sell oil, no one should\" and that if the naval blockade continues Iran will definitely act. Oil and risk-off tail. https:/; https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:27-09:38",
+     "text": "ET: Trump told Israel's Eisenkot to be tougher on Iran (N13) and had a \"very good conversation\" with him (Axios). Geopolitical noise",
+     "source": "Axios",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:27",
+     "text": "ET, CNBC: Huang says he didn't believe Alice Huang was a spy. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "08:56",
+     "text": "ET: Jeffries says House Democrats will move aggressively against Trump's tariffs. Low near-term impact",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "10:00",
+     "text": "ET LiveSquawk: US ISM Manufacturing Nov 55.4 (est 55.0); prices paid 70.2 (est 71.0); new orders 56.9; employment 54.2. Strong, yields up. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 660
+    },
+    {
+     "time": "10:01",
+     "text": "ET LiveSquawk: JOLTS Oct 7.739M (est 7.432M). Firm labor market, hawkish tilt. https:/; Timiraos: openings 3-mo avg highest in 2+ years https:/",
+     "source": "",
+     "impact": "",
+     "seen": 660
+    },
+    {
+     "time": "10:01",
+     "text": "ET LiveSquawk: Construction spending Oct +1.7% (est 0.7%). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 660
+    },
+    {
+     "time": "10:01",
+     "text": "ET DeItaone (Fars): Qalibaf: if Iran can't export oil no one can, \"whether it's attacked on a ship, at a dock, or in a pipeline\". Oil tail risk. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 660
+    },
+    {
+     "time": "10:16",
+     "text": "ET FirstSquawk: S&P 500 trimmed gain to <0.2% after data; since recovered to about +0.84%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 660
+    },
+    {
+     "time": "10:37",
+     "text": "ET CNBC: China restricts exports of humanoid robots and underlying tech. Minor. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 660
+    },
+    {
+     "time": "10:31-10:43",
+     "text": "ET: Dallas Fed Texas services activity -2.1 (prev 4.0). Minor. 10:48 ET: Democrats elect Schumer Senate majority leader from January. Low impact",
+     "source": "",
+     "impact": "",
+     "seen": 660
+    },
+    {
+     "time": "11:27-11:28",
+     "text": "ET DeItaone/FirstSquawk: Trump: Iran \"doing very badly\", wants long-term end to Iran war. Mild oil/geopolitics noise. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:28",
+     "text": "ET DeItaone: VIX hits one-week low, ~19.88. Supportive. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:32",
+     "text": "ET DeItaone: OpenAI and AWS expand partnership at re:Invent (GPT-6 models on AWS). Mildly positive AMZN/AI. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:33",
+     "text": "ET LiveSquawk: Atlanta Fed GDPNow Q4 3.10% (prev 1.89%). Hot growth, yields up, hawkish tilt. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:33",
+     "text": "ET FirstSquawk: Trump touts tariffs on China-made furniture. Low impact",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:36-11:44",
+     "text": "ET DeItaone/FirstSquawk: Trump says Huang told him Nvidia has two \"unbelievable\" chips coming, Huang wants to sell to China, \"Nvidia intervention stopped a market collapse\", let Huang get back to business. Positive NVDA/semis sentiment. htt",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:35",
+     "text": "ET FirstSquawk: Toyota US Nov sales -8.1%. Low impact",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:57",
+     "text": "ET CNBC: Black Friday/Cyber Monday spending stays strong. Mildly positive. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:57",
+     "text": "ET FirstSquawk: Eli Lilly Japan eyes Mounjaro supply curbs (Nikkei). Not QQQ",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "12:00",
+     "text": "ET LiveSquawk: Google AI infra chief Vahdat: continuing to invest at the highest levels. Capex supportive for semis",
+     "source": "",
+     "impact": "",
+     "seen": 780
+    },
+    {
+     "time": "12:02",
+     "text": "ET DeItaone: Tesla Italy Nov registrations +43% y/y. Minor TSLA positive",
+     "source": "",
+     "impact": "",
+     "seen": 780
+    },
+    {
+     "time": "12:38",
+     "text": "ET DeItaone (CNN): Jensen Huang sworn in under oath before lawmakers. Watch for headlines",
+     "source": "CNN",
+     "impact": "",
+     "seen": 780
+    },
+    {
+     "time": "12:44",
+     "text": "ET DeItaone: Anthropic trades above IPO open price $111.5. AI sentiment positive",
+     "source": "",
+     "impact": "",
+     "seen": 780
+    },
+    {
+     "time": "12:44",
+     "text": "ET DeItaone (Fox): Iran unveils new military drones. Minor",
+     "source": "",
+     "impact": "",
+     "seen": 780
+    },
+    {
+     "time": "12:45-12:49",
+     "text": "ET DeItaone/LiveSquawk: Amazon unveils Ergo open-weights AI model and a faster AI chip competing with Cerebras. Positive AMZN. https:/; CNBC https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 780
+    },
+    {
+     "time": "12:50-12:54",
+     "text": "ET DeItaone/LiveSquawk: Trump: not looking for any agreement with Iran; \"if leadership changed in Iran, it would be fine\". Hawkish, oil risk, but WTI dipped. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 780
+    },
+    {
+     "time": "12:59",
+     "text": "ET CNBC: Huang says he didn't believe Alice Huang was a Chinese spy (testimony). Neutral. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 780
+    },
+    {
+     "time": "13:03",
+     "text": "ET: Amazon Ergo details (speed, pricing). Positive AMZN",
+     "source": "",
+     "impact": "",
+     "seen": 840
+    },
+    {
+     "time": "13:04",
+     "text": "ET: Bitcoin near $60K, far below October record. Risk-sentiment watch",
+     "source": "",
+     "impact": "",
+     "seen": 840
+    },
+    {
+     "time": "13:05",
+     "text": "ET: CoreWeave CFO: no material risks to 2027 data center plans; Remote Access Security Act no effect. AI capex supportive",
+     "source": "",
+     "impact": "",
+     "seen": 840
+    },
+    {
+     "time": "13:09",
+     "text": "ET: AWS and Nvidia launch EC2 P7 Ultraservers with Vera Rubin. Positive NVDA/AMZN. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 840
+    },
+    {
+     "time": "13:16",
+     "text": "ET LiveSquawk: Fed reverse repo $570M (prev $242M). Minor",
+     "source": "",
+     "impact": "",
+     "seen": 840
+    },
+    {
+     "time": "13:21-13:36",
+     "text": "ET FirstSquawk: Google's Vahdat: investing at the highest levels, already deciding 2028-29 capex. Supportive for semis. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 840
+    },
+    {
+     "time": "13:24",
+     "text": "ET: Venezuela Nov oil exports lowest since February. Mild oil support",
+     "source": "",
+     "impact": "",
+     "seen": 840
+    },
+    {
+     "time": "13:25",
+     "text": "ET Sky News: suspicious package at RAF base used by US forces. Low impact so far",
+     "source": "",
+     "impact": "",
+     "seen": 840
+    },
+    {
+     "time": "13:39",
+     "text": "ET LiveSquawk (NYT): Nearly 400 Nvidia servers with restricted chips found at China firms linked to Alice Huang. NVDA headline risk. https:/",
+     "source": "NYT",
+     "impact": "",
+     "seen": 840
+    },
+    {
+     "time": "13:41",
+     "text": "ET LiveSquawk (The Information): OpenAI expects revenue to triple to about $105B next year. AI sentiment positive. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 840
+    },
+    {
+     "time": "13:53",
+     "text": "ET FirstSquawk: Rubio: Nvidia will fully cooperate with any chip-diversion investigation. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 840
+    },
+    {
+     "time": "14:06",
+     "text": "ET LiveSquawk: Brazil Oct oil output -4.7% m/m. Mild oil support",
+     "source": "",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:14",
+     "text": "ET LiveSquawk: Energy permitting bill clears House procedural vote; final vote expected today. Low impact",
+     "source": "",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:31-14:32",
+     "text": "ET LiveSquawk/FirstSquawk: US crude settles $86.41, +$4.01 (+4.87%). Inflation/yield headwind. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:45",
+     "text": "ET LiveSquawk: Disney says Super Bowl ad revenue will hit a record. Not QQQ",
+     "source": "",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:55",
+     "text": "ET FirstSquawk: Brent settles $94.79, +4.81%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:51",
+     "text": "ET CNBC: updated Huang testimony story. No new market impact. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 900
     }
    ]
   }
