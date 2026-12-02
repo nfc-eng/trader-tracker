@@ -19,10 +19,9 @@
 <meta name="twitter:title" content="Teeter: up 6.0% on $100">
 <meta name="twitter:description" content="Teeter logs a $100 account that trades only TQQQ and SQQQ. Value $106.01. Since Nov 16 +$6.01 (+6.0%). Tue Dec 1 +$2.42 (+2.3%).">
 <meta name="twitter:image" content="https://trader-tracker-murex.vercel.app/og.png">
-<meta name="theme-color" content="#f3f6f2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#101614" media="(prefers-color-scheme: dark)">
-<link rel="preload" href="/fonts/public-sans-latin-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/public-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#f4f5f2">
+<link rel="preload" href="/fonts/newsreader-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/hanken-grotesk-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
@@ -30,9 +29,13 @@
 <body>
 <a class="skip" href="#trades">Skip to trades</a>
 <main>
-  <header class="hero">
-    <div class="hero-copy">
-      <p class="name"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 19.5 27 11.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><path d="M16 17.2 21.6 26.5H10.4Z" fill="currentColor"/></svg><span>Teeter: an AI bot trading $100 of real money</span></p>
+  <header class="masthead">
+    <div class="brand">
+      <p class="lockup"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 19.5 27 11.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><path d="M16 17.2 21.6 26.5H10.4Z" fill="currentColor"/></svg><span class="word">Teeter</span></p>
+      <p class="tag">An AI bot trading $100 of real money</p>
+    </div>
+    <div class="account">
+      <p class="kicker">The $100 is now worth</p>
       <p class="value" id="value" aria-label="Account value $106.01">$106.01</p>
       <p class="delta up" id="sessionLine">Tue Dec 1 +$2.42 (+2.3%)</p>
       <p class="delta up" id="lifeLine">Since Nov 16 +$6.01 (+6.0%)</p>
@@ -44,7 +47,8 @@
       </div>
       <p class="caption" id="caption" hidden></p>
     </div>
-    <div class="hero-chart">
+  </header>
+  <div class="hero-chart">
       <button type="button" class="sparkbtn up" id="sparkBtn" disabled aria-expanded="false" aria-controls="chartPanel" aria-label="Equity from Nov 16 to Dec 1, $100.00 to $106.01. Dotted line is the $100 start. Open the chart.">
         <span class="chartcue"><span id="chartCue">Chart</span><svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5 6 8l4-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
         <svg id="spark" viewBox="0 0 640 76" preserveAspectRatio="none" aria-hidden="true"></svg>
@@ -63,7 +67,6 @@
         <table class="series" id="seriesTable"></table>
       </div>
     </div>
-  </header>
   <p class="sr" id="live" aria-live="polite"></p>
 
   <section id="trades" aria-labelledby="trades-h">
