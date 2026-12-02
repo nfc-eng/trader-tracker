@@ -155,7 +155,9 @@ h2 { margin: 0 0 14px; font-size: 1.25rem; line-height: 1.25; font-weight: 600; 
   background: transparent; color: var(--ink); touch-action: pan-y; text-align: left;
 }
 .sparkbtn:disabled { cursor: default; }
-.chartcue { display: flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 600; }
+.chartcue { display: flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 600; transition: transform .12s ease-out; }
+.sparkbtn:active .chartcue { transform: scale(.94); }
+.chartbox g.mk { transform-box: fill-box; transform-origin: center; }
 .chartcue .chev { width: 12px; height: 12px; }
 .hero-chart.is-open #spark { display: none; }
 .sparkbtn svg#spark { width: 100%; height: 76px; display: block; touch-action: pan-y; }
