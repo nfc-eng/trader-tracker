@@ -1,360 +1,403 @@
 (() => {
+const T = window.Teeter;
 const $ = s => document.querySelector(s);
-const fmt$ = v => '$' + v.toFixed(2);
-const sign$ = v => (v >= 0 ? '+' : '\u2212') + '$' + Math.abs(v).toFixed(2);
-const signP = v => (v >= 0 ? '+' : '\u2212') + Math.abs(v).toFixed(2) + '%';
-const signP1 = v => (v >= 0 ? '+' : '\u2212') + Math.abs(v).toFixed(1) + '%';
-const cls = v => v >= 0 ? 'pos' : 'neg';
-const DOW = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
-const DOWL = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
-const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-const dparts = d => { const [y,m,dd] = d.split('-').map(Number); return {y,m,dd,dow:new Date(Date.UTC(y,m-1,dd)).getUTCDay()}; };
-const dLabel = d => { const p = dparts(d); return `${DOW[p.dow]} ${MON[p.m-1]} ${p.dd}`; };
-const mins = t => +t.slice(11,13) * 60 + +t.slice(14,16);
-const hm = m => { const h = Math.floor(m/60), mm = Math.round(m%60); return `${((h+11)%12)+1}:${String(mm).padStart(2,'0')} ${h<12?'am':'pm'}`; };
-const hmShort = m => hm(m).replace(':00','').replace(' am','a').replace(' pm','p');
-const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const dur = m => m < 60 ? `${m} min` : `${Math.floor(m/60)} hr${m%60 ? ' ' + (m%60) + ' min' : ''}`;
-const symTag = s => `<span class="sym ${s==='TQQQ'?'tq':'sq'}">${s}</span>`;
-const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const ARROW = {
+  up: '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1.5 12 8H2Z" fill="currentColor"/></svg>',
+  down: '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 12.5 2 6h10Z" fill="currentColor"/></svg>'
+};
 
-let E, T, R = [], OPEN = [], NEWS = {}, mode = 'day', sel = null, weeks = [];
-let series = [], marks = [], x0 = 0, x1 = 1, yMin = 0, yMax = 1, base = 100;
-let p = 1, playing = false, last = 0, speedIdx = 0, active = -1, hold = 0, nextMark = 0, tradeDates = [];
-const SPEEDS = [1, 2, 4];
-const DAY_MS = 22000, WEEK_MS = 34000, HOLD_MS = 4200, HOLD_CLOSE_MS = 2600;
-const cv = $('#chart'), ctx = cv.getContext('2d'), wrap = $('#chartWrap');
-let W = 0, H = 0, DPR = 1, C = {};
-const PAD = {l: 4, r: 52, t: 22, b: 28};
+let EQ, PACK, filter = 'recent', range = 'all', chartOpen = false, booted = false, packSig = '';
+let noteItems = [], notesShown = 3;
 
-Promise.all([fetch('/data/equity.json').then(r => r.json()), fetch('/data/trades.json').then(r => r.json())])
-  .then(([e, t]) => { E = e; T = t.trades; R = t.round_trips || []; OPEN = t.open_positions || []; NEWS = t.news || {}; init(); })
-  .catch(err => { $('#verdict').textContent = 'Data unavailable right now.'; console.error(err); });
-
-function init() {
-  C = {ink: css('--ink'), mute: css('--mute'), rule: css('--rule'), hair: css('--hair'), paper: css('--paper'), tq: css('--tq'), sq: css('--sq'), up: css('--up'), dn: css('--dn')};
-  headline();
-  $('#gen').textContent = `Data updated ${dLabel(E.generated_at.slice(0,10))}. ${E.stats.trades} trades over ${E.stats.trading_days} trading days.`;
-  const byW = {};
-  E.daily.forEach(d => { const q = dparts(d.date); const mon = new Date(Date.UTC(q.y,q.m-1,q.dd - ((q.dow+6)%7))); const k = mon.toISOString().slice(0,10); (byW[k] = byW[k] || []).push(d.date); });
-  weeks = Object.entries(byW).sort().map(([k, ds]) => ({k, ds}));
-  soFar(); stats(); table(); bars(); dayList();
-  sel = E.daily[E.daily.length-1].date;
-  chips(); build();
-  addEventListener('resize', resize); resize();
-  document.querySelectorAll('.replay .seg button').forEach(b => b.onclick = () => {
-    document.querySelectorAll('.replay .seg button').forEach(x => { const on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
-    mode = b.dataset.mode; sel = mode === 'day' ? E.daily[E.daily.length-1].date : weeks[weeks.length-1].k;
-    chips(); build(); restart();
-  });
-  $('#play').onclick = () => { if (playing) pause(); else { if (p >= 1) { rewind(); } play(); } };
-  $('#speed').onclick = () => { speedIdx = (speedIdx + 1) % SPEEDS.length; $('#speed').textContent = SPEEDS[speedIdx] + '\u00d7'; };
-  $('#scrub').oninput = e => { pause(); p = e.target.value / 1000; hold = 0; syncActive(); draw(); };
-  $('#tprev').onclick = () => step(-1);
-  $('#tnext').onclick = () => step(1);
-  cv.addEventListener('click', tap);
-  requestAnimationFrame(loop);
-  if (!reduced) setTimeout(restart, 600); else { p = 1; syncActive(true); draw(); }
+function piece(h, m) {
+  const h12 = (h % 12) || 12;
+  const mm = m === 0 ? '' : ':' + String(m).padStart(2, '0');
+  return { text: h12 + mm, ap: h < 12 ? 'am' : 'pm' };
 }
-
-function headline() {
-  const up = E.total_pnl >= 0, d = E.daily[E.daily.length-1];
-  $('#value').textContent = fmt$(E.current_value);
-  $('#verdict').innerHTML = `<span class="${cls(E.total_pnl)}">${up ? 'Up' : 'Down'} ${fmt$(Math.abs(E.total_pnl))}</span> since it started with ${fmt$(E.starting_capital)}`;
-  const today = d.pnl > 0.005 ? `<span class="pos">up ${fmt$(d.pnl)}</span>` : d.pnl < -0.005 ? `<span class="neg">down ${fmt$(-d.pnl)}</span>` : 'about flat';
-  $('#today').innerHTML = `${DOWL[dparts(d.date).dow]} ${MON[dparts(d.date).m-1]} ${dparts(d.date).dd}: ${today} over ${d.trades} trade${d.trades===1?'':'s'}`;
-  $('#asof').textContent = E.as_of ? `Last checked ${hm(mins(E.as_of))} ET` : '';
-}
-
-// flat-to-flat positions: a position opens on the first buy and closes when the fund is fully sold
-function positions() {
-  const held = {}, out = []; let cur = {};
-  T.forEach(t => {
-    const s = t.symbol; held[s] = held[s] || 0;
-    if (t.side === 'buy') { if (held[s] < 1e-5) cur[s] = {symbol: s, date: t.date, pnl: 0}; held[s] += t.shares; }
-    else { held[s] -= t.shares; if (cur[s] && t.result) cur[s].pnl += t.result.pnl; if (held[s] < 1e-5 && cur[s]) { cur[s].end = t.date; out.push(cur[s]); cur[s] = null; held[s] = 0; } }
-  });
-  return out;
-}
-function soFar() {
-  const d = E.daily[E.daily.length-1], pos = positions().filter(x => x.end === d.date);
-  const w = pos.filter(x => x.pnl > 0).length, l = pos.length - w, up = E.total_pnl >= 0;
-  const open = OPEN.length ? `It ended the day still holding ${OPEN.map(o => o.symbol).join(' and ')}.` : 'It ended the day holding nothing.';
-  const day = `${DOWL[dparts(d.date).dow]}, ${MON[dparts(d.date).m-1]} ${dparts(d.date).dd}`;
-  $('#sofar').innerHTML = `<b>So far:</b> after ${E.stats.trading_days} trading days the account is <span class="${cls(E.total_pnl)}">${up ? 'up' : 'down'} ${Math.abs(E.total_pnl_pct).toFixed(1)}%</span> from $100. `
-    + `On ${day}, it ${d.pnl >= 0 ? 'gained' : 'lost'} ${fmt$(Math.abs(d.pnl))} (${signP1(d.pnl_pct)})`
-    + (pos.length ? ` across ${pos.length} complete position${pos.length===1?'':'s'} (${w} winner${w===1?'':'s'}, ${l} loser${l===1?'':'s'}). ` : '. ')
-    + `${open} ${E.stats.trading_days} days is a short run, and leveraged funds can lose gains fast.`;
-}
-
-function stats() {
-  const s = E.stats, won = R.filter(r => r.pnl > 0).length;
-  const best = R.reduce((a, r) => !a || r.pnl > a.pnl ? r : a, null), worst = R.reduce((a, r) => !a || r.pnl < a.pnl ? r : a, null);
-  const rows = [
-    ['Total profit', `<span class="${cls(E.total_pnl)}">${sign$(E.total_pnl)}</span> <span class="muted">(${signP(E.total_pnl_pct)})</span>`, 'Account value now minus the $100 it started with.'],
-    ['Winning sales', `${won} of ${R.length}`, 'We count each sale, matched to the buys it closed out.'],
-    ['Up days', `${s.green_days} of ${s.trading_days}`, 'Days when the account closed higher than it opened.'],
-    ['Best trade', best ? `<span class="pos">${sign$(best.pnl)}</span> ${symTag(best.symbol)} ${dLabel(best.date)}` : '\u2014', ''],
-    ['Worst trade', worst ? `<span class="${cls(worst.pnl)}">${sign$(worst.pnl)}</span> ${symTag(worst.symbol)} ${dLabel(worst.date)}` : '\u2014', ''],
-    ['Highest value so far', fmt$(s.max_value), ''],
-  ];
-  $('#stats').innerHTML = rows.map(([k,v,tip]) => `<div><dt>${k}${tip ? ` <button class="tip" type="button" aria-label="What this means" data-tip="${esc(tip)}">?</button>` : ''}</dt><dd>${v}</dd></div>`).join('');
-  document.querySelectorAll('.tip').forEach(b => b.onclick = e => { e.stopPropagation(); const open = b.classList.toggle('open'); document.querySelectorAll('.tip.open').forEach(x => x !== b && x.classList.remove('open')); b.setAttribute('aria-expanded', open); });
-  document.addEventListener('click', () => document.querySelectorAll('.tip.open').forEach(x => x.classList.remove('open')));
-}
-
-// ---- best & worst ---------------------------------------------------------
-let sortK = 'pnl', sortDir = -1, filt = 'all';
-function newsList(items, cap) {
-  if (!items || !items.length) return '';
-  return `<ul class="news">${items.slice(0, cap || 99).map(n => `<li><span class="nt">${esc(n.time || '')}</span> ${esc(n.text)}${n.impact ? ` <span class="imp ${n.impact}">${n.impact === 'good' ? 'good for Nasdaq' : n.impact === 'bad' ? 'bad for Nasdaq' : 'neutral'}</span>` : ''}</li>`).join('')}</ul>`;
-}
-// headlines the bot logged with a trade (structured "logged.news"), with links when it saved one
-function loggedList(items) {
-  if (!items || !items.length) return '';
-  return `<ul class="news market">${items.map(n => `<li>${n.url ? `<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.headline)}</a>` : esc(n.headline)} <span class="src">${esc(n.source)}</span></li>`).join('')}</ul>`;
-}
-function tradeNews(t) {
-  if (t.logged && t.logged.news) return loggedList(t.logged.news);
-  return newsList(t.news);
-}
-function signalsList(t) {
-  const s = t.logged && t.logged.signals; if (!s) return '';
-  return `<p class="muted small">Signals: ${Object.entries(s).map(([k, v]) => `${esc(k)} ${esc(v)}`).join(', ')}</p>`;
-}
-function table() {
-  const byN = Object.fromEntries(T.map(t => [t.n, t]));
-  let rows = R.slice();
-  if (filt === 'best') rows = rows.filter(r => r.pnl > 0).sort((a, b) => b.pnl - a.pnl).slice(0, 5);
-  else if (filt === 'worst') rows = rows.filter(r => r.pnl < 0).sort((a, b) => a.pnl - b.pnl).slice(0, 5);
-  else {
-    const key = {pnl: r => r.pnl, pct: r => r.pnl_pct, date: r => r.exit_time, hold: r => r.hold_min, sym: r => r.symbol}[sortK];
-    rows.sort((a, b) => { const x = key(a), y = key(b); return (x < y ? -1 : x > y ? 1 : 0) * sortDir; });
+function clock(raw) {
+  const s = String(raw || '').trim();
+  if (!s || s === '\u2014' || s === '-' || s === 'None') return '';
+  const range = s.match(/^(\d{1,2}):(\d{2})\s*(?:[-–]|to)\s*(\d{1,2}):(\d{2})/i);
+  if (range) {
+    const a = piece(+range[1], +range[2]);
+    const b = piece(+range[3], +range[4]);
+    if (a.ap === b.ap) return a.text + ' to ' + b.text + ' ' + b.ap;
+    return a.text + ' ' + a.ap + ' to ' + b.text + ' ' + b.ap;
   }
-  document.querySelectorAll('#rtFilter button').forEach(b => { const on = b.dataset.f === filt; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
-  document.querySelectorAll('#rtSort button').forEach(b => { const on = filt === 'all' && b.dataset.k === sortK; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); b.querySelector('i').textContent = on ? (sortDir < 0 ? '\u2193' : '\u2191') : ''; b.disabled = filt !== 'all'; });
-  $('#rtList').innerHTML = rows.map(r => {
-    const ent = byN[r.entry_n[0]], ex = byN[r.exit_n[0]];
-    return `<details class="rt"><summary>
-      <span class="rt-main">${symTag(r.symbol)} <span class="rt-when">${dLabel(r.date)}, ${hm(mins(r.entry_time))}\u2013${hm(mins(r.exit_time))}</span></span>
-      <span class="rt-hold">${dur(r.hold_min)}</span>
-      <span class="rt-pct ${cls(r.pnl)}">${signP1(r.pnl_pct)}</span>
-      <span class="rt-pnl ${cls(r.pnl)}">${sign$(r.pnl)}</span></summary>
-      <div class="rt-body">
-        <p class="rt-facts">Put in ${fmt$(r.cost)}, got back ${fmt$(r.proceeds)}. Held ${dur(r.hold_min)}.</p>
-        <div class="rt-why"><div><h4>Why it bought</h4><p>${esc(ent ? ent.why : '')}</p></div><div><h4>Why it sold</h4><p>${esc(ex.why)}</p></div></div>
-        ${ent && ((ent.news && ent.news.length) || (ent.logged && ent.logged.news)) ? `<h4>News the bot had read when it bought</h4>${tradeNews(ent)}` : ''}
-        ${(ex.news && ex.news.length) || (ex.logged && ex.logged.news) ? `<h4>News the bot had read when it sold</h4>${tradeNews(ex)}` : ''}
-        <details class="raw"><summary>Details</summary><p>Buy note: ${esc(ent ? ent.details : '')}</p><p>Sell note: ${esc(ex.details)}</p></details>
-      </div></details>`;
-  }).join('') || '<p class="muted">No finished trades yet.</p>';
-  $('#rtOpen').innerHTML = OPEN.length
-    ? `<strong>Still holding:</strong> ` + OPEN.map(o => `${o.shares} ${symTag(o.symbol)} bought for ${fmt$(o.cost)} (avg ${fmt$(o.avg_price)})`).join('; ') + '. Not counted above until sold.'
-    : 'The bot holds nothing right now, so every result above is final.';
+  const one = s.match(/^(\d{1,2}):(\d{2})/);
+  if (one) {
+    const a = piece(+one[1], +one[2]);
+    const rest = s.slice(one[0].length).replace(/^[\s,]+/, '').trim();
+    if (/^ET\b/i.test(rest)) return a.text + ' ' + a.ap;
+    return a.text + ' ' + a.ap + (rest ? ' ' + rest : '');
+  }
+  return s;
 }
-function wireTable() {
-  document.querySelectorAll('#rtFilter button').forEach(b => b.onclick = () => { filt = b.dataset.f; table(); });
-  document.querySelectorAll('#rtSort button').forEach(b => b.onclick = () => { if (sortK === b.dataset.k) sortDir *= -1; else { sortK = b.dataset.k; sortDir = (sortK === 'sym' || sortK === 'date') ? 1 : -1; } table(); });
+function cleanNote(text) {
+  return String(text || '').replace(/(?:\s+https?:\/{0,2})+\s*$/gi, '').trim();
 }
-wireTable();
+function dayLabel(iso) {
+  const p = T.partsOf(iso);
+  return p.dowName + ' ' + p.mon + ' ' + p.d;
+}
+function sym(s) {
+  return '<span class="sym ' + (s === 'TQQQ' ? 'tq' : 'sq') + '">' + esc(s) + '</span>';
+}
+function impactWord(imp) {
+  if (imp === 'good') return 'Good for the Nasdaq.';
+  if (imp === 'bad') return 'Bad for the Nasdaq.';
+  if (imp === 'neutral') return 'Neutral for the Nasdaq.';
+  return '';
+}
+function noteBlock(details) {
+  if (!details) return '';
+  const html = esc(details).replace(/\n\n/g, '</p><p>').replace(/\n/g, '<br>');
+  return '<details class="raw"><summary><span class="open">Show original note</span><span class="shut">Hide original note</span></summary><p>' + html + '</p></details>';
+}
 
-function bars() {
-  const mx = Math.max(...E.daily.map(d => Math.abs(d.pnl)), 0.01);
-  $('#bars').innerHTML = E.daily.slice().reverse().map(d => {
-    const w = Math.abs(d.pnl) / mx * 50, pos = d.pnl >= 0;
-    return `<div class="bar"><span>${dLabel(d.date)}</span><div class="track"><div class="mid"></div><div class="fill" style="${pos?'left:50%':'right:50%'};width:${w}%;background:${pos?'var(--up)':'var(--dn)'}"></div></div><span class="amt ${cls(d.pnl)}">${sign$(d.pnl)}</span></div>`;
+function deltaHTML(line) {
+  if (line.dir === 'flat') return '<p class="delta flat">' + esc(line.text) + '</p>';
+  const parts = line.text.match(/^(.*?) ([+\u2212]\$[\d,]+\.\d{2} \([+\u2212][\d.]+%\))$/);
+  if (!parts) return '<p class="delta ' + line.dir + '">' + ARROW[line.dir] + esc(line.text) + '</p>';
+  return '<p class="delta ' + line.dir + '"><span>' + esc(parts[1]) + '</span>' + ARROW[line.dir] + '<span>' + esc(parts[2]) + '</span></p>';
+}
+
+function geometry(points, baseline, w, h) {
+  const padT = 10, padB = 10;
+  if (!points.length) {
+    return { dot: { x: w / 2, y: h / 2 }, y0: h / 2, x: () => w / 2, y: () => h / 2 };
+  }
+  const vals = points.map(p => Number(p.v));
+  let lo = Math.min(baseline, ...vals);
+  let hi = Math.max(baseline, ...vals);
+  if (hi - lo < 0.4) {
+    const mid = (hi + lo) / 2;
+    lo = mid - 0.2;
+    hi = mid + 0.2;
+  } else {
+    const pad = (hi - lo) * 0.12;
+    lo -= pad;
+    hi += pad;
+  }
+  const y = v => padT + (1 - (v - lo) / (hi - lo)) * (h - padT - padB);
+  const x = i => points.length === 1 ? w / 2 : (i / (points.length - 1)) * (w - 2) + 1;
+  return { y0: y(baseline), x, y, lo, hi };
+}
+
+function pathD(points, g) {
+  return points.map((p, i) => (i ? 'L' : 'M') + g.x(i).toFixed(1) + ',' + g.y(Number(p.v)).toFixed(1)).join('');
+}
+
+function drawSpark(rep) {
+  const svg = $('#spark');
+  const btn = $('#sparkBtn');
+  const life = T.lifeLine(rep);
+  btn.classList.toggle('up', life.dir === 'up');
+  btn.classList.toggle('down', life.dir === 'down');
+  const w = 640, h = 76;
+  const pts = rep.points;
+  const base = rep.life.start;
+  if (life.dot || pts.length < 2) {
+    svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+    svg.innerHTML = '<circle cx="320" cy="38" r="4.5" fill="currentColor"/>';
+    $('#caption').hidden = false;
+    $('#caption').textContent = life.caption || life.text;
+  } else {
+    svg.setAttribute('preserveAspectRatio', 'none');
+    const g = geometry(pts, base, w, h);
+    svg.innerHTML = '<line class="base" x1="0" x2="640" y1="' + g.y0.toFixed(1) + '" y2="' + g.y0.toFixed(1) + '" stroke-dasharray="2 4" stroke-width="1" vector-effect="non-scaling-stroke"/>' +
+      '<path d="' + pathD(pts, g) + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>';
+    $('#caption').hidden = true;
+  }
+  const end = rep.last ? dayLabel(rep.last.date) : 'the latest price';
+  const start = rep.first ? dayLabel(rep.first.date) : 'the start';
+  const verb = chartOpen ? 'Close the chart.' : 'Open the chart.';
+  btn.setAttribute('aria-label', 'Equity from ' + start + ' to ' + end + ', ' + T.fmtDol(rep.life.start) + ' to ' + T.fmtDol(rep.life.current) + '. Dotted line is the $100 start. ' + verb);
+}
+
+function tradesIn(pack, dates) {
+  const set = {};
+  dates.forEach(d => { set[d] = true; });
+  return (pack.trades || []).filter(t => set[t.date]);
+}
+
+function drawChart() {
+  if (!chartOpen || !EQ) return;
+  const spec = T.rangePoints(EQ, range);
+  const svg = $('#chart');
+  const w = 640, h = 260;
+  const pts = spec.points;
+  const g = geometry(pts, spec.baseline, w, h);
+  let marks = '';
+  const dates = range === '1d' && spec.day ? [spec.day.date] : (spec.days ? spec.days.map(d => d.date) : []);
+  if (range !== 'all' && pts.length > 1) {
+    tradesIn(PACK, dates).forEach(t => {
+      let best = 0, bd = Infinity;
+      const target = new Date(t.time).getTime();
+      pts.forEach((p, i) => {
+        const d = Math.abs(new Date(p.t).getTime() - target);
+        if (d < bd) { bd = d; best = i; }
+      });
+      const x = g.x(best), y = g.y(Number(pts[best].v));
+      const up = t.side === 'buy';
+      const col = t.symbol === 'TQQQ' ? 'var(--tq)' : 'var(--sq)';
+      const dAttr = up
+        ? 'M' + x.toFixed(1) + ',' + (y - 8).toFixed(1) + ' l4.5,7 h-9 z'
+        : 'M' + x.toFixed(1) + ',' + (y + 8).toFixed(1) + ' l4.5,-7 h-9 z';
+      marks += '<path data-n="' + t.n + '" d="' + dAttr + '" fill="' + col + '"/>';
+    });
+  }
+  if (pts.length < 2) {
+    svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+    svg.innerHTML = '<circle cx="320" cy="130" r="5" fill="currentColor"/>';
+    svg.setAttribute('aria-label', 'One price so far, ' + T.fmtDol(pts.length ? pts[0].v : spec.baseline) + '.');
+  } else {
+    svg.setAttribute('preserveAspectRatio', 'none');
+    svg.innerHTML = '<line class="base" x1="0" x2="640" y1="' + g.y0.toFixed(1) + '" y2="' + g.y0.toFixed(1) + '" stroke-dasharray="3 5" stroke-width="1" vector-effect="non-scaling-stroke"/>' +
+      '<path d="' + pathD(pts, g) + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>' + marks;
+    const baseWord = spec.kind === 'all' ? 'Dotted line is the $100 start.' : 'Dotted line is the open of this view, ' + T.fmtDol(spec.baseline) + '.';
+    svg.setAttribute('aria-label', 'Account value, ' + pts.length + ' prices, from ' + T.fmtDol(pts[0].v) + ' to ' + T.fmtDol(pts[pts.length - 1].v) + '. ' + baseWord);
+  }
+  const last = pts[pts.length - 1];
+  const first = pts[0];
+  if (last && first) {
+    const move = T.round2(Number(last.v) - Number(spec.baseline));
+    const dir = Math.abs(move) < 0.005 ? 'flat' : (move > 0 ? 'up' : 'down');
+    svg.style.color = dir === 'flat' ? 'var(--ink)' : dir === 'up' ? 'var(--up)' : 'var(--down)';
+    const from = spec.kind === 'all' ? 'the $100 start' : 'the open';
+    const bit = dir === 'flat' ? '$0.00 flat from ' + from : T.fmtDol(move, true) + ' from ' + from;
+    $('#readout').textContent = dayLabel(last.t.slice(0, 10)) + ', ' + (T.fmtTime(last.t) || '') + ' ET. ' + T.fmtDol(last.v) + ', ' + bit + '.';
+  } else {
+    $('#readout').textContent = 'No prices in this range.';
+  }
+  const table = $('#seriesTable');
+  if (spec.kind === '1d' && spec.day) {
+    const d = spec.day;
+    const vals = pts.map(p => Number(p.v));
+    const hi = vals.length ? Math.max(...vals) : d.high;
+    const lo = vals.length ? Math.min(...vals) : d.low;
+    table.innerHTML = '<caption class="sr">Dec 1 session prices</caption><tbody>' +
+      rowPair('Open', T.fmtDol(d.open)) + rowPair('High', T.fmtDol(hi)) + rowPair('Low', T.fmtDol(lo)) + rowPair('Last', T.fmtDol(d.close)) + '</tbody>';
+    table.querySelector('caption').textContent = dayLabel(d.date) + ' prices';
+  } else {
+    const days = spec.kind === '1w' ? spec.days : EQ.daily;
+    table.innerHTML = '<caption class="sr">Daily closes</caption><thead><tr><th>Session</th><th class="num">Close</th><th class="num">Change</th></tr></thead><tbody>' +
+      days.map(d => {
+        const ch = T.round2(Number(d.close) - Number(d.open));
+        const cls = Math.abs(ch) < 0.005 ? '' : (ch > 0 ? 'up' : 'down');
+        const txt = Math.abs(ch) < 0.005 ? '$0.00 flat' : T.fmtDol(ch, true);
+        return '<tr><td>' + esc(dayLabel(d.date)) + '</td><td class="num">' + T.fmtDol(d.close) + '</td><td class="num ' + cls + '">' + txt + '</td></tr>';
+      }).join('') + '</tbody>';
+  }
+}
+
+function rowPair(k, v) {
+  return '<tr><th>' + k + '</th><td class="num">' + v + '</td></tr>';
+}
+
+function renderHero(animate) {
+  const rep = T.report(EQ);
+  const life = T.lifeLine(rep);
+  const session = T.sessionLine(rep);
+  const status = T.statusLine(rep, PACK.open_positions || [], PACK.trades || []);
+  const value = $('#value');
+  value.setAttribute('aria-label', 'Account value ' + T.fmtDol(rep.life.current));
+  if (animate && !matchMedia('(prefers-reduced-motion: reduce)').matches) countUp(value, rep.life.start, rep.life.current);
+  else value.textContent = T.fmtDol(rep.life.current);
+  $('#sessionLine').outerHTML = deltaHTML(session).replace('<p ', '<p id="sessionLine" ');
+  $('#lifeLine').outerHTML = deltaHTML(life).replace('<p ', '<p id="lifeLine" ');
+  $('#sentence').textContent = status.sentence;
+  $('#dot').className = 'dot ' + status.dot;
+  $('#updated').textContent = status.updated;
+  $('#updated').classList.toggle('behind', status.dot === 'stale');
+  document.title = T.pageTitle(rep);
+  const desc = T.metaDescription(rep);
+  const md = document.querySelector('meta[name="description"]');
+  if (md) md.setAttribute('content', desc);
+  drawSpark(rep);
+  if (chartOpen) drawChart();
+  const n = (PACK.trades || []).length;
+  const sessions = (EQ.daily || []).length;
+  const through = rep.asOf ? (dayLabel(rep.asOf.slice(0, 10)) + ' at ' + T.fmtTime(rep.asOf) + ' ET') : 'the latest file';
+  $('#footstat').textContent = n + ' orders across ' + sessions + ' sessions, through ' + through + '.';
+  $('#live').textContent = T.pageTitle(rep) + '. ' + session.text + '. ' + life.text + '. ' + status.sentence + ' ' + status.updated + '.';
+}
+
+function countUp(el, from, to) {
+  const dur = 520;
+  const t0 = performance.now();
+  const set = v => { el.textContent = T.fmtDol(v); };
+  set(from);
+  function frame(now) {
+    const t = Math.min(1, (now - t0) / dur);
+    const e = 1 - Math.pow(1 - t, 3);
+    if (t < 1) { set(from + (to - from) * e); requestAnimationFrame(frame); }
+    else set(to);
+  }
+  requestAnimationFrame(frame);
+}
+
+function tradeByN(n) {
+  return (PACK.trades || []).find(t => t.n === n);
+}
+
+function pnlOwner() {
+  const owner = {};
+  (PACK.trades || []).forEach(t => {
+    if (!t.result) return;
+    const id = t.result.rt;
+    if (owner[id] == null || t.n > owner[id]) owner[id] = t.n;
+  });
+  return owner;
+}
+function renderRows() {
+  const box = $('#tradeRows');
+  const trades = PACK.trades || [];
+  const rts = PACK.round_trips || [];
+  const owner = pnlOwner();
+  let html = '';
+  if (filter === 'recent') {
+    const rows = trades.slice(-5).reverse();
+    html = rows.map(t => {
+      const showPnl = t.result && owner[t.result.rt] === t.n;
+      const pnl = showPnl
+        ? '<span class="money ' + (t.result.pnl > 0 ? 'up' : t.result.pnl < 0 ? 'down' : '') + '">' + T.fmtDol(t.result.pnl, true) + '</span>'
+        : '<span class="money">' + T.fmtDol(t.notional) + '</span>';
+      const pre = t.session === 'pre-market' ? ', pre-market' : '';
+      const sleeve = t.sleeve ? esc(t.sleeve.charAt(0).toUpperCase() + t.sleeve.slice(1)) + ' sleeve.' : '';
+      return '<details class="trade"><summary><span>' + esc(T.fmtTime(t.time)) + ' <span class="when">' + (t.side === 'buy' ? 'Bought' : 'Sold') + '</span> ' + sym(t.symbol) + esc(pre) + '</span>' + pnl + '</summary><div class="trade-body"><p>' + esc(t.why || 'No plain-English note on this order.') + '</p><p class="meta">' + esc(T.trimShares(t.shares)) + ' shares at ' + T.fmtDol(t.price) + '. ' + sleeve + '</p>' + noteBlock(t.details) + '</div></details>';
+    }).join('') || '<p class="meta">No trades recorded yet.</p>';
+  } else {
+    const rows = rts.slice().sort((a, b) => filter === 'best' ? b.pnl - a.pnl : a.pnl - b.pnl).slice(0, 5);
+    html = rows.map(r => {
+      const ent = tradeByN(r.entry_n[0]) || {};
+      const ex = tradeByN(r.exit_n[0]) || {};
+      const cls = r.pnl > 0 ? 'up' : r.pnl < 0 ? 'down' : '';
+      const notes = [ent.details, ex.details].filter(Boolean).join('\n\n');
+      return '<details class="trade"><summary><span>' + esc(dayLabel(r.date)) + ' ' + sym(r.symbol) + ' <span class="when">' + esc(T.holdWords(r.hold_min)) + '</span></span><span class="money ' + cls + '">' + T.fmtDol(r.pnl, true) + '</span></summary><div class="trade-body"><p class="meta">Put in ' + T.fmtDol(r.cost) + ', got back ' + T.fmtDol(r.proceeds) + '. Held ' + esc(T.holdWords(r.hold_min)) + '.</p><p><strong>Why it bought.</strong> ' + esc(r.entry_why || ent.why || 'No note on the buy.') + '</p><p><strong>Why it sold.</strong> ' + esc(r.exit_why || ex.why || 'No note on the sell.') + '</p>' + noteBlock(notes) + '</div></details>';
+    }).join('') || '<p class="meta">No finished trades yet.</p>';
+  }
+  box.innerHTML = html;
+  document.querySelectorAll('#tradeFilter button').forEach(b => {
+    const on = b.dataset.f === filter;
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+}
+
+function renderDays() {
+  const days = (EQ.daily || []).slice().reverse();
+  $('#days').innerHTML = days.map(d => {
+    const ts = (PACK.trades || []).filter(t => t.date === d.date).slice().reverse();
+    const cls = d.pnl > 0 ? 'up' : d.pnl < 0 ? 'down' : '';
+    const pnl = Math.abs(d.pnl) < 0.005 ? '$0.00 flat' : T.fmtDol(d.pnl, true);
+    const owner = pnlOwner();
+    const inner = ts.map(t => {
+      const showPnl = t.result && owner[t.result.rt] === t.n;
+      const pnl = showPnl ? ' <span class="' + (t.result.pnl >= 0 ? 'up' : 'down') + '">' + T.fmtDol(t.result.pnl, true) + '</span>' : '';
+      return '<div class="tr"><strong>' + esc(T.fmtTime(t.time)) + ' ' + (t.side === 'buy' ? 'Bought' : 'Sold') + ' ' + sym(t.symbol) + '</strong> <span class="money">' + T.fmtDol(t.notional) + pnl + '</span><p>' + esc(t.why || '') + '</p></div>';
+    }).join('') || '<p class="meta">No orders this session.</p>';
+    return '<details class="fold day"><summary>' + esc(dayLabel(d.date)) + ', ' + ts.length + ' order' + (ts.length === 1 ? '' : 's') + ', <span class="' + cls + '">' + pnl + '</span></summary><div class="body">' + inner + '</div></details>';
   }).join('');
 }
 
-function dayList() {
-  $('#days').innerHTML = E.daily.slice().reverse().map((d, i) => {
-    const ts = T.filter(t => t.date === d.date).slice().reverse(), nw = NEWS[d.date] || {};
-    const bot = nw.bot || [];
-    return `<details class="day" ${i === 0 ? 'open' : ''}><summary><span class="d">${dLabel(d.date)}</span><span class="s">${ts.length} trade${ts.length===1?'':'s'}, <span class="${cls(d.pnl)}">${sign$(d.pnl)}</span></span></summary>
-    ${ts.map(t => `<div class="tr"><span class="t">${hm(mins(t.time))}</span><span class="what">${t.side === 'buy' ? 'Bought' : 'Sold'} ${symTag(t.symbol)}</span>
-      <span class="num">${fmt$(t.notional)}${t.result ? ` <b class="${cls(t.result.pnl)}">${sign$(t.result.pnl)}</b>` : ''}<em>${+t.shares.toFixed(4)} sh at ${fmt$(t.price)}${t.session === 'pre-market' ? ', pre-market' : ''}</em></span>
-      <span class="note">${esc(t.why || t.details || '')}${t.details ? ` <details class="raw inline"><summary>Details</summary>${esc(t.details)}</details>` : ''}</span></div>`).join('')}
-    <div class="daynews">
-      ${bot.length ? `<details class="botnews"><summary>News the bot cited in its research (${bot.length})</summary>${newsList(bot)}</details>` : '<p class="muted small">No research notes from the bot this day.</p>'}
-    </div></details>`;
-  }).join('');
+function renderNotes() {
+  const slice = noteItems.slice(0, notesShown);
+  $('#notes').innerHTML = slice.map(n => {
+    const when = dayLabel(n.date) + (clock(n.time) ? ', ' + clock(n.time) : '');
+    const imp = impactWord(n.impact);
+    const src = n.source && n.text.indexOf(n.source) === -1 ? ' ' + n.source + '.' : '';
+    return '<li><time>' + esc(when) + '</time>' + esc(cleanNote(n.text)) + esc(src) + (imp ? ' <span class="impact ' + esc(n.impact) + '">' + esc(imp) + '</span>' : '') + '</li>';
+  }).join('') || '<li>MCP has not logged a research note yet.</li>';
+  const more = $('#moreNotes');
+  const rest = noteItems.length - notesShown;
+  if (noteItems.length > 3 && notesShown <= 3) {
+    more.hidden = false;
+    more.textContent = 'Show the other ' + rest + ' notes';
+  } else if (notesShown > 3) {
+    more.hidden = false;
+    more.textContent = 'Show only the latest 3';
+  } else more.hidden = true;
 }
 
-function chips() {
-  const list = mode === 'day'
-    ? E.daily.map(d => ({k: d.date, lab: dLabel(d.date).replace(/^\w+ /, ''), pnl: d.pnl}))
-    : weeks.map(w => { const ds = E.daily.filter(d => w.ds.includes(d.date)); const pnl = ds.reduce((a, d) => a + d.pnl, 0);
-        const a = dparts(w.ds[0]), b = dparts(w.ds[w.ds.length-1]); return {k: w.k, lab: `${MON[a.m-1]} ${a.dd}\u2013${b.dd}`, pnl}; });
-  $('#chips').innerHTML = list.map(c => `<button class="${c.k===sel?'on':''}" data-k="${c.k}" aria-pressed="${c.k===sel}">${c.lab}<small class="${cls(c.pnl)}">${c.pnl>=0?'+':'\u2212'}${Math.abs(c.pnl).toFixed(2)}</small></button>`).join('');
-  $('#chips').querySelectorAll('button').forEach(b => b.onclick = () => { sel = b.dataset.k; chips(); build(); restart(); });
-  const on = $('#chips .on'); if (on) { const box = $('#chips'); box.scrollLeft = on.offsetLeft - box.clientWidth / 2 + on.clientWidth / 2; }
-}
-
-// ---- series ---------------------------------------------------------------
-const WK0 = 8 * 60 + 30, WK1 = 16 * 60;
-function build() {
-  const dates = mode === 'day' ? [sel] : weeks.find(w => w.k === sel).ds;
-  tradeDates = dates;
-  series = []; marks = [];
-  dates.forEach((d, i) => {
-    const day = E.daily.find(x => x.date === d);
-    const pts = E.points.filter(q => q.t.startsWith(d));
-    const tr = T.filter(t => t.date === d);
-    const first = Math.min(570, ...pts.map(q => mins(q.t)), ...tr.map(t => mins(t.time)));
-    const X = m => mode === 'day' ? m : i + (Math.max(WK0, Math.min(WK1, m)) - WK0) / (WK1 - WK0);
-    series.push({x: X(first), v: day.open, t: d, m: first});
-    pts.forEach(q => series.push({x: X(mins(q.t)), v: q.v, t: d, m: mins(q.t)}));
-    tr.forEach(t => marks.push({x: X(mins(t.time) + (+t.time.slice(17,19) || 0) / 60), t, dx: 0}));
-  });
-  series.sort((a, b) => a.x - b.x);
-  marks.sort((a, b) => a.x - b.x);
-  if (mode === 'day') { x0 = series[0].x; x1 = Math.max(960, series[series.length-1].x); }
-  else { x0 = 0; x1 = dates.length; }
-  marks.forEach((mk, i) => { mk.v = valAt(mk.x); mk.i = i; mk.p = (mk.x - x0) / (x1 - x0); });
-  base = series[0].v;
-  const vs = series.map(s => s.v).concat(base);
-  const lo = Math.min(...vs), hi = Math.max(...vs), pad = Math.max((hi - lo) * 0.22, 0.2);
-  yMin = lo - pad; yMax = hi + pad;
-  active = -1; hold = 0; nextMark = 0; renderTrade();
-}
-function valAt(x) {
-  if (x <= series[0].x) return series[0].v;
-  for (let i = 1; i < series.length; i++) if (series[i].x >= x) {
-    const a = series[i-1], b = series[i], f = (x - a.x) / ((b.x - a.x) || 1); return a.v + (b.v - a.v) * f;
+function renderDoing() {
+  const copy = T.doingCopy(PACK.open_positions || [], PACK.trades || [], PACK.round_trips || []);
+  let html = copy.sentences.map(s => '<p>' + esc(s) + '</p>').join('');
+  if (copy.quote) {
+    html += '<p class="q-label">MCP\'s note on the last order</p><blockquote class="quote"><p>"' + esc(copy.quote) + '"</p></blockquote>';
   }
-  return series[series.length-1].v;
-}
-function infoAt(x) {
-  x = Math.min(x, x1 - 1e-6);
-  let s = series[0]; for (const q of series) { if (q.x <= x) s = q; else break; }
-  let minute; if (mode === 'day') minute = x; else { const f = x - Math.floor(x); minute = WK0 + f * (WK1 - WK0); }
-  return {date: s.t, minute: Math.min(minute, 960)};
+  $('#doing').innerHTML = html;
 }
 
-// ---- trade panel (the only place trade details appear) --------------------
-function renderTrade() {
-  const n = marks.length;
-  $('#tcount').textContent = n ? (active >= 0 ? `Trade ${active + 1} of ${n}` : `${n} trade${n === 1 ? '' : 's'} in this ${mode}`) : 'No trades';
-  $('#tprev').disabled = active <= 0;
-  $('#tnext').disabled = !n || active >= n - 1;
-  const box = $('#tbody');
-  if (active < 0) { box.innerHTML = `<p class="empty">${n ? 'Press play and the replay stops at each trade to show what the bot did and why. You can also tap a marker or use Next.' : 'The bot made no trades in this period.'}</p>`; return; }
-  const t = marks[active].t, buy = t.side === 'buy';
-  const res = t.result ? `<div><span>Result</span><b class="${cls(t.result.pnl)}">${sign$(t.result.pnl)} (${signP1(t.result.pnl_pct)})</b></div>` : '';
-  box.innerHTML = `<div class="trade-head"><span class="trade-title">${buy ? 'Bought' : 'Sold'} ${symTag(t.symbol)}</span><span class="trade-when">${dLabel(t.date)}, ${hm(mins(t.time))} ET${t.session === 'pre-market' ? ', before the open' : ''}</span></div>
-    <p class="why">${esc(t.why || 'No note was recorded for this trade.')}</p>
-    <div class="facts"><div><span>Amount</span><b>${fmt$(t.notional)}</b></div><div><span>Price</span><b>${fmt$(t.price)}</b></div><div><span>Shares</span><b>${+t.shares.toFixed(4)}</b></div>${res}</div>
-    ${(t.news && t.news.length) || (t.logged && t.logged.news) ? `<details class="raw"><summary>News the bot had read</summary>${tradeNews(t)}</details>` : ''}
-    ${t.details ? `<details class="raw"><summary>Details</summary><p>${esc(t.details)}</p>${signalsList(t)}<p class="muted small">The bot's own note, with private details removed. ${t.order_type} order, ${t.session} session.</p></details>` : ''}`;
-}
-function setActive(i) { if (i === active) return; active = i; renderTrade(); }
-function syncActive(force) {
-  const xp = x0 + p * (x1 - x0); let a = -1;
-  marks.forEach((m, i) => { if (m.x <= xp + 1e-9) a = i; });
-  nextMark = a + 1; if (a !== active || force) { active = -2; setActive(a); }
-}
-function step(d) {
-  pause(); const n = marks.length; if (!n) return;
-  const i = Math.max(0, Math.min(n - 1, (active < 0 ? (d > 0 ? 0 : 0) : active + d)));
-  p = marks[i].p; hold = 0; nextMark = i + 1; setActive(i); draw();
-}
-
-// ---- drawing -------------------------------------------------------------
-function resize() {
-  DPR = Math.min(devicePixelRatio || 1, 2);
-  W = wrap.clientWidth; H = wrap.clientHeight;
-  cv.width = W * DPR; cv.height = H * DPR; ctx.setTransform(DPR, 0, 0, DPR, 0, 0); draw();
-}
-const sx = x => PAD.l + (x - x0) / (x1 - x0) * (W - PAD.l - PAD.r);
-const sy = v => PAD.t + (1 - (v - yMin) / (yMax - yMin)) * (H - PAD.t - PAD.b);
-const FONT = '12px "Hanken Grotesk",system-ui,sans-serif';
-
-function tri(X, Y, size, buy, col) {
-  ctx.fillStyle = col; ctx.beginPath();
-  if (buy) { ctx.moveTo(X, Y - size); ctx.lineTo(X + size, Y + size * .75); ctx.lineTo(X - size, Y + size * .75); }
-  else { ctx.moveTo(X, Y + size); ctx.lineTo(X + size, Y - size * .75); ctx.lineTo(X - size, Y - size * .75); }
-  ctx.closePath(); ctx.fill();
-}
-
-function draw() {
-  if (!series.length || !W) return;
-  ctx.clearRect(0, 0, W, H);
-  ctx.font = FONT;
-  const step = niceStep((yMax - yMin) / 4);
-  ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
-  for (let v = Math.ceil(yMin / step) * step; v <= yMax; v += step) {
-    const y = sy(v); ctx.strokeStyle = C.hair; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(PAD.l, y); ctx.lineTo(W - PAD.r, y); ctx.stroke();
-    ctx.fillStyle = C.mute; ctx.fillText('$' + v.toFixed(step < 0.1 ? 2 : step < 1 ? 1 : 0), W - PAD.r + 8, y);
+function apply(eq, pack, opts) {
+  EQ = eq;
+  PACK = pack;
+  const sig = [eq.generated_at, eq.as_of, eq.current_value, (pack.trades || []).length].join('|');
+  renderHero(opts.animate && !booted);
+  if (sig !== packSig) {
+    packSig = sig;
+    noteItems = T.noteList(pack.news || {});
+    notesShown = 3;
+    renderRows();
+    renderDays();
+    renderNotes();
+    renderDoing();
   }
-  ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic'; ctx.fillStyle = C.mute;
-  if (mode === 'day') { for (let m = 600; m <= 960; m += 120) ctx.fillText(hmShort(m), sx(m), H - 8); }
-  else { tradeDates.forEach((d, i) => { ctx.fillText(DOW[dparts(d).dow], sx(i + 0.5), H - 8); if (i) { ctx.strokeStyle = C.rule; ctx.setLineDash([2, 4]); ctx.beginPath(); ctx.moveTo(sx(i), PAD.t); ctx.lineTo(sx(i), H - PAD.b); ctx.stroke(); ctx.setLineDash([]); } }); }
-  const by = sy(base); ctx.strokeStyle = C.mute; ctx.lineWidth = 1; ctx.setLineDash([3, 4]); ctx.beginPath(); ctx.moveTo(PAD.l, by); ctx.lineTo(W - PAD.r, by); ctx.stroke(); ctx.setLineDash([]);
-  ctx.fillStyle = C.mute; ctx.textAlign = 'left'; ctx.textBaseline = 'bottom'; ctx.fillText(mode === 'day' ? 'Day open' : 'Week open', PAD.l + 2, by - 4);
+  booted = true;
+}
 
-  const xp = x0 + p * (x1 - x0), vis = series.filter(s => s.x <= xp), vp = valAt(xp);
-  if (vis.length) {
-    const path = new Path2D(); vis.forEach((s, i) => i ? path.lineTo(sx(s.x), sy(s.v)) : path.moveTo(sx(s.x), sy(s.v))); path.lineTo(sx(xp), sy(vp));
-    ctx.lineJoin = 'round'; ctx.lineCap = 'round'; ctx.strokeStyle = C.ink; ctx.lineWidth = 2; ctx.stroke(path);
+async function refresh(animate) {
+  try {
+    const [er, tr] = await Promise.all([
+      fetch('/data/equity.json', { cache: 'no-store' }),
+      fetch('/data/trades.json', { cache: 'no-store' })
+    ]);
+    if (!er.ok || !tr.ok) throw new Error('status');
+    apply(await er.json(), await tr.json(), { animate: !!animate });
+  } catch (err) {
+    $('#sentence').textContent = "Couldn't load a newer copy. Showing the last numbers shipped with this page.";
+    $('#dot').className = 'dot stale';
   }
-  // markers: small, never covered by any overlay
-  let prev = null;
-  marks.forEach(mk => {
-    mk.sx = sx(mk.x); mk.sy = sy(mk.v);
-    mk.dx = (prev && Math.abs(prev.sx - mk.sx) < 9 && prev.t.side === mk.t.side) ? prev.dx + 9 : 0; prev = mk;
-    mk.dxx = mk.sx + mk.dx;
-    if (mk.x > xp + 1e-9) { mk.shown = false; return; }
-    const age = mk.born ? Math.min(1, (performance.now() - mk.born) / 220) : 1;
-    mk.shown = true;
-    const buy = mk.t.side === 'buy', col = mk.t.symbol === 'TQQQ' ? C.tq : C.sq, oy = buy ? 12 : -12, on = mk.i === active;
-    mk.my = mk.sy + oy;
-    ctx.strokeStyle = col; ctx.globalAlpha = .45; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(mk.sx, mk.sy); ctx.lineTo(mk.dxx, mk.my); ctx.stroke(); ctx.globalAlpha = 1;
-    tri(mk.dxx, mk.my, (on ? 8 : 5.5) * (0.4 + 0.6 * age), buy, col);
-    if (on) { ctx.strokeStyle = C.ink; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(mk.sx, mk.sy, 6, 0, 7); ctx.stroke(); }
-  });
-  if (vis.length) { ctx.fillStyle = C.ink; ctx.strokeStyle = C.paper; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(sx(xp), sy(vp), 4.5, 0, 7); ctx.fill(); ctx.stroke(); }
-
-  const inf = infoAt(xp);
-  $('#rtime').textContent = `${dLabel(inf.date)}, ${hm(inf.minute)} ET`;
-  $('#rvalue').textContent = fmt$(vp);
-  const dv = vp - base; $('#rdelta').innerHTML = `<span class="${cls(dv)}">${sign$(dv)} (${signP(dv / base * 100)})</span> <span class="muted" style="font-weight:400">since ${mode === 'day' ? 'the open' : 'the week began'}</span>`;
-  $('#scrub').value = Math.round(p * 1000); $('#scrub').style.setProperty('--p', (p * 100) + '%');
-}
-function niceStep(r) { const e = Math.pow(10, Math.floor(Math.log10(r))), f = r / e; return (f < 1.5 ? 1 : f < 3 ? 2 : f < 7 ? 5 : 10) * e; }
-
-function tap(e) {
-  const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
-  const xp = x0 + p * (x1 - x0); let best = -1, bd = 26;
-  marks.forEach(mk => { if (!mk.shown) return; const d = Math.min(Math.hypot(mk.dxx - x, mk.my - y), Math.hypot(mk.sx - x, mk.sy - y)); if (d < bd) { bd = d; best = mk.i; } });
-  if (best >= 0) { pause(); hold = 0; nextMark = best + 1; setActive(best); draw(); }
 }
 
-function play() { playing = true; last = performance.now(); setIcon(); }
-function pause() { playing = false; setIcon(); }
-function rewind() { p = 0; hold = 0; nextMark = 0; marks.forEach(m => m.born = 0); setActive(-1); }
-function restart() { rewind(); play(); }
-function setIcon() { $('#playIcon').setAttribute('d', playing ? 'M7 5h4v14H7zM13 5h4v14h-4z' : 'M8 5v14l11-7z'); $('#play').setAttribute('aria-label', playing ? 'Pause replay' : 'Play replay'); }
+$('#sparkBtn').addEventListener('click', () => {
+  chartOpen = !chartOpen;
+  $('#chartPanel').hidden = !chartOpen;
+  $('#sparkBtn').setAttribute('aria-expanded', chartOpen ? 'true' : 'false');
+  if (EQ) drawSpark(T.report(EQ));
+  if (chartOpen) drawChart();
+});
+document.querySelectorAll('#chartPanel .seg button').forEach(b => b.addEventListener('click', () => {
+  range = b.dataset.range;
+  document.querySelectorAll('#chartPanel .seg button').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+  drawChart();
+}));
+$('#chart').addEventListener('click', e => {
+  const mark = e.target.closest('[data-n]');
+  if (!mark || !PACK) return;
+  const t = tradeByN(Number(mark.getAttribute('data-n')));
+  if (!t) return;
+  $('#readout').textContent = (t.side === 'buy' ? 'Bought ' : 'Sold ') + t.symbol + ' at ' + T.fmtTime(t.time) + ' ET. ' + (t.why || '');
+});
+$('#tradeFilter').addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  filter = b.dataset.f;
+  renderRows();
+});
+$('#moreNotes').addEventListener('click', () => {
+  notesShown = notesShown > 3 ? 3 : noteItems.length;
+  renderNotes();
+});
 
-function loop(now) {
-  if (playing) {
-    const dt = Math.min(now - last, 100); last = now;
-    const sp = SPEEDS[speedIdx];
-    if (hold > 0) { hold -= dt * sp; if (hold <= 0) hold = 0; }
-    else {
-      const dur = mode === 'day' ? DAY_MS : WEEK_MS;
-      let np = Math.min(1, p + dt * sp / dur);
-      const mk = marks[nextMark];
-      if (mk && np >= mk.p) {
-        np = mk.p; mk.born = now; setActive(mk.i); nextMark++;
-        const nxt = marks[nextMark]; const close = nxt && (nxt.p - mk.p) < (mode === 'day' ? 0.012 : 0.004);
-        hold = close ? HOLD_CLOSE_MS : HOLD_MS;
-      }
-      p = np;
-      if (p >= 1 && !hold) pause();
-    }
-    draw();
-  } else if (marks.some(m => m.born && now - m.born < 240)) draw();
-  requestAnimationFrame(loop);
+let focusTimer = 0;
+function onFocus() {
+  if (document.visibilityState === 'hidden') return;
+  clearTimeout(focusTimer);
+  focusTimer = setTimeout(() => refresh(false), 80);
 }
+addEventListener('focus', onFocus);
+document.addEventListener('visibilitychange', onFocus);
+
+refresh(true);
 })();
