@@ -9,6 +9,8 @@ const ARROW = {
 
 let EQ, PACK, filter = 'recent', range = 'all', chartOpen = false, booted = false, packSig = '';
 let noteItems = [], notesShown = 3;
+const NOTE_STEP = 10;
+const NOTE_CAP = 33;
 
 function piece(h, m) {
   const h12 = (h % 12) || 12;
@@ -96,9 +98,9 @@ function drawSpark(rep) {
   btn.classList.toggle('up', life.dir === 'up');
   btn.classList.toggle('down', life.dir === 'down');
   const w = 640, h = 76;
-  const pts = rep.points;
-  const base = rep.life.start;
-  if (life.dot || pts.length < 2) {
+  const pts = rep.points || [];
+  const base = Number.isFinite(rep.life.start) ? rep.life.start : 100;
+  if (!rep.life.ok || life.dot || pts.length < 2) {
     svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
     svg.innerHTML = '<circle cx="320" cy="38" r="4.5" fill="currentColor"/>';
     $('#caption').hidden = false;
@@ -113,7 +115,9 @@ function drawSpark(rep) {
   const end = rep.last ? dayLabel(rep.last.date) : 'the latest price';
   const start = rep.first ? dayLabel(rep.first.date) : 'the start';
   const verb = chartOpen ? 'Close the chart.' : 'Open the chart.';
-  btn.setAttribute('aria-label', 'Equity from ' + start + ' to ' + end + ', ' + T.fmtDol(rep.life.start) + ' to ' + T.fmtDol(rep.life.current) + '. Dotted line is the $100 start. ' + verb);
+  const from = Number.isFinite(rep.life.start) ? T.fmtDol(rep.life.start) : 'the start';
+  const to = Number.isFinite(rep.life.current) ? T.fmtDol(rep.life.current) : 'the latest price';
+  btn.setAttribute('aria-label', 'Equity from ' + start + ' to ' + end + ', ' + from + ' to ' + to + '. Dotted line is the $100 start. ' + verb);
 }
 
 function tradesIn(pack, dates) {
@@ -145,6 +149,7 @@ function drawChart() {
       const dAttr = up
         ? 'M' + x.toFixed(1) + ',' + (y - 8).toFixed(1) + ' l4.5,7 h-9 z'
         : 'M' + x.toFixed(1) + ',' + (y + 8).toFixed(1) + ' l4.5,-7 h-9 z';
+      marks += '<circle data-n="' + t.n + '" cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="22" fill="transparent"/>';
       marks += '<path data-n="' + t.n + '" d="' + dAttr + '" fill="' + col + '"/>';
     });
   }
@@ -170,6 +175,16 @@ function drawChart() {
     $('#readout').textContent = dayLabel(last.t.slice(0, 10)) + ', ' + (T.fmtTime(last.t) || '') + ' ET. ' + T.fmtDol(last.v) + ', ' + bit + '.';
   } else {
     $('#readout').textContent = 'No prices in this range.';
+  }
+  const tradeList = $('#chartTrades');
+  if (tradeList) {
+    if (range === 'all') tradeList.innerHTML = '';
+    else {
+      const shown = tradesIn(PACK, dates);
+      tradeList.innerHTML = shown.length
+        ? shown.map(t => '<li><button type="button" data-n="' + t.n + '">' + esc(T.fmtTime(t.time)) + ' ' + (t.side === 'buy' ? 'Bought' : 'Sold') + ' ' + esc(t.symbol) + (t.result ? ' ' + T.fmtDol(t.result.pnl, true) : '') + '</button></li>').join('')
+        : '<li>No trades in this view.</li>';
+    }
   }
   const table = $('#seriesTable');
   if (spec.kind === '1d' && spec.day) {
@@ -200,11 +215,17 @@ function renderHero(animate) {
   const rep = T.report(EQ);
   const life = T.lifeLine(rep);
   const session = T.sessionLine(rep);
-  const status = T.statusLine(rep, PACK.open_positions || [], PACK.trades || []);
+  const status = T.statusLine(rep, PACK.open_positions || []);
   const value = $('#value');
-  value.setAttribute('aria-label', 'Account value ' + T.fmtDol(rep.life.current));
-  if (animate && !matchMedia('(prefers-reduced-motion: reduce)').matches) countUp(value, rep.life.start, rep.life.current);
-  else value.textContent = T.fmtDol(rep.life.current);
+  const shown = rep.life.ok ? T.fmtDol(rep.life.current) : 'No prices yet';
+  value.setAttribute('aria-label', rep.life.ok ? ('Account value ' + shown) : 'No prices yet');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (animate && rep.life.ok && !reduced && value.textContent !== shown) countUp(value, rep.life.start, rep.life.current);
+  else value.textContent = shown;
+  const since = rep.first ? (T.partsOf(rep.first.date).mon + ' ' + T.partsOf(rep.first.date).d) : 'the start';
+  const rangeGroup = document.querySelector('#chartPanel .seg');
+  if (rangeGroup) rangeGroup.setAttribute('aria-label', 'Account value: one day, one week, or since ' + since);
+  $('#sparkBtn').disabled = !rep.life.ok;
   $('#sessionLine').outerHTML = deltaHTML(session).replace('<p ', '<p id="sessionLine" ');
   $('#lifeLine').outerHTML = deltaHTML(life).replace('<p ', '<p id="lifeLine" ');
   $('#sentence').textContent = status.sentence;
@@ -255,18 +276,14 @@ function renderRows() {
   const box = $('#tradeRows');
   const trades = PACK.trades || [];
   const rts = PACK.round_trips || [];
-  const owner = pnlOwner();
+  const today = EQ ? T.report(EQ).et.iso : '';
   let html = '';
   if (filter === 'recent') {
-    const rows = trades.slice(-5).reverse();
-    html = rows.map(t => {
-      const showPnl = t.result && owner[t.result.rt] === t.n;
-      const pnl = showPnl
-        ? '<span class="money ' + (t.result.pnl > 0 ? 'up' : t.result.pnl < 0 ? 'down' : '') + '">' + T.fmtDol(t.result.pnl, true) + '</span>'
-        : '<span class="money">' + T.fmtDol(t.notional) + '</span>';
-      const pre = t.session === 'pre-market' ? ', pre-market' : '';
-      const sleeve = t.sleeve ? esc(t.sleeve.charAt(0).toUpperCase() + t.sleeve.slice(1)) + ' sleeve.' : '';
-      return '<details class="trade"><summary><span>' + esc(T.fmtTime(t.time)) + ' <span class="when">' + (t.side === 'buy' ? 'Bought' : 'Sold') + '</span> ' + sym(t.symbol) + esc(pre) + '</span>' + pnl + '</summary><div class="trade-body"><p>' + esc(t.why || 'No plain-English note on this order.') + '</p><p class="meta">' + esc(T.trimShares(t.shares)) + ' shares at ' + T.fmtDol(t.price) + '. ' + sleeve + '</p>' + noteBlock(t.details) + '</div></details>';
+    const rows = T.recentEvents(trades, today);
+    html = rows.map(ev => {
+      const money = ev.money ? '<span class="money ' + esc(ev.dir) + '">' + esc(ev.money) + '</span>' : '<span class="money"></span>';
+      const pre = ev.pre ? ', before the open' : '';
+      return '<details class="trade"><summary><span>' + esc(ev.when) + ' <span class="when">' + (ev.side === 'buy' ? 'Bought' : 'Sold') + '</span> ' + sym(ev.symbol) + '</span>' + money + '</summary><div class="trade-body"><p>' + esc(ev.why || 'No plain-English note on this order.') + '</p><p class="meta">' + esc(ev.detail) + esc(pre) + '</p>' + noteBlock(ev.note) + '</div></details>';
     }).join('') || '<p class="meta">No trades recorded yet.</p>';
   } else {
     const rows = rts.slice().sort((a, b) => filter === 'best' ? b.pnl - a.pnl : a.pnl - b.pnl).slice(0, 5);
@@ -310,14 +327,19 @@ function renderNotes() {
     return '<li><time>' + esc(when) + '</time>' + esc(cleanNote(n.text)) + esc(src) + (imp ? ' <span class="impact ' + esc(n.impact) + '">' + esc(imp) + '</span>' : '') + '</li>';
   }).join('') || '<li>MCP has not logged a research note yet.</li>';
   const more = $('#moreNotes');
-  const rest = noteItems.length - notesShown;
-  if (noteItems.length > 3 && notesShown <= 3) {
+  const fewer = $('#fewerNotes');
+  const capped = notesShown >= NOTE_CAP;
+  const moreLeft = noteItems.length > notesShown;
+  if (moreLeft && !capped) {
     more.hidden = false;
-    more.textContent = 'Show the other ' + rest + ' notes';
-  } else if (notesShown > 3) {
+    more.disabled = false;
+    more.textContent = "Show MCP's earlier notes";
+  } else if (moreLeft && capped) {
     more.hidden = false;
-    more.textContent = 'Show only the latest 3';
+    more.disabled = true;
+    more.textContent = 'Showing ' + notesShown + ' of ' + noteItems.length + ' notes. Older notes stay in the data file.';
   } else more.hidden = true;
+  if (fewer) fewer.hidden = notesShown <= 3;
 }
 
 function renderDoing() {
@@ -332,6 +354,10 @@ function renderDoing() {
 function apply(eq, pack, opts) {
   EQ = eq;
   PACK = pack;
+  const note = $('#loadNote');
+  if (note) note.hidden = true;
+  const retry = $('#retry');
+  if (retry) retry.hidden = true;
   const sig = [eq.generated_at, eq.as_of, eq.current_value, (pack.trades || []).length].join('|');
   renderHero(opts.animate && !booted);
   if (sig !== packSig) {
@@ -355,15 +381,30 @@ async function refresh(animate) {
     if (!er.ok || !tr.ok) throw new Error('status');
     apply(await er.json(), await tr.json(), { animate: !!animate });
   } catch (err) {
-    $('#sentence').textContent = "Couldn't load a newer copy. Showing the last numbers shipped with this page.";
-    $('#dot').className = 'dot stale';
+    const day = ($('#updated').getAttribute('data-dow') || 'the last session');
+    const note = $('#loadNote');
+    note.hidden = false;
+    note.textContent = day === 'the last session'
+      ? "Couldn't load the latest data."
+      : "Couldn't load the latest data. Showing " + day + "'s close.";
+    $('#retry').hidden = false;
+    $('#sparkBtn').disabled = true;
+    if (chartOpen) {
+      chartOpen = false;
+      $('#chartPanel').hidden = true;
+      document.querySelector('.hero-chart').classList.remove('is-open');
+    }
   }
 }
 
 $('#sparkBtn').addEventListener('click', () => {
+  if ($('#sparkBtn').disabled) return;
   chartOpen = !chartOpen;
   $('#chartPanel').hidden = !chartOpen;
+  document.querySelector('.hero-chart').classList.toggle('is-open', chartOpen);
   $('#sparkBtn').setAttribute('aria-expanded', chartOpen ? 'true' : 'false');
+  const cue = $('#chartCue');
+  if (cue) cue.textContent = chartOpen ? 'Close chart' : 'Chart';
   if (EQ) drawSpark(T.report(EQ));
   if (chartOpen) drawChart();
 });
@@ -372,12 +413,20 @@ document.querySelectorAll('#chartPanel .seg button').forEach(b => b.addEventList
   document.querySelectorAll('#chartPanel .seg button').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
   drawChart();
 }));
+function showTrade(n) {
+  const t = tradeByN(Number(n));
+  if (!t) return;
+  $('#readout').textContent = (t.side === 'buy' ? 'Bought ' : 'Sold ') + t.symbol + ' at ' + T.fmtTime(t.time) + ' ET. ' + (t.why || '');
+}
 $('#chart').addEventListener('click', e => {
   const mark = e.target.closest('[data-n]');
   if (!mark || !PACK) return;
-  const t = tradeByN(Number(mark.getAttribute('data-n')));
-  if (!t) return;
-  $('#readout').textContent = (t.side === 'buy' ? 'Bought ' : 'Sold ') + t.symbol + ' at ' + T.fmtTime(t.time) + ' ET. ' + (t.why || '');
+  showTrade(mark.getAttribute('data-n'));
+});
+const chartTrades = $('#chartTrades');
+if (chartTrades) chartTrades.addEventListener('click', e => {
+  const b = e.target.closest('[data-n]');
+  if (b) showTrade(b.getAttribute('data-n'));
 });
 $('#tradeFilter').addEventListener('click', e => {
   const b = e.target.closest('button');
@@ -386,9 +435,15 @@ $('#tradeFilter').addEventListener('click', e => {
   renderRows();
 });
 $('#moreNotes').addEventListener('click', () => {
-  notesShown = notesShown > 3 ? 3 : noteItems.length;
+  if ($('#moreNotes').disabled) return;
+  notesShown = Math.min(NOTE_CAP, noteItems.length, notesShown + NOTE_STEP);
   renderNotes();
 });
+$('#fewerNotes').addEventListener('click', () => {
+  notesShown = 3;
+  renderNotes();
+});
+$('#retry').addEventListener('click', () => refresh(false));
 
 let focusTimer = 0;
 function onFocus() {

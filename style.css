@@ -1,4 +1,12 @@
 @font-face {
+  font-family: "Public Sans Fallback";
+  src: local("Arial"), local("Helvetica Neue"), local("Segoe UI");
+  size-adjust: 105.2%;
+  ascent-override: 92%;
+  descent-override: 24%;
+  line-gap-override: 0%;
+}
+@font-face {
   font-family: "Public Sans";
   src: url("/fonts/public-sans-latin-400.woff2") format("woff2");
   font-weight: 400;
@@ -33,6 +41,7 @@
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
+  html { -webkit-tap-highlight-color: rgba(231, 242, 234, 0.22); }
   :root {
     --paper: #101614;
     --ink: #e7f2ea;
@@ -47,13 +56,15 @@
   }
 }
 
-* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-tap-highlight-color: rgba(20, 32, 27, 0.16); }
 html { -webkit-text-size-adjust: 100%; scrollbar-color: var(--rule) var(--paper); }
 body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font: 400 17px/1.45 "Public Sans", "Segoe UI", sans-serif;
+  font: 400 17px/1.45 "Public Sans", "Public Sans Fallback", "Segoe UI", sans-serif;
   font-variant-numeric: tabular-nums;
   font-synthesis: none;
   accent-color: var(--ink);
@@ -91,7 +102,7 @@ button { cursor: pointer; }
 main {
   max-width: 640px;
   margin: 0 auto;
-  padding: 0 16px 40px;
+  padding: 0 max(16px, env(safe-area-inset-right)) 40px max(16px, env(safe-area-inset-left));
 }
 
 .hero {
@@ -122,7 +133,7 @@ main {
 }
 .delta {
   margin: 10px 0 0;
-  font-size: 17px;
+  font-size: 19px;
   font-weight: 600;
   line-height: 1.3;
   display: flex;
@@ -148,6 +159,7 @@ main {
 .dot.live { background: var(--up); }
 .dot.stale { background: var(--ink); }
 .dot.closed { background: var(--mute); }
+.dot.neutral { background: transparent; box-shadow: inset 0 0 0 2px var(--ink); }
 .updated { display: block; margin-top: 4px; color: var(--mute); }
 .updated.behind { color: var(--ink); font-weight: 600; }
 .caption { margin: 8px 0 0; font-size: 16px; color: var(--ink); }
@@ -156,16 +168,25 @@ main {
 .sparkbtn {
   display: block;
   width: 100%;
-  height: 76px;
+  min-height: 76px;
   padding: 0;
   border: 0;
   background: transparent;
   color: var(--ink);
   touch-action: pan-y;
+  text-align: left;
 }
+.sparkbtn:disabled { cursor: default; }
+.chartcue { display: flex; align-items: center; gap: 6px; font-size: 16px; font-weight: 600; min-height: 44px; }
+.chartcue .chev { width: 12px; height: 12px; }
+.hero-chart.is-open #spark { display: none; }
+.sparkbtn:active, .seg button:active, .trade > summary:active, .fold > summary:active, .more:active, .chart-trades button:active {
+  background: var(--hair);
+}
+.seg button[aria-pressed="true"]:active { background: var(--ink); }
 .sparkbtn.up { color: var(--up); }
 .sparkbtn.down { color: var(--down); }
-.sparkbtn svg { width: 100%; height: 76px; display: block; touch-action: pan-y; }
+.sparkbtn svg#spark { width: 100%; height: 76px; display: block; touch-action: pan-y; }
 .sparkbtn .base { stroke: var(--mute); }
 
 .panel { padding-top: 12px; }
@@ -217,7 +238,12 @@ h2 {
 .sec-top h2 { margin: 0; }
 .sec-top .seg { flex: 1 1 220px; max-width: 320px; }
 
-.rows { margin-top: 8px; }
+.rows { margin-top: 8px; min-height: 240px; }
+#doing { min-height: 140px; }
+.notes { min-height: 180px; }
+.note-tools { position: sticky; top: 0; z-index: 2; background: var(--paper); display: flex; flex-direction: column; gap: 8px; padding: 4px 0; }
+.chart-trades { list-style: none; margin: 8px 0 0; padding: 0; }
+.chart-trades button { display: block; width: 100%; min-height: 48px; text-align: left; background: transparent; border: 0; border-top: 1px solid var(--hair); font-weight: 600; padding: 8px 0; }
 .trade { border-top: 1px solid var(--hair); }
 .trade > summary {
   list-style: none;
@@ -352,8 +378,11 @@ footer strong { color: var(--ink); font-weight: 600; }
   .value { font-size: 48px; }
 }
 @media (min-width: 720px) {
-  main { border-left: 1px solid var(--rule); padding-left: 22px; padding-right: 22px; }
+  main { border-left: 1px solid var(--rule); padding-left: max(22px, env(safe-area-inset-left)); padding-right: max(22px, env(safe-area-inset-right)); }
 }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
+}
+@media (prefers-color-scheme: dark) {
+  html { -webkit-tap-highlight-color: rgba(231, 242, 234, 0.22); }
 }

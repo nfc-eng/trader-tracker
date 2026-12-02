@@ -53,6 +53,7 @@
   }
 
   function fmtDol(n, signed) {
+    if (!Number.isFinite(Number(n))) return '';
     const abs = Math.abs(Number(n)).toFixed(2);
     if (!signed) return (n < 0 ? '\u2212$' : '$') + abs;
     if (n > 0) return '+$' + abs;
@@ -61,7 +62,8 @@
   }
 
   function fmtPct(n) {
-    const abs = Math.abs(Number(n)).toFixed(2);
+    if (!Number.isFinite(Number(n))) return '';
+    const abs = Math.abs(Number(n)).toFixed(1);
     if (n > 0) return '+' + abs + '%';
     if (n < 0) return '\u2212' + abs + '%';
     return abs + '%';
@@ -80,39 +82,61 @@
   }
 
   function isFlat(pnl) {
-    return Math.abs(Number(pnl)) < FLAT;
+    return Number.isFinite(Number(pnl)) && Math.abs(Number(pnl)) < FLAT;
+  }
+
+  function finitePoints(equity) {
+    return ((equity && equity.points) || []).filter(p => p && typeof p.t === 'string' && Number.isFinite(Number(p.v)));
   }
 
   function dayChange(equity, day) {
-    const pts = (equity.points || []).filter(p => p.t.slice(0, 10) === day.date);
+    if (!day || !day.date) return null;
+    const pts = finitePoints(equity).filter(p => p.t.slice(0, 10) === day.date);
     const close = pts.length ? Number(pts[pts.length - 1].v) : Number(day.close);
     const open = Number(day.open);
+    if (!Number.isFinite(open) || !Number.isFinite(close)) return null;
     const pnl = round2(close - open);
     const pct = open ? round2((close / open - 1) * 100) : 0;
     return { pnl, pct, close, open, trades: day.trades || 0, points: pts };
   }
 
   function lifeChange(equity) {
-    const start = Number(equity.starting_capital);
-    const pts = equity.points || [];
-    const current = pts.length ? Number(pts[pts.length - 1].v) : Number(equity.current_value != null ? equity.current_value : start);
-    const pnl = round2(current - start);
-    const pct = start ? round2((current / start - 1) * 100) : 0;
-    return { start, current, pnl, pct };
+    const start = Number(equity && equity.starting_capital);
+    const pts = finitePoints(equity);
+    const current = pts.length ? Number(pts[pts.length - 1].v) : Number(equity && equity.current_value);
+    const startOk = Number.isFinite(start) && start > 0;
+    const currentOk = Number.isFinite(current);
+    if (!startOk || !currentOk) {
+      return { start: startOk ? start : null, current: currentOk ? current : null, pnl: null, pct: null, ok: false };
+    }
+    return { start, current, pnl: round2(current - start), pct: round2((current / start - 1) * 100), ok: true };
   }
 
-  function closedSentence(et) {
+  function backLine(et) {
     const weekend = et.dow === 0 || et.dow === 6;
     const fridayAfter = et.dow === 5 && et.minutes >= CLOSE_MIN;
-    if (weekend || fridayAfter) return 'Market closed. Back Monday at 7:00 am ET.';
-    return 'Market closed. Back at 7:00 am ET.';
+    if (weekend || fridayAfter) return 'Back Monday at 7:00 am ET.';
+    return 'Back at 7:00 am ET.';
+  }
+
+  function holdingPhrase(open) {
+    if (!open || !open.length) return 'Holding cash.';
+    return 'Holding ' + open.map(o => trimShares(o.shares) + ' ' + o.symbol).join(' and ') + '.';
+  }
+
+  function clockStamp(iso) {
+    if (!iso || iso.length < 10) return '';
+    const p = partsOf(iso.slice(0, 10));
+    const tm = fmtTime(iso);
+    return tm ? (p.dowName + ' ' + tm + ' ET') : p.dowName;
   }
 
   function report(equity, now) {
     now = now || new Date();
+    equity = equity && typeof equity === 'object' ? equity : {};
     const et = etNow(now);
-    const daily = equity.daily || [];
-    const points = equity.points || [];
+    const daily = Array.isArray(equity.daily) ? equity.daily : [];
+    const points = finitePoints(equity);
     const life = lifeChange(equity);
     const last = daily.length ? daily[daily.length - 1] : null;
     const first = daily.length ? daily[0] : null;
@@ -122,41 +146,48 @@
     const asOf = equity.as_of || equity.generated_at || '';
     let ageMin = Infinity;
     if (asOf) ageMin = (now.getTime() - new Date(asOf).getTime()) / 60000;
-    const fresh = sessionIsToday && ageMin <= 20;
-    const stale = inHours && !fresh;
-    let sessionLabel = 'Today';
+    const fileFresh = !!(asOf && ageMin <= 20);
+    const stale = !!(sessionIsToday && inHours && !fileFresh);
+    const openPrior = !!(inHours && last && !sessionIsToday);
+    const live = !!(sessionIsToday && inHours && fileFresh);
     let sessionMode = 'empty';
-    if (last && sessionIsToday && et.minutes >= OPEN_MIN) {
-      sessionLabel = 'Today';
-      sessionMode = 'today';
-    } else if (last) {
-      sessionLabel = 'Last session (' + partsOf(last.date).dowName + ')';
-      sessionMode = 'last';
-    }
+    if (last && sessionIsToday && et.minutes >= OPEN_MIN) sessionMode = 'today';
+    else if (last) sessionMode = 'last';
     return {
       et, life, last, first, ch, points, daily,
-      sessionLabel, sessionMode,
-      flatSession: !ch || isFlat(ch.pnl),
-      flatLife: isFlat(life.pnl),
-      inHours, fresh, stale, asOf, ageMin,
-      dot: stale ? 'stale' : (inHours && fresh ? 'live' : 'closed'),
+      sessionMode,
+      flatSession: !ch || !Number.isFinite(ch.pnl) || isFlat(ch.pnl),
+      flatLife: !!(life.ok && isFlat(life.pnl)),
+      inHours, fresh: live, stale, asOf, ageMin, openPrior,
+      dot: stale ? 'stale' : openPrior ? 'neutral' : live ? 'live' : 'closed',
       pointCount: points.length,
-      closedSentence: closedSentence(et)
+      backLine: backLine(et)
     };
   }
 
-  function sessionLine(rep) {
-    if (!rep.ch) return { dir: 'flat', text: 'No session yet' };
+  function sessionStamp(rep) {
+    if (!rep.last) return '';
+    const p = partsOf(rep.last.date);
+    return p.dowName + ' ' + p.mon + ' ' + p.d;
+  }
+
+  function sessionLine(rep, opts) {
+    const baked = opts && opts.baked;
+    if (!rep.life || rep.life.ok === false) return { dir: 'flat', text: 'No prices in the file yet' };
+    if (!rep.ch || !rep.last || !Number.isFinite(rep.ch.pnl)) return { dir: 'flat', text: 'No session yet' };
+    const stamp = sessionStamp(rep);
     if (rep.flatSession) {
-      if (rep.sessionMode === 'today') return { dir: 'flat', text: '$0.00 flat today' };
-      const rest = rep.sessionLabel.charAt(0).toLowerCase() + rep.sessionLabel.slice(1);
-      return { dir: 'flat', text: '$0.00 flat, ' + rest };
+      if (!baked && rep.sessionMode === 'today') return { dir: 'flat', text: '$0.00 flat today, ' + stamp };
+      return { dir: 'flat', text: '$0.00 flat, ' + stamp };
     }
     const dir = rep.ch.pnl > 0 ? 'up' : 'down';
-    return { dir, text: rep.sessionLabel + ' ' + fmtDol(rep.ch.pnl, true) + ' (' + fmtPct(rep.ch.pct) + ')' };
+    const money = fmtDol(rep.ch.pnl, true) + ' (' + fmtPct(rep.ch.pct) + ')';
+    if (!baked && rep.sessionMode === 'today') return { dir, text: 'Today, ' + stamp + ' ' + money };
+    return { dir, text: stamp + ' ' + money };
   }
 
   function lifeLine(rep) {
+    if (!rep.life || !rep.life.ok) return { dir: 'flat', text: 'No prices in the file yet', caption: 'No prices in the file yet', dot: true };
     const when = rep.first ? (partsOf(rep.first.date).mon + ' ' + partsOf(rep.first.date).d) : 'the start';
     const started = 'Started with ' + fmtDol(rep.life.start) + ' on ' + when;
     if (rep.pointCount < 2 || (rep.daily.length < 2 && rep.pointCount < 2)) {
@@ -183,37 +214,107 @@
   }
 
   function pageTitle(rep) {
+    if (!rep.life || !rep.life.ok || !Number.isFinite(rep.life.pnl) || !Number.isFinite(rep.life.pct)) return 'Teeter';
     if (rep.flatLife) return 'Teeter: flat on $100';
     const word = rep.life.pnl > 0 ? 'up' : 'down';
     return 'Teeter: ' + word + ' ' + Math.abs(rep.life.pct).toFixed(1) + '% on $100';
   }
 
   function metaDescription(rep) {
+    if (!rep.life || !rep.life.ok) return 'Teeter logs a $100 account that trades only TQQQ and SQQQ.';
     const life = lifeLine(rep);
-    const session = sessionLine(rep);
-    const day = rep.last ? (partsOf(rep.last.date).mon + ' ' + partsOf(rep.last.date).d) : 'the latest session';
-    return 'Teeter logs a $100 account that trades only TQQQ and SQQQ. Value ' + fmtDol(rep.life.current) + '. ' + life.text + '. ' + session.text + ' (' + day + ').';
+    const session = sessionLine(rep, { baked: true });
+    return 'Teeter logs a $100 account that trades only TQQQ and SQQQ. Value ' + fmtDol(rep.life.current) + '. ' + life.text + '. ' + session.text + '.';
   }
 
-  function statusLine(rep, open, trades) {
-    const updated = rep.asOf ? ('Updated ' + fmtTime(rep.asOf) + ' ET') : 'No timestamp on the latest price';
+  function statusLine(rep, open) {
+    const updated = rep.asOf ? ('Updated ' + clockStamp(rep.asOf)) : 'No timestamp on the latest price';
+    if (!rep.life || !rep.life.ok) {
+      return { dot: 'closed', sentence: 'No prices in the file yet.', updated };
+    }
     if (rep.stale) {
-      const t = rep.asOf ? fmtTime(rep.asOf) : 'the last check';
-      return { dot: 'stale', sentence: 'No new prices since ' + t + ' ET.', updated };
+      const when = rep.asOf ? clockStamp(rep.asOf) : '';
+      return { dot: 'stale', sentence: when ? ('No new prices since ' + when + '.') : 'No new prices since the last check.', updated };
+    }
+    if (rep.dot === 'neutral') {
+      const when = rep.asOf ? clockStamp(rep.asOf) : (rep.last ? partsOf(rep.last.date).dowName : 'the last session');
+      return { dot: 'neutral', sentence: "Market is open. Today's log comes after the close. Last update " + when + '.', updated };
     }
     if (rep.dot === 'live') {
-      let sentence = 'Trading now. In cash.';
+      let sentence = 'Trading now. Holding cash.';
       if (open && open.length) {
-        const bits = open.map(o => trimShares(o.shares) + ' ' + o.symbol);
-        sentence = 'Trading now. Holding ' + bits.join(' and ') + '.';
-      } else if (trades && trades.length) {
-        const last = trades[trades.length - 1];
-        const tm = fmtTime(last.time);
-        sentence = 'Trading now. In cash. Last fill was a ' + last.side + ' of ' + last.symbol + (tm ? ' at ' + tm : '') + '.';
+        sentence = 'Trading now. ' + holdingPhrase(open);
       }
       return { dot: 'live', sentence, updated };
     }
-    return { dot: 'closed', sentence: rep.closedSentence, updated };
+    return { dot: 'closed', sentence: 'Market closed. ' + holdingPhrase(open) + ' ' + (rep.backLine || 'Back at 7:00 am ET.'), updated };
+  }
+
+  function recentEvents(trades, todayIso) {
+    const list = trades || [];
+    const sellsByRt = {};
+    list.forEach(t => {
+      if (t && t.side === 'sell' && t.result && t.result.rt != null) {
+        (sellsByRt[t.result.rt] = sellsByRt[t.result.rt] || []).push(t);
+      }
+    });
+    const seen = {};
+    const events = [];
+    for (let i = list.length - 1; i >= 0 && events.length < 5; i--) {
+      const t = list[i];
+      if (!t) continue;
+      if (t.side === 'sell' && t.result && t.result.rt != null) {
+        if (seen[t.result.rt]) continue;
+        seen[t.result.rt] = true;
+        const legs = sellsByRt[t.result.rt].slice().sort((a, b) => a.n - b.n);
+        events.push(sellEvent(legs, todayIso));
+      } else {
+        events.push(buyEvent(t, todayIso));
+      }
+    }
+    return events;
+  }
+
+  function whenLabel(time, date, todayIso) {
+    const tm = fmtTime(time);
+    const showDay = !todayIso || date !== todayIso;
+    return ((showDay && date ? partsOf(date).dowName + ' ' : '') + tm).trim();
+  }
+
+  function sellEvent(legs, todayIso) {
+    const last = legs[legs.length - 1];
+    const shares = legs.reduce((sum, t) => sum + Number(t.shares || 0), 0);
+    const prices = [];
+    legs.forEach(t => {
+      const p = fmtDol(t.price);
+      if (prices.indexOf(p) === -1) prices.push(p);
+    });
+    const fills = legs.length > 1 ? ' in ' + legs.length + ' fills' : '';
+    return {
+      side: 'sell',
+      when: whenLabel(last.time, last.date, todayIso),
+      symbol: last.symbol,
+      money: fmtDol(last.result.pnl, true),
+      dir: last.result.pnl > 0 ? 'up' : last.result.pnl < 0 ? 'down' : 'flat',
+      detail: 'Sold ' + trimShares(shares) + ' ' + last.symbol + fills + ' at ' + prices.join(' and ') + '.',
+      why: last.why || '',
+      note: legs.map(t => t.details).filter(Boolean).join('\n\n'),
+      pre: last.session === 'pre-market'
+    };
+  }
+
+  function buyEvent(t, todayIso) {
+    return {
+      side: 'buy',
+      when: whenLabel(t.time, t.date, todayIso),
+      symbol: t.symbol,
+      money: '',
+      dir: '',
+      detail: 'Bought ' + trimShares(t.shares) + ' ' + t.symbol + ' at ' + fmtDol(t.price) + '.',
+      why: t.why || '',
+      note: t.details || '',
+      pre: t.session === 'pre-market'
+    };
   }
 
   function doingCopy(open, trades, rounds) {
@@ -267,8 +368,8 @@
   }
 
   function rangePoints(equity, range) {
-    const points = equity.points || [];
-    const daily = equity.daily || [];
+    const points = finitePoints(equity);
+    const daily = (equity && equity.daily) || [];
     if (!daily.length) return { points: points.slice(), baseline: Number(equity.starting_capital), kind: 'all' };
     if (range === '1d') {
       const day = daily[daily.length - 1];
@@ -295,6 +396,6 @@
 
   return {
     DOW, MON, FLAT, round2, partsOf, etNow, fmtTime, fmtDol, fmtPct, trimShares, holdWords,
-    report, sessionLine, lifeLine, pageTitle, metaDescription, statusLine, doingCopy, noteList, rangePoints
+    report, sessionLine, lifeLine, pageTitle, metaDescription, statusLine, doingCopy, noteList, rangePoints, recentEvents, clockStamp
   };
 });

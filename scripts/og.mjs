@@ -8,7 +8,7 @@ const T = require('../logic.js');
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const equity = JSON.parse(fs.readFileSync(path.join(root, 'data/equity.json'), 'utf8'));
 const rep = T.report(equity, new Date(equity.generated_at));
-const session = T.sessionLine(rep);
+const session = T.sessionLine(rep, { baked: true });
 const life = T.lifeLine(rep);
 const title = T.pageTitle(rep);
 const desc = T.metaDescription(rep);
@@ -64,7 +64,12 @@ if (forbidden.test(svg + title + desc + alt)) {
   process.exit(1);
 }
 
-await sharp(Buffer.from(svg)).png().toFile(path.join(root, 'og.png'));
+try {
+  await sharp(Buffer.from(svg)).png().toFile(path.join(root, 'og.png'));
+} catch (err) {
+  console.error('Share image failed:', err && err.message ? err.message : err);
+  process.exit(1);
+}
 
 let html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const put = (re, value) => {
@@ -78,6 +83,19 @@ put(/(<meta property="og:description" content=")[^"]*(")/, desc);
 put(/(<meta property="og:image:alt" content=")[^"]*(")/, alt);
 put(/(<meta name="twitter:title" content=")[^"]*(")/, title);
 put(/(<meta name="twitter:description" content=")[^"]*(")/, desc);
+const setText = (id, text) => {
+  const re = new RegExp('(<[^>]*id="' + id + '"[^>]*>)([\\s\\S]*?)(</)');
+  if (!re.test(html)) throw new Error('missing #' + id);
+  html = html.replace(re, (_, open, _inner, close) => open + text + close);
+};
+setText('sessionLine', session.text);
+setText('lifeLine', life.text);
+setText('value', T.fmtDol(rep.life.current));
+if (rep.asOf) {
+  setText('updated', 'Updated ' + T.clockStamp(rep.asOf));
+  const dow = T.partsOf(rep.asOf.slice(0, 10)).dowName;
+  html = html.replace(/id="updated" data-dow="[^"]*"/, 'id="updated" data-dow="' + dow + '"');
+}
 fs.writeFileSync(path.join(root, 'index.html'), html);
 console.log(title);
 console.log(session.text, '|', life.text);

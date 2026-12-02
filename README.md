@@ -13,8 +13,8 @@ What the site shows, in this order:
 - the account value, the latest session, and the result since the $100 start, with the equity curve
 - the last few trades, or the best and worst finished trades, each with the bot's reason
 - what the bot (MCP) is holding and why, in its own words
-- research notes the bot wrote (nothing is added from outside)
-- how the rules work, collapsed
+- research notes the bot wrote (only notes MCP logged)
+- how MCP trades the $100, collapsed
 - a short disclaimer
 
 `node scripts/og.mjs` (needs the `sharp` dependency) rebuilds `og.png` and the share text from `data/equity.json` at deploy time. The daily push does not need to change.
@@ -30,8 +30,13 @@ notes seen before the trade) and, when the bot logs it, `logged` (`reason, plain
 signals, news[{headline, source, url, time}]`).
 
 ## Brand
-Seesaw mark + Newsreader wordmark (`logo.svg`, `favicon.svg`, `brand/`). The social image is
-stored as base64 in `brand/og.png.b64` and decoded at build time (see `vercel.json`).
+Seesaw mark (`logo.svg`, `favicon.svg`, `brand/`). The page is set in Public Sans (`fonts/`).
+`vercel.json` installs `package.json` (including `sharp`) and runs `node scripts/og.mjs`, which
+draws `og.png` and the share text from `data/equity.json`. If that step fails, the build keeps
+the stored image in `brand/og.png.b64` so a data push still deploys.
+
+The page does not know market holidays or early closes. On those days a weekday between
+7:00 am and 4:00 pm ET can still read as the market being open.
 
 ## Disclaimer
 Not financial advice. A small experimental account run by an automated agent. Leveraged ETFs
