@@ -1,9 +1,31 @@
 @font-face {
   font-family: "Public Sans Fallback";
-  src: local("Arial"), local("Helvetica Neue"), local("Segoe UI");
-  size-adjust: 105.2%;
-  ascent-override: 92%;
-  descent-override: 24%;
+  src: local("Liberation Sans"), local("Arial"), local("Arimo"), local("Nimbus Sans");
+  font-weight: 400;
+  font-style: normal;
+  size-adjust: 99.2%;
+  ascent-override: 95%;
+  descent-override: 22.5%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Public Sans Fallback";
+  src: local("Liberation Sans Bold"), local("Arial Bold"), local("Arial");
+  font-weight: 600;
+  font-style: normal;
+  size-adjust: 99.2%;
+  ascent-override: 95%;
+  descent-override: 22.5%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Public Sans Fallback";
+  src: local("Liberation Sans Bold"), local("Arial Bold"), local("Arial");
+  font-weight: 700;
+  font-style: normal;
+  size-adjust: 99.2%;
+  ascent-override: 95%;
+  descent-override: 22.5%;
   line-gap-override: 0%;
 }
 @font-face {
@@ -241,7 +263,8 @@ h2 {
 .rows { margin-top: 8px; min-height: 240px; }
 #doing { min-height: 140px; }
 .notes { min-height: 180px; }
-.note-tools { position: sticky; top: 0; z-index: 2; background: var(--paper); display: flex; flex-direction: column; gap: 8px; padding: 4px 0; }
+.note-tools { position: sticky; top: 0; z-index: 2; background: var(--paper); display: flex; flex-direction: row; align-items: stretch; gap: 8px; padding: 0; }
+.note-tools .more { flex: 1 1 0; width: auto; margin-top: 0; min-height: 48px; }
 .chart-trades { list-style: none; margin: 8px 0 0; padding: 0; }
 .chart-trades button { display: block; width: 100%; min-height: 48px; text-align: left; background: transparent; border: 0; border-top: 1px solid var(--hair); font-weight: 600; padding: 8px 0; }
 .trade { border-top: 1px solid var(--hair); }

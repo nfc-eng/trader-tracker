@@ -136,6 +136,28 @@ assert.ok(!T.pageTitle(empty).includes('NaN'));
 const noStart = T.report({ points: [{ t: '2026-12-01T10:00-05:00', v: 10 }], daily: [] }, at('2026-12-02T16:00:00Z'));
 assert.strictEqual(T.pageTitle(noStart), 'Teeter');
 
+const monGap = T.report(equity, at('2026-12-07T15:00:00Z'));
+assert.strictEqual(monGap.et.iso, '2026-12-07');
+assert.strictEqual(monGap.et.dowName, 'Mon');
+assert.strictEqual(monGap.gap, true);
+assert.strictEqual(monGap.stale, true);
+assert.strictEqual(monGap.dot, 'stale');
+assert.strictEqual(T.statusLine(monGap, []).sentence, 'No new data since Tue Dec 1, 3:58 pm ET.');
+const tueGap = T.report(equity, at('2026-12-08T15:00:00Z'));
+assert.strictEqual(tueGap.et.dowName, 'Tue');
+assert.strictEqual(tueGap.gap, true);
+assert.strictEqual(T.statusLine(tueGap, []).sentence, 'No new data since Tue Dec 1, 3:58 pm ET.');
+const pre = T.report(equity, at('2026-12-02T13:00:00Z'));
+assert.strictEqual(pre.premarket, true);
+assert.strictEqual(pre.dot, 'neutral');
+assert.strictEqual(T.statusLine(pre, []).sentence, "Premarket. Today's log comes after the close.");
+const dec1Sells = T.tradeEvents(trades.trades, '2026-12-01').filter(e => e.date === '2026-12-01' && e.side === 'sell' && e.money === '+$2.45');
+assert.strictEqual(dec1Sells.length, 1);
+assert.ok(dec1Sells[0].detail.includes('2 fills'));
+assert.strictEqual(T.fmtPct(0.04), '+<0.1%');
+assert.strictEqual(T.fmtPct(-0.04), '\u2212<0.1%');
+assert.strictEqual(T.lifeLine(first).caption, '');
+
 const events = T.recentEvents(trades.trades, '2026-12-02');
 assert.strictEqual(events[0].side, 'sell');
 assert.ok(events[0].detail.includes('2 fills'));

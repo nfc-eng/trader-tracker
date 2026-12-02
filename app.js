@@ -103,8 +103,10 @@ function drawSpark(rep) {
   if (!rep.life.ok || life.dot || pts.length < 2) {
     svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
     svg.innerHTML = '<circle cx="320" cy="38" r="4.5" fill="currentColor"/>';
-    $('#caption').hidden = false;
-    $('#caption').textContent = life.caption || life.text;
+    if (life.caption) {
+      $('#caption').hidden = false;
+      $('#caption').textContent = life.caption;
+    } else $('#caption').hidden = true;
   } else {
     svg.setAttribute('preserveAspectRatio', 'none');
     const g = geometry(pts, base, w, h);
@@ -180,9 +182,10 @@ function drawChart() {
   if (tradeList) {
     if (range === 'all') tradeList.innerHTML = '';
     else {
-      const shown = tradesIn(PACK, dates);
+      const dayKey = dates.length === 1 ? dates[0] : '';
+      const shown = T.tradeEvents(PACK.trades || [], dayKey).filter(e => dates.indexOf(e.date) !== -1);
       tradeList.innerHTML = shown.length
-        ? shown.map(t => '<li><button type="button" data-n="' + t.n + '">' + esc(T.fmtTime(t.time)) + ' ' + (t.side === 'buy' ? 'Bought' : 'Sold') + ' ' + esc(t.symbol) + (t.result ? ' ' + T.fmtDol(t.result.pnl, true) : '') + '</button></li>').join('')
+        ? shown.map(e => '<li><button type="button" data-n="' + e.n + '">' + esc(T.fmtTime(e.time)) + ' ' + (e.side === 'buy' ? 'Bought' : 'Sold') + ' ' + esc(e.symbol) + (e.money ? ' ' + esc(e.money) : '') + '</button></li>').join('')
         : '<li>No trades in this view.</li>';
     }
   }
@@ -382,11 +385,13 @@ async function refresh(animate) {
     apply(await er.json(), await tr.json(), { animate: !!animate });
   } catch (err) {
     const day = ($('#updated').getAttribute('data-dow') || 'the last session');
-    const note = $('#loadNote');
-    note.hidden = false;
-    note.textContent = day === 'the last session'
+    const msg = day === 'the last session'
       ? "Couldn't load the latest data."
       : "Couldn't load the latest data. Showing " + day + "'s close.";
+    $('#sentence').textContent = msg;
+    $('#dot').className = 'dot stale';
+    const note = $('#loadNote');
+    if (note) note.hidden = true;
     $('#retry').hidden = false;
     $('#sparkBtn').disabled = true;
     if (chartOpen) {
@@ -442,6 +447,11 @@ $('#moreNotes').addEventListener('click', () => {
 $('#fewerNotes').addEventListener('click', () => {
   notesShown = 3;
   renderNotes();
+  const btn = $('#moreNotes');
+  if (btn && !btn.hidden) {
+    btn.focus();
+    btn.scrollIntoView({ block: 'center' });
+  }
 });
 $('#retry').addEventListener('click', () => refresh(false));
 

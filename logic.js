@@ -7,6 +7,7 @@
   const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   const FLAT = 0.005;
   const OPEN_MIN = 7 * 60;
+  const RTH_OPEN = 9 * 60 + 30;
   const CLOSE_MIN = 16 * 60;
 
   function round2(n) {
@@ -63,10 +64,12 @@
 
   function fmtPct(n) {
     if (!Number.isFinite(Number(n))) return '';
-    const abs = Math.abs(Number(n)).toFixed(1);
-    if (n > 0) return '+' + abs + '%';
-    if (n < 0) return '\u2212' + abs + '%';
-    return abs + '%';
+    const v = Number(n);
+    const shown = Math.abs(v).toFixed(1);
+    if (shown === '0.0' && Math.abs(v) > 0) return (v > 0 ? '+' : '\u2212') + '<0.1%';
+    if (v > 0) return '+' + shown + '%';
+    if (v < 0) return '\u2212' + shown + '%';
+    return '0.0%';
   }
 
   function trimShares(n) {
@@ -131,6 +134,32 @@
     return tm ? (p.dowName + ' ' + tm + ' ET') : p.dowName;
   }
 
+  function fullStamp(iso) {
+    if (!iso || iso.length < 10) return '';
+    const p = partsOf(iso.slice(0, 10));
+    const tm = fmtTime(iso);
+    return p.dowName + ' ' + p.mon + ' ' + p.d + (tm ? ', ' + tm + ' ET' : '');
+  }
+
+  function isoShift(iso, days) {
+    const p = partsOf(iso);
+    const dt = new Date(Date.UTC(p.y, p.m - 1, p.d));
+    dt.setUTCDate(dt.getUTCDate() + days);
+    const m = String(dt.getUTCMonth() + 1).padStart(2, '0');
+    const d = String(dt.getUTCDate()).padStart(2, '0');
+    return dt.getUTCFullYear() + '-' + m + '-' + d;
+  }
+
+  function previousTradingDay(iso) {
+    let cur = isoShift(iso, -1);
+    for (let i = 0; i < 6; i++) {
+      const dow = partsOf(cur).dow;
+      if (dow !== 0 && dow !== 6) return cur;
+      cur = isoShift(cur, -1);
+    }
+    return cur;
+  }
+
   function report(equity, now) {
     now = now || new Date();
     equity = equity && typeof equity === 'object' ? equity : {};
@@ -142,14 +171,19 @@
     const first = daily.length ? daily[0] : null;
     const ch = last ? dayChange(equity, last) : null;
     const sessionIsToday = !!(last && last.date === et.iso);
-    const inHours = et.dow !== 0 && et.dow !== 6 && et.minutes >= OPEN_MIN && et.minutes < CLOSE_MIN;
+    const weekday = et.dow !== 0 && et.dow !== 6;
+    const inHours = weekday && et.minutes >= OPEN_MIN && et.minutes < CLOSE_MIN;
+    const premarket = weekday && et.minutes >= OPEN_MIN && et.minutes < RTH_OPEN;
+    const prevDay = previousTradingDay(et.iso);
     const asOf = equity.as_of || equity.generated_at || '';
     let ageMin = Infinity;
     if (asOf) ageMin = (now.getTime() - new Date(asOf).getTime()) / 60000;
     const fileFresh = !!(asOf && ageMin <= 20);
-    const stale = !!(sessionIsToday && inHours && !fileFresh);
-    const openPrior = !!(inHours && last && !sessionIsToday);
-    const live = !!(sessionIsToday && inHours && fileFresh);
+    const gap = !!(inHours && last && !sessionIsToday && last.date < prevDay);
+    const openPrior = !!(inHours && last && !sessionIsToday && last.date === prevDay);
+    const staleToday = !!(sessionIsToday && inHours && !fileFresh);
+    const stale = staleToday || gap;
+    const live = !!(sessionIsToday && inHours && fileFresh && !gap);
     let sessionMode = 'empty';
     if (last && sessionIsToday && et.minutes >= OPEN_MIN) sessionMode = 'today';
     else if (last) sessionMode = 'last';
@@ -158,7 +192,7 @@
       sessionMode,
       flatSession: !ch || !Number.isFinite(ch.pnl) || isFlat(ch.pnl),
       flatLife: !!(life.ok && isFlat(life.pnl)),
-      inHours, fresh: live, stale, asOf, ageMin, openPrior,
+      inHours, premarket, fresh: live, stale, gap, asOf, ageMin, openPrior, prevDay,
       dot: stale ? 'stale' : openPrior ? 'neutral' : live ? 'live' : 'closed',
       pointCount: points.length,
       backLine: backLine(et)
@@ -187,19 +221,16 @@
   }
 
   function lifeLine(rep) {
-    if (!rep.life || !rep.life.ok) return { dir: 'flat', text: 'No prices in the file yet', caption: 'No prices in the file yet', dot: true };
+    if (!rep.life || !rep.life.ok) return { dir: 'flat', text: 'No prices in the file yet', caption: '', dot: true };
     const when = rep.first ? (partsOf(rep.first.date).mon + ' ' + partsOf(rep.first.date).d) : 'the start';
     const started = 'Started with ' + fmtDol(rep.life.start) + ' on ' + when;
-    if (rep.pointCount < 2 || (rep.daily.length < 2 && rep.pointCount < 2)) {
-      if (rep.flatLife) return { dir: 'flat', text: started, caption: started, dot: true };
-    }
+    if (rep.pointCount < 2 && rep.flatLife) return { dir: 'flat', text: started, caption: '', dot: true };
     if (rep.pointCount < 2) {
-      if (rep.flatLife) return { dir: 'flat', text: started, caption: started, dot: true };
       const dir = rep.life.pnl > 0 ? 'up' : 'down';
       return {
         dir,
         text: 'Since ' + when + ' ' + fmtDol(rep.life.pnl, true) + ' (' + fmtPct(rep.life.pct) + ')',
-        caption: started,
+        caption: '',
         dot: true
       };
     }
@@ -217,7 +248,8 @@
     if (!rep.life || !rep.life.ok || !Number.isFinite(rep.life.pnl) || !Number.isFinite(rep.life.pct)) return 'Teeter';
     if (rep.flatLife) return 'Teeter: flat on $100';
     const word = rep.life.pnl > 0 ? 'up' : 'down';
-    return 'Teeter: ' + word + ' ' + Math.abs(rep.life.pct).toFixed(1) + '% on $100';
+    const pct = fmtPct(Math.abs(rep.life.pct)).replace(/^[+\u2212]/, '');
+    return 'Teeter: ' + word + ' ' + pct + ' on $100';
   }
 
   function metaDescription(rep) {
@@ -232,11 +264,16 @@
     if (!rep.life || !rep.life.ok) {
       return { dot: 'closed', sentence: 'No prices in the file yet.', updated };
     }
+    if (rep.gap) {
+      const when = rep.asOf ? fullStamp(rep.asOf) : (rep.last ? (partsOf(rep.last.date).dowName + ' ' + partsOf(rep.last.date).mon + ' ' + partsOf(rep.last.date).d) : 'the last session');
+      return { dot: 'stale', sentence: 'No new data since ' + when + '.', updated };
+    }
     if (rep.stale) {
       const when = rep.asOf ? clockStamp(rep.asOf) : '';
       return { dot: 'stale', sentence: when ? ('No new prices since ' + when + '.') : 'No new prices since the last check.', updated };
     }
     if (rep.dot === 'neutral') {
+      if (rep.premarket) return { dot: 'neutral', sentence: "Premarket. Today's log comes after the close.", updated };
       const when = rep.asOf ? clockStamp(rep.asOf) : (rep.last ? partsOf(rep.last.date).dowName : 'the last session');
       return { dot: 'neutral', sentence: "Market is open. Today's log comes after the close. Last update " + when + '.', updated };
     }
@@ -250,7 +287,15 @@
     return { dot: 'closed', sentence: 'Market closed. ' + holdingPhrase(open) + ' ' + (rep.backLine || 'Back at 7:00 am ET.'), updated };
   }
 
+  function tradeEvents(trades, todayIso) {
+    return collectEvents(trades, todayIso, Infinity);
+  }
+
   function recentEvents(trades, todayIso) {
+    return collectEvents(trades, todayIso, 5);
+  }
+
+  function collectEvents(trades, todayIso, cap) {
     const list = trades || [];
     const sellsByRt = {};
     list.forEach(t => {
@@ -260,7 +305,7 @@
     });
     const seen = {};
     const events = [];
-    for (let i = list.length - 1; i >= 0 && events.length < 5; i--) {
+    for (let i = list.length - 1; i >= 0 && events.length < cap; i--) {
       const t = list[i];
       if (!t) continue;
       if (t.side === 'sell' && t.result && t.result.rt != null) {
@@ -292,6 +337,9 @@
     const fills = legs.length > 1 ? ' in ' + legs.length + ' fills' : '';
     return {
       side: 'sell',
+      n: last.n,
+      date: last.date,
+      time: last.time,
       when: whenLabel(last.time, last.date, todayIso),
       symbol: last.symbol,
       money: fmtDol(last.result.pnl, true),
@@ -306,6 +354,9 @@
   function buyEvent(t, todayIso) {
     return {
       side: 'buy',
+      n: t.n,
+      date: t.date,
+      time: t.time,
       when: whenLabel(t.time, t.date, todayIso),
       symbol: t.symbol,
       money: '',
@@ -396,6 +447,6 @@
 
   return {
     DOW, MON, FLAT, round2, partsOf, etNow, fmtTime, fmtDol, fmtPct, trimShares, holdWords,
-    report, sessionLine, lifeLine, pageTitle, metaDescription, statusLine, doingCopy, noteList, rangePoints, recentEvents, clockStamp
+    report, sessionLine, lifeLine, pageTitle, metaDescription, statusLine, doingCopy, noteList, rangePoints, recentEvents, tradeEvents, clockStamp
   };
 });
