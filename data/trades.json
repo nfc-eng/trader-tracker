@@ -3216,6 +3216,664 @@
      "impact": ""
     }
    ]
+  },
+  {
+   "time": "2026-12-02T09:57:01-05:00",
+   "date": "2026-12-02",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 1.0,
+   "price": 52.975,
+   "notional": 52.98,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "09:48 limit (52.69) unfilled after 7 min with TQQQ at 52.98 -> cancelled, confirmed, recorded. Engine re-run: score +0.737 -> TQQQ entry $61.60 (1 sh limit + $8.62 fractional); kept the shrink to 1 share (NQ fut -0.60%, leaders 1/8 up). BOUGHT 1 TQQQ limit 53.03, filled 52.975, id, recorded…",
+   "why": "Bought 1 TQQQ share as QQQ kept climbing off its morning low and the tactical score rose to +0.74. I skipped the small fractional add-on because Nasdaq futures were still down about 0.6% and only 1 of 8 mega-cap leaders was up",
+   "logged": {
+    "reason": "score +0.688; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.40 (56.0 min old) -> size x1.00 TQQQ / x1.00 SQQQ; TACTICAL entry TQQQ: score +0.69, size x0.62",
+    "plain": "Bought 1 TQQQ share as QQQ kept climbing off its morning low and the tactical score rose to +0.74. I skipped the small fractional add-on because Nasdaq futures were still down about 0.6% and only 1 of 8 mega-cap leaders was up",
+    "score": 0.688,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.4,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": -0.829,
+     "leaders_breadth": 0.25,
+     "vix9d_vix": 1.007,
+     "trend15m": 0.002,
+     "vwap": 0.004,
+     "orb30": 0.0,
+     "rsi2_15m": 3.266,
+     "intraday_mom": 0.004
+    },
+    "news": [
+     {
+      "headline": "US ADP employment change Nov: 76K (est 80K; prev revised 67K)",
+      "source": "X",
+      "url": "https://x.com/i/status/2128115833821880726",
+      "time": "2026-12-02T08:15:00-05:00"
+     },
+     {
+      "headline": "Private companies added 76,000 jobs in November, close to expectations",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+      "time": "2026-12-02T08:23:36-05:00"
+     },
+     {
+      "headline": "UKMTO says LNG tanker hit by projectile while transiting outbound in Hormuz",
+      "source": "X",
+      "url": "https://x.com/i/status/2128116952917008688",
+      "time": "2026-12-02T08:19:00-05:00"
+     },
+     {
+      "headline": "Jensen Huang seen on Capitol Hill Wednesday - Fox Business",
+      "source": "X",
+      "url": "https://x.com/i/status/2128121160277844427",
+      "time": "2026-12-02T08:36:00-05:00"
+     },
+     {
+      "headline": "Spot gold extends gains, up nearly 2% at $3,676.06/oz",
+      "source": "X",
+      "url": "https://x.com/i/status/2128123813443616958",
+      "time": "2026-12-02T08:47:00-05:00"
+     },
+     {
+      "headline": "S&P 500 e-mini futures up 0.17%, Nasdaq futures down 0.38%, Dow futures up 0.60%",
+      "source": "X",
+      "url": "https://x.com/i/status/2128119311768138156",
+      "time": "2026-12-02T08:29:00-05:00"
+     }
+    ]
+   },
+   "n": 60,
+   "news": [
+    {
+     "time": "09:33",
+     "text": "ET: NVDA falls 2.6% after three straight higher sessions. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:08-09:40",
+     "text": "ET: AWS and Anthropic extend their partnership; OpenAI rolls out its Dots agent more widely. Mild AMZN positive",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Earlier today: ADP 76K (est 80K) at 08:15 ET; LNG tanker hit in Hormuz at 08:19 ET; gold up about 2%",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-02T10:02:06-05:00",
+   "date": "2026-12-02",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 1.0,
+   "price": 52.1818,
+   "notional": 52.18,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "09:48 limit (52.69) unfilled after 7 min with TQQQ at 52.98 -> cancelled, confirmed, recorded. Engine re-run: score +0.737 -> TQQQ entry $61.60 (1 sh limit + $8.62 fractional); kept the shrink to 1 share (NQ fut -0.60%, leaders 1/8 up). BOUGHT 1 TQQQ limit 53.03, filled 52.975, id, recorded…",
+   "why": "Protective sell-stop at 52.18 (1.5% under the 52.975 entry) triggered as TQQQ faded with Nasdaq futures and mega-cap leaders weak; sold 1 share at 52.18 to cap the loss",
+   "logged": {
+    "reason": "score +0.099; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.40 (6.5 min old) -> size x1.00 TQQQ / x1.00 SQQQ",
+    "plain": "Protective sell-stop at 52.18 (1.5% under the 52.975 entry) triggered as TQQQ faded with Nasdaq futures and mega-cap leaders weak; sold 1 share at 52.18 to cap the loss",
+    "score": 0.099,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.4,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": -0.214,
+     "leaders_breadth": 0.125,
+     "vix9d_vix": 1.008,
+     "trend15m": 0.001,
+     "vwap": -0.001,
+     "orb30": 0.0,
+     "rsi2_15m": 40.845,
+     "intraday_mom": 0.001
+    },
+    "news": [
+     {
+      "headline": "Nvidia falls 2.6% after three straight higher sessions",
+      "source": "X @DeItaone/FirstSquawk",
+      "url": "https://x.com/i/status/2128135471570063479",
+      "time": "2026-12-02T09:33:29-05:00"
+     },
+     {
+      "headline": "Meeks says next Nvidia hearings to be public, will compare Teter's and Huang's testimonies",
+      "source": "X",
+      "url": "https://x.com/i/status/2128134359471591661",
+      "time": "2026-12-02T09:29:04-05:00"
+     },
+     {
+      "headline": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+      "time": "2026-12-02T09:39:48-05:00"
+     },
+     {
+      "headline": "Nasdaq down 0.40% after the open; S&P -0.08%, Dow +0.23%",
+      "source": "X",
+      "url": "https://x.com/i/status/2128134990693347752",
+      "time": "2026-12-02T09:31:35-05:00"
+     },
+     {
+      "headline": "Intel shares down 4.3%; report says Terafab held talks about making Tesla AI chips",
+      "source": "X",
+      "url": "https://x.com/i/status/2128138655193546798",
+      "time": "2026-12-02T09:46:08-05:00"
+     },
+     {
+      "headline": "Private companies added 76,000 jobs in November, close to expectations",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+      "time": "2026-12-02T08:53:43-05:00"
+     }
+    ]
+   },
+   "n": 61,
+   "result": {
+    "pnl": -0.79,
+    "pnl_pct": -1.5,
+    "rt": 26
+   },
+   "news": [
+    {
+     "time": "09:33",
+     "text": "ET: NVDA falls 2.6% after three straight higher sessions. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:08-09:40",
+     "text": "ET: AWS and Anthropic extend their partnership; OpenAI rolls out its Dots agent more widely. Mild AMZN positive",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Earlier today: ADP 76K (est 80K) at 08:15 ET; LNG tanker hit in Hormuz at 08:19 ET; gold up about 2%",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-02T10:26:50-05:00",
+   "date": "2026-12-02",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 1.0,
+   "price": 43.22,
+   "notional": 43.22,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "flat at start, no open orders/stops. Engine score -0.423 -> TACTICAL entry SQQQ $60.41 (bear trend + bear intraday; context agrees: Nasdaq 100 at session low -1.1%, SMH -2.9%, 2/8 leaders up, NQ fut -0.50%). BOUGHT 1 SQQQ limit 43.22 filled 43.22 + $17.19 market filled 0.397456 @ 43.25, both…",
+   "why": "Bought SQQQ (bet on Nasdaq falling) as the Nasdaq 100 hit a session low down about 1.1%, with semis down nearly 3% and only 2 of 8 mega-cap leaders up; the engine's bear-trend and intraday signals lined up (score -0.42)",
+   "logged": {
+    "reason": "score -0.423; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.40 (31.1 min old) -> size x1.00 TQQQ / x1.00 SQQQ; TACTICAL entry SQQQ (bear trend + bear intraday): score -0.42",
+    "plain": "Bought SQQQ (bet on Nasdaq falling) as the Nasdaq 100 hit a session low down about 1.1%, with semis down nearly 3% and only 2 of 8 mega-cap leaders up; the engine's bear-trend and intraday signals lined up (score -0.42)",
+    "score": -0.423,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.4,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": -0.497,
+     "leaders_breadth": 0.25,
+     "vix9d_vix": 1.003,
+     "trend15m": 0.001,
+     "vwap": -0.005,
+     "orb30": -1.0,
+     "rsi2_15m": 27.334,
+     "intraday_mom": -0.004
+    },
+    "news": [
+     {
+      "headline": "Nasdaq 100 falls to session low, down 1.1%",
+      "source": "X",
+      "url": "https://x.com/zerohedge",
+      "time": "2026-12-02T10:25:00-05:00"
+     },
+     {
+      "headline": "Nvidia falls 2.6% after three straight higher sessions",
+      "source": "X @DeItaone/FirstSquawk",
+      "url": "https://x.com/i/status/2128135471570063479",
+      "time": "2026-12-02T09:33:29-05:00"
+     },
+     {
+      "headline": "Meeks says next Nvidia hearings to be public, will compare Teter's and Huang's testimonies",
+      "source": "X",
+      "url": "https://x.com/i/status/2128134359471591661",
+      "time": "2026-12-02T09:29:04-05:00"
+     },
+     {
+      "headline": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+      "time": "2026-12-02T09:39:48-05:00"
+     },
+     {
+      "headline": "Nasdaq down 0.40% after the open; S&P -0.08%, Dow +0.23%",
+      "source": "X",
+      "url": "https://x.com/i/status/2128134990693347752",
+      "time": "2026-12-02T09:31:35-05:00"
+     },
+     {
+      "headline": "Intel shares down 4.3%; report says Terafab held talks about making Tesla AI chips",
+      "source": "X",
+      "url": "https://x.com/i/status/2128138655193546798",
+      "time": "2026-12-02T09:46:08-05:00"
+     }
+    ]
+   },
+   "n": 62,
+   "news": [
+    {
+     "time": "09:33",
+     "text": "ET: NVDA falls 2.6% after three straight higher sessions. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:08-09:40",
+     "text": "ET: AWS and Anthropic extend their partnership; OpenAI rolls out its Dots agent more widely. Mild AMZN positive",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Earlier today: ADP 76K (est 80K) at 08:15 ET; LNG tanker hit in Hormuz at 08:19 ET; gold up about 2%",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-02T10:27:12-05:00",
+   "date": "2026-12-02",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.397456,
+   "price": 43.25,
+   "notional": 17.19,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "flat at start, no open orders/stops. Engine score -0.423 -> TACTICAL entry SQQQ $60.41 (bear trend + bear intraday; context agrees: Nasdaq 100 at session low -1.1%, SMH -2.9%, 2/8 leaders up, NQ fut -0.50%). BOUGHT 1 SQQQ limit 43.22 filled 43.22 + $17.19 market filled 0.397456 @ 43.25, both…",
+   "why": "Bought SQQQ (bet on Nasdaq falling) as the Nasdaq 100 hit a session low down about 1.1%, with semis down nearly 3% and only 2 of 8 mega-cap leaders up; the engine's bear-trend and intraday signals lined up (score -0.42)",
+   "logged": {
+    "reason": "score -0.423; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.40 (31.1 min old) -> size x1.00 TQQQ / x1.00 SQQQ; TACTICAL entry SQQQ (bear trend + bear intraday): score -0.42",
+    "plain": "Bought SQQQ (bet on Nasdaq falling) as the Nasdaq 100 hit a session low down about 1.1%, with semis down nearly 3% and only 2 of 8 mega-cap leaders up; the engine's bear-trend and intraday signals lined up (score -0.42)",
+    "score": -0.423,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.4,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": -0.497,
+     "leaders_breadth": 0.25,
+     "vix9d_vix": 1.003,
+     "trend15m": 0.001,
+     "vwap": -0.005,
+     "orb30": -1.0,
+     "rsi2_15m": 27.334,
+     "intraday_mom": -0.004
+    },
+    "news": [
+     {
+      "headline": "Nasdaq 100 falls to session low, down 1.1%",
+      "source": "X",
+      "url": "https://x.com/zerohedge",
+      "time": "2026-12-02T10:25:00-05:00"
+     },
+     {
+      "headline": "Nvidia falls 2.6% after three straight higher sessions",
+      "source": "X @DeItaone/FirstSquawk",
+      "url": "https://x.com/i/status/2128135471570063479",
+      "time": "2026-12-02T09:33:29-05:00"
+     },
+     {
+      "headline": "Meeks says next Nvidia hearings to be public, will compare Teter's and Huang's testimonies",
+      "source": "X",
+      "url": "https://x.com/i/status/2128134359471591661",
+      "time": "2026-12-02T09:29:04-05:00"
+     },
+     {
+      "headline": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+      "time": "2026-12-02T09:39:48-05:00"
+     },
+     {
+      "headline": "Nasdaq down 0.40% after the open; S&P -0.08%, Dow +0.23%",
+      "source": "X",
+      "url": "https://x.com/i/status/2128134990693347752",
+      "time": "2026-12-02T09:31:35-05:00"
+     },
+     {
+      "headline": "Intel shares down 4.3%; report says Terafab held talks about making Tesla AI chips",
+      "source": "X",
+      "url": "https://x.com/i/status/2128138655193546798",
+      "time": "2026-12-02T09:46:08-05:00"
+     }
+    ]
+   },
+   "n": 63,
+   "news": [
+    {
+     "time": "09:33",
+     "text": "ET: NVDA falls 2.6% after three straight higher sessions. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:08-09:40",
+     "text": "ET: AWS and Anthropic extend their partnership; OpenAI rolls out its Dots agent more widely. Mild AMZN positive",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Earlier today: ADP 76K (est 80K) at 08:15 ET; LNG tanker hit in Hormuz at 08:19 ET; gold up about 2%",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-02T11:10:05-05:00",
+   "date": "2026-12-02",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 1.0,
+   "price": 42.57,
+   "notional": 42.57,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "duplicate-ish fire (3 min after 11:00). Step 0: SQQQ bid touched 42.58 = stop (avg 43.23) -> cancelled broker sell-stop (confirmed cancelled, recorded) for software-stop exit; APPROVED both exit legs, but by review (11:04) bid had rebounded to 42.77 (-1.06%), above the stop, and engine (score…",
+   "why": "The protective sell-stop sold 1 SQQQ share at 42.57 after the Nasdaq bounced back and SQQQ fell through the 1.5% stop under its entry price",
+   "logged": {
+    "reason": "broker sell-stop 42.58 filled 11:10 ET @42.57",
+    "plain": "The protective sell-stop sold 1 SQQQ share at 42.57 after the Nasdaq bounced back and SQQQ fell through the 1.5% stop under its entry price",
+    "score": -0.004,
+    "signals": {
+     "stop_pct": 1.5
+    }
+   },
+   "n": 64,
+   "result": {
+    "pnl": -0.65,
+    "pnl_pct": -1.5,
+    "rt": 27
+   },
+   "news": [
+    {
+     "time": "10:30-10:33",
+     "text": "ET: Politico reports the US and Mexico are closing in on an interim trade deal, to be unveiled at the G-20. Mildly positive on tariffs. https:/",
+     "source": "Politico",
+     "impact": ""
+    },
+    {
+     "time": "10:31",
+     "text": "ET: EIA crude build +3.29M (est +1.0M). WTI 87.5 (+1.3%)",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:09",
+     "text": "ET: Trump to sign the energy permitting bill Thursday. 10:47 ET: Houthi missile toward Jazan intercepted. 10:50 ET: NATO chief on Russian airspace violations. Background geopolitics, low direct QQQ impact so far",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-02T11:12:52-05:00",
+   "date": "2026-12-02",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 0.397456,
+   "price": 42.5242,
+   "notional": 16.9,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "STOP-OUT. Broker sell-stop filled 1 SQQQ @ 42.57 at 11:10 ET (recorded, cooldown starts). Fractional 0.397456 SQQQ: bid 42.49 below stop 42.58 -> software stop, APPROVED, SOLD market id filled @ 42.5242, recorded. Now flat, no open orders/stops. QQQ, TQQQ. Tactical today: see status. No new…",
+   "why": "Sold the leftover 0.397 SQQQ fraction at market after the broker stop sold the whole share, since SQQQ was below the 1.5% software stop",
+   "logged": {
+    "reason": "software stop: bid 42.49 < stop 42.58; fractional remainder exit",
+    "plain": "Sold the leftover 0.397 SQQQ fraction at market after the broker stop sold the whole share, since SQQQ was below the 1.5% software stop",
+    "score": -0.004,
+    "signals": {
+     "stop_pct": 1.5
+    }
+   },
+   "n": 65,
+   "result": {
+    "pnl": -0.29,
+    "pnl_pct": -1.68,
+    "rt": 28
+   },
+   "news": [
+    {
+     "time": "10:30-10:33",
+     "text": "ET: Politico reports the US and Mexico are closing in on an interim trade deal, to be unveiled at the G-20. Mildly positive on tariffs. https:/",
+     "source": "Politico",
+     "impact": ""
+    },
+    {
+     "time": "10:31",
+     "text": "ET: EIA crude build +3.29M (est +1.0M). WTI 87.5 (+1.3%)",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:09",
+     "text": "ET: Trump to sign the energy permitting bill Thursday. 10:47 ET: Houthi missile toward Jazan intercepted. 10:50 ET: NATO chief on Russian airspace violations. Background geopolitics, low direct QQQ impact so far",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-02T13:00:50-05:00",
+   "date": "2026-12-02",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.680201,
+   "price": 52.705,
+   "notional": 35.85,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "ENTRY. Engine score +0.37 (research bias +1 conf 0.45, VWAP +0.44%, trend15m +, intraday_mom +), TACTICAL buy TQQQ $35.85 market. 680201 @ 52.705, recorded (trades_today=7). Stopplan: <1 whole share -> software stop only at 51.91 (1.5%), TP 3%. QQQ, NQ fut -0.23%, 3/8 leaders up, SMH -1.42%, VIX…",
+   "why": "Bought about $36 of TQQQ (0.68 share) as the Nasdaq climbed back off its midday low: QQQ moved above VWAP with positive 15-minute trend and the hourly research turned mildly bullish (score +0.37); stop 1.5% under entry, take-profit at +3%",
+   "logged": {
+    "reason": "score +0.370; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.45 (-1.5 min old) -> size x1.11 TQQQ / x0.73 SQQQ; TACTICAL entry TQQQ: score +0.37, size x0.62",
+    "plain": "Bought about $36 of TQQQ (0.68 share) as the Nasdaq climbed back off its midday low: QQQ moved above VWAP with positive 15-minute trend and the hourly research turned mildly bullish (score +0.37); stop 1.5% under entry, take-profit at +3%",
+    "score": 0.37,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.45,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": -0.233,
+     "leaders_breadth": 0.375,
+     "vix9d_vix": 0.967,
+     "trend15m": 0.001,
+     "vwap": 0.004,
+     "orb30": 0.0,
+     "rsi2_15m": 85.907,
+     "intraday_mom": 0.004
+    },
+    "news": [
+     {
+      "headline": "Trump and Jensen Huang considering joint appearance following week of congressional scrutiny (MS NOW)",
+      "source": "X",
+      "url": "https://x.com/i/status/2128186757799928017",
+      "time": "2026-12-02T12:57:17-05:00"
+     },
+     {
+      "headline": "Lutnick will sit for 'transcribed interview' about Nvidia before Senate Banking on Dec. 17",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+      "time": "2026-12-02T12:26:38-05:00"
+     },
+     {
+      "headline": "China's oil imports rebound to prewar levels as global supply recovers",
+      "source": "X",
+      "url": "https://x.com/i/status/2128183681328001514",
+      "time": "2026-12-02T12:45:04-05:00"
+     },
+     {
+      "headline": "Nvidia told suppliers RTX Pro 5500 rack project is on hold (The Information)",
+      "source": "X",
+      "url": "https://x.com/i/status/2128167071930278089",
+      "time": "2026-12-02T11:39:04-05:00"
+     },
+     {
+      "headline": "Huang jokes about his ouster on stage from GTC DC",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+      "time": "2026-12-02T12:44:52-05:00"
+     },
+     {
+      "headline": "U.S. stocks extend fall, Nasdaq down 1.00%",
+      "source": "X",
+      "url": "https://x.com/i/status/2128148646042460237",
+      "time": "2026-12-02T10:25:50-05:00"
+     }
+    ]
+   },
+   "n": 66,
+   "news": [
+    {
+     "time": "11:29-11:36",
+     "text": "ET: Trump: \"market has been up\"; Lutnick will do well; Russia is coming to the G20. Low impact",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:55-11:06",
+     "text": "ET: ECB's Lane: inflation peaks early next year; prudent to hike at the next meeting barring surprises. A hawkish ECB, but already flagged. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:31",
+     "text": "ET: European close: FTSE +1.4%, DAX +1.0%, CAC +1.83%. Global risk tone is fine; the weakness is specific to US semis. https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-02T15:46:23-05:00",
+   "date": "2026-12-02",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 0.680201,
+   "price": 52.7627,
+   "notional": 35.89,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "(regular, EOD run): engine EOD flatten (rule D OFF) -> APPROVED, SOLD TQQQ 0.680201 market, order filled @ 52.7627 (~$35.89, +$0.04 vs avg 52.71); recorded with why. Now flat = Day: 3 tactical round trips, tactical P&L -1.69, -> 104.31 (-1.70), +4.31 vs $100 start. Rule D OFF (BEAR, rv20 48%).…",
+   "why": "End-of-day exit: sold the remaining TQQQ at market because the core trend rule (rule D) is off, so the tactical position is not held overnight. Nasdaq futures were slightly lower and chips weak (SMH about -1.8%) into the close",
+   "logged": {
+    "reason": "score +0.365; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias +0 conf 0.40 (44.0 min old) -> size x1.00 TQQQ / x1.00 SQQQ; EOD: tactical TQQQ flattened (core OFF or overnight event)",
+    "plain": "End-of-day exit: sold the remaining TQQQ at market because the core trend rule (rule D) is off, so the tactical position is not held overnight. Nasdaq futures were slightly lower and chips weak (SMH about -1.8%) into the close",
+    "score": 0.365,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.4,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": -0.229,
+     "leaders_breadth": 0.5,
+     "vix9d_vix": 0.958,
+     "trend15m": 0.001,
+     "vwap": 0.004,
+     "orb30": 0.0,
+     "rsi2_15m": 20.295,
+     "intraday_mom": 0.004
+    },
+    "news": [
+     {
+      "headline": "Semafor: no plans for Jensen Huang to join Trump's Arizona trip this week",
+      "source": "X/FirstSquawk-DeItaone",
+      "url": "https://x.com/i/status/2128216889558266004",
+      "time": "2026-12-02T14:57:01-05:00"
+     },
+     {
+      "headline": "AG Blanche: DOJ not investigating Nvidia over chip sales, calls it a good corporate citizen",
+      "source": "X",
+      "url": "https://x.com/i/status/2128215041325629757",
+      "time": "2026-12-02T14:49:40-05:00"
+     },
+     {
+      "headline": "Lutnick will sit for transcribed interview about Nvidia before Senate banking on Dec. 17",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+      "time": "2026-12-02T14:54:35-05:00"
+     },
+     {
+      "headline": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+      "time": "2026-12-02T13:57:56-05:00"
+     },
+     {
+      "headline": "META nears multibillion-dollar deal to lease AI chips from Crux AI",
+      "source": "X",
+      "url": "https://x.com/i/status/2128204379610132755",
+      "time": "2026-12-02T14:07:18-05:00"
+     },
+     {
+      "headline": "The 'VIX' just did something it hasn't done in 40 years",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
+      "time": "2026-12-02T14:11:13-05:00"
+     }
+    ]
+   },
+   "n": 67,
+   "result": {
+    "pnl": 0.04,
+    "pnl_pct": 0.11,
+    "rt": 29
+   },
+   "news": [
+    {
+     "time": "14:36-14:53",
+     "text": "ET: Trump urges Congress to approve a record $1.5T military budget. Low QQQ impact",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:46",
+     "text": "ET: WTI settles $86.99 (+0.67%), Brent $95.33. Oil elevated, mild headwind via yields",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:11",
+     "text": "ET: CNBC: \"The VIX just did something it hasn't done in 40 years.\" https:/",
+     "source": "CNBC",
+     "impact": ""
+    }
+   ]
   }
  ],
  "round_trips": [
@@ -3760,6 +4418,90 @@
    "date": "2026-12-01",
    "entry_why": "Bought TQQQ (about $60) after the ISM window cleared: the tactical score rose to +0.43 on 15-minute trend, VWAP and intraday momentum, with Nasdaq futures up about 0.6% and 5 of 8 mega-cap leaders higher. The stop is 1.5% under the entry and the take-profit 3% above it",
    "exit_why": "End-of-day exit: sold the tactical TQQQ position (bought at 52.03, up about 2.5%) because rule D is off and the tactical sleeve does not hold overnight. Nasdaq futures were up about 1.8% with 6 of 8 mega-cap leaders higher"
+  },
+  {
+   "symbol": "TQQQ",
+   "entry_time": "2026-12-02T09:57:01-05:00",
+   "exit_time": "2026-12-02T10:02:06-05:00",
+   "shares": 1.0,
+   "cost": 52.98,
+   "proceeds": 52.18,
+   "entry_n": [
+    60
+   ],
+   "exit_n": [
+    61
+   ],
+   "id": 26,
+   "pnl": -0.79,
+   "pnl_pct": -1.5,
+   "hold_min": 5,
+   "date": "2026-12-02",
+   "entry_why": "Bought 1 TQQQ share as QQQ kept climbing off its morning low and the tactical score rose to +0.74. I skipped the small fractional add-on because Nasdaq futures were still down about 0.6% and only 1 of 8 mega-cap leaders was up",
+   "exit_why": "Protective sell-stop at 52.18 (1.5% under the 52.975 entry) triggered as TQQQ faded with Nasdaq futures and mega-cap leaders weak; sold 1 share at 52.18 to cap the loss"
+  },
+  {
+   "symbol": "SQQQ",
+   "entry_time": "2026-12-02T10:26:50-05:00",
+   "exit_time": "2026-12-02T11:10:05-05:00",
+   "shares": 1.0,
+   "cost": 43.22,
+   "proceeds": 42.57,
+   "entry_n": [
+    62
+   ],
+   "exit_n": [
+    64
+   ],
+   "id": 27,
+   "pnl": -0.65,
+   "pnl_pct": -1.5,
+   "hold_min": 43,
+   "date": "2026-12-02",
+   "entry_why": "Bought SQQQ (bet on Nasdaq falling) as the Nasdaq 100 hit a session low down about 1.1%, with semis down nearly 3% and only 2 of 8 mega-cap leaders up; the engine's bear-trend and intraday signals lined up (score -0.42)",
+   "exit_why": "The protective sell-stop sold 1 SQQQ share at 42.57 after the Nasdaq bounced back and SQQQ fell through the 1.5% stop under its entry price"
+  },
+  {
+   "symbol": "SQQQ",
+   "entry_time": "2026-12-02T10:27:12-05:00",
+   "exit_time": "2026-12-02T11:12:52-05:00",
+   "shares": 0.397456,
+   "cost": 17.19,
+   "proceeds": 16.9,
+   "entry_n": [
+    63
+   ],
+   "exit_n": [
+    65
+   ],
+   "id": 28,
+   "pnl": -0.29,
+   "pnl_pct": -1.68,
+   "hold_min": 46,
+   "date": "2026-12-02",
+   "entry_why": "Bought SQQQ (bet on Nasdaq falling) as the Nasdaq 100 hit a session low down about 1.1%, with semis down nearly 3% and only 2 of 8 mega-cap leaders up; the engine's bear-trend and intraday signals lined up (score -0.42)",
+   "exit_why": "Sold the leftover 0.397 SQQQ fraction at market after the broker stop sold the whole share, since SQQQ was below the 1.5% software stop"
+  },
+  {
+   "symbol": "TQQQ",
+   "entry_time": "2026-12-02T13:00:50-05:00",
+   "exit_time": "2026-12-02T15:46:23-05:00",
+   "shares": 0.680201,
+   "cost": 35.85,
+   "proceeds": 35.89,
+   "entry_n": [
+    66
+   ],
+   "exit_n": [
+    67
+   ],
+   "id": 29,
+   "pnl": 0.04,
+   "pnl_pct": 0.11,
+   "hold_min": 166,
+   "date": "2026-12-02",
+   "entry_why": "Bought about $36 of TQQQ (0.68 share) as the Nasdaq climbed back off its midday low: QQQ moved above VWAP with positive 15-minute trend and the hourly research turned mildly bullish (score +0.37); stop 1.5% under entry, take-profit at +3%",
+   "exit_why": "End-of-day exit: sold the remaining TQQQ at market because the core trend rule (rule D) is off, so the tactical position is not held overnight. Nasdaq futures were slightly lower and chips weak (SMH about -1.8%) into the close"
   }
  ],
  "open_positions": [],
@@ -8022,6 +8764,472 @@
      "source": "CNBC",
      "impact": "",
      "seen": 900
+    }
+   ]
+  },
+  "2026-12-02": {
+   "bot": [
+    {
+     "time": "00:59",
+     "text": "ET DeItaone/FirstSquawk feed: $NVDA Jensen Huang acknowledges Nvidia AI chips were diverted to China. Bearish NVDA/semis. https:/; CNBC 05:11 ET: https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "Tue 23:20",
+     "text": "ET CNBC: Senate banking chair \"prepared to compel\" Lutnick to testify on Nvidia. Keeps export-control overhang open. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "01:00",
+     "text": "ET LiveSquawk (FT): China hits back at US 'risk' warning as trade truce deadline looms. Bearish tail risk for tech/China supply chain. https:/",
+     "source": "FT",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "01:46",
+     "text": "ET: IRGC claims two tankers hit mines east of Hormuz; 03:13 ET Tasnim: tanker hit mine in eastern Hormuz. Oil up ~1%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "01:08",
+     "text": "/ 04:06 ET: US futures fall, Nasdaq -0.9% to -0.98%, S&P -0.29% to -0.34%; NVDA -2.1% premarket. https:/, https:/",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "04:55",
+     "text": "ET: China military combat readiness patrols over East China Sea in response to Japan. Geopolitical risk, minor so far",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "Tue 23:55",
+     "text": "ET: Trump pledges tariff exemptions for US-made goods from foreign-built facilities. Mild positive",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "05:00",
+     "text": "ET: Eurozone unemployment 6.6% (est 6.5%). Low impact. 05:42-05:47 ET Rubio comments on China; nothing new for markets beyond the NVDA framing",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "Tue 19:42",
+     "text": "ET CNBC: Microsoft Outlook outage could cost nearly $500M. Mild MSFT negative (MSFT was worst leader yesterday)",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "06:34-06:35",
+     "text": "ET: Iran's armed forces chief Abdollahi says that if Iran's refineries are hit, Tehran will retaliate on regional infrastructure. Oil and geopolitical tail risk. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 415
+    },
+    {
+     "time": "06:33",
+     "text": "ET: Saudi-led coalition intercepts a Houthi drone aimed at the Riyadh region. Adds to Gulf risk",
+     "source": "",
+     "impact": "",
+     "seen": 415
+    },
+    {
+     "time": "06:16-06:23",
+     "text": "ET: ECB's Kocher sees substantial second-round effects; says a rate hike is needed if the outlook doesn't change; ECB likely to revise CPI outlook higher. Hawkish global rates, mild negative for duration and tech. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 415
+    },
+    {
+     "time": "06:11",
+     "text": "ET: UK CMA publishes responses on Microsoft software ecosystem interventions. Minor MSFT negative",
+     "source": "",
+     "impact": "",
+     "seen": 415
+    },
+    {
+     "time": "06:34",
+     "text": "ET CNBC (updated): Huang chip-diversion story, no new market detail. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 415
+    },
+    {
+     "time": "",
+     "text": "Earlier items (05:56 brief): NVDA admits chips diverted to China; Hormuz tanker mines; China pushback before the trade truce deadline; Lutnick testimony threat",
+     "source": "",
+     "impact": "",
+     "seen": 415
+    },
+    {
+     "time": "07:22-07:23",
+     "text": "ET Reuters poll via X: all 93 economists see a Fed hike on Dec 9 to 4.00-4.25%; 52 of 93 see a 4.25-4.50% peak (up from 4.00-4.25%); 44 of 55 say terminal-rate risk is higher. Hawkish but mostly priced (Kalshi Dec hike.93). https:/",
+     "source": "Reuters",
+     "impact": "",
+     "seen": 481
+    },
+    {
+     "time": "07:44",
+     "text": "ET: Tesla China-made EV sales fall 1.1% y/y in November, the first drop in 13 months. Mild TSLA negative. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 481
+    },
+    {
+     "time": "07:47",
+     "text": "ET: Spot gold up nearly 1% to $3,640.69. Risk-hedging bid. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 481
+    },
+    {
+     "time": "07:00",
+     "text": "ET: MBA mortgage applications -3.6% (prev +6.1%); 30-yr 7.28%. Low impact. CNBC: https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 481
+    },
+    {
+     "time": "07:41",
+     "text": "ET: Saudi-led coalition intercepts another Houthi drone. 06:56 ET: Macy's -4% premarket after Q3. 07:30 ET CNBC: Huang chip-diversion story updated, no new detail",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 481
+    },
+    {
+     "time": "08:15",
+     "text": "ET: ADP November private payrolls 76K (est 80K; prior revised to 67K). Slight miss; yields mixed after (2-yr 4.843% +1bp, 10-yr 5.046% -0.8bp), dollar flat at 104.73. Neutral to mildly supportive for rates. https:/; CNBC: https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 533
+    },
+    {
+     "time": "08:19",
+     "text": "ET: UKMTO says an LNG tanker was hit by a projectile while transiting outbound in Hormuz. Gulf escalation risk; WTI so far 87.08 (slightly lower). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 533
+    },
+    {
+     "time": "08:21-08:47",
+     "text": "ET: Spot gold extends gains, up nearly 2% at $3,676; silver +3%. Risk hedging. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 533
+    },
+    {
+     "time": "08:29-08:30",
+     "text": "ET: S&P e-mini +0.17%, Nasdaq futures -0.38%, Dow +0.60% (has since improved). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 533
+    },
+    {
+     "time": "08:36-08:45",
+     "text": "ET: Jensen Huang seen on Capitol Hill (Fox Business); Nvidia general counsel Teter arrives on the Hill. NVDA headline risk during the session. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 533
+    },
+    {
+     "time": "08:48",
+     "text": "ET: Anthropic Claude managed agents now on Amazon Bedrock. Mild AMZN positive. 08:02 ET: Nvidia-backed Groq names a new CEO. 08:18 ET: Tesla-SpaceX merger chatter. 08:11 ET: Katayama and Bessent to meet online Dec 3",
+     "source": "",
+     "impact": "",
+     "seen": 533
+    },
+    {
+     "time": "09:08",
+     "text": "ET: Huang leaves Capitol Hill after a surprise visit (Fox Business); 09:19 ET he meets Rep. Jim Himes (Punchbowl); 09:29 ET Meeks says the next Nvidia hearings will be public and he will compare Teter's and Huang's testimony. Ongoing NVDA h",
+     "source": "",
+     "impact": "",
+     "seen": 595
+    },
+    {
+     "time": "09:08",
+     "text": "ET: Tesla held talks with Intel on manufacturing chips (The Information); 09:46 ET Intel shares down 4.3%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 595
+    },
+    {
+     "time": "09:09",
+     "text": "ET: Canada's trade negotiator says take seriously Trump's possible 50% tariffs on Jan 1. Tariff tail risk. https:/ (adjacent post)",
+     "source": "",
+     "impact": "",
+     "seen": 595
+    },
+    {
+     "time": "09:20",
+     "text": "ET: U.S. Treasury moves to cut UAE branches of United Bank Ltd off over Iran transactions. Gulf/Iran tension continues; WTI 87.8 (+1.6%). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 595
+    },
+    {
+     "time": "09:31",
+     "text": "ET: Open: Nasdaq -0.40% at 24,701.57, S&P -0.08%, Dow +0.23%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 595
+    },
+    {
+     "time": "09:33",
+     "text": "ET: NVDA falls 2.6% after three straight higher sessions. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 595
+    },
+    {
+     "time": "09:08-09:40",
+     "text": "ET: AWS and Anthropic extend their partnership; OpenAI rolls out its Dots agent more widely. Mild AMZN positive",
+     "source": "",
+     "impact": "",
+     "seen": 595
+    },
+    {
+     "time": "",
+     "text": "Earlier today: ADP 76K (est 80K) at 08:15 ET; LNG tanker hit in Hormuz at 08:19 ET; gold up about 2%",
+     "source": "",
+     "impact": "",
+     "seen": 595
+    },
+    {
+     "time": "10:11-10:30",
+     "text": "ET: Huang appears at Nvidia GTC DC after the Capitol Hill visit (\"feels great to be back\"). That has not stopped the slide; NVDA extended to -3.8% at 10:34 ET. https:/; CNBC: https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 656
+    },
+    {
+     "time": "10:25",
+     "text": "ET: U.S. stocks extend the fall; Nasdaq -1.00%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 656
+    },
+    {
+     "time": "10:10-10:11",
+     "text": "ET: ECB's Lane says long-term yields have risen significantly, mostly from a higher real term premium, with tentative spillovers from France. Global long-end pressure is a headwind for long-duration tech. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 656
+    },
+    {
+     "time": "10:30-10:33",
+     "text": "ET: Politico reports the US and Mexico are closing in on an interim trade deal, to be unveiled at the G-20. Mildly positive on tariffs. https:/",
+     "source": "Politico",
+     "impact": "",
+     "seen": 656
+    },
+    {
+     "time": "10:31",
+     "text": "ET: EIA crude build +3.29M (est +1.0M). WTI 87.5 (+1.3%)",
+     "source": "",
+     "impact": "",
+     "seen": 656
+    },
+    {
+     "time": "10:09",
+     "text": "ET: Trump to sign the energy permitting bill Thursday. 10:47 ET: Houthi missile toward Jazan intercepted. 10:50 ET: NATO chief on Russian airspace violations. Background geopolitics, low direct QQQ impact so far",
+     "source": "",
+     "impact": "",
+     "seen": 656
+    },
+    {
+     "time": "11:31-11:39",
+     "text": "ET: The Information reports Nvidia told suppliers its RTX Pro 5500 256-chip server project is on hold; Chinese firms (ByteDance) are using RTX Pro 5500 as a fallback for AI training. That adds to the China and export-scrutiny overhang. Bear",
+     "source": "",
+     "impact": "",
+     "seen": 722
+    },
+    {
+     "time": "11:04-11:58",
+     "text": "ET: Huang on stage at GTC DC (industrial AI, government-industry partnership; jokes about his ouster). Tone is positive, but the stock has not reacted much. https:/; CNBC: https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 722
+    },
+    {
+     "time": "11:16",
+     "text": "ET: Commerce Secretary Lutnick to testify before Senate Banking on Dec 17 (time TBD). Possible tariff and export-control headlines then. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 722
+    },
+    {
+     "time": "11:29-11:36",
+     "text": "ET: Trump: \"market has been up\"; Lutnick will do well; Russia is coming to the G20. Low impact",
+     "source": "",
+     "impact": "",
+     "seen": 722
+    },
+    {
+     "time": "10:55-11:06",
+     "text": "ET: ECB's Lane: inflation peaks early next year; prudent to hike at the next meeting barring surprises. A hawkish ECB, but already flagged. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 722
+    },
+    {
+     "time": "11:31",
+     "text": "ET: European close: FTSE +1.4%, DAX +1.0%, CAC +1.83%. Global risk tone is fine; the weakness is specific to US semis. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 722
+    },
+    {
+     "time": "12:57",
+     "text": "ET: Trump and Jensen Huang are considering a joint appearance after a week of congressional scrutiny (MS NOW). It could ease the NVDA political overhang. Mildly bullish for NVDA and semis. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 782
+    },
+    {
+     "time": "12:26",
+     "text": "ET: Lutnick will sit for a \"transcribed interview\" about Nvidia before Senate Banking on Dec 17. The NVDA/China probe goes on, but the date is known. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 782
+    },
+    {
+     "time": "12:45",
+     "text": "ET: China's seaborne crude imports rebound to pre-war levels (above 11.4M bpd in November) as global supply recovers. WTI is steady at 86.9. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 782
+    },
+    {
+     "time": "12:39",
+     "text": "ET: Macy's -15% on guidance (consumer, not QQQ). 12:07 ET: Starbucks open to M&A (WSJ). 12:29 ET: Israeli politics (Eisenkot/Netanyahu). Low QQQ impact",
+     "source": "WSJ",
+     "impact": "",
+     "seen": 782
+    },
+    {
+     "time": "",
+     "text": "No Fed-speaker or macro surprises this hour",
+     "source": "",
+     "impact": "",
+     "seen": 782
+    },
+    {
+     "time": "13:45",
+     "text": "ET: Rubio vows \"accountability\" and a thorough investigation into whether Nvidia chips were illegally diverted to China (NBC). Mildly bearish for NVDA/semis. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "13:48",
+     "text": "ET: Huang jokes about his ouster on stage at GTC DC. Neutral. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "13:25",
+     "text": "ET: Nvidia counsel Teter sits for Capitol Hill grilling over the Huang spy scandal. Overhang. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "13:04",
+     "text": "ET: Trump-Huang joint appearance (Arizona, Friday) is not finalized and depends on Huang's Thursday hearing (MS NOW). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "13:08",
+     "text": "ET: Dan Ives keeps a $250 NVDA target. Minor",
+     "source": "",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "",
+     "text": "ECB speakers (Vujcic, de Cos, Brunnermeier): financial-stability and inflation caution, no new policy signal. Duffy wants an L3Harris/FAA probe. Low QQQ impact",
+     "source": "",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "",
+     "text": "No Fed-speaker or US macro surprises this hour",
+     "source": "",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "14:57",
+     "text": "ET: Semafor: \"no plans\" for Jensen Huang to join Trump's Arizona trip this week. Mildly negative NVDA sentiment. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 902
+    },
+    {
+     "time": "14:49",
+     "text": "ET: AG Blanche: DOJ is NOT investigating Nvidia over chip sales, calls it a \"good corporate citizen\" (multiple probes into illegal sales by others). Mildly positive NVDA offset to Rubio/Warren-Wyden headlines. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 902
+    },
+    {
+     "time": "14:54",
+     "text": "ET: Lutnick to sit for transcribed interview on Nvidia before Senate Banking Dec 17 (CNBC). Overhang, later date. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 902
+    },
+    {
+     "time": "13:57",
+     "text": "ET: Warren, Wyden question whether Nvidia changed accounting to hide suspect chip sales (CNBC). Bearish NVDA headline risk. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 902
+    },
+    {
+     "time": "14:07",
+     "text": "ET: META nears multibillion-dollar deal to lease AI chips from Crux AI (Google-Blackstone venture), Bloomberg. Neutral-to-positive AI capex. https:/",
+     "source": "Bloomberg",
+     "impact": "",
+     "seen": 902
+    },
+    {
+     "time": "14:36-14:53",
+     "text": "ET: Trump urges Congress to approve a record $1.5T military budget. Low QQQ impact",
+     "source": "",
+     "impact": "",
+     "seen": 902
+    },
+    {
+     "time": "14:46",
+     "text": "ET: WTI settles $86.99 (+0.67%), Brent $95.33. Oil elevated, mild headwind via yields",
+     "source": "",
+     "impact": "",
+     "seen": 902
+    },
+    {
+     "time": "14:11",
+     "text": "ET: CNBC: \"The VIX just did something it hasn't done in 40 years.\" https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 902
     }
    ]
   }
