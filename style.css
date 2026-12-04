@@ -157,10 +157,46 @@ h2 { margin: 0 0 14px; font-size: 1.25rem; line-height: 1.25; font-weight: 600; 
 .sparkbtn:disabled { cursor: default; }
 .chartcue { display: flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 600; transition: transform .12s ease-out; }
 .sparkbtn:active .chartcue { transform: scale(.94); }
-.chartbox g.mk { transform-box: fill-box; transform-origin: center; }
+.chartbox g.mk path { transform-box: fill-box; transform-origin: center; }
+.chartbox g.mk .ring { display: none; }
+.chartbox g.mk.on .ring { display: block; }
 .chartcue .chev { width: 12px; height: 12px; }
-.hero-chart.is-open #spark { display: none; }
+.sparkframe { position: relative; display: block; }
+.hero-chart.is-open .sparkframe { display: none; }
 .sparkbtn svg#spark { width: 100%; height: 76px; display: block; touch-action: pan-y; }
+.playdot {
+  position: absolute; width: 9px; height: 9px; margin: -6.5px 0 0 -6.5px;
+  border-radius: 50%; background: currentColor; border: 2px solid var(--paper);
+  pointer-events: none; box-sizing: content-box;
+}
+.replaybar { display: flex; align-items: center; gap: 12px; margin-top: 12px; }
+.play {
+  flex: none; width: 48px; height: 48px; border-radius: 50%; border: 0; background: var(--ink);
+  color: var(--paper); display: grid; place-items: center; transition: transform .12s ease-out;
+}
+.play:active { transform: scale(.94); }
+.play svg { width: 22px; height: 22px; fill: currentColor; }
+.speed {
+  flex: none; min-width: 48px; min-height: 44px; border: 1px solid var(--rule); border-radius: 6px;
+  font-weight: 600; font-size: 0.9rem; color: var(--mute); background: transparent;
+}
+input[type=range] {
+  flex: 1; min-width: 0; height: 44px; -webkit-appearance: none; appearance: none;
+  background: transparent; cursor: pointer;
+}
+input[type=range]::-webkit-slider-runnable-track {
+  height: 3px; background: linear-gradient(90deg, var(--ink) var(--p, 0%), var(--rule) var(--p, 0%)); border-radius: 2px;
+}
+input[type=range]::-moz-range-track { height: 3px; background: var(--rule); border-radius: 2px; }
+input[type=range]::-moz-range-progress { height: 3px; background: var(--ink); border-radius: 2px; }
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 20px; height: 20px; margin-top: -8.5px; border-radius: 50%;
+  background: var(--paper); border: 2px solid var(--ink);
+}
+input[type=range]::-moz-range-thumb {
+  width: 16px; height: 16px; border-radius: 50%; background: var(--paper); border: 2px solid var(--ink);
+}
+.chart-trades button.on { background: var(--panel); }
 .sparkbtn .base, .chartbox .base { stroke: var(--mute); }
 .sparkbtn.up, .sparkbtn.down { color: var(--ink); }
 
@@ -172,7 +208,7 @@ h2 { margin: 0 0 14px; font-size: 1.25rem; line-height: 1.25; font-weight: 600; 
 }
 .seg button:last-child { border-right: 0; }
 .seg button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
-.chartbox { height: 260px; margin-top: 10px; touch-action: pan-y; border-bottom: 1px solid var(--rule); }
+.chartbox { position: relative; height: 260px; margin-top: 10px; touch-action: pan-y; border-bottom: 1px solid var(--rule); }
 .chartbox svg { width: 100%; height: 100%; display: block; touch-action: pan-y; color: var(--ink); }
 .readout { margin: 10px 0 0; font-size: 1rem; min-height: 1.5em; }
 .chart-trades { list-style: none; margin: 8px 0 0; padding: 0; }
