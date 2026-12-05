@@ -4581,6 +4581,1313 @@
      "impact": ""
     }
    ]
+  },
+  {
+   "time": "2026-12-04T07:59:43-05:00",
+   "date": "2026-12-04",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 1.0,
+   "price": 43.4,
+   "notional": 43.4,
+   "order_type": "limit",
+   "session": "pre-market",
+   "sleeve": "tactical",
+   "details": "stop check ok - was flat, no open orders/stops (Robinhood tools back after the 07:54 load gap). Engine score -0.422 (TACTICAL entry SQQQ: bear trend + bear intraday; sqqq_eligible true; premarket eff. conviction 0.48 -> 1 sh). 40),. Placed BUY 1 SQQQ limit 43.40 extended_hours gfd, id -> filled…",
+   "why": "Bought 1 SQQQ share premarket at a $43.40 limit: the engine's score hit -0.42 (bear trend plus a bearish premarket), with Nasdaq futures about -1.5% and 0 of 8 mega-cap leaders up after reports that OpenAI is trailing its revenue targets. It is a small 1-share position with the engine's 1.5%…",
+   "logged": {
+    "reason": "score -0.422; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.52 (5.3 min old) -> size x0.69 TQQQ / x1.13 SQQQ; PREMARKET session: tactical only, whole-share limit orders (extended_hours); core unchanged",
+    "plain": "Bought 1 SQQQ share premarket at a $43.40 limit: the engine's score hit -0.42 (bear trend plus a bearish premarket), with Nasdaq futures about -1.5% and 0 of 8 mega-cap leaders up after reports that OpenAI is trailing its revenue targets. It is a small 1-share position with the engine's 1.5%…",
+    "score": -0.422,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.52,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -1.544,
+     "leaders_breadth": 0,
+     "vix9d_vix": 0.903,
+     "trend15m": -0.003,
+     "rsi2_15m": 91.246,
+     "premarket_gap": -0.015,
+     "premarket_trend": 0.003,
+     "premarket_reaction": 0
+    },
+    "news": [
+     {
+      "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "time": "2026-12-04T05:35:14-05:00"
+     },
+     {
+      "headline": "Chip stocks slide as OpenAI revenue report rattles AI trade",
+      "source": "X / DeItaone",
+      "url": "https://x.com/i/status/2128821926491496942",
+      "time": "2026-12-04T07:01:13-05:00"
+     },
+     {
+      "headline": "S&P 500 e-mini futures down 0.99%, Nasdaq 100 futures down 2.12%",
+      "source": "X / DeItaone",
+      "url": "https://x.com/i/status/2128777475086049299",
+      "time": "2026-12-04T04:04:35-05:00"
+     },
+     {
+      "headline": "BofA's Hartnett warns stocks underprice recession risks",
+      "source": "X / DeItaone",
+      "url": "https://x.com/i/status/2128819918460100668",
+      "time": "2026-12-04T06:53:14-05:00"
+     },
+     {
+      "headline": "Jensen Huang's brutal congressional hearing was just the start for Nvidia",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+      "time": "2026-12-04T07:26:31-05:00"
+     },
+     {
+      "headline": "Anthropic to join Nasdaq-100 Index under fast-entry rules",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+      "time": "2026-12-03T20:49:17-05:00"
+     }
+    ]
+   },
+   "n": 76,
+   "news": [
+    {
+     "time": "06:53",
+     "text": "BofA's Hartnett warns that stocks underprice recession risks. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "07:26",
+     "text": "CNBC says Huang's congressional hearing \"was just the start\" for Nvidia (policy and export overhang). https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "07:35",
+     "text": "Morgan Stanley cuts large-cap US banks to In-Line (financials, not QQQ). 06:53: Metaplanet may sell up to 15% of its BTC. Minor items",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-04T08:30:36-05:00",
+   "date": "2026-12-04",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 1.0,
+   "price": 43.15,
+   "notional": 43.15,
+   "order_type": "limit",
+   "session": "pre-market",
+   "sleeve": "tactical",
+   "details": "(premarket, NFP event window): stop check ok - held 1 SQQQ @ 43.40, no open orders/stops. Engine tactical_flat (NFP 08:30 window) -> SELL 1 SQQQ. First attempt (limit 43.50, APPROVED, ) NOT placed: SQQQ bid fell to 43.19 on the 08:30 print (> 0.5% from guarded limit). Re-ran engine: SELL 1 SQQQ…",
+   "why": "Sold the 1 SQQQ share to go flat for the 8:30 ET November jobs report, as the event rule requires; Nasdaq futures bounced on the print, so the hedge was closed for a small loss",
+   "logged": {
+    "reason": "score -0.184; flags tactical_flat; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.52 (36.4 min old) -> size x0.69 TQQQ / x1.13 SQQQ",
+    "plain": "Sold the 1 SQQQ share to go flat for the 8:30 ET November jobs report, as the event rule requires; Nasdaq futures bounced on the print, so the hedge was closed for a small loss",
+    "score": -0.184,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.52,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "flags": "tactical_flat",
+     "nq_fut_pct": -1.589,
+     "leaders_breadth": 0,
+     "vix9d_vix": 0.897,
+     "trend15m": -0.002,
+     "rsi2_15m": 54.361,
+     "premarket_gap": -0.014,
+     "premarket_trend": 0.004
+    },
+    "news": [
+     {
+      "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "time": "2026-12-04T05:35:14-05:00"
+     },
+     {
+      "headline": "Chip stocks slide as OpenAI revenue report rattles AI trade",
+      "source": "X / DeItaone",
+      "url": "https://x.com/i/status/2128821926491496942",
+      "time": "2026-12-04T07:01:13-05:00"
+     },
+     {
+      "headline": "S&P 500 e-mini futures down 0.99%, Nasdaq 100 futures down 2.12%",
+      "source": "X / DeItaone",
+      "url": "https://x.com/i/status/2128777475086049299",
+      "time": "2026-12-04T04:04:35-05:00"
+     },
+     {
+      "headline": "BofA's Hartnett warns stocks underprice recession risks",
+      "source": "X / DeItaone",
+      "url": "https://x.com/i/status/2128819918460100668",
+      "time": "2026-12-04T06:53:14-05:00"
+     },
+     {
+      "headline": "Jensen Huang's brutal congressional hearing was just the start for Nvidia",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+      "time": "2026-12-04T07:26:31-05:00"
+     },
+     {
+      "headline": "Anthropic to join Nasdaq-100 Index under fast-entry rules",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+      "time": "2026-12-03T20:49:17-05:00"
+     }
+    ]
+   },
+   "n": 77,
+   "result": {
+    "pnl": -0.25,
+    "pnl_pct": -0.58,
+    "rt": 32
+   },
+   "news": [
+    {
+     "time": "06:53",
+     "text": "BofA's Hartnett warns that stocks underprice recession risks. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "07:26",
+     "text": "CNBC says Huang's congressional hearing \"was just the start\" for Nvidia (policy and export overhang). https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "07:35",
+     "text": "Morgan Stanley cuts large-cap US banks to In-Line (financials, not QQQ). 06:53: Metaplanet may sell up to 15% of its BTC. Minor items",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-04T09:00:42-05:00",
+   "date": "2026-12-04",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 1.0,
+   "price": 44.0,
+   "notional": 44.0,
+   "order_type": "limit",
+   "session": "pre-market",
+   "sleeve": "tactical",
+   "details": "(premarket, post-NFP reaction): stop check ok - was flat, no open orders/stops. Engine score -0.587 (TACTICAL entry SQQQ after the event window; premarket 1 sh). 00),. Placed BUY 1 SQQQ limit 44.00 extended_hours gfd, id -> filled 1 @ 44.00 (09:00 ET), recorded tactical with why. Software stop…",
+   "why": "Bought 1 SQQQ share in premarket after the shock November jobs miss (payrolls -6k): the engine score turned strongly bearish (-0.59) with Nasdaq futures down about 1.5%, chips (SMH) down 2.4% and 0 of 8 mega-cap leaders up",
+   "logged": {
+    "reason": "score -0.587; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.52 (66.3 min old) -> size x0.69 TQQQ / x1.13 SQQQ; PREMARKET session: tactical only, whole-share limit orders (extended_hours); core unchanged",
+    "plain": "Bought 1 SQQQ share in premarket after the shock November jobs miss (payrolls -6k): the engine score turned strongly bearish (-0.59) with Nasdaq futures down about 1.5%, chips (SMH) down 2.4% and 0 of 8 mega-cap leaders up",
+    "score": -0.587,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.52,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -1.502,
+     "leaders_breadth": 0,
+     "vix9d_vix": 0.941,
+     "trend15m": -0.002,
+     "rsi2_15m": 17.437,
+     "premarket_gap": -0.02,
+     "premarket_trend": -0.002,
+     "premarket_reaction": 0
+    },
+    "news": [
+     {
+      "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "time": "2026-12-04T05:35:14-05:00"
+     },
+     {
+      "headline": "Chip stocks slide as OpenAI revenue report rattles AI trade",
+      "source": "X / DeItaone",
+      "url": "https://x.com/i/status/2128821926491496942",
+      "time": "2026-12-04T07:01:13-05:00"
+     },
+     {
+      "headline": "S&P 500 e-mini futures down 0.99%, Nasdaq 100 futures down 2.12%",
+      "source": "X / DeItaone",
+      "url": "https://x.com/i/status/2128777475086049299",
+      "time": "2026-12-04T04:04:35-05:00"
+     },
+     {
+      "headline": "BofA's Hartnett warns stocks underprice recession risks",
+      "source": "X / DeItaone",
+      "url": "https://x.com/i/status/2128819918460100668",
+      "time": "2026-12-04T06:53:14-05:00"
+     },
+     {
+      "headline": "November Jobs Shock: Payrolls Miss Huge, Drop By 6K",
+      "source": "X / zerohedge",
+      "url": "https://x.com/zerohedge",
+      "time": "2026-12-04T08:55:00-05:00"
+     }
+    ]
+   },
+   "n": 78,
+   "news": [
+    {
+     "time": "06:53",
+     "text": "BofA's Hartnett warns that stocks underprice recession risks. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "07:26",
+     "text": "CNBC says Huang's congressional hearing \"was just the start\" for Nvidia (policy and export overhang). https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "07:35",
+     "text": "Morgan Stanley cuts large-cap US banks to In-Line (financials, not QQQ). 06:53: Metaplanet may sell up to 15% of its BTC. Minor items",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-04T09:31:38-05:00",
+   "date": "2026-12-04",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 1.0,
+   "price": 43.525,
+   "notional": 43.52,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "(regular open): stop check ok - held 1 SQQQ @ 44.00 (bid 43.49, software stop 43.34 not hit), no open orders or stops; stopplan said place sell-stop 43.34 but the engine exit came first, so no stop placed. Engine score +0.104 -> TACTICAL exit SQQQ (score >= +0.10). 49 regular),. Placed id ->…",
+   "why": "Sold the 1 SQQQ share at the opening bell because the engine's score flipped to slightly bullish (+0.10) as the Nasdaq bounced off its premarket lows, which is the SQQQ exit signal",
+   "logged": {
+    "reason": "score +0.104; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.55 (30.3 min old) -> size x0.67 TQQQ / x1.14 SQQQ; TACTICAL exit SQQQ: score +0.10 >= 0.1",
+    "plain": "Sold the 1 SQQQ share at the opening bell because the engine's score flipped to slightly bullish (+0.10) as the Nasdaq bounced off its premarket lows, which is the SQQQ exit signal",
+    "score": 0.104,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": -1.746,
+     "leaders_breadth": 0.25,
+     "vix9d_vix": 0.914,
+     "trend15m": 0.0,
+     "rsi2_15m": 72.024,
+     "premarket_gap": 0.0,
+     "premarket_trend": 0.0,
+     "premarket_reaction": 0.0
+    },
+    "news": [
+     {
+      "headline": "U.S. November nonfarm payrolls -6,000 (consensus +90,000); Oct revised to +144K, Sep to +3K",
+      "source": "X / DeItaone",
+      "url": "https://x.com/i/status/2128844350486454430",
+      "time": "2026-12-04T08:30:19-05:00"
+     },
+     {
+      "headline": "Nvidia expected to delay its 10-Q filing: Semafor",
+      "source": "X / DeItaone",
+      "url": "https://x.com/i/status/2128851857514598654",
+      "time": "2026-12-04T09:00:09-05:00"
+     },
+     {
+      "headline": "Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "time": "2026-12-04T09:00:34-05:00"
+     },
+     {
+      "headline": "Fed rate hike odds hold at 95% despite shock jobs report",
+      "source": "X / DeItaone",
+      "url": "https://x.com/i/status/2128846766728524095",
+      "time": "2026-12-04T08:39:55-05:00"
+     },
+     {
+      "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "time": "2026-12-04T05:35:14-05:00"
+     },
+     {
+      "headline": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is 'too cozy' with China",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+      "time": "2026-12-04T08:39:52-05:00"
+     }
+    ]
+   },
+   "n": 79,
+   "result": {
+    "pnl": -0.48,
+    "pnl_pct": -1.08,
+    "rt": 33
+   },
+   "news": [
+    {
+     "time": "08:33-08:41",
+     "text": "Trump on Huang: \"should still be running company,\" wants the hearings to end. He also says Nvidia's next chip is \"far better than Blackwell.\" Mild support. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "08:39",
+     "text": "Sen. Cramer says Huang is \"too cozy\" with China. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "05:35",
+     "text": "Neoclouds and chips plunge as the WSJ reports OpenAI Q4 revenue weakness (the main driver). https:/",
+     "source": "WSJ",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-04T10:13:29-05:00",
+   "date": "2026-12-04",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 1.0,
+   "price": 44.46,
+   "notional": 44.46,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "stop check ok - flat at start, no open orders or stops., not paused, day_open 102.89. Engine score -0.519 (entry confirmed, ref -0.319 12 min ago) -> TACTICAL entry SQQQ $81.91. Guarded at the fresh ask this time (quotes moved between snapshot and review the last 2 runs). Leg 1: APPROVED buy 1…",
+   "why": "Buying about $82 of SQQQ (1 share plus a fractional add) because the engine's bearish score held at -0.52 for a third run, with Nasdaq futures down about 2.2%, only 2 of 8 mega-caps up and chip stocks down over 6% after the NVIDIA 10-Q delay report",
+   "logged": {
+    "reason": "score -0.519; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.55 (18.3 min old) -> size x0.67 TQQQ / x1.14 SQQQ; TACTICAL entry SQQQ (bear trend + bear intraday): score -0.52",
+    "plain": "Buying about $82 of SQQQ (1 share plus a fractional add) because the engine's bearish score held at -0.52 for a third run, with Nasdaq futures down about 2.2%, only 2 of 8 mega-caps up and chip stocks down over 6% after the NVIDIA 10-Q delay report",
+    "score": -0.519,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": -2.205,
+     "leaders_breadth": 0.25,
+     "vix9d_vix": 1.027,
+     "trend15m": -0.004,
+     "vwap": -0.006,
+     "orb30": -1.0,
+     "rsi2_15m": 3.248,
+     "intraday_mom": -0.007
+    },
+    "news": [
+     {
+      "headline": "NVIDIA shares slide to two-week lows after report it plans to delay 10-Q filing, last down 7.4%",
+      "source": "X (DeItaone)",
+      "url": "https://x.com/i/status/2128861757485838720",
+      "time": "2026-12-04T09:39:29-05:00"
+     },
+     {
+      "headline": "U.S. stocks extend fall, S&P 500 down 1.00%, Nasdaq down 2.03%",
+      "source": "X",
+      "url": "https://x.com/i/status/2128864338756903304",
+      "time": "2026-12-04T09:49:45-05:00"
+     },
+     {
+      "headline": "Chip stocks fall after report says OpenAI is behind its internal Q4 revenue targets",
+      "source": "X",
+      "url": "https://x.com/i/status/2128861700309033157",
+      "time": "2026-12-04T09:39:16-05:00"
+     },
+     {
+      "headline": "NVIDIA expected to delay its 10-Q filing: Semafor",
+      "source": "X (DeItaone)",
+      "url": "https://x.com/i/status/2128851857514598654",
+      "time": "2026-12-04T09:00:09-05:00"
+     },
+     {
+      "headline": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "time": "2026-12-04T09:39:57-05:00"
+     },
+     {
+      "headline": "OECD warns AI sell-off could hamper global growth",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "time": "2026-12-04T08:57:27-05:00"
+     }
+    ]
+   },
+   "n": 80,
+   "news": [
+    {
+     "time": "08:57",
+     "text": "OECD warns an AI sell-off could hamper global growth. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "08:30",
+     "text": "(earlier): Nov NFP -6K vs ~+90K expected; UE 4.0%. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:30",
+     "text": "ECB's Nagel says ECB is \"rather balanced\". No QQQ impact",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-04T10:13:50-05:00",
+   "date": "2026-12-04",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.840324,
+   "price": 44.5185,
+   "notional": 37.41,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "stop check ok - flat at start, no open orders or stops., not paused, day_open 102.89. Engine score -0.519 (entry confirmed, ref -0.319 12 min ago) -> TACTICAL entry SQQQ $81.91. Guarded at the fresh ask this time (quotes moved between snapshot and review the last 2 runs). Leg 1: APPROVED buy 1…",
+   "why": "Buying about $82 of SQQQ (1 share plus a fractional add) because the engine's bearish score held at -0.52 for a third run, with Nasdaq futures down about 2.2%, only 2 of 8 mega-caps up and chip stocks down over 6% after the NVIDIA 10-Q delay report",
+   "logged": {
+    "reason": "score -0.519; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.55 (18.3 min old) -> size x0.67 TQQQ / x1.14 SQQQ; TACTICAL entry SQQQ (bear trend + bear intraday): score -0.52",
+    "plain": "Buying about $82 of SQQQ (1 share plus a fractional add) because the engine's bearish score held at -0.52 for a third run, with Nasdaq futures down about 2.2%, only 2 of 8 mega-caps up and chip stocks down over 6% after the NVIDIA 10-Q delay report",
+    "score": -0.519,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": -2.205,
+     "leaders_breadth": 0.25,
+     "vix9d_vix": 1.027,
+     "trend15m": -0.004,
+     "vwap": -0.006,
+     "orb30": -1.0,
+     "rsi2_15m": 3.248,
+     "intraday_mom": -0.007
+    },
+    "news": [
+     {
+      "headline": "NVIDIA shares slide to two-week lows after report it plans to delay 10-Q filing, last down 7.4%",
+      "source": "X (DeItaone)",
+      "url": "https://x.com/i/status/2128861757485838720",
+      "time": "2026-12-04T09:39:29-05:00"
+     },
+     {
+      "headline": "U.S. stocks extend fall, S&P 500 down 1.00%, Nasdaq down 2.03%",
+      "source": "X",
+      "url": "https://x.com/i/status/2128864338756903304",
+      "time": "2026-12-04T09:49:45-05:00"
+     },
+     {
+      "headline": "Chip stocks fall after report says OpenAI is behind its internal Q4 revenue targets",
+      "source": "X",
+      "url": "https://x.com/i/status/2128861700309033157",
+      "time": "2026-12-04T09:39:16-05:00"
+     },
+     {
+      "headline": "NVIDIA expected to delay its 10-Q filing: Semafor",
+      "source": "X (DeItaone)",
+      "url": "https://x.com/i/status/2128851857514598654",
+      "time": "2026-12-04T09:00:09-05:00"
+     },
+     {
+      "headline": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "time": "2026-12-04T09:39:57-05:00"
+     },
+     {
+      "headline": "OECD warns AI sell-off could hamper global growth",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "time": "2026-12-04T08:57:27-05:00"
+     }
+    ]
+   },
+   "n": 81,
+   "news": [
+    {
+     "time": "08:57",
+     "text": "OECD warns an AI sell-off could hamper global growth. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "08:30",
+     "text": "(earlier): Nov NFP -6K vs ~+90K expected; UE 4.0%. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:30",
+     "text": "ECB's Nagel says ECB is \"rather balanced\". No QQQ impact",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-04T10:50:23-05:00",
+   "date": "2026-12-04",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.166605,
+   "price": 44.5963,
+   "notional": 7.43,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "stop check ok - holding 1.840324 SQQQ, bid 44.63 above stop 43.82; sell-stop open. Engine score -0.566 -> SQQQ add-on $7.43. 43 market, (ask 44.61), placed id -> filled 0.166605 @ 44.5963, recorded tactical with why. Now 2.006929 SQQQ, avg 44.496. Stopplan qty 2 @ 43.83 vs open 1 @ 43.82 ->…",
+   "why": "Adding about $7 to the SQQQ position because the engine's bearish score strengthened again to -0.57, with Nasdaq futures down about 2.6%, only 2 of 8 mega-caps up and chip stocks down over 6%",
+   "logged": {
+    "reason": "score -0.566; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.55 (55.1 min old) -> size x0.67 TQQQ / x1.14 SQQQ",
+    "plain": "Adding about $7 to the SQQQ position because the engine's bearish score strengthened again to -0.57, with Nasdaq futures down about 2.6%, only 2 of 8 mega-caps up and chip stocks down over 6%",
+    "score": -0.566,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": -2.555,
+     "leaders_breadth": 0.25,
+     "vix9d_vix": 1.045,
+     "trend15m": -0.007,
+     "vwap": -0.002,
+     "orb30": -1.0,
+     "rsi2_15m": 44.714,
+     "intraday_mom": -0.009
+    },
+    "news": [
+     {
+      "headline": "NVIDIA shares slide to two-week lows after report it plans to delay 10-Q filing, last down 7.4%",
+      "source": "X (DeItaone)",
+      "url": "https://x.com/i/status/2128861757485838720",
+      "time": "2026-12-04T09:39:29-05:00"
+     },
+     {
+      "headline": "U.S. stocks extend fall, S&P 500 down 1.00%, Nasdaq down 2.03%",
+      "source": "X",
+      "url": "https://x.com/i/status/2128864338756903304",
+      "time": "2026-12-04T09:49:45-05:00"
+     },
+     {
+      "headline": "Chip stocks fall after report says OpenAI is behind its internal Q4 revenue targets",
+      "source": "X",
+      "url": "https://x.com/i/status/2128861700309033157",
+      "time": "2026-12-04T09:39:16-05:00"
+     },
+     {
+      "headline": "NVIDIA expected to delay its 10-Q filing: Semafor",
+      "source": "X (DeItaone)",
+      "url": "https://x.com/i/status/2128851857514598654",
+      "time": "2026-12-04T09:00:09-05:00"
+     },
+     {
+      "headline": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "time": "2026-12-04T09:39:57-05:00"
+     },
+     {
+      "headline": "OECD warns AI sell-off could hamper global growth",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "time": "2026-12-04T08:57:27-05:00"
+     }
+    ]
+   },
+   "n": 82,
+   "news": [
+    {
+     "time": "08:57",
+     "text": "OECD warns an AI sell-off could hamper global growth. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "08:30",
+     "text": "(earlier): Nov NFP -6K vs ~+90K expected; UE 4.0%. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:30",
+     "text": "ECB's Nagel says ECB is \"rather balanced\". No QQQ impact",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-04T11:55:22-05:00",
+   "date": "2026-12-04",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 2.0,
+   "price": 43.8211,
+   "notional": 87.64,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "stop check ok - holding 1.840324 SQQQ, bid 44.63 above stop 43.82; sell-stop open. Engine score -0.566 -> SQQQ add-on $7.43. 43 market, (ask 44.61), placed id -> filled 0.166605 @ 44.5963, recorded tactical with why. Now 2.006929 SQQQ, avg 44.496. Stopplan qty 2 @ 43.83 vs open 1 @ 43.82 ->…",
+   "why": "The protective sell-stop on SQQQ triggered as the Nasdaq bounced off its lows, selling 2 shares near $43.82, about 1.5% under the entry, to cap the loss",
+   "logged": {
+    "reason": "score -0.045; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.60 (52.3 min old) -> size x0.64 TQQQ / x1.15 SQQQ",
+    "plain": "The protective sell-stop on SQQQ triggered as the Nasdaq bounced off its lows, selling 2 shares near $43.82, about 1.5% under the entry, to cap the loss",
+    "score": -0.045,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.6,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -2.201,
+     "leaders_breadth": 0.25,
+     "vix9d_vix": 1.022,
+     "trend15m": -0.007,
+     "vwap": 0.004,
+     "orb30": 0,
+     "rsi2_15m": 52.477,
+     "intraday_mom": -0.002
+    },
+    "news": [
+     {
+      "headline": "Nvidia 'core' partner VSTECS is part-owned by China, has links to its military - CBS News",
+      "source": "X (DeItaone)",
+      "url": "https://x.com/i/status/2128882057271247184",
+      "time": "2026-12-04T11:00:09-05:00"
+     },
+     {
+      "headline": "Nvidia allegedly ignored warnings of AI chip smuggling to China (NYT)",
+      "source": "X",
+      "url": "https://x.com/i/status/2128873871369519451",
+      "time": "2026-12-04T10:27:38-05:00"
+     },
+     {
+      "headline": "Oracle's 5-year CDS widen to new peak, up 21.27bp at 384.87",
+      "source": "X",
+      "url": "https://x.com/i/status/2128870522469650824",
+      "time": "2026-12-04T10:14:19-05:00"
+     },
+     {
+      "headline": "Nvidia shares slide to two-week lows after report it plans to delay 10-Q filing",
+      "source": "X (DeItaone)",
+      "url": "https://x.com/i/status/2128861757485838720",
+      "time": "2026-12-04T09:39:29-05:00"
+     },
+     {
+      "headline": "US UMich consumer sentiment Dec prelim 55.7 vs 53.2 expected",
+      "source": "X",
+      "url": "https://x.com/i/status/2128867209170522270",
+      "time": "2026-12-04T10:01:09-05:00"
+     },
+     {
+      "headline": "Jobs market hits the brakes with 'shocking' 6,000 drop in November",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "time": "2026-12-04T10:52:20-05:00"
+     }
+    ]
+   },
+   "n": 83,
+   "result": {
+    "pnl": -1.35,
+    "pnl_pct": -1.52,
+    "rt": 34
+   },
+   "news": [
+    {
+     "time": "10:34",
+     "text": "Pentagon to allow Chinese critical minerals despite the Trump ban (Bloomberg). Minor. https:/",
+     "source": "Bloomberg",
+     "impact": ""
+    },
+    {
+     "time": "10:16",
+     "text": "Pakistan offers to mediate US-Iran talks. Minor geopolitical de-escalation",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Earlier: NVDA 10-Q delay (Semafor, 09:00), OpenAI Q4 revenue miss (WSJ), Nov NFP -6K",
+     "source": "WSJ",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-04T12:38:19-05:00",
+   "date": "2026-12-04",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 1.0,
+   "price": 44.415,
+   "notional": 44.41,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "ENTRY SQQQ tactical. Engine score -0.375 (entry confirmed) -> buy $50.94. Placed limit buy 1 SQQQ @ 44.43, filled 44.415; market $6.51, filled 0.146242 @ 44.515. Now hold 1.153171 SQQQ (avg 44.43). Broker sell-stop 1 sh @ 43.76 (1.5%) placed and recorded; 0.153171 fractional covered by software…",
+   "why": "Bought SQQQ (a bet on the Nasdaq falling) after the engine score reached -0.375, past the -0.35 entry and confirmed by earlier runs. Nasdaq futures were down about 2.1%, only 2 of 8 mega-cap leaders were up, and chip stocks (SMH) were down about 5.4% on Nvidia headlines",
+   "logged": {
+    "reason": "score -0.375; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.50 (35.7 min old) -> size x1.00 TQQQ / x1.00 SQQQ",
+    "plain": "Bought SQQQ (a bet on the Nasdaq falling) after the engine score reached -0.375, past the -0.35 entry and confirmed by earlier runs. Nasdaq futures were down about 2.1%, only 2 of 8 mega-cap leaders were up, and chip stocks (SMH) were down about 5.4% on Nvidia headlines",
+    "score": -0.375,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.5,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -2.078,
+     "leaders_breadth": 0.25,
+     "vix9d_vix": 1.002,
+     "trend15m": -0.005,
+     "vwap": -0.001,
+     "orb30": 0,
+     "rsi2_15m": 34.133,
+     "intraday_mom": -0.007
+    },
+    "news": [
+     {
+      "headline": "Semafor: Nvidia likely to delay quarterly filing amid Jensen Huang's DC testimony",
+      "source": "X @DeItaone/Semafor",
+      "url": "https://x.com/i/status/2128887846945591392",
+      "time": "2026-12-04T11:23:10-05:00"
+     },
+     {
+      "headline": "Nvidia's key Asian partner VSTECS has Chinese state and military links (CBS News)",
+      "source": "X @DeItaone/CBS",
+      "url": "https://x.com/i/status/2128882519919530422",
+      "time": "2026-12-04T11:02:00-05:00"
+     },
+     {
+      "headline": "NVIDIA says senior leaders will attend a TSMC event in Arizona; Huang in Santa Clara",
+      "source": "X",
+      "url": "https://x.com/i/status/2128887124372172932",
+      "time": "2026-12-04T11:20:17-05:00"
+     },
+     {
+      "headline": "Jobs market hits the brakes with 'shocking' 6,000 drop in November",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "time": "2026-12-04T10:52:20-05:00"
+     },
+     {
+      "headline": "OECD warns AI sell-off could hamper global growth",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "time": "2026-12-04T08:57:27-05:00"
+     },
+     {
+      "headline": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is 'too cozy' with China",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+      "time": "2026-12-04T08:39:52-05:00"
+     }
+    ]
+   },
+   "n": 84,
+   "news": [
+    {
+     "time": "08:57",
+     "text": "CNBC: OECD warns AI sell-off could hamper global growth. https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "08:39",
+     "text": "CNBC: Sen. Cramer says Jensen Huang \"too cozy\" with China. https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Earlier (see 11:03 brief): NYT NVDA smuggling warnings, Oracle CDS 384.87 peak, UMich 55.7 beat",
+     "source": "NYT",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-04T12:38:57-05:00",
+   "date": "2026-12-04",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.146242,
+   "price": 44.515,
+   "notional": 6.51,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "ENTRY SQQQ tactical. Engine score -0.375 (entry confirmed) -> buy $50.94. Placed limit buy 1 SQQQ @ 44.43, filled 44.415; market $6.51, filled 0.146242 @ 44.515. Now hold 1.153171 SQQQ (avg 44.43). Broker sell-stop 1 sh @ 43.76 (1.5%) placed and recorded; 0.153171 fractional covered by software…",
+   "why": "Bought SQQQ (a bet on the Nasdaq falling) after the engine score reached -0.375, past the -0.35 entry and confirmed by earlier runs. Nasdaq futures were down about 2.1%, only 2 of 8 mega-cap leaders were up, and chip stocks (SMH) were down about 5.4% on Nvidia headlines",
+   "logged": {
+    "reason": "score -0.375; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.50 (35.7 min old) -> size x1.00 TQQQ / x1.00 SQQQ",
+    "plain": "Bought SQQQ (a bet on the Nasdaq falling) after the engine score reached -0.375, past the -0.35 entry and confirmed by earlier runs. Nasdaq futures were down about 2.1%, only 2 of 8 mega-cap leaders were up, and chip stocks (SMH) were down about 5.4% on Nvidia headlines",
+    "score": -0.375,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.5,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -2.078,
+     "leaders_breadth": 0.25,
+     "vix9d_vix": 1.002,
+     "trend15m": -0.005,
+     "vwap": -0.001,
+     "orb30": 0,
+     "rsi2_15m": 34.133,
+     "intraday_mom": -0.007
+    },
+    "news": [
+     {
+      "headline": "Semafor: Nvidia likely to delay quarterly filing amid Jensen Huang's DC testimony",
+      "source": "X @DeItaone/Semafor",
+      "url": "https://x.com/i/status/2128887846945591392",
+      "time": "2026-12-04T11:23:10-05:00"
+     },
+     {
+      "headline": "Nvidia's key Asian partner VSTECS has Chinese state and military links (CBS News)",
+      "source": "X @DeItaone/CBS",
+      "url": "https://x.com/i/status/2128882519919530422",
+      "time": "2026-12-04T11:02:00-05:00"
+     },
+     {
+      "headline": "NVIDIA says senior leaders will attend a TSMC event in Arizona; Huang in Santa Clara",
+      "source": "X",
+      "url": "https://x.com/i/status/2128887124372172932",
+      "time": "2026-12-04T11:20:17-05:00"
+     },
+     {
+      "headline": "Jobs market hits the brakes with 'shocking' 6,000 drop in November",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "time": "2026-12-04T10:52:20-05:00"
+     },
+     {
+      "headline": "OECD warns AI sell-off could hamper global growth",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "time": "2026-12-04T08:57:27-05:00"
+     },
+     {
+      "headline": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is 'too cozy' with China",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+      "time": "2026-12-04T08:39:52-05:00"
+     }
+    ]
+   },
+   "n": 85,
+   "news": [
+    {
+     "time": "08:57",
+     "text": "CNBC: OECD warns AI sell-off could hamper global growth. https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "08:39",
+     "text": "CNBC: Sen. Cramer says Jensen Huang \"too cozy\" with China. https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Earlier (see 11:03 brief): NYT NVDA smuggling warnings, Oracle CDS 384.87 peak, UMich 55.7 beat",
+     "source": "NYT",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-04T12:55:20-05:00",
+   "date": "2026-12-04",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.820645,
+   "price": 44.465,
+   "notional": 36.49,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "stop check ok (bid 44.44 > stop 43.76). ADD-ON SQQQ tactical: engine score -0.558, research 12:52 bearish 0.60 (x1.15 SQQQ) -> market buy $36.49, filled 0.820645 @ 44.465; APPROVED, Now 1.973816 SQQQ (avg 44.44). Broker sell-stop (1 sh @ 43.76) kept (stopplan: 1 whole share, new level 43.78 only…",
+   "why": "Added $36.49 of SQQQ as the engine's bearish score deepened to -0.56 and the hourly research brief turned bearish. Nasdaq futures were down about 2.4% and chip stocks about 5.4% on fresh Nvidia/Huang turmoil headlines",
+   "logged": {
+    "reason": "score -0.558; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.60 (2.0 min old) -> size x0.64 TQQQ / x1.15 SQQQ",
+    "plain": "Added $36.49 of SQQQ as the engine's bearish score deepened to -0.56 and the hourly research brief turned bearish. Nasdaq futures were down about 2.4% and chip stocks about 5.4% on fresh Nvidia/Huang turmoil headlines",
+    "score": -0.558,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.6,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -2.432,
+     "leaders_breadth": 0.25,
+     "vix9d_vix": 1.018,
+     "trend15m": -0.005,
+     "vwap": -0.001,
+     "orb30": -1,
+     "rsi2_15m": 11.869,
+     "intraday_mom": -0.007
+    },
+    "news": [
+     {
+      "headline": "Huang security clearance was revoked after he resigned (NYT)",
+      "source": "X @DeItaone/NYT",
+      "url": "https://x.com/DeItaone",
+      "time": "2026-12-04T12:54:22-05:00"
+     },
+     {
+      "headline": "Nvidia stock falls 9%, hitting session low, after Huang testimony and 10-Q filing delay report",
+      "source": "X",
+      "url": "https://x.com/i/status/2128907863699693683",
+      "time": "2026-12-04T12:42:42-05:00"
+     },
+     {
+      "headline": "'Exceptionally unwise': Dutch PM slams US bill on chip export controls (Politico)",
+      "source": "X",
+      "url": "https://x.com/i/status/2128908240876712340",
+      "time": "2026-12-04T12:44:12-05:00"
+     },
+     {
+      "headline": "Semafor: Nvidia likely to delay quarterly filing amid Jensen Huang's DC testimony",
+      "source": "X @DeItaone/Semafor",
+      "url": "https://x.com/i/status/2128887846945591392",
+      "time": "2026-12-04T11:23:10-05:00"
+     },
+     {
+      "headline": "Nvidia's key Asian partner VSTECS has Chinese state and military links (CBS News)",
+      "source": "X @DeItaone/CBS",
+      "url": "https://x.com/i/status/2128882519919530422",
+      "time": "2026-12-04T11:02:00-05:00"
+     },
+     {
+      "headline": "Jobs market hits the brakes with 'shocking' 6,000 drop in November",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "time": "2026-12-04T10:52:20-05:00"
+     }
+    ]
+   },
+   "n": 86,
+   "news": [
+    {
+     "time": "12:48",
+     "text": "NY Fed Q4 GDP nowcast 2.97% (prev 2.99%). Neutral. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "12:25",
+     "text": "WEF offers its chair role to ECB's Lagarde, starting H2 March. Minor",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Earlier: November jobs -6K (CNBC, https:/), VSTECS/CBS report, NYT smuggling report, Oracle CDS peak",
+     "source": "CNBC",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-04T12:58:59-05:00",
+   "date": "2026-12-04",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.168555,
+   "price": 44.555,
+   "notional": 7.51,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "stop check ok (bid 44.54 > stop 43.76). ADD-ON SQQQ tactical: engine score -0.605, research bearish 0.60 -> market buy $7.51, filled 0.168555 @ 44.555; APPROVED, Now 2.142371 SQQQ (avg 44.45). Sell-stop re-placed: cancelled (1 sh @ 43.76, recorded), placed 2 sh @ 43.79 ( APPROVED, recorded);…",
+   "why": "Small $7.51 SQQQ add-on as the engine's bearish score reached -0.61 with the research brief still bearish; Nasdaq futures were down about 2.4% and chip stocks about 5.5%",
+   "logged": {
+    "reason": "score -0.605; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.60 (5.7 min old) -> size x0.64 TQQQ / x1.15 SQQQ",
+    "plain": "Small $7.51 SQQQ add-on as the engine's bearish score reached -0.61 with the research brief still bearish; Nasdaq futures were down about 2.4% and chip stocks about 5.5%",
+    "score": -0.605,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.6,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -2.433,
+     "leaders_breadth": 0.25,
+     "vix9d_vix": 1.011,
+     "trend15m": -0.005,
+     "vwap": -0.002,
+     "orb30": -1,
+     "rsi2_15m": 11.869,
+     "intraday_mom": -0.008
+    },
+    "news": [
+     {
+      "headline": "Nvidia stock falls 9%, hitting session low, after Huang testimony and 10-Q filing delay report",
+      "source": "X",
+      "url": "https://x.com/i/status/2128907863699693683",
+      "time": "2026-12-04T12:42:42-05:00"
+     },
+     {
+      "headline": "'Exceptionally unwise': Dutch PM slams US bill on chip export controls (Politico)",
+      "source": "X",
+      "url": "https://x.com/i/status/2128908240876712340",
+      "time": "2026-12-04T12:44:12-05:00"
+     },
+     {
+      "headline": "Semafor: Nvidia likely to delay quarterly filing amid Jensen Huang's DC testimony",
+      "source": "X @DeItaone/Semafor",
+      "url": "https://x.com/i/status/2128887846945591392",
+      "time": "2026-12-04T11:23:10-05:00"
+     },
+     {
+      "headline": "Nvidia's key Asian partner VSTECS has Chinese state and military links (CBS News)",
+      "source": "X @DeItaone/CBS",
+      "url": "https://x.com/i/status/2128882519919530422",
+      "time": "2026-12-04T11:02:00-05:00"
+     },
+     {
+      "headline": "Jobs market hits the brakes with 'shocking' 6,000 drop in November",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "time": "2026-12-04T10:52:20-05:00"
+     },
+     {
+      "headline": "US NY Fed GDP Nowcast Q4: 2.97% (prev 2.99%)",
+      "source": "X",
+      "url": "https://x.com/i/status/2128909385237991535",
+      "time": "2026-12-04T12:48:45-05:00"
+     }
+    ]
+   },
+   "n": 87,
+   "news": [
+    {
+     "time": "12:48",
+     "text": "NY Fed Q4 GDP nowcast 2.97% (prev 2.99%). Neutral. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "12:25",
+     "text": "WEF offers its chair role to ECB's Lagarde, starting H2 March. Minor",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Earlier: November jobs -6K (CNBC, https:/), VSTECS/CBS report, NYT smuggling report, Oracle CDS peak",
+     "source": "CNBC",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-04T15:45:29-05:00",
+   "date": "2026-12-04",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 2.0,
+   "price": 44.7742,
+   "notional": 89.55,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "(regular, EOD run, eod_run true at 15:44): stop check ok - held 2.142371 SQQQ (avg 44.46), bid 44.82 above stop 43.79. Engine: \"SQQQ must be flat by 3:50 PM ET\" -> SELL all SQQQ. Cancelled broker sell-stop (confirmed cancelled, recorded). 77 after quote moved), Placed SELL 2 SQQQ limit 44.77 ->…",
+   "why": "End-of-day flatten: sold all SQQQ before 3:50 PM ET because SQQQ is never held overnight; the engine stayed bearish (score about -0.53, Nasdaq futures -2.8%, 0 of 8 mega-caps up) but the rule comes first",
+   "logged": {
+    "reason": "score -0.527; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias -1 conf 0.60 (42.7 min old) -> size x0.64 TQQQ / x1.15 SQQQ; SQQQ must be flat by 3:50 PM ET — never overnight",
+    "plain": "End-of-day flatten: sold all SQQQ before 3:50 PM ET because SQQQ is never held overnight; the engine stayed bearish (score about -0.53, Nasdaq futures -2.8%, 0 of 8 mega-caps up) but the rule comes first",
+    "score": -0.527,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.6,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -2.764,
+     "leaders_breadth": 0,
+     "vix9d_vix": 1.054,
+     "trend15m": -0.003,
+     "vwap": -0.004,
+     "orb30": -1,
+     "rsi2_15m": 2.465,
+     "intraday_mom": -0.01
+    },
+    "news": [
+     {
+      "headline": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
+      "time": "2026-12-04T14:28:52-05:00"
+     },
+     {
+      "headline": "Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "time": "2026-12-04T14:08:29-05:00"
+     },
+     {
+      "headline": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+      "time": "2026-12-04T13:58:12-05:00"
+     },
+     {
+      "headline": "Jensen Huang's U.S. security clearance reportedly revoked (NYT)",
+      "source": "X",
+      "url": "https://x.com/i/status/2128911922594562492",
+      "time": "2026-12-04T12:58:50-05:00"
+     },
+     {
+      "headline": "Bitcoin drops below $50,000 for the first time in 2 years",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "time": "2026-12-04T13:17:29-05:00"
+     },
+     {
+      "headline": "Junk bond yields top 18% as CCC stress grows",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+      "time": "2026-12-04T13:25:37-05:00"
+     }
+    ]
+   },
+   "n": 88,
+   "result": {
+    "pnl": 0.69,
+    "pnl_pct": 0.72,
+    "rt": 35
+   },
+   "news": [
+    {
+     "time": "14:44",
+     "text": "WTI settles -$1.21 at $83.15. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:48",
+     "text": "Axios: US preparing an initiative to support Lebanese armed forces. Minor",
+     "source": "Axios",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Carried over: Huang clearance revoked, odds of his departure rising (CNBC 13:58), BTC below $50K, CCC yields above 18%",
+     "source": "CNBC",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-04T15:45:31-05:00",
+   "date": "2026-12-04",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 0.142371,
+   "price": 44.7714,
+   "notional": 6.37,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "(regular, EOD run, eod_run true at 15:44): stop check ok - held 2.142371 SQQQ (avg 44.46), bid 44.82 above stop 43.79. Engine: \"SQQQ must be flat by 3:50 PM ET\" -> SELL all SQQQ. Cancelled broker sell-stop (confirmed cancelled, recorded). 77 after quote moved), Placed SELL 2 SQQQ limit 44.77 ->…",
+   "why": "End-of-day flatten: sold all SQQQ before 3:50 PM ET because SQQQ is never held overnight; the engine stayed bearish (score about -0.53, Nasdaq futures -2.8%, 0 of 8 mega-caps up) but the rule comes first",
+   "logged": {
+    "reason": "score -0.527; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias -1 conf 0.60 (42.7 min old) -> size x0.64 TQQQ / x1.15 SQQQ; SQQQ must be flat by 3:50 PM ET — never overnight",
+    "plain": "End-of-day flatten: sold all SQQQ before 3:50 PM ET because SQQQ is never held overnight; the engine stayed bearish (score about -0.53, Nasdaq futures -2.8%, 0 of 8 mega-caps up) but the rule comes first",
+    "score": -0.527,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.6,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -2.764,
+     "leaders_breadth": 0,
+     "vix9d_vix": 1.054,
+     "trend15m": -0.003,
+     "vwap": -0.004,
+     "orb30": -1,
+     "rsi2_15m": 2.465,
+     "intraday_mom": -0.01
+    },
+    "news": [
+     {
+      "headline": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
+      "time": "2026-12-04T14:28:52-05:00"
+     },
+     {
+      "headline": "Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "time": "2026-12-04T14:08:29-05:00"
+     },
+     {
+      "headline": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+      "time": "2026-12-04T13:58:12-05:00"
+     },
+     {
+      "headline": "Jensen Huang's U.S. security clearance reportedly revoked (NYT)",
+      "source": "X",
+      "url": "https://x.com/i/status/2128911922594562492",
+      "time": "2026-12-04T12:58:50-05:00"
+     },
+     {
+      "headline": "Bitcoin drops below $50,000 for the first time in 2 years",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "time": "2026-12-04T13:17:29-05:00"
+     },
+     {
+      "headline": "Junk bond yields top 18% as CCC stress grows",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+      "time": "2026-12-04T13:25:37-05:00"
+     }
+    ]
+   },
+   "n": 89,
+   "result": {
+    "pnl": 0.69,
+    "pnl_pct": 0.72,
+    "rt": 35
+   },
+   "news": [
+    {
+     "time": "14:44",
+     "text": "WTI settles -$1.21 at $83.15. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:48",
+     "text": "Axios: US preparing an initiative to support Lebanese armed forces. Minor",
+     "source": "Axios",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Carried over: Huang clearance revoked, odds of his departure rising (CNBC 13:58), BTC below $50K, CCC yields above 18%",
+     "source": "CNBC",
+     "impact": ""
+    }
+   ]
   }
  ],
  "round_trips": [
@@ -5255,6 +6562,97 @@
    "date": "2026-12-03",
    "entry_why": "Bought a small TQQQ stake after the ISM Services beat (55.8 vs 54.6 est) as the tactical score rose to +0.50 and confirmed the earlier +0.28 reading, with Nasdaq futures +0.47% and chips (SMH) up about 1.8%",
    "exit_why": "End-of-day exit: the engine does not hold tactical TQQQ overnight ahead of Friday morning's 8:30 ET jobs report, so I cancelled the protective stop and sold the whole position near the close"
+  },
+  {
+   "symbol": "SQQQ",
+   "entry_time": "2026-12-04T07:59:43-05:00",
+   "exit_time": "2026-12-04T08:30:36-05:00",
+   "shares": 1.0,
+   "cost": 43.4,
+   "proceeds": 43.15,
+   "entry_n": [
+    76
+   ],
+   "exit_n": [
+    77
+   ],
+   "id": 32,
+   "pnl": -0.25,
+   "pnl_pct": -0.58,
+   "hold_min": 31,
+   "date": "2026-12-04",
+   "entry_why": "Bought 1 SQQQ share premarket at a $43.40 limit: the engine's score hit -0.42 (bear trend plus a bearish premarket), with Nasdaq futures about -1.5% and 0 of 8 mega-cap leaders up after reports that OpenAI is trailing its revenue targets. It is a small 1-share position with the engine's 1.5%…",
+   "exit_why": "Sold the 1 SQQQ share to go flat for the 8:30 ET November jobs report, as the event rule requires; Nasdaq futures bounced on the print, so the hedge was closed for a small loss"
+  },
+  {
+   "symbol": "SQQQ",
+   "entry_time": "2026-12-04T09:00:42-05:00",
+   "exit_time": "2026-12-04T09:31:38-05:00",
+   "shares": 1.0,
+   "cost": 44.0,
+   "proceeds": 43.52,
+   "entry_n": [
+    78
+   ],
+   "exit_n": [
+    79
+   ],
+   "id": 33,
+   "pnl": -0.48,
+   "pnl_pct": -1.08,
+   "hold_min": 31,
+   "date": "2026-12-04",
+   "entry_why": "Bought 1 SQQQ share in premarket after the shock November jobs miss (payrolls -6k): the engine score turned strongly bearish (-0.59) with Nasdaq futures down about 1.5%, chips (SMH) down 2.4% and 0 of 8 mega-cap leaders up",
+   "exit_why": "Sold the 1 SQQQ share at the opening bell because the engine's score flipped to slightly bullish (+0.10) as the Nasdaq bounced off its premarket lows, which is the SQQQ exit signal"
+  },
+  {
+   "symbol": "SQQQ",
+   "entry_time": "2026-12-04T10:13:29-05:00",
+   "exit_time": "2026-12-04T11:55:22-05:00",
+   "shares": 2.0,
+   "cost": 88.99,
+   "proceeds": 87.64,
+   "entry_n": [
+    80,
+    81,
+    82
+   ],
+   "exit_n": [
+    83
+   ],
+   "id": 34,
+   "pnl": -1.35,
+   "pnl_pct": -1.52,
+   "hold_min": 102,
+   "date": "2026-12-04",
+   "entry_why": "Buying about $82 of SQQQ (1 share plus a fractional add) because the engine's bearish score held at -0.52 for a third run, with Nasdaq futures down about 2.2%, only 2 of 8 mega-caps up and chip stocks down over 6% after the NVIDIA 10-Q delay report",
+   "exit_why": "The protective sell-stop on SQQQ triggered as the Nasdaq bounced off its lows, selling 2 shares near $43.82, about 1.5% under the entry, to cap the loss"
+  },
+  {
+   "symbol": "SQQQ",
+   "entry_time": "2026-12-04T10:50:23-05:00",
+   "exit_time": "2026-12-04T15:45:29-05:00",
+   "shares": 2.142371,
+   "cost": 95.23,
+   "proceeds": 95.92,
+   "entry_n": [
+    82,
+    84,
+    85,
+    86,
+    87
+   ],
+   "exit_n": [
+    88,
+    89
+   ],
+   "id": 35,
+   "pnl": 0.69,
+   "pnl_pct": 0.72,
+   "hold_min": 295,
+   "date": "2026-12-04",
+   "entry_why": "Adding about $7 to the SQQQ position because the engine's bearish score strengthened again to -0.57, with Nasdaq futures down about 2.6%, only 2 of 8 mega-caps up and chip stocks down over 6%",
+   "exit_why": "End-of-day flatten: sold all SQQQ before 3:50 PM ET because SQQQ is never held overnight; the engine stayed bearish (score about -0.53, Nasdaq futures -2.8%, 0 of 8 mega-caps up) but the rule comes first"
   }
  ],
  "open_positions": [],
@@ -10435,6 +11833,549 @@
      "source": "CNBC",
      "impact": "",
      "seen": 898
+    }
+   ]
+  },
+  "2026-12-04": {
+   "bot": [
+    {
+     "time": "16:05",
+     "text": "Nasdaq closed Thursday +0.33% at 24,769 (unofficial). S&P +0.08% at 7,407.10. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "16:06",
+     "text": "Rep. Sherman asks the DNI to revoke Huang's security clearance. NVDA headline risk. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "17:46",
+     "text": "Nvidia offers one-time stock awards to some employees after the stock slump. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "17:50",
+     "text": "Trump says he got a call from Warsh (the Fed Chair nominee) ahead of the Fed meeting. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "20:49",
+     "text": "Anthropic will join the Nasdaq-100 under fast-entry rules (Dec 21). This forces index rebalancing selling in the other NDX names; mildly negative for existing weights. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "21:34",
+     "text": "/ 22:05 / 00:01: US futures slide in stages: NQ -1.0%, then -1.6%, then -2.0%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "04:10",
+     "text": "US chip stocks drop premarket on reports that OpenAI trails its internal Q4 revenue targets. NVDA -4.2%, AVGO -3.8%, AMD -5.6%, MU -4.5%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "04:26",
+     "text": "ORCL -5.2% premarket on the OpenAI report. TSLA -2.6%, and the Tesla Chair says there is no SpaceX merger agreement. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "04:00",
+     "text": "IRGC claims 3 tankers hit mines since last night (Gulf risk), yet WTI eased to about $83.5. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "05:13",
+     "text": "BofA upgrades European semis to marketweight. 05:31: ECB's Radev says another hike is \"a real possibility.\" 05:02: OECD raises 2026 US growth to 2.5%. Minor items",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "04:04",
+     "text": "NQ futures -2.12%, ES -0.99% (the overnight low). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 412
+    },
+    {
+     "time": "04:26",
+     "text": "ORCL -5.2% premarket on the OpenAI report, TSLA -2.6%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 412
+    },
+    {
+     "time": "Thu 16:06",
+     "text": "Rep. Sherman asks the DNI to revoke Huang's security clearance. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 412
+    },
+    {
+     "time": "Thu 20:49",
+     "text": "Anthropic will join the Nasdaq-100 on Dec 21 (rebalance selling in the other names). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 412
+    },
+    {
+     "time": "06:03",
+     "text": "FTSE 100 hits an intraday record, +0.6%. Europe is calm, so the shock is US tech-specific. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 412
+    },
+    {
+     "time": "05:35",
+     "text": "CNBC says neoclouds and chip stocks plunge as the WSJ reports OpenAI Q4 revenue weakness. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 474
+    },
+    {
+     "time": "07:01",
+     "text": "Chip stocks slide as the OpenAI revenue report rattles the AI trade ($NVDA $AMD). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 474
+    },
+    {
+     "time": "06:53",
+     "text": "BofA's Hartnett warns that stocks underprice recession risks. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 474
+    },
+    {
+     "time": "07:26",
+     "text": "CNBC says Huang's congressional hearing \"was just the start\" for Nvidia (policy and export overhang). https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 474
+    },
+    {
+     "time": "07:35",
+     "text": "Morgan Stanley cuts large-cap US banks to In-Line (financials, not QQQ). 06:53: Metaplanet may sell up to 15% of its BTC. Minor items",
+     "source": "",
+     "impact": "",
+     "seen": 474
+    },
+    {
+     "time": "08:30",
+     "text": "November NFP -6K (consensus +90K). October was revised to +144K and September to +3K. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 541
+    },
+    {
+     "time": "08:35",
+     "text": "Unemployment rate 4.0% (4.1% expected), AHE 0.2% m/m (0.3% expected), private payrolls 6K (89K expected). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 541
+    },
+    {
+     "time": "09:00",
+     "text": "CNBC says the labor market \"slams on brakes\" as jobs fell by 6,000. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 541
+    },
+    {
+     "time": "08:39",
+     "text": "Fed hike odds hold at 95% despite the shock jobs report. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 541
+    },
+    {
+     "time": "09:00",
+     "text": "NVIDIA expected to delay its 10-Q filing (Semafor). Bearish for NVDA and QQQ. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 541
+    },
+    {
+     "time": "08:33-08:41",
+     "text": "Trump on Huang: \"should still be running company,\" wants the hearings to end. He also says Nvidia's next chip is \"far better than Blackwell.\" Mild support. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 541
+    },
+    {
+     "time": "08:39",
+     "text": "Sen. Cramer says Huang is \"too cozy\" with China. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 541
+    },
+    {
+     "time": "05:35",
+     "text": "Neoclouds and chips plunge as the WSJ reports OpenAI Q4 revenue weakness (the main driver). https:/",
+     "source": "WSJ",
+     "impact": "",
+     "seen": 541
+    },
+    {
+     "time": "09:49",
+     "text": "US stocks extend fall, S&P -1.00%, Nasdaq -2.03%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 595
+    },
+    {
+     "time": "09:39",
+     "text": "NVIDIA slides to two-week lows after report it plans to delay 10-Q, last -7.4%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 595
+    },
+    {
+     "time": "09:39",
+     "text": "Chip stocks fall after report OpenAI is behind internal Q4 revenue targets. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 595
+    },
+    {
+     "time": "09:39",
+     "text": "Tesla chair says SpaceX and Tesla have yet to agree on a merger; SpaceX shares -2%. Minor TSLA negative. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 595
+    },
+    {
+     "time": "09:33",
+     "text": "Nasdaq -1.58% at 24,382.97 after the open; S&P -0.85% at 7,342.96. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 595
+    },
+    {
+     "time": "09:05",
+     "text": "NQ futures extend losses to -1.74% as NVDA falls on the 10-Q report. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 595
+    },
+    {
+     "time": "09:00",
+     "text": "NVIDIA expected to delay its 10-Q filing (Semafor). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 595
+    },
+    {
+     "time": "08:57",
+     "text": "OECD warns an AI sell-off could hamper global growth. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 595
+    },
+    {
+     "time": "08:30",
+     "text": "(earlier): Nov NFP -6K vs ~+90K expected; UE 4.0%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 595
+    },
+    {
+     "time": "09:30",
+     "text": "ECB's Nagel says ECB is \"rather balanced\". No QQQ impact",
+     "source": "",
+     "impact": "",
+     "seen": 595
+    },
+    {
+     "time": "11:00",
+     "text": "CBS says an NVIDIA \"core\" partner is part-owned by China and has links to its military. Bearish NVDA. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 663
+    },
+    {
+     "time": "10:27",
+     "text": "NYT says NVIDIA allegedly ignored warnings of AI chip smuggling to China. Bearish NVDA/semis. https:/",
+     "source": "NYT",
+     "impact": "",
+     "seen": 663
+    },
+    {
+     "time": "10:14",
+     "text": "Oracle 5y CDS widens to a new peak, 384.87 (+21.27bp). AI-capex credit stress. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 663
+    },
+    {
+     "time": "10:28",
+     "text": "Oracle 2036 bond yield at a new peak, 8.91%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 663
+    },
+    {
+     "time": "10:16",
+     "text": "Hassett says Blackwell chips are \"already obsolete\" and the new chip outperforms them. Mixed for NVDA. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 663
+    },
+    {
+     "time": "10:55",
+     "text": "Hassett calls the jobs report \"clear\" and says full employment holds; talks up low rates. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 663
+    },
+    {
+     "time": "10:00",
+     "text": "UMich December sentiment 55.7 (53.2 expected). Mild positive. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 663
+    },
+    {
+     "time": "10:34",
+     "text": "Pentagon to allow Chinese critical minerals despite the Trump ban (Bloomberg). Minor. https:/",
+     "source": "Bloomberg",
+     "impact": "",
+     "seen": 663
+    },
+    {
+     "time": "10:16",
+     "text": "Pakistan offers to mediate US-Iran talks. Minor geopolitical de-escalation",
+     "source": "",
+     "impact": "",
+     "seen": 663
+    },
+    {
+     "time": "",
+     "text": "Earlier: NVDA 10-Q delay (Semafor, 09:00), OpenAI Q4 revenue miss (WSJ), Nov NFP -6K",
+     "source": "WSJ",
+     "impact": "",
+     "seen": 663
+    },
+    {
+     "time": "11:23",
+     "text": "Semafor: NVIDIA likely to delay quarterly filing amid Huang's DC testimony (repeat/update). Bearish NVDA. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 722
+    },
+    {
+     "time": "11:20",
+     "text": "NVIDIA says Huang is working in Santa Clara today; senior leaders to attend TSMC Arizona event. Mild calming. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 722
+    },
+    {
+     "time": "11:02",
+     "text": "CBS: NVIDIA's key Asian distributor VSTECS has Chinese state/military links. Bearish NVDA. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 722
+    },
+    {
+     "time": "11:05",
+     "text": "OpenAI partnership with California for government AI (discounted ChatGPT Enterprise). Minor. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 722
+    },
+    {
+     "time": "10:52",
+     "text": "CNBC: November jobs -6,000, \"shocking\" drop clouds Fed picture. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 722
+    },
+    {
+     "time": "08:57",
+     "text": "CNBC: OECD warns AI sell-off could hamper global growth. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 722
+    },
+    {
+     "time": "08:39",
+     "text": "CNBC: Sen. Cramer says Jensen Huang \"too cozy\" with China. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 722
+    },
+    {
+     "time": "",
+     "text": "Earlier (see 11:03 brief): NYT NVDA smuggling warnings, Oracle CDS 384.87 peak, UMich 55.7 beat",
+     "source": "NYT",
+     "impact": "",
+     "seen": 722
+    },
+    {
+     "time": "12:42",
+     "text": "NVIDIA falls 9% to a session low after Huang testimony and the 10-Q filing delay report. Bearish NVDA/QQQ. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 773
+    },
+    {
+     "time": "12:44",
+     "text": "Dutch PM calls the US chip export controls bill \"exceptionally unwise\" (Politico). Bearish semis/ASML. https:/",
+     "source": "Politico",
+     "impact": "",
+     "seen": 773
+    },
+    {
+     "time": "12:47",
+     "text": "Reports say China tested a satellite-fired weapon against a missile. Geopolitical, minor for now. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 773
+    },
+    {
+     "time": "12:48",
+     "text": "NY Fed Q4 GDP nowcast 2.97% (prev 2.99%). Neutral. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 773
+    },
+    {
+     "time": "12:25",
+     "text": "WEF offers its chair role to ECB's Lagarde, starting H2 March. Minor",
+     "source": "",
+     "impact": "",
+     "seen": 773
+    },
+    {
+     "time": "",
+     "text": "Earlier: November jobs -6K (CNBC, https:/), VSTECS/CBS report, NYT smuggling report, Oracle CDS peak",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 773
+    },
+    {
+     "time": "13:58",
+     "text": "CNBC: odds that Huang departs Nvidia again rise after testimony. Bearish NVDA. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 842
+    },
+    {
+     "time": "12:58",
+     "text": "Huang's US security clearance reportedly revoked (NYT). Bearish NVDA. https:/",
+     "source": "NYT",
+     "impact": "",
+     "seen": 842
+    },
+    {
+     "time": "13:05",
+     "text": "Bitcoin falls below $50,000, -6.44% to $49,357. Risk-off. https:/ and https:/",
+     "source": "",
+     "impact": "",
+     "seen": 842
+    },
+    {
+     "time": "13:25",
+     "text": "CNBC: junk bond yields top 18% as CCC stress grows. Credit risk-off. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 842
+    },
+    {
+     "time": "13:02",
+     "text": "Anthropic and OpenAI face formal EU probes over AI agent escapes (Bloomberg). Mildly bearish for AI. https:/",
+     "source": "Bloomberg",
+     "impact": "",
+     "seen": 842
+    },
+    {
+     "time": "13:27",
+     "text": "Trump says TSMC will invest $265B in US chipmaking and he'll attend the groundbreaking. Supportive for semis. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 842
+    },
+    {
+     "time": "13:23",
+     "text": "Rep. Meeks will call Huang and Teter back to testify in 2027. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 842
+    },
+    {
+     "time": "13:07",
+     "text": "Morgan Stanley says the NSA quantum warning doesn't signal a faster breakthrough. Mild calming. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 842
+    },
+    {
+     "time": "13:58",
+     "text": "Axios: Vance met Qatari and UAE officials on Iran outreach; Araghchi heads to the Doha Forum. Mild de-escalation. https:/",
+     "source": "Axios",
+     "impact": "",
+     "seen": 842
+    },
+    {
+     "time": "14:28",
+     "text": "CNBC: Carl Icahn's stock (IEP) tumbles ~20% on a report that creditors are seeking action. Adds to credit stress. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 902
+    },
+    {
+     "time": "14:08",
+     "text": "CNBC: Tim Cook and Lisa Su join Trump for the TSMC Arizona groundbreaking. Mildly supportive for semis, but no price response. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 902
+    },
+    {
+     "time": "14:35",
+     "text": "Anthropic's Kaplan warns recursive AI self-improvement could trigger a dangerous capability leap. Minor AI sentiment. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 902
+    },
+    {
+     "time": "14:44",
+     "text": "WTI settles -$1.21 at $83.15. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 902
+    },
+    {
+     "time": "14:48",
+     "text": "Axios: US preparing an initiative to support Lebanese armed forces. Minor",
+     "source": "Axios",
+     "impact": "",
+     "seen": 902
+    },
+    {
+     "time": "",
+     "text": "Carried over: Huang clearance revoked, odds of his departure rising (CNBC 13:58), BTC below $50K, CCC yields above 18%",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 902
     }
    ]
   }
