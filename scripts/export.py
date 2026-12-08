@@ -190,10 +190,10 @@ def parse_log():
     snaps = []
     for l in lines:
         d = re.search(r"(\d{4}-\d{2}-\d{2})", l)
-        if not d or "day_open" in l:
+        if not d:
             continue
         tm = re.search(r"(\d{1,2}):(\d{2})\s*ET\b", l)
-        eq = re.search(r"[Ee]quity\s*~?\$?(\d{2,4}(?:\.\d+)?)", l)
+        eq = re.search(r"[Ee]quity(?:/cash)?\s*[:=]?\s*~?\$?(\d{2,4}(?:\.\d+)?)", l)
         if not (tm and eq):
             continue
         v = float(eq.group(1))

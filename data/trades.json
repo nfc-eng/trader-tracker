@@ -5888,6 +5888,849 @@
      "impact": ""
     }
    ]
+  },
+  {
+   "time": "2026-12-07T07:13:24-05:00",
+   "date": "2026-12-07",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 1.0,
+   "price": 45.74,
+   "notional": 45.74,
+   "order_type": "limit",
+   "session": "pre-market",
+   "sleeve": "tactical",
+   "details": "stop check ok - flat. Prior BUY 1 SQQQ lmt 45.40 unfilled (SQQQ ran to 45.72) -> cancelled, confirmed, recorded., limited_margin, not paused, day_open 101.50. Rule D OFF (BEAR, rv20 43%). Engine score -0.543 (>= 0.35 premarket; conviction 0.61 < 0.7 -> 1 sh) -> BUY 1 SQQQ. 70). Placed BUY 1 SQQQ…",
+   "why": "Premarket buy of 1 SQQQ share (score -0.54, bearish): Nasdaq futures are down about 0.6% with chip stocks weak and only 2 of 8 mega-cap leaders up, after Tesla ended SpaceX merger talks and Citi cut its Nvidia target. The earlier 45.40 limit missed as SQQQ rose, so this order uses the current ask",
+   "logged": {
+    "reason": "score -0.543; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.50 (16.9 min old) -> size x0.70 TQQQ / x1.12 SQQQ; PREMARKET session: tactical only, whole-share limit orders (extended_hours); core unchanged",
+    "plain": "Premarket buy of 1 SQQQ share (score -0.54, bearish): Nasdaq futures are down about 0.6% with chip stocks weak and only 2 of 8 mega-cap leaders up, after Tesla ended SpaceX merger talks and Citi cut its Nvidia target. The earlier 45.40 limit missed as SQQQ rose, so this order uses the current ask",
+    "score": -0.543,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.5,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -0.562,
+     "leaders_breadth": 0.25,
+     "vix9d_vix": 1.033,
+     "trend15m": -0.002,
+     "rsi2_15m": 45.377,
+     "premarket_gap": -0.007,
+     "premarket_trend": -0.004,
+     "premarket_reaction": 0
+    },
+    "news": [
+     {
+      "headline": "Citigroup cuts Nvidia price target to $190 from $240",
+      "source": "X @DeItaone",
+      "url": "https://x.com/i/status/2129901041487597723",
+      "time": "2026-12-07T06:29:14-05:00"
+     },
+     {
+      "headline": "Tesla and SpaceX terminate business combination discussions - SEC filing",
+      "source": "X @FirstSquawk",
+      "url": "https://x.com/i/status/2129905660925977076",
+      "time": "2026-12-07T06:47:35-05:00"
+     },
+     {
+      "headline": "Nasdaq 100 futures extend losses; last down 0.5%",
+      "source": "X @DeItaone",
+      "url": "https://x.com/i/status/2129894559077314566",
+      "time": "2026-12-07T06:03:29-05:00"
+     },
+     {
+      "headline": "DOJ investigating Alice Huang for potential foreign agent violations (CBS)",
+      "source": "X",
+      "url": "https://x.com/i/status/2129722098692313568",
+      "time": "2026-12-06T18:38:11-05:00"
+     },
+     {
+      "headline": "Six months in, Kevin Warsh is caught between the Fed he wants and the Fed he has",
+      "source": "X @NickTimiraos",
+      "url": "https://x.com/i/status/2129899670260383861",
+      "time": "2026-12-07T06:23:47-05:00"
+     },
+     {
+      "headline": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
+      "time": "2026-12-07T06:01:00-05:00"
+     }
+    ]
+   },
+   "n": 90,
+   "news": [
+    {
+     "time": "06:08",
+     "text": "CNBC: a US official says China tested a space weapon that can intercept missiles from orbit. Minor geopolitical. https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Other: Alphabet's Wing expands its DoorDash drone tie-up (WSJ); US eases rocket-launch rules (Axios); Le Pen budget comments (France); Bundesbank's Nagel (Bundesbank head) says there is no sign of improvement in prices",
+     "source": "WSJ",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Carried over: the DOJ probe of Nvidia and Alice Huang continues, Nvidia disclosed weak internal controls, and Trump wants rate cuts while the Fed is expected to hike on Wednesday",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-07T08:02:07-05:00",
+   "date": "2026-12-07",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 1.0,
+   "price": 46.12,
+   "notional": 46.12,
+   "order_type": "limit",
+   "session": "pre-market",
+   "sleeve": "tactical",
+   "details": "stop check ok - holding 1 SQQQ (avg 45.74), bid 46.10 above stop; no open orders/stops. not paused, day_open 101.50. Rule D OFF. Engine score -0.596 (research 08:56-brief bearish 0.62, conviction 0.69 < 0.7 -> 1 sh; tactical $49.07) -> ADD-ON BUY 1 SQQQ. Placed BUY 1 SQQQ limit 46.12…",
+   "why": "Premarket add-on of 1 SQQQ share (score -0.60, bearish; research brief bearish 0.62): Nasdaq 100 futures have slid to about -1% and the S&P futures turned negative, with only 2 of 8 mega-cap leaders up and VIX near 22.8",
+   "logged": {
+    "reason": "score -0.596; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.62 (4.8 min old) -> size x0.63 TQQQ / x1.16 SQQQ; PREMARKET session: tactical only, whole-share limit orders (extended_hours); core unchanged",
+    "plain": "Premarket add-on of 1 SQQQ share (score -0.60, bearish; research brief bearish 0.62): Nasdaq 100 futures have slid to about -1% and the S&P futures turned negative, with only 2 of 8 mega-cap leaders up and VIX near 22.8",
+    "score": -0.596,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.62,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -1.011,
+     "leaders_breadth": 0.25,
+     "vix9d_vix": 0.991,
+     "trend15m": -0.003,
+     "rsi2_15m": 30.588,
+     "premarket_gap": -0.01,
+     "premarket_trend": -0.006,
+     "premarket_reaction": 0
+    },
+    "news": [
+     {
+      "headline": "Nvidia shares deepen losses, now down 5.2%",
+      "source": "X @DeItaone",
+      "url": "https://x.com/i/status/2129916939426549784",
+      "time": "2026-12-07T07:32:24-05:00"
+     },
+     {
+      "headline": "Baird cuts Nvidia price target 23% to $154",
+      "source": "X",
+      "url": "https://x.com/i/status/2129917477463245304",
+      "time": "2026-12-07T07:34:33-05:00"
+     },
+     {
+      "headline": "Lynx maintains $135 Nvidia target amid filing delay",
+      "source": "X",
+      "url": "https://x.com/i/status/2129911052959637927",
+      "time": "2026-12-07T07:09:01-05:00"
+     },
+     {
+      "headline": "S&P 500 e-minis turn negative, Nasdaq futures extend fall; down 0.3% and 1%",
+      "source": "X @DeItaone",
+      "url": "https://x.com/i/status/2129922627850670263",
+      "time": "2026-12-07T07:55:01-05:00"
+     },
+     {
+      "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "time": "2026-12-07T07:47:54-05:00"
+     },
+     {
+      "headline": "Cboe Volatility Index hits one-week high at 22.37",
+      "source": "X @DeItaone",
+      "url": "https://x.com/i/status/2129918996518420900",
+      "time": "2026-12-07T07:40:35-05:00"
+     }
+    ]
+   },
+   "n": 91,
+   "news": [
+    {
+     "time": "07:02",
+     "text": "BIS calls the AI market selloff a healthy development (offset)",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "07:37",
+     "text": "Deutsche Bank warns Bitcoin faces pressure from Fed tightening and ETF outflows",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Carried over: the Citi NVDA target cut to $190 (06:29), the DOJ probe of Nvidia and Alice Huang, Nvidia's internal-controls weakness, and a ~97% priced Fed hike Wednesday",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-07T10:06:43-05:00",
+   "date": "2026-12-07",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 2.0,
+   "price": 46.28,
+   "notional": 92.56,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "stop check ok - held 2 SQQQ (avg 45.93), bid 46.26 above stop 45.24. Engine score +0.153 (from +0.026) -> TACTICAL exit SQQQ (score >= +0.10). Cancelled broker sell-stop (confirmed cancelled, recorded), then SELL 2 SQQQ limit 46.26 gfd regular, APPROVED, (quote), placed id, filled 2 @ 46.28,…",
+   "why": "Sold the 2 SQQQ shares because the engine's score flipped from bearish to slightly bullish (+0.15) as the Nasdaq bounced off its lows, which is its exit signal; this locks in a small gain from the morning entry",
+   "logged": {
+    "reason": "score +0.153; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.66 (10.2 min old) -> size x0.60 TQQQ / x1.17 SQQQ; TACTICAL exit SQQQ: score +0.15 >= 0.1",
+    "plain": "Sold the 2 SQQQ shares because the engine's score flipped from bearish to slightly bullish (+0.15) as the Nasdaq bounced off its lows, which is its exit signal; this locks in a small gain from the morning entry",
+    "score": 0.153,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.66,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": -1.38,
+     "leaders_breadth": 0.625,
+     "vix9d_vix": 1.11,
+     "trend15m": -0.006,
+     "vwap": 0.003,
+     "orb30": 0.0,
+     "rsi2_15m": 5.19,
+     "intraday_mom": 0.001
+    },
+    "news": [
+     {
+      "headline": "Nvidia shares fall 6.6% at the open after falling 7.7% the previous week",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/i/status/2129947060400996852",
+      "time": "2026-12-07T09:32:06-05:00"
+     },
+     {
+      "headline": "Nasdaq down 1.26% at 23,881.86 after the open; Dow up 0.10%",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/i/status/2129947681636388889",
+      "time": "2026-12-07T09:34:34-05:00"
+     },
+     {
+      "headline": "CoreWeave prices $3.0 billion offering (7M shares at $60)",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/i/status/2129933641778442426",
+      "time": "2026-12-07T08:38:47-05:00"
+     },
+     {
+      "headline": "Baird cuts Nvidia price target 23% to $154, warns on restricted China revenue",
+      "source": "X",
+      "url": "https://x.com/i/status/2129917477463245304",
+      "time": "2026-12-07T07:34:33-05:00"
+     },
+     {
+      "headline": "Lynx warns of more Nvidia downside after reported failure to file quarterly report on time",
+      "source": "X",
+      "url": "https://x.com/i/status/2129911052959637927",
+      "time": "2026-12-07T07:09:01-05:00"
+     },
+     {
+      "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "time": "2026-12-07T09:47:01-05:00"
+     }
+    ]
+   },
+   "n": 92,
+   "result": {
+    "pnl": 0.7,
+    "pnl_pct": 0.76,
+    "rt": 36
+   },
+   "news": [
+    {
+     "time": "09:09",
+     "text": "Saudi-led coalition intercepts a Houthi drone. 09:53: Russia data-centre decree (asset seizure risk). Low QQQ impact",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:00-09:48",
+     "text": "De Cos ECB hearing (forward guidance must be conditional, AI could weigh on employment). Low impact",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Carried over: CoreWeave's $3B plus $4.3B loan financing, NVDA target cuts and the reported late 10-Q (unconfirmed), the DOJ probe, Tesla-SpaceX talks ended, and a 25bp Fed hike Wednesday ~97% priced",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-07T10:53:20-05:00",
+   "date": "2026-12-07",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 1.0,
+   "price": 46.729,
+   "notional": 46.73,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "GAP since 10:37 ET (16 min). Stop check n/a - flat at start; no open orders/stops. BP = cash, not paused, day_open 101.50. Rule D OFF. Engine score -0.374 (ref -0.055 15.7 min ago, confirmed) -> TACTICAL entry SQQQ $60.50 (bear trend + bear intraday; research bearish conf 0.66, SQQQ x1.17). Leg…",
+   "why": "Buying SQQQ (bet on Nasdaq falling) because the tactical score dropped to -0.37 with QQQ down about 1.5%, Nasdaq futures -1.3% and a bearish research brief, confirmed by the prior run",
+   "logged": {
+    "reason": "score -0.374; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.66 (57.0 min old) -> size x0.60 TQQQ / x1.17 SQQQ; TACTICAL entry SQQQ (bear trend + bear intraday): score -0.37",
+    "plain": "Buying SQQQ (bet on Nasdaq falling) because the tactical score dropped to -0.37 with QQQ down about 1.5%, Nasdaq futures -1.3% and a bearish research brief, confirmed by the prior run",
+    "score": -0.374,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.66,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": -1.324,
+     "leaders_breadth": 0.625,
+     "vix9d_vix": 1.104,
+     "trend15m": -0.007,
+     "vwap": -0.002,
+     "orb30": 0.0,
+     "rsi2_15m": 27.115,
+     "intraday_mom": -0.004
+    },
+    "news": [
+     {
+      "headline": "Nvidia shares fall 6.6% at the open after falling 7.7% the previous week",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/i/status/2129947060400996852",
+      "time": "2026-12-07T09:32:06-05:00"
+     },
+     {
+      "headline": "Nasdaq down 1.26% at 23,881.86 after the open; Dow up 0.10%",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/i/status/2129947681636388889",
+      "time": "2026-12-07T09:34:34-05:00"
+     },
+     {
+      "headline": "CoreWeave prices $3.0 billion offering (7M shares at $60)",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/i/status/2129933641778442426",
+      "time": "2026-12-07T08:38:47-05:00"
+     },
+     {
+      "headline": "Baird cuts Nvidia price target 23% to $154, warns on restricted China revenue",
+      "source": "X",
+      "url": "https://x.com/i/status/2129917477463245304",
+      "time": "2026-12-07T07:34:33-05:00"
+     },
+     {
+      "headline": "Lynx warns of more Nvidia downside after reported failure to file quarterly report on time",
+      "source": "X",
+      "url": "https://x.com/i/status/2129911052959637927",
+      "time": "2026-12-07T07:09:01-05:00"
+     },
+     {
+      "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "time": "2026-12-07T09:47:01-05:00"
+     }
+    ]
+   },
+   "n": 93,
+   "news": [
+    {
+     "time": "09:09",
+     "text": "Saudi-led coalition intercepts a Houthi drone. 09:53: Russia data-centre decree (asset seizure risk). Low QQQ impact",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:00-09:48",
+     "text": "De Cos ECB hearing (forward guidance must be conditional, AI could weigh on employment). Low impact",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Carried over: CoreWeave's $3B plus $4.3B loan financing, NVDA target cuts and the reported late 10-Q (unconfirmed), the DOJ probe, Tesla-SpaceX talks ended, and a 25bp Fed hike Wednesday ~97% priced",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-07T10:54:10-05:00",
+   "date": "2026-12-07",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.292161,
+   "price": 46.755,
+   "notional": 13.66,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "GAP since 10:37 ET (16 min). Stop check n/a - flat at start; no open orders/stops. BP = cash, not paused, day_open 101.50. Rule D OFF. Engine score -0.374 (ref -0.055 15.7 min ago, confirmed) -> TACTICAL entry SQQQ $60.50 (bear trend + bear intraday; research bearish conf 0.66, SQQQ x1.17). Leg…",
+   "why": "Buying SQQQ (bet on Nasdaq falling) because the tactical score dropped to -0.37 with QQQ down about 1.5%, Nasdaq futures -1.3% and a bearish research brief, confirmed by the prior run",
+   "logged": {
+    "reason": "score -0.374; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.66 (57.0 min old) -> size x0.60 TQQQ / x1.17 SQQQ; TACTICAL entry SQQQ (bear trend + bear intraday): score -0.37",
+    "plain": "Buying SQQQ (bet on Nasdaq falling) because the tactical score dropped to -0.37 with QQQ down about 1.5%, Nasdaq futures -1.3% and a bearish research brief, confirmed by the prior run",
+    "score": -0.374,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.66,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": -1.324,
+     "leaders_breadth": 0.625,
+     "vix9d_vix": 1.104,
+     "trend15m": -0.007,
+     "vwap": -0.002,
+     "orb30": 0.0,
+     "rsi2_15m": 27.115,
+     "intraday_mom": -0.004
+    },
+    "news": [
+     {
+      "headline": "Nvidia shares fall 6.6% at the open after falling 7.7% the previous week",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/i/status/2129947060400996852",
+      "time": "2026-12-07T09:32:06-05:00"
+     },
+     {
+      "headline": "Nasdaq down 1.26% at 23,881.86 after the open; Dow up 0.10%",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/i/status/2129947681636388889",
+      "time": "2026-12-07T09:34:34-05:00"
+     },
+     {
+      "headline": "CoreWeave prices $3.0 billion offering (7M shares at $60)",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/i/status/2129933641778442426",
+      "time": "2026-12-07T08:38:47-05:00"
+     },
+     {
+      "headline": "Baird cuts Nvidia price target 23% to $154, warns on restricted China revenue",
+      "source": "X",
+      "url": "https://x.com/i/status/2129917477463245304",
+      "time": "2026-12-07T07:34:33-05:00"
+     },
+     {
+      "headline": "Lynx warns of more Nvidia downside after reported failure to file quarterly report on time",
+      "source": "X",
+      "url": "https://x.com/i/status/2129911052959637927",
+      "time": "2026-12-07T07:09:01-05:00"
+     },
+     {
+      "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "time": "2026-12-07T09:47:01-05:00"
+     }
+    ]
+   },
+   "n": 94,
+   "news": [
+    {
+     "time": "09:09",
+     "text": "Saudi-led coalition intercepts a Houthi drone. 09:53: Russia data-centre decree (asset seizure risk). Low QQQ impact",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:00-09:48",
+     "text": "De Cos ECB hearing (forward guidance must be conditional, AI could weigh on employment). Low impact",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Carried over: CoreWeave's $3B plus $4.3B loan financing, NVDA target cuts and the reported late 10-Q (unconfirmed), the DOJ probe, Tesla-SpaceX talks ended, and a 25bp Fed hike Wednesday ~97% priced",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-07T11:27:32-05:00",
+   "date": "2026-12-07",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.332938,
+   "price": 47.1558,
+   "notional": 15.7,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Stop check OK: 1.292161 SQQQ (avg 46.74), bid 47.09 > stop 46.03; stop open. BP = cash, not paused, day_open 101.50. Rule D OFF. Engine score -0.472 (from -0.361) -> TACTICAL add-on BUY SQQQ market $15.70 (research bearish conf 0.66, SQQQ x1.17). 10/47.11), id filled 0.332938 @ 47.1558,…",
+   "why": "Added $15.70 of SQQQ to the existing position as the bearish tactical score strengthened to -0.47, with Nasdaq futures down about 1.5% and chips weak",
+   "logged": {
+    "reason": "score -0.472; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.66 (27.3 min old) -> size x0.60 TQQQ / x1.17 SQQQ",
+    "plain": "Added $15.70 of SQQQ to the existing position as the bearish tactical score strengthened to -0.47, with Nasdaq futures down about 1.5% and chips weak",
+    "score": -0.472,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.66,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -1.539,
+     "leaders_breadth": 0.625,
+     "vix9d_vix": 1.103,
+     "trend15m": -0.007,
+     "vwap": -0.003,
+     "orb30": 0,
+     "rsi2_15m": 10.777,
+     "intraday_mom": -0.006
+    },
+    "news": [
+     {
+      "headline": "Anthropic shares fall 5.4% as CEO backs a coordinated global AI pause",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/i/status/2129952945022107676",
+      "time": "2026-12-07T09:55:29-05:00"
+     },
+     {
+      "headline": "Iran's navy says oil tanker catches fire after hitting mine in eastern Strait of Hormuz (Fars)",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/i/status/2129954943490781471",
+      "time": "2026-12-07T10:03:25-05:00"
+     },
+     {
+      "headline": "Araghchi: if the US meets Iran's demands, the Strait of Hormuz will be reopened immediately and negotiations will resume",
+      "source": "LiveSquawk (X)",
+      "url": "https://x.com/i/status/2129966816663323074",
+      "time": "2026-12-07T10:50:36-05:00"
+     },
+     {
+      "headline": "Nvidia shares fall 6.6% at the open after falling 7.7% the previous week",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/i/status/2129947060400996852",
+      "time": "2026-12-07T09:32:06-05:00"
+     },
+     {
+      "headline": "Nasdaq down 1.26% at 23,881.86 after the open; Dow up 0.10%",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/i/status/2129947681636388889",
+      "time": "2026-12-07T09:34:34-05:00"
+     },
+     {
+      "headline": "CoreWeave prices $3.0 billion offering (7M shares at $60)",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/i/status/2129933641778442426",
+      "time": "2026-12-07T08:38:47-05:00"
+     }
+    ]
+   },
+   "n": 95,
+   "news": [
+    {
+     "time": "10:00",
+     "text": "EM saw $22.8B in foreign outflows in November. 09:54: Russia data-centre decree (asset seizure risk). Low QQQ impact",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:32",
+     "text": "(CNBC): NYC Council to consider prediction-market bills at a Dec. 14 hearing. No market impact",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Carried over: NVDA -6.6% at the open on target cuts, a reported late 10-Q (unconfirmed) and the DOJ probe; CoreWeave's dilutive financing; Tesla-SpaceX talks ended; a 25bp Fed hike Wednesday ~97% priced",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-07T12:34:22-05:00",
+   "date": "2026-12-07",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.442171,
+   "price": 47.425,
+   "notional": 20.97,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Stop check OK first: 1.625099 SQQQ (avg 46.82), bid 47.30 > stop 46.12. BP = cash, not paused, day_open 101.50. Rule D OFF. Engine score -0.645 (from -0.432; trend15m -0.6%, below VWAP, ORB30 -1, intraday mom -0.73%; research bearish conf 0.60, SQQQ x1.15) -> ADD-ON BUY SQQQ $20.97 market. order…",
+   "why": "Added about $21 of SQQQ to the existing position as the tactical score fell to -0.65 with Nasdaq futures down 1.8% and the bearish research brief; the stop stays 1.5% under the average cost",
+   "logged": {
+    "reason": "score -0.645; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.60 (36.0 min old) -> size x0.64 TQQQ / x1.15 SQQQ",
+    "plain": "Added about $21 of SQQQ to the existing position as the tactical score fell to -0.65 with Nasdaq futures down 1.8% and the bearish research brief; the stop stays 1.5% under the average cost",
+    "score": -0.645,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.6,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -1.769,
+     "leaders_breadth": 0.625,
+     "vix9d_vix": 1.103,
+     "trend15m": -0.006,
+     "vwap": -0.004,
+     "orb30": -1,
+     "rsi2_15m": 22.067,
+     "intraday_mom": -0.007
+    },
+    "news": [
+     {
+      "headline": "United Fidelity Bank ($5.9B assets) collapses on apartment loans, largest US bank failure since 2024",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/i/status/2129970654430851126",
+      "time": "2026-12-07T11:05:51-05:00"
+     },
+     {
+      "headline": "NY Fed: 1-year inflation expectations fall to 3.49% in November (est 3.70%, prev 3.91%)",
+      "source": "LiveSquawk (X)",
+      "url": "https://x.com/i/status/2129969521301537155",
+      "time": "2026-12-07T11:01:21-05:00"
+     },
+     {
+      "headline": "Nvidia, OpenAI and Microsoft join forces to make AI agents more useful",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/i/status/2129976930531512417",
+      "time": "2026-12-07T11:30:47-05:00"
+     },
+     {
+      "headline": "Anthropic shares fall 5.4% as CEO backs a coordinated global AI pause",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/i/status/2129952945022107676",
+      "time": "2026-12-07T09:55:29-05:00"
+     },
+     {
+      "headline": "Nvidia shares fall 6.6% at the open after falling 7.7% the previous week",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/i/status/2129947060400996852",
+      "time": "2026-12-07T09:32:06-05:00"
+     },
+     {
+      "headline": "The Fed is likely to raise interest rates on Dec. 9",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+      "time": "2026-12-07T11:23:00-05:00"
+     }
+    ]
+   },
+   "n": 96,
+   "news": [
+    {
+     "time": "11:23",
+     "text": "(CNBC): The Fed is likely to raise rates on Dec. 9. https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Other: NATO's Rutte on Ukraine talks; Audi job cuts; Europe mixed (DAX -0.49%)",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Carried over: NVDA down ~6% (target cuts, a reported late 10-Q that is unconfirmed, the DOJ probe), Anthropic's CEO backing a global AI pause, the Hormuz tanker mine and Iran's demands, CoreWeave's dilutive financing, and a 25bp Fed hike ~9",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-07T15:45:08-05:00",
+   "date": "2026-12-07",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 2.0,
+   "price": 47.07,
+   "notional": 94.14,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "(regular, EOD run, eod_run true): Stop check OK: 2.06727 SQQQ (avg 46.95), bid 47.03 > stop 46.25. Engine: score -0.368, 'SQQQ must be flat by 3:50 PM ET' -> flatten. Cancelled broker sell-stop (confirmed cancelled, recorded). Sold 2 SQQQ limit @47.05 -> order filled 2 @ 47.07, recorded.…",
+   "why": "End-of-day flatten: sold 2 SQQQ shares at 47.07 because SQQQ is never held overnight; the bearish trade (Nasdaq futures about -1.9%, semis -4%) closed at a small gain",
+   "logged": {
+    "reason": "score -0.368; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias -1 conf 0.63 (52.6 min old) -> size x0.62 TQQQ / x1.16 SQQQ; SQQQ must be flat by 3:50 PM ET — never overnight",
+    "plain": "End-of-day flatten: sold 2 SQQQ shares at 47.07 because SQQQ is never held overnight; the bearish trade (Nasdaq futures about -1.9%, semis -4%) closed at a small gain",
+    "score": -0.368,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.63,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -1.877,
+     "leaders_breadth": 0.625,
+     "vix9d_vix": 1.09,
+     "trend15m": -0.003,
+     "vwap": -0.001,
+     "orb30": 0,
+     "rsi2_15m": 64.842,
+     "intraday_mom": -0.005
+    },
+    "news": [
+     {
+      "headline": "US crude oil futures settle at $81.59, down 1.88%",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/i/status/2130025699721552000",
+      "time": "2026-12-07T14:44:35-05:00"
+     },
+     {
+      "headline": "AMD is under scrutiny over China, but analysts say it's not another Nvidia",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+      "time": "2026-12-07T14:34:51-05:00"
+     },
+     {
+      "headline": "CBS: Chinese filings show secret 2020 Nvidia agreement helping state firms bypass US export controls",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/i/status/2129997591538794582",
+      "time": "2026-12-07T12:52:53-05:00"
+     },
+     {
+      "headline": "IRGC Navy: three oil tankers exploded after hitting naval mines in the Strait of Hormuz",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/i/status/2129997576686678374",
+      "time": "2026-12-07T12:52:50-05:00"
+     },
+     {
+      "headline": "VP Vance: Nvidia's Huang isn't and hasn't been under investigation; urges stronger export controls",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/i/status/2130009517757022555",
+      "time": "2026-12-07T13:40:17-05:00"
+     },
+     {
+      "headline": "The Fed is likely to raise interest rates on Dec. 9",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+      "time": "2026-12-07T13:39:32-05:00"
+     }
+    ]
+   },
+   "n": 97,
+   "result": {
+    "pnl": 0.24,
+    "pnl_pct": 0.25,
+    "rt": 37
+   },
+   "news": [
+    {
+     "time": "14:35",
+     "text": "CNBC says AMD is under scrutiny over China, though analysts say it's \"not another Nvidia\". Chip export-control overhang. https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "14:17",
+     "text": "(CNBC update): SpaceX and Tesla end merger talks. TSLA is still the worst leader. https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Carried over: three tankers hit by mines in Hormuz (12:52), the CBS report on a secret 2020 Nvidia-China arrangement (12:52), Vance saying Huang is not under investigation (13:40), the 3-year auction stop-through, shutdown rhetoric, the Uni",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-07T15:45:34-05:00",
+   "date": "2026-12-07",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 0.06727,
+   "price": 46.995,
+   "notional": 3.16,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "(regular, EOD run, eod_run true): Stop check OK: 2.06727 SQQQ (avg 46.95), bid 47.03 > stop 46.25. Engine: score -0.368, 'SQQQ must be flat by 3:50 PM ET' -> flatten. Cancelled broker sell-stop (confirmed cancelled, recorded). Sold 2 SQQQ limit @47.05 -> order filled 2 @ 47.07, recorded.…",
+   "why": "End-of-day flatten: sold the 0.067 fractional SQQQ remainder at market so nothing is held overnight in SQQQ",
+   "logged": {
+    "reason": "score -0.368; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias -1 conf 0.63 (52.6 min old) -> size x0.62 TQQQ / x1.16 SQQQ; SQQQ must be flat by 3:50 PM ET — never overnight",
+    "plain": "End-of-day flatten: sold the 0.067 fractional SQQQ remainder at market so nothing is held overnight in SQQQ",
+    "score": -0.368,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.63,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -1.877,
+     "leaders_breadth": 0.625,
+     "vix9d_vix": 1.09,
+     "trend15m": -0.003,
+     "vwap": -0.001,
+     "orb30": 0,
+     "rsi2_15m": 64.842,
+     "intraday_mom": -0.005
+    },
+    "news": [
+     {
+      "headline": "US crude oil futures settle at $81.59, down 1.88%",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/i/status/2130025699721552000",
+      "time": "2026-12-07T14:44:35-05:00"
+     },
+     {
+      "headline": "AMD is under scrutiny over China, but analysts say it's not another Nvidia",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+      "time": "2026-12-07T14:34:51-05:00"
+     },
+     {
+      "headline": "CBS: Chinese filings show secret 2020 Nvidia agreement helping state firms bypass US export controls",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/i/status/2129997591538794582",
+      "time": "2026-12-07T12:52:53-05:00"
+     },
+     {
+      "headline": "IRGC Navy: three oil tankers exploded after hitting naval mines in the Strait of Hormuz",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/i/status/2129997576686678374",
+      "time": "2026-12-07T12:52:50-05:00"
+     },
+     {
+      "headline": "VP Vance: Nvidia's Huang isn't and hasn't been under investigation; urges stronger export controls",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/i/status/2130009517757022555",
+      "time": "2026-12-07T13:40:17-05:00"
+     },
+     {
+      "headline": "The Fed is likely to raise interest rates on Dec. 9",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+      "time": "2026-12-07T13:39:32-05:00"
+     }
+    ]
+   },
+   "n": 98,
+   "result": {
+    "pnl": 0.24,
+    "pnl_pct": 0.25,
+    "rt": 37
+   },
+   "news": [
+    {
+     "time": "14:35",
+     "text": "CNBC says AMD is under scrutiny over China, though analysts say it's \"not another Nvidia\". Chip export-control overhang. https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "14:17",
+     "text": "(CNBC update): SpaceX and Tesla end merger talks. TSLA is still the worst leader. https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Carried over: three tankers hit by mines in Hormuz (12:52), the CBS report on a secret 2020 Nvidia-China arrangement (12:52), Vance saying Huang is not under investigation (13:40), the 3-year auction stop-through, shutdown rhetoric, the Uni",
+     "source": "",
+     "impact": ""
+    }
+   ]
   }
  ],
  "round_trips": [
@@ -6653,6 +7496,53 @@
    "date": "2026-12-04",
    "entry_why": "Adding about $7 to the SQQQ position because the engine's bearish score strengthened again to -0.57, with Nasdaq futures down about 2.6%, only 2 of 8 mega-caps up and chip stocks down over 6%",
    "exit_why": "End-of-day flatten: sold all SQQQ before 3:50 PM ET because SQQQ is never held overnight; the engine stayed bearish (score about -0.53, Nasdaq futures -2.8%, 0 of 8 mega-caps up) but the rule comes first"
+  },
+  {
+   "symbol": "SQQQ",
+   "entry_time": "2026-12-07T07:13:24-05:00",
+   "exit_time": "2026-12-07T10:06:43-05:00",
+   "shares": 2.0,
+   "cost": 91.86,
+   "proceeds": 92.56,
+   "entry_n": [
+    90,
+    91
+   ],
+   "exit_n": [
+    92
+   ],
+   "id": 36,
+   "pnl": 0.7,
+   "pnl_pct": 0.76,
+   "hold_min": 173,
+   "date": "2026-12-07",
+   "entry_why": "Premarket buy of 1 SQQQ share (score -0.54, bearish): Nasdaq futures are down about 0.6% with chip stocks weak and only 2 of 8 mega-cap leaders up, after Tesla ended SpaceX merger talks and Citi cut its Nvidia target. The earlier 45.40 limit missed as SQQQ rose, so this order uses the current ask",
+   "exit_why": "Sold the 2 SQQQ shares because the engine's score flipped from bearish to slightly bullish (+0.15) as the Nasdaq bounced off its lows, which is its exit signal; this locks in a small gain from the morning entry"
+  },
+  {
+   "symbol": "SQQQ",
+   "entry_time": "2026-12-07T10:53:20-05:00",
+   "exit_time": "2026-12-07T15:45:08-05:00",
+   "shares": 2.06727,
+   "cost": 97.06,
+   "proceeds": 97.3,
+   "entry_n": [
+    93,
+    94,
+    95,
+    96
+   ],
+   "exit_n": [
+    97,
+    98
+   ],
+   "id": 37,
+   "pnl": 0.24,
+   "pnl_pct": 0.25,
+   "hold_min": 292,
+   "date": "2026-12-07",
+   "entry_why": "Buying SQQQ (bet on Nasdaq falling) because the tactical score dropped to -0.37 with QQQ down about 1.5%, Nasdaq futures -1.3% and a bearish research brief, confirmed by the prior run",
+   "exit_why": "End-of-day flatten: sold 2 SQQQ shares at 47.07 because SQQQ is never held overnight; the bearish trade (Nasdaq futures about -1.9%, semis -4%) closed at a small gain"
   }
  ],
  "open_positions": [],
@@ -12376,6 +13266,570 @@
      "source": "CNBC",
      "impact": "",
      "seen": 902
+    }
+   ]
+  },
+  "2026-12-07": {
+   "bot": [
+    {
+     "time": "Sat 18:38",
+     "text": "DOJ investigating Alice Huang for potential foreign-agent violations (CBS via X). Bearish NVDA. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "Sat 11:06-12:57",
+     "text": "AG Blanche: no evidence of a crime by Huang/Nvidia, but the investigation continues; not aware of any pardon offer. Sen. Warner calls Huang's claim he was unaware of chip leakage \"completely not credible.\" Mixed, slightly less bad. https:/,",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "Fri 23:45",
+     "text": "Nvidia reported material weaknesses in internal controls (communication/info sharing) and is reviewing controlled-product shipments in Taiwan; says past financials are unaffected. Bearish NVDA. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "Fri 19:21",
+     "text": "Axios: Trump allies fear the Nvidia fallout could escalate to impeachment proceedings. Political risk",
+     "source": "Axios",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "Sat 10:38-12:23",
+     "text": "Trump demands a big Fed rate cut, \"no real inflation.\" The Fed is still expected to HIKE Wed. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "Mon 04:08",
+     "text": "US futures: NQ -0.5%, ES -0.1% (down from NQ -1.1% at 20:08 Sun). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "Mon 04:44",
+     "text": "Morgan Stanley's Wilson expects the Fed meeting to support a stock rebound. Mild bullish. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "Mon 04:50",
+     "text": "Global markets fluctuate as Nvidia concerns weigh on AI stocks ahead of the Fed. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "Mon 05:31",
+     "text": "FT: Amazon among investors putting more than $10B into Blue Origin at a $140B valuation. Minor for AMZN. https:/",
+     "source": "FT",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "",
+     "text": "Other: Eurozone Q3 GDP in line at 0.4% q/q; Sentix 0.7 vs 1.9 est. Kremlin says no Ukraine talks before year-end. CNBC: BTC rebounds past $48K. Wall St begins 23-hour trading (FT)",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "06:29",
+     "text": "Citigroup cuts its NVDA price target to $190 from $240. Bearish NVDA/semis. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 416
+    },
+    {
+     "time": "06:47",
+     "text": "Tesla and SpaceX end business-combination talks; Tesla's special committee is dissolved (SEC filing). Bearish TSLA, now the worst leader. SpaceX shares are up 2.6% premarket. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 416
+    },
+    {
+     "time": "06:23",
+     "text": "Timiraos: Warsh, six months in as Fed Chair, is caught between the Fed he wants and the Fed he has (less forward guidance). Relevant to Wednesday's communication risk. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 416
+    },
+    {
+     "time": "06:03",
+     "text": "Nasdaq 100 futures extend losses, last down 0.5%. Since then they have recovered to about -0.2%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 416
+    },
+    {
+     "time": "06:01",
+     "text": "CNBC: asset managers bet big on the dollar; the surprise jobs miss could upend that trade. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 416
+    },
+    {
+     "time": "06:08",
+     "text": "CNBC: a US official says China tested a space weapon that can intercept missiles from orbit. Minor geopolitical. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 416
+    },
+    {
+     "time": "",
+     "text": "Other: Alphabet's Wing expands its DoorDash drone tie-up (WSJ); US eases rocket-launch rules (Axios); Le Pen budget comments (France); Bundesbank's Nagel (Bundesbank head) says there is no sign of improvement in prices",
+     "source": "WSJ",
+     "impact": "",
+     "seen": 416
+    },
+    {
+     "time": "",
+     "text": "Carried over: the DOJ probe of Nvidia and Alice Huang continues, Nvidia disclosed weak internal controls, and Trump wants rate cuts while the Fed is expected to hike on Wednesday",
+     "source": "",
+     "impact": "",
+     "seen": 416
+    },
+    {
+     "time": "07:32",
+     "text": "NVIDIA shares deepen losses, now down 5.2%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:34",
+     "text": "Baird cuts its NVDA target 23% to $154 from $200 (Neutral) and warns about restricted China revenue. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:09",
+     "text": "Lynx keeps a $135 NVDA target and warns of more downside after Nvidia's reported failure to file its quarterly report on time. A filing delay would add to the controls/probe overhang. Treat it as reported, not confirmed. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:06",
+     "text": "Tesla shares slide 8.7% after the SpaceX merger talks ended; SpaceX says they failed to agree on price (07:31). SpaceX shares turned negative at 07:43. CNBC: https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:40",
+     "text": "Cboe VIX hits a one-week high, last up 0.7 at 22.37. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:52-07:55",
+     "text": "Nasdaq 100 futures extend declines to 1.1%; S&P e-minis turn negative. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:09",
+     "text": "Morgan Stanley's Wilson is the most bullish on US stocks since April (offset). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:02",
+     "text": "BIS calls the AI market selloff a healthy development (offset)",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:37",
+     "text": "Deutsche Bank warns Bitcoin faces pressure from Fed tightening and ETF outflows",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "",
+     "text": "Carried over: the Citi NVDA target cut to $190 (06:29), the DOJ probe of Nvidia and Alice Huang, Nvidia's internal-controls weakness, and a ~97% priced Fed hike Wednesday",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "08:11",
+     "text": "CoreWeave files for a large stock and warrant offering; shares plunge 10% premarket. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 543
+    },
+    {
+     "time": "08:18",
+     "text": "Jane Street invests an additional $3B in CoreWeave. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 543
+    },
+    {
+     "time": "08:24-08:32",
+     "text": "CRWV trims losses to -5.3%, then -2%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 543
+    },
+    {
+     "time": "08:38-08:42",
+     "text": "CoreWeave prices a $3.0B offering (7M shares at $60), a $4.3B delayed-draw term loan and warrants on 50M shares at $95; reiterates FY rev $13.0-13.3B (est $13.14B); capex $37-39B vs est $33.1B; >$1.5B prepayments from a new customer. https:",
+     "source": "",
+     "impact": "",
+     "seen": 543
+    },
+    {
+     "time": "08:01",
+     "text": "Strategy (MSTR) buys 500 BTC at ~$48,270. Minor",
+     "source": "",
+     "impact": "",
+     "seen": 543
+    },
+    {
+     "time": "08:27-09:00",
+     "text": "De Cos's ECB presidency hearing: ready to act to defend price stability, supply shocks larger and more frequent, AI could give the largest productivity boost. Little QQQ impact",
+     "source": "",
+     "impact": "",
+     "seen": 543
+    },
+    {
+     "time": "08:46",
+     "text": "(CNBC RSS): SpaceX and Tesla terminate merger talks (carried over; TSLA was -8.7% earlier). https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 543
+    },
+    {
+     "time": "",
+     "text": "Carried over: NVDA down 5%+ premarket on target cuts (Baird $154, Citi $190), a reported late 10-Q (unconfirmed), the DOJ probe and internal-controls weakness; a 25bp Fed hike Wednesday ~97% priced",
+     "source": "",
+     "impact": "",
+     "seen": 543
+    },
+    {
+     "time": "09:32",
+     "text": "Nvidia shares fall 6.6% after falling 7.7% the previous week. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 596
+    },
+    {
+     "time": "09:34",
+     "text": "Nasdaq -1.26% at 23,881.86 after the open; Dow +0.10%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 596
+    },
+    {
+     "time": "09:02",
+     "text": "Verizon to buy Fidium for about $6.5B; Array sells C-band licenses to Verizon for $1.5B. Minor for QQQ",
+     "source": "",
+     "impact": "",
+     "seen": 596
+    },
+    {
+     "time": "09:04",
+     "text": "Timiraos thread on the Fed Chair selection (Warsh pick context). No new decision",
+     "source": "",
+     "impact": "",
+     "seen": 596
+    },
+    {
+     "time": "09:06",
+     "text": "Meta's Muse now available in the EU. Small META positive",
+     "source": "",
+     "impact": "",
+     "seen": 596
+    },
+    {
+     "time": "09:09",
+     "text": "Saudi-led coalition intercepts a Houthi drone. 09:53: Russia data-centre decree (asset seizure risk). Low QQQ impact",
+     "source": "",
+     "impact": "",
+     "seen": 596
+    },
+    {
+     "time": "09:00-09:48",
+     "text": "De Cos ECB hearing (forward guidance must be conditional, AI could weigh on employment). Low impact",
+     "source": "",
+     "impact": "",
+     "seen": 596
+    },
+    {
+     "time": "",
+     "text": "Carried over: CoreWeave's $3B plus $4.3B loan financing, NVDA target cuts and the reported late 10-Q (unconfirmed), the DOJ probe, Tesla-SpaceX talks ended, and a 25bp Fed hike Wednesday ~97% priced",
+     "source": "",
+     "impact": "",
+     "seen": 596
+    },
+    {
+     "time": "09:55",
+     "text": "Anthropic shares fall 5.4% to $119.14 after CEO Amodei backs a coordinated global AI pause (it must include China and be verifiable, no unilateral pause) and pledges to push for stronger AI regulation. Negative for AI sentiment. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 660
+    },
+    {
+     "time": "10:03",
+     "text": "Iran's navy says an oil tanker caught fire after hitting a mine in the eastern Strait of Hormuz (Fars). 10:28: UKMTO reports no vessel damage or environmental impact, and the crew is safe. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 660
+    },
+    {
+     "time": "10:36",
+     "text": "Iran's nuclear chief says the Supreme Leader has not authorized nuclear negotiations",
+     "source": "",
+     "impact": "",
+     "seen": 660
+    },
+    {
+     "time": "10:50",
+     "text": "Araghchi: if the US meets Iran's demands, the Strait of Hormuz will reopen immediately and talks resume; the Islamabad MoU is \"no longer valid\" but some provisions are kept in a new plan. Read: ongoing Hormuz disruption, two-way headline ri",
+     "source": "",
+     "impact": "",
+     "seen": 660
+    },
+    {
+     "time": "10:00",
+     "text": "EM saw $22.8B in foreign outflows in November. 09:54: Russia data-centre decree (asset seizure risk). Low QQQ impact",
+     "source": "",
+     "impact": "",
+     "seen": 660
+    },
+    {
+     "time": "10:32",
+     "text": "(CNBC): NYC Council to consider prediction-market bills at a Dec. 14 hearing. No market impact",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 660
+    },
+    {
+     "time": "",
+     "text": "Carried over: NVDA -6.6% at the open on target cuts, a reported late 10-Q (unconfirmed) and the DOJ probe; CoreWeave's dilutive financing; Tesla-SpaceX talks ended; a 25bp Fed hike Wednesday ~97% priced",
+     "source": "",
+     "impact": "",
+     "seen": 660
+    },
+    {
+     "time": "11:05",
+     "text": "United Fidelity Bank ($5.9B assets) collapses, the largest US bank failure since 2024; apartment loans were 89% of its book. Trepp flags 10 other banks with elevated apartment-loan distress (incl. Flagstar, EagleBank); analysts don't expect",
+     "source": "",
+     "impact": "",
+     "seen": 718
+    },
+    {
+     "time": "11:01",
+     "text": "NY Fed November inflation expectations: 1-yr 3.49% (est 3.70%, prev 3.91%), 3-yr 3.2% (prev 3.3%), 5-yr 3.0%. Mildly dovish ahead of Wednesday's expected hike. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 718
+    },
+    {
+     "time": "11:30",
+     "text": "/ 11:51: Nvidia, OpenAI and Microsoft join forces to make AI agents more useful (Bloomberg). Small positive for NVDA/MSFT. https:/",
+     "source": "Bloomberg",
+     "impact": "",
+     "seen": 718
+    },
+    {
+     "time": "11:52",
+     "text": "NYT details Jensen Huang's ~$26B estate-tax share transfers into LLCs/GRATs. Governance noise, low impact",
+     "source": "NYT",
+     "impact": "",
+     "seen": 718
+    },
+    {
+     "time": "11:55",
+     "text": "US SPR crude stocks fall to a record-low 267.1M barrels. Oil-supportive alongside Hormuz risk",
+     "source": "",
+     "impact": "",
+     "seen": 718
+    },
+    {
+     "time": "11:23",
+     "text": "(CNBC): The Fed is likely to raise rates on Dec. 9. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 718
+    },
+    {
+     "time": "",
+     "text": "Other: NATO's Rutte on Ukraine talks; Audi job cuts; Europe mixed (DAX -0.49%)",
+     "source": "",
+     "impact": "",
+     "seen": 718
+    },
+    {
+     "time": "",
+     "text": "Carried over: NVDA down ~6% (target cuts, a reported late 10-Q that is unconfirmed, the DOJ probe), Anthropic's CEO backing a global AI pause, the Hormuz tanker mine and Iran's demands, CoreWeave's dilutive financing, and a 25bp Fed hike ~9",
+     "source": "",
+     "impact": "",
+     "seen": 718
+    },
+    {
+     "time": "12:51",
+     "text": "Nvidia taps Russell Reynolds to find a chief compliance officer. Ties to the internal-controls weakness and DOJ probe, a mild negative for governance. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 775
+    },
+    {
+     "time": "12:12",
+     "text": "House GOP leaders work on a stopgap to fund the government through March 31 (Politico). Lowers shutdown risk, mildly positive. https:/",
+     "source": "Politico",
+     "impact": "",
+     "seen": 775
+    },
+    {
+     "time": "12:02",
+     "text": "JPMorgan is in talks with AI firms to let personal agents make card payments (The Information). Neutral",
+     "source": "",
+     "impact": "",
+     "seen": 775
+    },
+    {
+     "time": "12:45",
+     "text": "Eli Lilly authorizes a $30B buyback and raises its dividend 15%. Not in QQQ's leaders",
+     "source": "",
+     "impact": "",
+     "seen": 775
+    },
+    {
+     "time": "12:52",
+     "text": "OPEC November output fell 610k bpd (a Saudi setback), and the SPR is at a record low. Oil-supportive, a mild inflation headwind",
+     "source": "",
+     "impact": "",
+     "seen": 775
+    },
+    {
+     "time": "12:44",
+     "text": "ECB nominee Brunnermeier's hearing; 12:48: Zelenskyy says the UK will send more Storm Shadows. Low impact",
+     "source": "",
+     "impact": "",
+     "seen": 775
+    },
+    {
+     "time": "",
+     "text": "Carried over: the $5.9B United Fidelity Bank failure (11:05), NY Fed 1-yr inflation expectations at 3.49% (11:01), NVDA down ~6% (target cuts, a reported late 10-Q that is unconfirmed, the DOJ probe), Anthropic's CEO backing an AI pause, th",
+     "source": "",
+     "impact": "",
+     "seen": 775
+    },
+    {
+     "time": "12:52",
+     "text": "IRGC Navy (state media) says three oil tankers exploded after hitting naval mines in the Strait of Hormuz in the past hour. Oil and inflation risk, negative for QQQ (risk-off). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "12:52",
+     "text": "CBS reports Chinese filings show a secret 2020 Nvidia agreement with the Chinese government that helped state-controlled firms get around US export controls. NVDA negative, a new governance and export-control headline. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "13:40",
+     "text": "VP Vance says Huang isn't and hasn't been under investigation, and encourages Congress to strengthen export controls. Partly offsets the DOJ-probe fear (NVDA mildly positive), though export controls are a semis headwind. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "13:03",
+     "text": "3-year note auction high yield was 4.819% vs 4.827% WI, a stop-through, with bid-to-cover at 2.74 and indirects at 70.2%. Solid demand, so neutral to mildly positive for rates. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "13:02",
+     "text": "WSJ says Rep. Raskin is probing SpaceX/Musk and QTS over AI data centers. Mild AI-capex headline risk. https:/",
+     "source": "WSJ",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "13:28",
+     "text": "SpaceX and Tesla end merger talks after a valuation clash (CNBC). TSLA is the worst leader. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "13:23-13:45",
+     "text": "Trump warns a shutdown would force troop moves and halt foreign aid, and calls Congress's priorities misguided. Stopgap talks continue, so shutdown risk is a background factor",
+     "source": "",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "13:34-13:48",
+     "text": "Iran's FM Araghchi says a peaceful nuclear settlement is possible and that contact with the US is only through mediators. Vance says the US is not in major combat operations with Iran. A mild de-escalation offset to the Hormuz headline",
+     "source": "",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "12:55",
+     "text": "Gold -1% and silver -3.4% ahead of the expected Fed hike",
+     "source": "",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "",
+     "text": "Carried over: the United Fidelity Bank failure (11:05), NY Fed 1-yr inflation expectations at 3.49%, NVDA down ~6% (DOJ probe, target cuts), and a 25bp hike Wednesday ~97% priced",
+     "source": "",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "14:44",
+     "text": "US crude settles at $81.59, -$1.56 (-1.88%). Less oil and inflation pressure despite the Hormuz mine reports, mildly positive. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:35",
+     "text": "CNBC says AMD is under scrutiny over China, though analysts say it's \"not another Nvidia\". Chip export-control overhang. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:17",
+     "text": "(CNBC update): SpaceX and Tesla end merger talks. TSLA is still the worst leader. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "",
+     "text": "Carried over: three tankers hit by mines in Hormuz (12:52), the CBS report on a secret 2020 Nvidia-China arrangement (12:52), Vance saying Huang is not under investigation (13:40), the 3-year auction stop-through, shutdown rhetoric, the Uni",
+     "source": "",
+     "impact": "",
+     "seen": 892
     }
    ]
   }
