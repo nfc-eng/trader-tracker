@@ -8119,6 +8119,889 @@
      "impact": ""
     }
    ]
+  },
+  {
+   "time": "2026-12-10T09:57:07-05:00",
+   "date": "2026-12-10",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.420247,
+   "price": 49.685,
+   "notional": 20.88,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "GAP since 09:48 ET (checked flat, no orders). Score +0.528, entry confirmed (ref +0.396 12 min ago). BUY TQQQ $20.88 market (0.420247 sh, fractional) filled avg 49.685, order; APPROVED, Stop 1.5% (software; <1 whole share so no broker sell-stop). NQ fut +0.3%, leaders 5/8 up, CPI in line",
+   "why": "Bought a small TQQQ stake because the tactical score turned strongly positive (+0.53) after the CPI reaction, with Nasdaq futures recovering and most mega-cap leaders up; protected by a 1.5% software stop",
+   "logged": {
+    "reason": "score +0.528; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.55 (58.9 min old) -> size x0.67 TQQQ / x1.14 SQQQ; TACTICAL entry TQQQ: score +0.53, size x0.44",
+    "plain": "Bought a small TQQQ stake because the tactical score turned strongly positive (+0.53) after the CPI reaction, with Nasdaq futures recovering and most mega-cap leaders up; protected by a 1.5% software stop",
+    "score": 0.528,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": 0.317,
+     "leaders_breadth": 0.625,
+     "vix9d_vix": 1.017,
+     "trend15m": 0.001,
+     "vwap": 0.007,
+     "orb30": 0.0,
+     "rsi2_15m": 88.678,
+     "intraday_mom": 0.015
+    },
+    "news": [
+     {
+      "headline": "U.S. November CPI comes in line with expectations; jobless claims 193K",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/DeItaone/status/2131019078613569566",
+      "time": "2026-12-10T08:31:00-05:00"
+     },
+     {
+      "headline": "S&P 500 e-mini futures down 0.87%, Nasdaq 100 futures down 1.13%",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/DeItaone/status/2131019657029038539",
+      "time": "2026-12-10T08:34:00-05:00"
+     },
+     {
+      "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "time": "2026-12-10T08:42:08-05:00"
+     },
+     {
+      "headline": "China vows retaliation over US chip, AI restriction bills",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/DeItaone/status/2131006712265990397",
+      "time": "2026-12-10T07:42:00-05:00"
+     },
+     {
+      "headline": "Bank of America expects two more Fed hikes despite Warsh's dovish tone",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/DeItaone/status/2131009500450545762",
+      "time": "2026-12-10T07:53:00-05:00"
+     }
+    ]
+   },
+   "n": 119,
+   "news": [
+    {
+     "time": "08:42",
+     "text": "CNBC: consumer prices dip in November, annual rate still 3.7%. https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "07:41",
+     "text": "China vows retaliation over US chip/AI restriction bills (semis risk). https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "07:53",
+     "text": "BofA expects two more Fed hikes. https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10T10:02:14-05:00",
+   "date": "2026-12-10",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 0.420247,
+   "price": 48.6303,
+   "notional": 20.44,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "software stop hit: TQQQ bid 48.81 = -1.75% vs avg 49.685 (stop 1.5%). SELL TQQQ 0.420247 market filled avg 48.6303, order; APPROVED, Realized about -$0.44. Flat now, no open orders. Research flipped to neutral bias 0 conf 0.40",
+   "why": "Sold the small TQQQ position because it fell 1.75%, past the 1.5% stop, about five minutes after the entry",
+   "logged": {
+    "reason": "score +0.341; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.40 (2.1 min old) -> size x1.00 TQQQ / x1.00 SQQQ; TACTICAL stop: TQQQ -1.75% <= -1.50%",
+    "plain": "Sold the small TQQQ position because it fell 1.75%, past the 1.5% stop, about five minutes after the entry",
+    "score": 0.341,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.4,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": 0.117,
+     "leaders_breadth": 0.5,
+     "vix9d_vix": 1.028,
+     "trend15m": 0.002,
+     "vwap": 0.0,
+     "orb30": 0.0,
+     "rsi2_15m": 77.167,
+     "intraday_mom": 0.009
+    },
+    "news": [
+     {
+      "headline": "Trump says Fed Chairman Warsh 'doesn't want to take on the board'",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+      "time": "2026-12-10T09:56:24-05:00"
+     },
+     {
+      "headline": "Nasdaq 100 index turns positive",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/DeItaone/status/2131036154040603060",
+      "time": "2026-12-10T09:39:46-05:00"
+     },
+     {
+      "headline": "DXY dollar index rises to 21-month high of 105.366",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/DeItaone/status/2131038233387782383",
+      "time": "2026-12-10T09:48:02-05:00"
+     },
+     {
+      "headline": "Trump on China trade truce: we'll extend it",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/DeItaone/status/2131033863166271543",
+      "time": "2026-12-10T09:30:40-05:00"
+     },
+     {
+      "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "time": "2026-12-10T09:38:40-05:00"
+     },
+     {
+      "headline": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+      "time": "2026-12-10T07:02:22-05:00"
+     }
+    ]
+   },
+   "n": 120,
+   "result": {
+    "pnl": 0.03,
+    "pnl_pct": 0.13,
+    "rt": 44
+   },
+   "news": [
+    {
+     "time": "07:02",
+     "text": "CNBC: Nvidia's late 10-Q removes worst-case outcomes but Huang investigations remain. https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "09:38",
+     "text": "CNBC: Nov CPI -0.1% m/m, 3.7% y/y (already priced; in line). https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Tesla: StoneX reiterates Buy after SpaceX merger talks terminated (TSLA-specific)",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10T10:33:29-05:00",
+   "date": "2026-12-10",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.951988,
+   "price": 47.0489,
+   "notional": 44.79,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "BUY SQQQ $44.79 market filled 0.951988 @ 47.0489. Score -0.336, entry confirmed (ref -0.22), APPROVED, NQ fut -1.1%, semis weak, research neutral; headlines: Trump/Warsh Fed board, CPI 3.7% y/y, DXY high, no shock. Under 1 whole share so no broker stop; software stop 46.34 (1.5%)",
+   "why": "Bought SQQQ because the Nasdaq is sliding: tactical score -0.34 with futures down about 1.1% and weak semis, confirmed against the earlier run",
+   "logged": {
+    "reason": "score -0.336; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.40 (33.3 min old) -> size x1.00 TQQQ / x1.00 SQQQ; TACTICAL entry SQQQ (bear trend + bear intraday): score -0.34",
+    "plain": "Bought SQQQ because the Nasdaq is sliding: tactical score -0.34 with futures down about 1.1% and weak semis, confirmed against the earlier run",
+    "score": -0.336,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.4,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": -1.121,
+     "leaders_breadth": 0.375,
+     "vix9d_vix": 1.06,
+     "trend15m": -0.0,
+     "vwap": -0.007,
+     "orb30": -1.0,
+     "rsi2_15m": 8.841,
+     "intraday_mom": -0.006
+    },
+    "news": [
+     {
+      "headline": "Trump says Fed Chairman Warsh 'doesn't want to take on the board'",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+      "time": "2026-12-10T09:56:24-05:00"
+     },
+     {
+      "headline": "Nasdaq 100 index turns positive",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/DeItaone/status/2131036154040603060",
+      "time": "2026-12-10T09:39:46-05:00"
+     },
+     {
+      "headline": "DXY dollar index rises to 21-month high of 105.366",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/DeItaone/status/2131038233387782383",
+      "time": "2026-12-10T09:48:02-05:00"
+     },
+     {
+      "headline": "Trump on China trade truce: we'll extend it",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/DeItaone/status/2131033863166271543",
+      "time": "2026-12-10T09:30:40-05:00"
+     },
+     {
+      "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "time": "2026-12-10T09:38:40-05:00"
+     },
+     {
+      "headline": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+      "time": "2026-12-10T07:02:22-05:00"
+     }
+    ]
+   },
+   "n": 121,
+   "news": [
+    {
+     "time": "07:02",
+     "text": "CNBC: Nvidia's late 10-Q removes worst-case outcomes but Huang investigations remain. https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "09:38",
+     "text": "CNBC: Nov CPI -0.1% m/m, 3.7% y/y (already priced; in line). https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Tesla: StoneX reiterates Buy after SpaceX merger talks terminated (TSLA-specific)",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10T10:45:22-05:00",
+   "date": "2026-12-10",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 0.951988,
+   "price": 46.3314,
+   "notional": 44.11,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "software stop hit: SQQQ bid 46.33 = -1.52% vs avg 47.05 (stop 1.5%). SELL SQQQ 0.951988 market filled avg 46.3314, APPROVED, no open stops. Realized about -$0.68. Flat now. 2 stop-outs today (-$1.12 tactical); 30-min cooldown applies. No new headlines",
+   "why": "Sold SQQQ at the 1.5% software stop after the Nasdaq bounced against the short; loss about $0.68",
+   "logged": {
+    "reason": "score -0.283; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.40 (45.2 min old) -> size x1.00 TQQQ / x1.00 SQQQ; TACTICAL stop: SQQQ -1.52% <= -1.50%",
+    "plain": "Sold SQQQ at the 1.5% software stop after the Nasdaq bounced against the short; loss about $0.68",
+    "score": -0.283,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.4,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": -1.743,
+     "leaders_breadth": 0.375,
+     "vix9d_vix": 1.062,
+     "trend15m": -0.001,
+     "vwap": -0.001,
+     "orb30": -1.0,
+     "rsi2_15m": 31.184,
+     "intraday_mom": -0.001
+    },
+    "news": [
+     {
+      "headline": "Trump says Fed Chairman Warsh 'doesn't want to take on the board'",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+      "time": "2026-12-10T09:56:24-05:00"
+     },
+     {
+      "headline": "Nasdaq 100 index turns positive",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/DeItaone/status/2131036154040603060",
+      "time": "2026-12-10T09:39:46-05:00"
+     },
+     {
+      "headline": "DXY dollar index rises to 21-month high of 105.366",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/DeItaone/status/2131038233387782383",
+      "time": "2026-12-10T09:48:02-05:00"
+     },
+     {
+      "headline": "Trump on China trade truce: we'll extend it",
+      "source": "DeItaone (X)",
+      "url": "https://x.com/DeItaone/status/2131033863166271543",
+      "time": "2026-12-10T09:30:40-05:00"
+     },
+     {
+      "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "time": "2026-12-10T09:38:40-05:00"
+     },
+     {
+      "headline": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+      "time": "2026-12-10T07:02:22-05:00"
+     }
+    ]
+   },
+   "n": 122,
+   "result": {
+    "pnl": -0.68,
+    "pnl_pct": -1.53,
+    "rt": 45
+   },
+   "news": [
+    {
+     "time": "07:02",
+     "text": "CNBC: Nvidia's late 10-Q removes worst-case outcomes but Huang investigations remain. https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "09:38",
+     "text": "CNBC: Nov CPI -0.1% m/m, 3.7% y/y (already priced; in line). https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "Tesla: StoneX reiterates Buy after SpaceX merger talks terminated (TSLA-specific)",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10T11:19:04-05:00",
+   "date": "2026-12-10",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 1.0,
+   "price": 47.22,
+   "notional": 47.22,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "BUY SQQQ: 1 share limit 47.22 filled + $41.48 market filled 0.879745 @ 47.15; total 1.879745 avg 47.19. Score -0.588, entry confirmed, cooldown over, research bearish (-1, conf 0.55), APPROVED both legs, Headlines: no shock. Broker sell-stop 1 share @ 46.48 placed (6b order, recorded);…",
+   "why": "Bought SQQQ: tactical score -0.59 with a bearish research brief and the Nasdaq trending down; 1 whole share now, a small fractional top-up next",
+   "logged": {
+    "reason": "score -0.588; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.55 (21.9 min old) -> size x0.67 TQQQ / x1.14 SQQQ; TACTICAL entry SQQQ (bear trend + bear intraday): score -0.59",
+    "plain": "Bought SQQQ: tactical score -0.59 with a bearish research brief and the Nasdaq trending down; 1 whole share now, a small fractional top-up next",
+    "score": -0.588,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": -1.855,
+     "leaders_breadth": 0.375,
+     "vix9d_vix": 1.071,
+     "trend15m": -0.003,
+     "vwap": -0.005,
+     "orb30": -1.0,
+     "rsi2_15m": 41.385,
+     "intraday_mom": -0.007
+    },
+    "news": [
+     {
+      "headline": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+      "time": "2026-12-10T10:41:20-05:00"
+     },
+     {
+      "headline": "Mapping Nvidia's China problem: A visualization from the indictments",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+      "time": "2026-12-10T10:37:31-05:00"
+     },
+     {
+      "headline": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+      "time": "2026-12-10T10:14:18-05:00"
+     },
+     {
+      "headline": "TRUMP SAYS HE PHONED XI TO GET A CHINESE VICTIM' S FAMILY INTO THE CITY",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131051643957575963",
+      "time": "2026-12-10T15:41:19.000+0"
+     },
+     {
+      "headline": "TRUMP REFERENCES RESPONSE TO SUBWAY KILLING OF CHINESE MAN",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131051600777204174",
+      "time": "2026-12-10T15:41:09.000+0"
+     }
+    ]
+   },
+   "n": 123,
+   "news": [
+    {
+     "time": "10:41",
+     "text": "HASSETT SAYS THE US NEEDS TO MOVE AS FAST AS POSSIBLE TOWARD POST-QUANTUM SECURITY https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:41",
+     "text": "SPACEXSI: BUILDING SUPERINTELLIGENCE TO CREATE A MORE EXCITING AND ABUNDANT FUTURE FOR HUMANITY SPACEXSI: PROJECTED COMMUNITY INVESTMENT IS $164 BLN SPACEXSI: BUILDING SU https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:41",
+     "text": "HASSETT SAYS HE WILL RECEIVE A BRIEFING ON REPORTS OF A CYBERATTACK ON THE US LABOR DEPARTMENT https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10T11:19:25-05:00",
+   "date": "2026-12-10",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.879745,
+   "price": 47.15,
+   "notional": 41.48,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "BUY SQQQ: 1 share limit 47.22 filled + $41.48 market filled 0.879745 @ 47.15; total 1.879745 avg 47.19. Score -0.588, entry confirmed, cooldown over, research bearish (-1, conf 0.55), APPROVED both legs, Headlines: no shock. Broker sell-stop 1 share @ 46.48 placed (6b order, recorded);…",
+   "why": "Bought SQQQ: tactical score -0.59 with a bearish research brief and the Nasdaq trending down; 1 whole share now, a small fractional top-up next",
+   "logged": {
+    "reason": "score -0.588; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.55 (21.9 min old) -> size x0.67 TQQQ / x1.14 SQQQ; TACTICAL entry SQQQ (bear trend + bear intraday): score -0.59",
+    "plain": "Bought SQQQ: tactical score -0.59 with a bearish research brief and the Nasdaq trending down; 1 whole share now, a small fractional top-up next",
+    "score": -0.588,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": -1.855,
+     "leaders_breadth": 0.375,
+     "vix9d_vix": 1.071,
+     "trend15m": -0.003,
+     "vwap": -0.005,
+     "orb30": -1.0,
+     "rsi2_15m": 41.385,
+     "intraday_mom": -0.007
+    },
+    "news": [
+     {
+      "headline": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+      "time": "2026-12-10T10:41:20-05:00"
+     },
+     {
+      "headline": "Mapping Nvidia's China problem: A visualization from the indictments",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+      "time": "2026-12-10T10:37:31-05:00"
+     },
+     {
+      "headline": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+      "time": "2026-12-10T10:14:18-05:00"
+     },
+     {
+      "headline": "TRUMP SAYS HE PHONED XI TO GET A CHINESE VICTIM' S FAMILY INTO THE CITY",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131051643957575963",
+      "time": "2026-12-10T15:41:19.000+0"
+     },
+     {
+      "headline": "TRUMP REFERENCES RESPONSE TO SUBWAY KILLING OF CHINESE MAN",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131051600777204174",
+      "time": "2026-12-10T15:41:09.000+0"
+     }
+    ]
+   },
+   "n": 124,
+   "news": [
+    {
+     "time": "10:41",
+     "text": "HASSETT SAYS THE US NEEDS TO MOVE AS FAST AS POSSIBLE TOWARD POST-QUANTUM SECURITY https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:41",
+     "text": "SPACEXSI: BUILDING SUPERINTELLIGENCE TO CREATE A MORE EXCITING AND ABUNDANT FUTURE FOR HUMANITY SPACEXSI: PROJECTED COMMUNITY INVESTMENT IS $164 BLN SPACEXSI: BUILDING SU https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:41",
+     "text": "HASSETT SAYS HE WILL RECEIVE A BRIEFING ON REPORTS OF A CYBERATTACK ON THE US LABOR DEPARTMENT https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10T13:30:15-05:00",
+   "date": "2026-12-10",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 0.939947,
+   "price": 48.695,
+   "notional": 45.77,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "",
+   "why": "Sold about half of the SQQQ position to lock in a gain of roughly 3.4%, the take-profit level, with Nasdaq futures down sharply and the signals still bearish",
+   "logged": {
+    "plain": "Sold about half of the SQQQ position to lock in a gain of roughly 3.4%, the take-profit level, with Nasdaq futures down sharply and the signals still bearish",
+    "news": [
+     {
+      "headline": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html",
+      "time": "2026-12-10T12:43:33-05:00"
+     },
+     {
+      "headline": "Nvidia’s China problem: A map through the indictments",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+      "time": "2026-12-10T12:31:32-05:00"
+     },
+     {
+      "headline": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+      "time": "2026-12-10T12:25:08-05:00"
+     },
+     {
+      "headline": "Exclusive: Bessent Touts ’Great Momentum’ In Trump’s ‘Four-Legged’ Economic Approach – @BreitbartNews https:/",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131078946837893120",
+      "time": "2026-12-10T17:29:49.000+0"
+     }
+    ]
+   },
+   "n": 125,
+   "result": {
+    "pnl": 1.39,
+    "pnl_pct": 3.12,
+    "rt": 46
+   },
+   "news": [
+    {
+     "time": "12:44",
+     "text": "MERCEDES-BENZ: THE RELEVANT COMMITTEES REPRESENTING EMPLOYERS AND EMPLOYEES APPROVED THE OUTCOME OF WAGE NEGOTIATIONS. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "12:29",
+     "text": "Exclusive: Bessent Touts ’Great Momentum’ In Trump’s ‘Four-Legged’ Economic Approach – @BreitbartNews https:/ https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "12:29",
+     "text": "SPOT GOLD EXTENDS LOSSES, DOWN OVER 3% AT $3,714.66/OZ https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10T13:40:52-05:00",
+   "date": "2026-12-10",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.530031,
+   "price": 48.865,
+   "notional": 25.9,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "",
+   "why": "Added back about $26 of SQQQ after the earlier trim, since the signals are still bearish (score -0.46) and Nasdaq futures are down sharply",
+   "logged": {
+    "plain": "Added back about $26 of SQQQ after the earlier trim, since the signals are still bearish (score -0.46) and Nasdaq futures are down sharply"
+   },
+   "n": 126,
+   "news": [
+    {
+     "time": "12:44",
+     "text": "MERCEDES-BENZ: THE RELEVANT COMMITTEES REPRESENTING EMPLOYERS AND EMPLOYEES APPROVED THE OUTCOME OF WAGE NEGOTIATIONS. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "12:29",
+     "text": "Exclusive: Bessent Touts ’Great Momentum’ In Trump’s ‘Four-Legged’ Economic Approach – @BreitbartNews https:/ https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "12:29",
+     "text": "SPOT GOLD EXTENDS LOSSES, DOWN OVER 3% AT $3,714.66/OZ https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10T14:08:28-05:00",
+   "date": "2026-12-10",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.40238,
+   "price": 48.735,
+   "notional": 19.61,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "",
+   "why": "Added about $20 more SQQQ because the bearish score strengthened to -0.59 and Nasdaq futures are down sharply; the existing 1-share protective stop stays in place",
+   "logged": {
+    "plain": "Added about $20 more SQQQ because the bearish score strengthened to -0.59 and Nasdaq futures are down sharply; the existing 1-share protective stop stays in place"
+   },
+   "n": 127,
+   "news": [
+    {
+     "time": "13:30",
+     "text": "NVIDIA CEO JENSEN HUANG ARRIVES AT US HOUSE FOR CLOSED-DOOR TESTIMONY. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "13:28",
+     "text": "CHILE'S CODELCO COPPER OUTPUT FALLS 5.1% YEAR-ON-YEAR TO 105,300 TONNES IN OCTOBER, WHILE ESCONDIDA MINE PRODUCTION DECLINES 16.4% TO 100,800 TONNES. IN CONTRAST, COLLAHU https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "13:19",
+     "text": "CBOE VOLATILITY INDEX HITS TWO WEEK HIGH; LAST UP 4.8 POINTS AT 25.45 https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10T15:46:05-05:00",
+   "date": "2026-12-10",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 1.0,
+   "price": 48.6932,
+   "notional": 48.69,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "score -0.572; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias -1 conf 0.55 (50.7 min old) -> size x0.67 TQQQ / x1.14 SQQQ; SQQQ must be flat by 3:50 PM ET — never overnight",
+   "why": "End-of-day flatten: SQQQ is never held overnight, so selling the position before the close",
+   "logged": {
+    "reason": "score -0.572; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias -1 conf 0.55 (50.7 min old) -> size x0.67 TQQQ / x1.14 SQQQ; SQQQ must be flat by 3:50 PM ET — never overnight",
+    "plain": "End-of-day flatten: SQQQ is never held overnight, so selling the position before the close",
+    "score": -0.572,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": -2.87,
+     "leaders_breadth": 0.125,
+     "vix9d_vix": 1.078,
+     "trend15m": -0.004,
+     "vwap": -0.009,
+     "orb30": -1.0,
+     "rsi2_15m": 84.578,
+     "intraday_mom": -0.018
+    },
+    "news": [
+     {
+      "headline": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
+      "time": "2026-12-10T14:09:39-05:00"
+     },
+     {
+      "headline": "Here's the inflation breakdown for November 2026 — in one chart",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+      "time": "2026-12-10T14:05:08-05:00"
+     },
+     {
+      "headline": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+      "time": "2026-12-10T13:48:36-05:00"
+     },
+     {
+      "headline": "TRUMP BLASTS FED OVER STOCK MARKET LOSSES, DEMANDS LOWER RATES President Trump accused the Federal Reserve of triggering a 1,500-point stock",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131105180250739197",
+      "time": "2026-12-10T19:14:03.000+0"
+     },
+     {
+      "headline": "TRUMP ACCUSES FED BOARD OF DRIVING DOWN STOCK MARKET",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131105134654767201",
+      "time": "2026-12-10T19:13:52.000+0"
+     },
+     {
+      "headline": "TRUMP: FED INTEREST RATE POLICY IS INSANE",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131104958540050804",
+      "time": "2026-12-10T19:13:10.000+0"
+     }
+    ]
+   },
+   "n": 128,
+   "result": {
+    "pnl": 1.38,
+    "pnl_pct": 1.54,
+    "rt": 47
+   },
+   "news": [
+    {
+     "time": "14:01",
+     "text": "US FEDERAL BUDGET DEFICIT NARROWS TO $183 BILLION, BETTER THAN MARKET EXPECTATIONS OF $241.5 BILLION AND THE PREVIOUS $404 BILLION. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:00",
+     "text": "US Federal Budget Balance (USD) Nov: -183.00B (est -241.5B; prev -404B) https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:00",
+     "text": "U.S. NOVEMBER BUDGET DEFICIT BELOW EXPECTATIONS AT $183 BILLION The U.S. recorded a $183B budget deficit in November, significantly below the $250B consensus, but above t https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10T15:46:24-05:00",
+   "date": "2026-12-10",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 0.872209,
+   "price": 48.7435,
+   "notional": 42.51,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "score -0.572; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias -1 conf 0.55 (50.7 min old) -> size x0.67 TQQQ / x1.14 SQQQ; SQQQ must be flat by 3:50 PM ET — never overnight",
+   "why": "End-of-day flatten: SQQQ is never held overnight, so selling the position before the close",
+   "logged": {
+    "reason": "score -0.572; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias -1 conf 0.55 (50.7 min old) -> size x0.67 TQQQ / x1.14 SQQQ; SQQQ must be flat by 3:50 PM ET — never overnight",
+    "plain": "End-of-day flatten: SQQQ is never held overnight, so selling the position before the close",
+    "score": -0.572,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": -2.87,
+     "leaders_breadth": 0.125,
+     "vix9d_vix": 1.078,
+     "trend15m": -0.004,
+     "vwap": -0.009,
+     "orb30": -1.0,
+     "rsi2_15m": 84.578,
+     "intraday_mom": -0.018
+    },
+    "news": [
+     {
+      "headline": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
+      "time": "2026-12-10T14:09:39-05:00"
+     },
+     {
+      "headline": "Here's the inflation breakdown for November 2026 — in one chart",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+      "time": "2026-12-10T14:05:08-05:00"
+     },
+     {
+      "headline": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+      "time": "2026-12-10T13:48:36-05:00"
+     },
+     {
+      "headline": "TRUMP BLASTS FED OVER STOCK MARKET LOSSES, DEMANDS LOWER RATES President Trump accused the Federal Reserve of triggering a 1,500-point stock",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131105180250739197",
+      "time": "2026-12-10T19:14:03.000+0"
+     },
+     {
+      "headline": "TRUMP ACCUSES FED BOARD OF DRIVING DOWN STOCK MARKET",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131105134654767201",
+      "time": "2026-12-10T19:13:52.000+0"
+     },
+     {
+      "headline": "TRUMP: FED INTEREST RATE POLICY IS INSANE",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131104958540050804",
+      "time": "2026-12-10T19:13:10.000+0"
+     }
+    ]
+   },
+   "n": 129,
+   "result": {
+    "pnl": 1.38,
+    "pnl_pct": 1.54,
+    "rt": 47
+   },
+   "news": [
+    {
+     "time": "14:01",
+     "text": "US FEDERAL BUDGET DEFICIT NARROWS TO $183 BILLION, BETTER THAN MARKET EXPECTATIONS OF $241.5 BILLION AND THE PREVIOUS $404 BILLION. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:00",
+     "text": "US Federal Budget Balance (USD) Nov: -183.00B (est -241.5B; prev -404B) https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:00",
+     "text": "U.S. NOVEMBER BUDGET DEFICIT BELOW EXPECTATIONS AT $183 BILLION The U.S. recorded a $183B budget deficit in November, significantly below the $250B consensus, but above t https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
   }
  ],
  "round_trips": [
@@ -9063,14 +9946,102 @@
    "date": "2026-12-09",
    "entry_why": "Buying SQQQ (1 share limit) because the engine score is -0.46: QQQ is weak after the hawkish Fed, 0 of 8 mega-cap leaders are up, and the research brief is bearish",
    "exit_why": "End-of-day flatten: SQQQ is never held overnight, so the last 0.61 share was sold before the close"
+  },
+  {
+   "symbol": "TQQQ",
+   "entry_time": "2026-12-09T09:40:11-05:00",
+   "exit_time": "2026-12-10T10:02:14-05:00",
+   "shares": 0.420247,
+   "cost": 20.41,
+   "proceeds": 20.44,
+   "entry_n": [
+    112
+   ],
+   "exit_n": [
+    120
+   ],
+   "id": 44,
+   "pnl": 0.03,
+   "pnl_pct": 0.13,
+   "hold_min": 1462,
+   "date": "2026-12-10",
+   "entry_why": "Bought 1 TQQQ share because the tactical score is +0.59 with a bullish research brief and semis leading; stop 1.5%, FOMC event window handled by the engine",
+   "exit_why": "Sold the small TQQQ position because it fell 1.75%, past the 1.5% stop, about five minutes after the entry"
+  },
+  {
+   "symbol": "SQQQ",
+   "entry_time": "2026-12-10T10:33:29-05:00",
+   "exit_time": "2026-12-10T10:45:22-05:00",
+   "shares": 0.951988,
+   "cost": 44.79,
+   "proceeds": 44.11,
+   "entry_n": [
+    121
+   ],
+   "exit_n": [
+    122
+   ],
+   "id": 45,
+   "pnl": -0.68,
+   "pnl_pct": -1.53,
+   "hold_min": 12,
+   "date": "2026-12-10",
+   "entry_why": "Bought SQQQ because the Nasdaq is sliding: tactical score -0.34 with futures down about 1.1% and weak semis, confirmed against the earlier run",
+   "exit_why": "Sold SQQQ at the 1.5% software stop after the Nasdaq bounced against the short; loss about $0.68"
+  },
+  {
+   "symbol": "SQQQ",
+   "entry_time": "2026-12-10T11:19:04-05:00",
+   "exit_time": "2026-12-10T13:30:15-05:00",
+   "shares": 0.939947,
+   "cost": 44.38,
+   "proceeds": 45.77,
+   "entry_n": [
+    123
+   ],
+   "exit_n": [
+    125
+   ],
+   "id": 46,
+   "pnl": 1.39,
+   "pnl_pct": 3.12,
+   "hold_min": 131,
+   "date": "2026-12-10",
+   "entry_why": "Bought SQQQ: tactical score -0.59 with a bearish research brief and the Nasdaq trending down; 1 whole share now, a small fractional top-up next",
+   "exit_why": "Sold about half of the SQQQ position to lock in a gain of roughly 3.4%, the take-profit level, with Nasdaq futures down sharply and the signals still bearish"
+  },
+  {
+   "symbol": "SQQQ",
+   "entry_time": "2026-12-10T11:19:04-05:00",
+   "exit_time": "2026-12-10T15:46:05-05:00",
+   "shares": 1.872209,
+   "cost": 89.83,
+   "proceeds": 91.21,
+   "entry_n": [
+    123,
+    124,
+    126,
+    127
+   ],
+   "exit_n": [
+    128,
+    129
+   ],
+   "id": 47,
+   "pnl": 1.38,
+   "pnl_pct": 1.54,
+   "hold_min": 267,
+   "date": "2026-12-10",
+   "entry_why": "Bought SQQQ: tactical score -0.59 with a bearish research brief and the Nasdaq trending down; 1 whole share now, a small fractional top-up next",
+   "exit_why": "End-of-day flatten: SQQQ is never held overnight, so selling the position before the close"
   }
  ],
  "open_positions": [
   {
    "symbol": "TQQQ",
    "shares": 1.793978,
-   "avg_price": 48.6934,
-   "cost": 87.35,
+   "avg_price": 48.9558,
+   "cost": 87.83,
    "since": "2026-12-09T09:40:11-05:00"
   }
  ],
@@ -16283,6 +17254,752 @@
      "source": "",
      "impact": "",
      "seen": 893
+    }
+   ]
+  },
+  "2026-12-10": {
+   "bot": [
+    {
+     "time": "22:13",
+     "text": "Wed: Nvidia CEO Jensen Huang resigned, forfeited up to $189M, takes $1 salary (NVDA leadership change; sentiment risk, semis strong anyway). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "18:12",
+     "text": "Wed: Broadcom beats, strong guidance, AI chip sales +245% (positive semis). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "17:10",
+     "text": "Wed: Fed decision/Warsh presser takeaways (hike, hawkish). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:41",
+     "text": "FirstSquawk: Putin remarks on Russia/Europe security, refinery air defense (geopolitics, modest oil risk). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "04:41",
+     "text": "FirstSquawk: OpenAI says ChatGPT error rates back to normal (minor). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "04:24",
+     "text": "FirstSquawk: SK Hynix plans Malaysia memory packaging plant (neutral/positive semis). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "06:47",
+     "text": "Speaker Mike Johnson reportedly weighing/preparing departure from Congress (MS NOW); political noise, little QQQ impact. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 412
+    },
+    {
+     "time": "06:26",
+     "text": "Putin: Trump asked Russia not to take control of Coca-Cola; open to economic cooperation incl. data centres with US (mild geopolitical de-escalation tone). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 412
+    },
+    {
+     "time": "06:23",
+     "text": "NQ futures trim losses to -0.5%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 412
+    },
+    {
+     "time": "06:48",
+     "text": "CNBC: Trump wants lowest rates in world; Switzerland at zero (Fed-pressure backdrop). https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 412
+    },
+    {
+     "time": "",
+     "text": "Carryover: Nvidia CEO Huang resigned (forfeits up to $189M), Broadcom beat, hawkish Fed hike (see prior brief). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 412
+    },
+    {
+     "time": "07:41",
+     "text": "China threatens countermeasures over new US chip restrictions; vows retaliation over US chip/AI restriction bills (negative semis/QQQ). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 480
+    },
+    {
+     "time": "07:42",
+     "text": "China Commerce Ministry urges US to stay calm and respect trade rules. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 480
+    },
+    {
+     "time": "07:53",
+     "text": "BofA expects two more Fed hikes despite Warsh's dovish tone (hawkish). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 480
+    },
+    {
+     "time": "07:55",
+     "text": "Citi: 25bp hike in January, pivot to cuts before end of 2027. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 480
+    },
+    {
+     "time": "",
+     "text": "Carryover: Broadcom beat (AI chips +245%), Nvidia CEO Huang resigned, Fed hiked 25bp Wed. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 480
+    },
+    {
+     "time": "08:30",
+     "text": "Nov CPI in line on all four measures: CPI -0.1% m/m (est -0.1%), 3.7% y/y; core 0.2% m/m, 2.9% y/y; supercore 0.445% m/m. Jobless claims 193K, continuing 1661K (below est). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "08:34",
+     "text": "ES futures -0.87%, NQ -1.13%, Dow -1.10%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "08:43",
+     "text": "Treasury yields reverse and pare gains; 10y +1.4bp at 4.95%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "08:42",
+     "text": "CNBC: consumer prices dip in November, annual rate still 3.7%. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "07:41",
+     "text": "China vows retaliation over US chip/AI restriction bills (semis risk). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "07:53",
+     "text": "BofA expects two more Fed hikes. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "09:54",
+     "text": "CNBC: Trump says Fed Chair Warsh \"doesn't want to take on the board\". https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:45",
+     "text": "Fed board votes 10:00 on final Basel capital rules and easing the GSIB surcharge; Vice Chair Jefferson, Cook and Barr to oppose; largest-bank capital would fall 4.1% (bank-friendly, minor for QQQ). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:48",
+     "text": "DXY at 21-month high 105.366; dollar +1.1% vs CHF. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:30",
+     "text": "Trump: will extend China trade truce, China to buy more soybeans (mild positive); on Nvidia's Huang: \"always limits on support\" (NVDA headline risk); shutdown: \"think we'll avert it\". https:/, https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:39",
+     "text": "Nasdaq 100 turns positive. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "07:02",
+     "text": "CNBC: Nvidia's late 10-Q removes worst-case outcomes but Huang investigations remain. https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:38",
+     "text": "CNBC: Nov CPI -0.1% m/m, 3.7% y/y (already priced; in line). https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "",
+     "text": "Tesla: StoneX reiterates Buy after SpaceX merger talks terminated (TSLA-specific)",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "10:41",
+     "text": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:37",
+     "text": "Mapping Nvidia's China problem: A visualization from the indictments (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:14",
+     "text": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’ (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:00",
+     "text": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "09:38",
+     "text": "U.S. consumer prices dip in November, but annual rate still 3.7% (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "09:05",
+     "text": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:57",
+     "text": "US Natural Gas Hits 10-Month High on Colder Weather Forecasts and Supply Cuts US natural gas futures surged as much as 7.5% to a 10-month high, driven by forecasts of col https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:56",
+     "text": "EURO SLIDES 1% TO 1.0785 AGAINST DOLLAR, LOWEST LEVEL SINCE APRIL 2025 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:53",
+     "text": "Israel’s Eizenkot Vows To Deny Iran Nuclear, Strategic Capabilities - Telegram https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:49",
+     "text": "EURO SLIDES TO SESSION LOW, HEADING FOR BIGGEST ONE-DAY PERCENTAGE DROP AGAINST DOLLAR SINCE MARCH https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:47",
+     "text": "CARNEY SAYS CANADA AND US HAVE MADE NO TRADE-TALK PROGRESS SINCE LAST MONTH, BUT THERE HAS BEEN NO SETBACK EITHER https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:45",
+     "text": "SPACEX WINS SPECIAL USE AUTHORIZATION FOR ITS ARIZONA CAMPUS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:41",
+     "text": "TRUMP SAYS HE PHONED XI TO GET A CHINESE VICTIM' S FAMILY INTO THE CITY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:41",
+     "text": "HASSETT SAYS THE LISA COOK CASE HAS NOT BEEN PRE-JUDGED IN ANY WAY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:41",
+     "text": "TRUMP REFERENCES RESPONSE TO SUBWAY KILLING OF CHINESE MAN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:41",
+     "text": "HASSETT SAYS THE US NEEDS TO MOVE AS FAST AS POSSIBLE TOWARD POST-QUANTUM SECURITY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:41",
+     "text": "SPACEXSI: BUILDING SUPERINTELLIGENCE TO CREATE A MORE EXCITING AND ABUNDANT FUTURE FOR HUMANITY SPACEXSI: PROJECTED COMMUNITY INVESTMENT IS $164 BLN SPACEXSI: BUILDING SU https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:41",
+     "text": "HASSETT SAYS HE WILL RECEIVE A BRIEFING ON REPORTS OF A CYBERATTACK ON THE US LABOR DEPARTMENT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "11:46",
+     "text": "Here's the inflation breakdown for November 2026 — in one chart (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 717
+    },
+    {
+     "time": "11:11",
+     "text": "Inside Wealth: Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 717
+    },
+    {
+     "time": "11:52",
+     "text": "Global Markets Sell Off as AI Concerns and Fed Rate-Hike Bets Rattle Investors Global markets declined sharply as technology stocks faced renewed selling pressure https:/",
+     "source": "",
+     "impact": "",
+     "seen": 717
+    },
+    {
+     "time": "11:49",
+     "text": "HEALEY SAYS UK GOVERNMENT HAS NOT GIVEN GROUND ON BENEFITS BILL CUTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 717
+    },
+    {
+     "time": "11:45",
+     "text": "Gold and Silver Slide as Sticky US Inflation Strengthens Rate-Hike Expectations Gold prices fell sharply as persistent US inflation strengthened expectations that the Fed https:/",
+     "source": "",
+     "impact": "",
+     "seen": 717
+    },
+    {
+     "time": "11:42",
+     "text": "New Cyber Incidents Targeted Defense Department Systems, Sources Say – @NBCNews https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 717
+    },
+    {
+     "time": "11:42",
+     "text": "HACKERS RECENTLY ACCESSED TWO US CYBER COMMAND NETWORKS AND HAVE ATTEMPTED TO TARGET SOFTWARE PLATFORMS USED BY THE PENTAGON -NBC, CITING TWO SOURCES FAMILIAR https:/",
+     "source": "",
+     "impact": "",
+     "seen": 717
+    },
+    {
+     "time": "11:42",
+     "text": "Oil Prices Trade Sideways as Strong Dollar and Supply Surplus Outlook Offset Middle East Risks Crude oil prices fluctuated near $81.73 per barrel for WTI, while Brent rem https:/",
+     "source": "",
+     "impact": "",
+     "seen": 717
+    },
+    {
+     "time": "11:40",
+     "text": "IBM CEO KRISHNA SAYS IT IS TIME TO BE WORRIED ABOUT CYBERSECURITY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 717
+    },
+    {
+     "time": "11:39",
+     "text": "US CYBER COMMAND HACKED BY FOREIGN ADVERSARY: NBC HACK INVOLVED TWO INTERNAL US CYBER COMMAND NETWORKS: NBC https:/",
+     "source": "",
+     "impact": "",
+     "seen": 717
+    },
+    {
+     "time": "11:38",
+     "text": "STOCKS SLIDE FURTHER AS S&amp;P 500 FALLS 2% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 717
+    },
+    {
+     "time": "11:36",
+     "text": "Trump suggests that Kevin Warsh doesn't really want to raise interest rates but is unwilling to \"take on the board.\" \"It's not easy for Kevin, he doesn't want to take on https:/",
+     "source": "",
+     "impact": "",
+     "seen": 717
+    },
+    {
+     "time": "11:33",
+     "text": "BRITAIN'S FTSE 100 DOWN 0.92%; GERMANY'S DAX DOWN 1.45%; FRANCE'S CAC 40 DOWN 1.36%; SPAIN'S IBEX DOWN 1.19% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 717
+    },
+    {
+     "time": "11:22",
+     "text": "NETANYAHU SAYS HE WILL SUPPORT TOPPLING IRAN'S REGIME WHEREVER HE SITS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 717
+    },
+    {
+     "time": "12:43",
+     "text": "Sullivan: Four power-related stocks to play the next stage of the AI buildout (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:31",
+     "text": "Nvidia’s China problem: A map through the indictments (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:25",
+     "text": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "11:53",
+     "text": "Congress tries to squeeze chip export controls through year-end logjam (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:54",
+     "text": "US MILITARY CONFIRMS AWARENESS OF NORTH KOREA MISSILE LAUNCHES ON DECEMBER 10. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:52",
+     "text": "TKO HAS HELD PRELIMINARY DISCUSSIONS ABOUT A POTENTIAL ACQUISITION OF FORMULA 1, SEMAFOR REPORTS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:50",
+     "text": "CHILE'S MINING WATCHDOG HAS LEVELLED SEVEN FORMAL CHARGES AGAINST STATE-OWNED MINER CODELCO IN CONNECTION WITH THE DEADLY EL TENIENTE MINE ACCIDENT, ACCORDING TO A REGULA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:48",
+     "text": "US AIR FORCE SHUTS DOWN ITS 'PLATFORM ONE' SOFTWARE DELIVERY SYSTEM AFTER AN AI COMPANY DISCOVERED CHINESE CODE EMBEDDED IN THE PLATFORM, RAISING CYBERSECURITY CONCERNS, https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:47",
+     "text": "US Air Force Locks Down Software Delivery System 'Platform One' After AI Firm Finds Chinese Code Inside - RTRS Sources https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:46",
+     "text": "US WHEAT CLOSING STOCKS INCREASED TO 748 MILLION BUSHELS, ABOVE EXPECTATIONS OF 743 MILLION; COTTON STOCKS DECLINED TO 3 MILLION BALES, BELOW ESTIMATES OF 3.4 MILLION AND https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:46",
+     "text": "US CORN CLOSING STOCKS ROSE TO 1.858 BILLION BUSHELS, ABOVE MARKET EXPECTATIONS OF 1.783 BILLION AND THE PREVIOUS 1.758 BILLION; SOYBEAN STOCKS REMAINED UNCHANGED AT 300 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:46",
+     "text": "AIR FORCE LOCKS DOWN SOFTWARE DELIVERY SYSTEM 'PLATFORM ONE' AFTER AI FIRM FINDS CHINESE CODE INSIDE, SOURCES SAY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:44",
+     "text": "MERCEDES-BENZ: THE SUPERVISORY BOARD APPROVES A PROPOSAL THAT ALL EXECUTIVE BOARD MEMBERS FORGO 20% OF THEIR 2026 BONUS PAYMENT. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:44",
+     "text": "MERCEDES-BENZ: THE RELEVANT COMMITTEES REPRESENTING EMPLOYERS AND EMPLOYEES APPROVED THE OUTCOME OF WAGE NEGOTIATIONS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:29",
+     "text": "Exclusive: Bessent Touts ’Great Momentum’ In Trump’s ‘Four-Legged’ Economic Approach – @BreitbartNews https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:29",
+     "text": "SPOT GOLD EXTENDS LOSSES, DOWN OVER 3% AT $3,714.66/OZ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "13:56",
+     "text": "Nvidia stock sinks below where it stood before Huang’s surprise comeback (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "13:48",
+     "text": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "13:47",
+     "text": "Nvidia CEO Jensen Huang apologizes for affair, security risks in latest congressional appearance (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "13:52",
+     "text": "NVIDIA CEO JENSEN HUANG RELEASES OPENING REMARKS FOR THURSDAY'S CLASSIFIED HEARING WITH THE US HOUSE INTELLIGENCE COMMITTEE CHIP DIVERSION: NVIDIA CEO JENSEN HUANG ACKNOW https:/",
+     "source": "",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "13:48",
+     "text": "NVIDIA TO OVERHAUL OVERSEAS OPERATIONS TO CURB CHIP SMUGGLING, RETAIN OWNERSHIP OF ITS PROCESSORS AND REQUIRE REGIONAL CLOUD PARTNERS TO DISCLOSE END-USER IDENTITIES, WSJ https:/",
+     "source": "WSJ",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "13:47",
+     "text": "$NVDA - NVIDIA OVERHAULS OVERSEAS CHIP SALES AMID SECURITY AND DIVERSION SCRUTINY Nvidia is restructuring how it supplies advanced AI chips to overseas cloud providers, f https:/",
+     "source": "",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "13:46",
+     "text": "$NVDA | Nvidia Overhauls Overseas Business In Response To Alice Huang Scandal – @WSJ https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "13:46",
+     "text": "$NVDA - NVIDIA PROPOSES RENTING ITS CHIPS TO FOREIGN CUSTOMERS TO LIMIT SMUGGLING https:/",
+     "source": "",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "13:45",
+     "text": "$NVDA - JENSEN HUANG ACKNOWLEDGES SECURITY FAILURES IN HOUSE INTELLIGENCE TESTIMONY Nvidia CEO Jensen Huang acknowledged serious security lapses in prepared remarks for T https:/",
+     "source": "",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "13:43",
+     "text": "NVIDIA CEO JENSEN HUANG DECLINES TO SPEAK TO REPORTERS EN ROUTE TO US HOUSE HEARING. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "13:43",
+     "text": "EU'S PIERRAKAKIS: MIDDLE EAST WAR HAS DAMAGED ECONOMIC GROWTH AND PUSHED INFLATION HIGHER AMID GEOPOLITICAL TENSIONS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "13:31",
+     "text": "EU'S PIERRAKAKIS: MIDDLE EAST WAR HAS HURT ECONOMIC GROWTH AND FUELLED INFLATION THROUGH GEOPOLITICAL PRESSURES. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "13:30",
+     "text": "NVIDIA CEO JENSEN HUANG ARRIVES AT US HOUSE FOR CLOSED-DOOR TESTIMONY. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "13:28",
+     "text": "CHILE'S CODELCO COPPER OUTPUT FALLS 5.1% YEAR-ON-YEAR TO 105,300 TONNES IN OCTOBER, WHILE ESCONDIDA MINE PRODUCTION DECLINES 16.4% TO 100,800 TONNES. IN CONTRAST, COLLAHU https:/",
+     "source": "",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "13:19",
+     "text": "CBOE VOLATILITY INDEX HITS TWO WEEK HIGH; LAST UP 4.8 POINTS AT 25.45 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "14:09",
+     "text": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 895
+    },
+    {
+     "time": "14:54",
+     "text": "IRAN SHUTS ALL SCHOOLS AND UNIVERSITIES DUE TO A GAS SHORTAGE - REPORTS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 895
+    },
+    {
+     "time": "14:54",
+     "text": "BRENT CRUDE FUTURES SETTLE AT $90.18 A BARREL, UP 48 CENTS OR 0.54% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 895
+    },
+    {
+     "time": "14:54",
+     "text": "US CRUDE OIL FUTURES SETTLE AT $81.91 A BARREL, DOWN 10 CENTS OR 0.12% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 895
+    },
+    {
+     "time": "14:14",
+     "text": "TRUMP BLASTS FED OVER STOCK MARKET LOSSES, DEMANDS LOWER RATES President Trump accused the Federal Reserve of triggering a 1,500-point stock market decline and wiping out https:/",
+     "source": "",
+     "impact": "",
+     "seen": 895
+    },
+    {
+     "time": "14:13",
+     "text": "TRUMP ACCUSES FED BOARD OF DRIVING DOWN STOCK MARKET https:/",
+     "source": "",
+     "impact": "",
+     "seen": 895
+    },
+    {
+     "time": "14:13",
+     "text": "TRUMP: FED INTEREST RATE POLICY IS INSANE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 895
+    },
+    {
+     "time": "14:13",
+     "text": "Trump Says Fed Policy Drove Stocks Down 1,500 Points, Cost $2.3T – TSL https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 895
+    },
+    {
+     "time": "14:10",
+     "text": "EU MEMBER STATES AGREE TO SANCTION THREE IRANIANS AND ONE ENTITY OVER CYBERATTACKS TARGETING FRENCH SUPERMARKETS, ACCORDING TO THREE DIPLOMATS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 895
+    },
+    {
+     "time": "14:02",
+     "text": "US NATURAL GAS FUTURES SURGE TO $4 FOR THE FIRST TIME SINCE JANUARY. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 895
+    },
+    {
+     "time": "14:01",
+     "text": "US FEDERAL BUDGET DEFICIT NARROWS TO $183 BILLION, BETTER THAN MARKET EXPECTATIONS OF $241.5 BILLION AND THE PREVIOUS $404 BILLION. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 895
+    },
+    {
+     "time": "14:00",
+     "text": "US Federal Budget Balance (USD) Nov: -183.00B (est -241.5B; prev -404B) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 895
+    },
+    {
+     "time": "14:00",
+     "text": "U.S. NOVEMBER BUDGET DEFICIT BELOW EXPECTATIONS AT $183 BILLION The U.S. recorded a $183B budget deficit in November, significantly below the $250B consensus, but above t https:/",
+     "source": "",
+     "impact": "",
+     "seen": 895
     }
    ]
   }
