@@ -9002,6 +9002,727 @@
      "impact": ""
     }
    ]
+  },
+  {
+   "time": "2026-12-11T09:45:18-05:00",
+   "date": "2026-12-11",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.417656,
+   "price": 49.2989,
+   "notional": 20.59,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "BUY SQQQ market $20.59 filled 0.417656 @ 49.2989. Score -0.31 confirmed by -0.30 ref 10 min earlier; bear trend + intraday, high-fear size x0.42, research bias -1. Stop 1.5% / TP 3% software (position under 1 whole share so no broker sell-stop). Context: NQ fut +0.43% disagrees, leaders 3/8,…",
+   "why": "Bought SQQQ (about $20) because the bearish score held for 10+ minutes, research leans bearish and VIX is elevated; sized small for the high-fear regime with a 1.5% software stop",
+   "logged": {
+    "reason": "score -0.312; flags sqqq_high_fear; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.55 (49.9 min old) -> size x0.67 TQQQ / x1.14 SQQQ",
+    "plain": "Bought SQQQ (about $20) because the bearish score held for 10+ minutes, research leans bearish and VIX is elevated; sized small for the high-fear regime with a 1.5% software stop",
+    "score": -0.312,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "flags": "sqqq_high_fear",
+     "nq_fut_pct": 0.43,
+     "leaders_breadth": 0.375,
+     "vix9d_vix": 1.087,
+     "trend15m": -0.005,
+     "vwap": -0.002,
+     "orb30": 0.0,
+     "rsi2_15m": 15.141
+    },
+    "news": [
+     {
+      "headline": "Support for government stock-trading ban and corruption concerns grip post-election America, CNBC survey finds",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+      "time": "2026-12-11T08:41:55-05:00"
+     },
+     {
+      "headline": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+      "time": "2026-12-11T08:32:37-05:00"
+     },
+     {
+      "headline": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+      "time": "2026-12-11T07:42:27-05:00"
+     },
+     {
+      "headline": "$NVDA - *NVIDIA PRICE TARGET CUT TO $200 FROM $270 AT STONEX; BUY RATING MAINTAINED",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131386998237569341",
+      "time": "2026-12-11T13:53:54.000+0"
+     },
+     {
+      "headline": "NEW YORK FED GETS NO BIDS AT OVERNIGHT REPO OPERATION",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131381842427408858",
+      "time": "2026-12-11T13:33:25.000+0"
+     }
+    ]
+   },
+   "n": 130,
+   "news": [
+    {
+     "time": "08:30",
+     "text": "Canada Building Permits Oct (M/M): 9.0% (est 1.0%; prev -4.1%) https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "08:30",
+     "text": "CANADA OCTOBER BUILDING PERMITS +9.0 PCT FROM SEPTEMBER; SEPTEMBER -7.6 PCT (REV FROM -4.1 PCT) https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "08:07",
+     "text": "$ANT | Anthropic Set For Wall Street’s Verdict As Post-IPO Doubts Fade – BBG https:/ https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-11T10:22:37-05:00",
+   "date": "2026-12-11",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 0.417656,
+   "price": 48.5812,
+   "notional": 20.29,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "SELL SQQQ market 0.417656 filled @ 48.5812 on software stop (bid 48.55, -1.51% vs 49.30). Realized about -0.30. all No news shock",
+   "why": "Exiting SQQQ after the 1.5% stop was hit (tactical score +0.10)",
+   "logged": {
+    "reason": "score +0.105; flags sqqq_high_fear; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.35 (23.5 min old) -> size x1.00 TQQQ / x1.00 SQQQ",
+    "plain": "Exiting SQQQ after the 1.5% stop was hit (tactical score +0.10)",
+    "score": 0.105,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.35,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "flags": "sqqq_high_fear",
+     "nq_fut_pct": 0.297,
+     "leaders_breadth": 0.375,
+     "vix9d_vix": 1.046,
+     "trend15m": -0.004,
+     "vwap": 0.002,
+     "orb30": 0.0,
+     "rsi2_15m": 79.675
+    },
+    "news": [
+     {
+      "headline": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+      "time": "2026-12-11T09:46:51-05:00"
+     },
+     {
+      "headline": "Jim Cramer's top 10 things to watch in the stock market Friday",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramers-top-10-things-to-watch-in-the-stock-market-friday.html",
+      "time": "2026-12-11T09:01:50-05:00"
+     },
+     {
+      "headline": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+      "time": "2026-12-11T09:01:23-05:00"
+     },
+     {
+      "headline": "GOOLSBEE SAYS FED'S CREDIBILITY IS SUPER IMPORTANT",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131403122736284138",
+      "time": "2026-12-11T14:57:58.000+0"
+     },
+     {
+      "headline": "GOOLSBEE SAYS TAKE THE CRITIQUES OF THE FED SERIOUSLY, DOESN'T MATTER WHO MAKES THEM",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131403089387360714",
+      "time": "2026-12-11T14:57:50.000+0"
+     },
+     {
+      "headline": "GOOLSBEE SAYS WARSH HAS BROUGHT HIS LEVEL-HEADEDNESS TO THE FED",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131402674813931983",
+      "time": "2026-12-11T14:56:11.000+0"
+     }
+    ]
+   },
+   "n": 131,
+   "result": {
+    "pnl": -0.3,
+    "pnl_pct": -1.46,
+    "rt": 48
+   },
+   "news": [
+    {
+     "time": "09:50",
+     "text": "FED'S GOOLSBEE SAYS ECONOMIC GROWTH HAS BEEN SOLID; JOB MARKET STABLE; PROBLEM AREA HAS BEEN INFLATION; INFLATION AT BEST HAS STALLED OUT, MAYBE GOING WRONG WAY https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:49",
+     "text": "GOOLSBEE: EACH OF THE THINGS THAT HAD BEEN DRIVING UP INFLATION RATE WERE SUPPOSED TO GO AWAY QUICKLY, BUT HAVEN'T https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:48",
+     "text": "GOOLSBEE: ON ECONOMIC DATA, WE WERE SNIFFING, NOW WE ARE WALKING https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-11T11:03:35-05:00",
+   "date": "2026-12-11",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.825963,
+   "price": 45.91,
+   "notional": 37.92,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "CORRECTION to the 11:04 line (score was +0.328, orders had a buy). Bought TQQQ $37.92 market, filled 0.825963 @ 45.91, APPROVED, tactical, score +0.33 size x0.75, NQ fut +1.0%, ORB/VWAP up, research bullish. Held 0.83 sh is under 1 whole share so no broker sell-stop possible; software stop 1.5%…",
+   "why": "Bought about $38 of TQQQ: tactical score +0.33 (above the 0.28 entry) with Nasdaq futures up about 1%, opening-range breakout and VWAP positive, and the research brief bullish",
+   "logged": {
+    "reason": "score +0.328; flags sqqq_high_fear; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.55 (8.2 min old) -> size x1.14 TQQQ / x0.67 SQQQ",
+    "plain": "Bought about $38 of TQQQ: tactical score +0.33 (above the 0.28 entry) with Nasdaq futures up about 1%, opening-range breakout and VWAP positive, and the research brief bullish",
+    "score": 0.328,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "flags": "sqqq_high_fear",
+     "nq_fut_pct": 1.022,
+     "leaders_breadth": 0.5,
+     "vix9d_vix": 1.029,
+     "trend15m": -0.001,
+     "vwap": 0.004,
+     "orb30": 1.0,
+     "rsi2_15m": 97.459
+    },
+    "news": [
+     {
+      "headline": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
+      "time": "2026-12-11T09:56:56-05:00"
+     },
+     {
+      "headline": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+      "time": "2026-12-11T09:46:51-05:00"
+     },
+     {
+      "headline": "Jim Cramer's top 10 things to watch in the stock market Friday",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramers-top-10-things-to-watch-in-the-stock-market-friday.html",
+      "time": "2026-12-11T09:01:50-05:00"
+     },
+     {
+      "headline": "Fed’s Barkin: Currently In An \"Odd\" Labour Market With The Workforce Not Growing - Employers Today See The Labour Market As Balanced - AI Wi",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131410880713679192",
+      "time": "2026-12-11T15:28:48.000+0"
+     },
+     {
+      "headline": "Fed's Goolsbee: Economic Growth Has Been Solid, The Job Market Is Stable - The Problem Area Has Been Inflation, At Best It Has Stalled Out",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131410832542114017",
+      "time": "2026-12-11T15:28:36.000+0"
+     }
+    ]
+   },
+   "n": 132,
+   "news": [
+    {
+     "time": "10:28",
+     "text": "EU Diplomats: EU Envoys Agree On 22nd Package Of Russia Sanctions - Agreed To Extend The Sanctions Against Russia For 36 Months https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:24",
+     "text": "EU ENVOYS AGREE ON 22ND SANCTIONS PACKAGE AGAINST RUSSIA, DIPLOMATS SAY https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:22",
+     "text": "BARKIN SAYS THE KEY ISSUE FOR THE AI WORKFORCE TRANSITION IS HOW FAST IT HAPPENS AND HOW MUCH JOB TO SKILLS MISMATCH THERE IS https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-11T11:18:59-05:00",
+   "date": "2026-12-11",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.484763,
+   "price": 46.105,
+   "notional": 22.35,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "CORRECTION to the 11:19 line above (engine orders were NOT empty). Score +0.52, size x0.75, research bullish, NQ fut +1.1%. Add-on BUY TQQQ $22.35 market, APPROVED, filled 0.484763 @ 46.105; now holding 1.3107 sh avg 45.98, about $100.3. Placed broker sell-stop 1 sh @ 45.29; 0.31 fractional…",
+   "why": "Added to the TQQQ position because the tactical score rose to +0.52, with Nasdaq futures up about 1.1% and the opening-range and VWAP signals bullish",
+   "logged": {
+    "reason": "score +0.522; flags sqqq_high_fear; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.55 (23.6 min old) -> size x1.14 TQQQ / x0.67 SQQQ",
+    "plain": "Added to the TQQQ position because the tactical score rose to +0.52, with Nasdaq futures up about 1.1% and the opening-range and VWAP signals bullish",
+    "score": 0.522,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "flags": "sqqq_high_fear",
+     "nq_fut_pct": 1.105,
+     "leaders_breadth": 0.625,
+     "vix9d_vix": 1.032,
+     "trend15m": -0.0,
+     "vwap": 0.005,
+     "orb30": 1.0,
+     "rsi2_15m": 89.123
+    },
+    "news": [
+     {
+      "headline": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
+      "time": "2026-12-11T09:56:56-05:00"
+     },
+     {
+      "headline": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+      "time": "2026-12-11T09:46:51-05:00"
+     },
+     {
+      "headline": "Jim Cramer's top 10 things to watch in the stock market Friday",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramers-top-10-things-to-watch-in-the-stock-market-friday.html",
+      "time": "2026-12-11T09:01:50-05:00"
+     },
+     {
+      "headline": "Fed’s Barkin: Currently In An \"Odd\" Labour Market With The Workforce Not Growing - Employers Today See The Labour Market As Balanced - AI Wi",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131410880713679192",
+      "time": "2026-12-11T15:28:48.000+0"
+     },
+     {
+      "headline": "Fed's Goolsbee: Economic Growth Has Been Solid, The Job Market Is Stable - The Problem Area Has Been Inflation, At Best It Has Stalled Out",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131410832542114017",
+      "time": "2026-12-11T15:28:36.000+0"
+     }
+    ]
+   },
+   "n": 133,
+   "news": [
+    {
+     "time": "10:28",
+     "text": "EU Diplomats: EU Envoys Agree On 22nd Package Of Russia Sanctions - Agreed To Extend The Sanctions Against Russia For 36 Months https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:24",
+     "text": "EU ENVOYS AGREE ON 22ND SANCTIONS PACKAGE AGAINST RUSSIA, DIPLOMATS SAY https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:22",
+     "text": "BARKIN SAYS THE KEY ISSUE FOR THE AI WORKFORCE TRANSITION IS HOW FAST IT HAPPENS AND HOW MUCH JOB TO SKILLS MISMATCH THERE IS https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-11T11:50:41-05:00",
+   "date": "2026-12-11",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.260409,
+   "price": 46.1964,
+   "notional": 12.03,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Regular. Score +0.63, engine add-on BUY TQQQ $12.03 market, APPROVED, filled 0.260409 @ 46.196. Holding 1.571 sh avg 46.02, about $100.4. Replaced broker sell-stop (cancelled and recorded) with 1 sh @ 45.33. No shock headlines in sources",
+   "why": "Added a little more TQQQ because the tactical score rose to +0.63 with bullish research and strong Nasdaq futures",
+   "logged": {
+    "reason": "score +0.626; flags sqqq_high_fear; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.55 (55.5 min old) -> size x1.14 TQQQ / x0.67 SQQQ",
+    "plain": "Added a little more TQQQ because the tactical score rose to +0.63 with bullish research and strong Nasdaq futures",
+    "score": 0.626,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "flags": "sqqq_high_fear",
+     "nq_fut_pct": 1.605,
+     "leaders_breadth": 0.5,
+     "vix9d_vix": 1.034,
+     "trend15m": 0.002,
+     "vwap": 0.002,
+     "orb30": 1.0,
+     "rsi2_15m": 67.044
+    },
+    "news": [
+     {
+      "headline": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
+      "time": "2026-12-11T09:56:56-05:00"
+     },
+     {
+      "headline": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+      "time": "2026-12-11T09:46:51-05:00"
+     },
+     {
+      "headline": "Jim Cramer's top 10 things to watch in the stock market Friday",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramers-top-10-things-to-watch-in-the-stock-market-friday.html",
+      "time": "2026-12-11T09:01:50-05:00"
+     },
+     {
+      "headline": "Fed’s Barkin: Currently In An \"Odd\" Labour Market With The Workforce Not Growing - Employers Today See The Labour Market As Balanced - AI Wi",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131410880713679192",
+      "time": "2026-12-11T15:28:48.000+0"
+     },
+     {
+      "headline": "Fed's Goolsbee: Economic Growth Has Been Solid, The Job Market Is Stable - The Problem Area Has Been Inflation, At Best It Has Stalled Out",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131410832542114017",
+      "time": "2026-12-11T15:28:36.000+0"
+     }
+    ]
+   },
+   "n": 134,
+   "news": [
+    {
+     "time": "10:28",
+     "text": "EU Diplomats: EU Envoys Agree On 22nd Package Of Russia Sanctions - Agreed To Extend The Sanctions Against Russia For 36 Months https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:24",
+     "text": "EU ENVOYS AGREE ON 22ND SANCTIONS PACKAGE AGAINST RUSSIA, DIPLOMATS SAY https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:22",
+     "text": "BARKIN SAYS THE KEY ISSUE FOR THE AI WORKFORCE TRANSITION IS HOW FAST IT HAPPENS AND HOW MUCH JOB TO SKILLS MISMATCH THERE IS https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-11T11:55:29-05:00",
+   "date": "2026-12-11",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.151739,
+   "price": 46.3295,
+   "notional": 7.03,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Regular. Score +0.69, engine add-on BUY TQQQ $7.03 market, APPROVED, filled 0.151739 @ 46.33. Holding 1.723 sh avg 46.05, about $100.7. Replaced broker sell-stop (cancelled, recorded) with 1 sh @ 45.35. No shock headlines in sources",
+   "why": "Small add-on to TQQQ as the tactical score climbed to +0.69 with bullish research and strong Nasdaq futures",
+   "logged": {
+    "reason": "score +0.687; flags sqqq_high_fear; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.55 (60.3 min old) -> size x1.14 TQQQ / x0.67 SQQQ",
+    "plain": "Small add-on to TQQQ as the tactical score climbed to +0.69 with bullish research and strong Nasdaq futures",
+    "score": 0.687,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "flags": "sqqq_high_fear",
+     "nq_fut_pct": 1.464,
+     "leaders_breadth": 0.5,
+     "vix9d_vix": 1.038,
+     "trend15m": 0.002,
+     "vwap": 0.003,
+     "orb30": 1.0,
+     "rsi2_15m": 67.044
+    },
+    "news": [
+     {
+      "headline": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
+      "time": "2026-12-11T09:56:56-05:00"
+     },
+     {
+      "headline": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+      "time": "2026-12-11T09:46:51-05:00"
+     },
+     {
+      "headline": "Jim Cramer's top 10 things to watch in the stock market Friday",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramers-top-10-things-to-watch-in-the-stock-market-friday.html",
+      "time": "2026-12-11T09:01:50-05:00"
+     },
+     {
+      "headline": "Fed’s Barkin: Currently In An \"Odd\" Labour Market With The Workforce Not Growing - Employers Today See The Labour Market As Balanced - AI Wi",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131410880713679192",
+      "time": "2026-12-11T15:28:48.000+0"
+     },
+     {
+      "headline": "Fed's Goolsbee: Economic Growth Has Been Solid, The Job Market Is Stable - The Problem Area Has Been Inflation, At Best It Has Stalled Out",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131410832542114017",
+      "time": "2026-12-11T15:28:36.000+0"
+     }
+    ]
+   },
+   "n": 135,
+   "news": [
+    {
+     "time": "10:28",
+     "text": "EU Diplomats: EU Envoys Agree On 22nd Package Of Russia Sanctions - Agreed To Extend The Sanctions Against Russia For 36 Months https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:24",
+     "text": "EU ENVOYS AGREE ON 22ND SANCTIONS PACKAGE AGAINST RUSSIA, DIPLOMATS SAY https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:22",
+     "text": "BARKIN SAYS THE KEY ISSUE FOR THE AI WORKFORCE TRANSITION IS HOW FAST IT HAPPENS AND HOW MUCH JOB TO SKILLS MISMATCH THERE IS https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-11T15:48:28-05:00",
+   "date": "2026-12-11",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 1.0,
+   "price": 45.96,
+   "notional": 45.96,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "score +0.285; flags sqqq_high_fear; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias +1 conf 0.55 (56.0 min old) -> size x1.14 TQQQ / x0.67 SQQQ",
+   "why": "Sold all TQQQ at the end-of-day flatten because core rule D is off and the tactical sleeve is not held overnight",
+   "logged": {
+    "reason": "score +0.285; flags sqqq_high_fear; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias +1 conf 0.55 (56.0 min old) -> size x1.14 TQQQ / x0.67 SQQQ",
+    "plain": "Sold all TQQQ at the end-of-day flatten because core rule D is off and the tactical sleeve is not held overnight",
+    "score": 0.285,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "flags": "sqqq_high_fear",
+     "nq_fut_pct": 1.225,
+     "leaders_breadth": 0.625,
+     "vix9d_vix": 0.999,
+     "trend15m": -0.0,
+     "vwap": -0.001,
+     "orb30": 1,
+     "rsi2_15m": 72.036
+    },
+    "news": [
+     {
+      "headline": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "time": "2026-12-11T14:52:02-05:00"
+     },
+     {
+      "headline": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+      "time": "2026-12-11T14:48:24-05:00"
+     },
+     {
+      "headline": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+      "time": "2026-12-11T14:25:30-05:00"
+     },
+     {
+      "headline": "Fed's Cook: Fed Has To Get Inflation Under Control - Inflation Has Become More Broad Based - Job Market Is Broadly Balanced - Fed's Main Foc",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131475347409412562",
+      "time": "2026-12-11T19:44:58.000+0"
+     },
+     {
+      "headline": "Fed's Waller: Unemployment Rate Has Been \"Amazingly Stable,\" But That Does Not Necessarily Mean It Is Healthy - Concerned There Is Not Enoug",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131474844994703631",
+      "time": "2026-12-11T19:42:58.000+0"
+     },
+     {
+      "headline": "Fed's Waller: US Households Are Facing A Very High Price To Income Ratio When It Comes To Buying A House; Cutting Interest Rates Won't Autom",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131472298188148922",
+      "time": "2026-12-11T19:32:51.000+0"
+     }
+    ]
+   },
+   "n": 136,
+   "result": {
+    "pnl": -5.07,
+    "pnl_pct": -6.02,
+    "rt": 49
+   },
+   "news": [
+    {
+     "time": "14:24",
+     "text": "FED'S WALLER WARNS MORE RATE HIKES MAY BE NEEDED Waller says the Fed could deliver a few more hikes and tighten further if inflation remains stubborn. He supported Decemb https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:23",
+     "text": "IRGC Rejected US Offer Of $200m-$300m In Gulf-funded Medicine - Axios - US Offer Included Proposed 72-hour Pause In Iran Attacks On Ships https:/",
+     "source": "Axios",
+     "impact": ""
+    },
+    {
+     "time": "14:23",
+     "text": "Fed's Waller: Core Inflation Has Not Changed Much And Is Still Not Getting Where The Fed Needs It To Be - The Fed Can \"Do A Few\" Rate Hikes And See If Inflation Falls; If https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-11T15:48:48-05:00",
+   "date": "2026-12-11",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 0.722874,
+   "price": 46.0127,
+   "notional": 33.26,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "score +0.285; flags sqqq_high_fear; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias +1 conf 0.55 (56.0 min old) -> size x1.14 TQQQ / x0.67 SQQQ",
+   "why": "Sold all TQQQ at the end-of-day flatten because core rule D is off and the tactical sleeve is not held overnight",
+   "logged": {
+    "reason": "score +0.285; flags sqqq_high_fear; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias +1 conf 0.55 (56.0 min old) -> size x1.14 TQQQ / x0.67 SQQQ",
+    "plain": "Sold all TQQQ at the end-of-day flatten because core rule D is off and the tactical sleeve is not held overnight",
+    "score": 0.285,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "flags": "sqqq_high_fear",
+     "nq_fut_pct": 1.225,
+     "leaders_breadth": 0.625,
+     "vix9d_vix": 0.999,
+     "trend15m": -0.0,
+     "vwap": -0.001,
+     "orb30": 1,
+     "rsi2_15m": 72.036
+    },
+    "news": [
+     {
+      "headline": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "time": "2026-12-11T14:52:02-05:00"
+     },
+     {
+      "headline": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+      "time": "2026-12-11T14:48:24-05:00"
+     },
+     {
+      "headline": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+      "time": "2026-12-11T14:25:30-05:00"
+     },
+     {
+      "headline": "Fed's Cook: Fed Has To Get Inflation Under Control - Inflation Has Become More Broad Based - Job Market Is Broadly Balanced - Fed's Main Foc",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131475347409412562",
+      "time": "2026-12-11T19:44:58.000+0"
+     },
+     {
+      "headline": "Fed's Waller: Unemployment Rate Has Been \"Amazingly Stable,\" But That Does Not Necessarily Mean It Is Healthy - Concerned There Is Not Enoug",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131474844994703631",
+      "time": "2026-12-11T19:42:58.000+0"
+     },
+     {
+      "headline": "Fed's Waller: US Households Are Facing A Very High Price To Income Ratio When It Comes To Buying A House; Cutting Interest Rates Won't Autom",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2131472298188148922",
+      "time": "2026-12-11T19:32:51.000+0"
+     }
+    ]
+   },
+   "n": 137,
+   "result": {
+    "pnl": -5.07,
+    "pnl_pct": -6.02,
+    "rt": 49
+   },
+   "news": [
+    {
+     "time": "14:24",
+     "text": "FED'S WALLER WARNS MORE RATE HIKES MAY BE NEEDED Waller says the Fed could deliver a few more hikes and tighten further if inflation remains stubborn. He supported Decemb https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:23",
+     "text": "IRGC Rejected US Offer Of $200m-$300m In Gulf-funded Medicine - Axios - US Offer Included Proposed 72-hour Pause In Iran Attacks On Ships https:/",
+     "source": "Axios",
+     "impact": ""
+    },
+    {
+     "time": "14:23",
+     "text": "Fed's Waller: Core Inflation Has Not Changed Much And Is Still Not Getting Where The Fed Needs It To Be - The Fed Can \"Do A Few\" Rate Hikes And See If Inflation Falls; If https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
   }
  ],
  "round_trips": [
@@ -10034,15 +10755,61 @@
    "date": "2026-12-10",
    "entry_why": "Bought SQQQ: tactical score -0.59 with a bearish research brief and the Nasdaq trending down; 1 whole share now, a small fractional top-up next",
    "exit_why": "End-of-day flatten: SQQQ is never held overnight, so selling the position before the close"
+  },
+  {
+   "symbol": "SQQQ",
+   "entry_time": "2026-12-11T09:45:18-05:00",
+   "exit_time": "2026-12-11T10:22:37-05:00",
+   "shares": 0.417656,
+   "cost": 20.59,
+   "proceeds": 20.29,
+   "entry_n": [
+    130
+   ],
+   "exit_n": [
+    131
+   ],
+   "id": 48,
+   "pnl": -0.3,
+   "pnl_pct": -1.46,
+   "hold_min": 37,
+   "date": "2026-12-11",
+   "entry_why": "Bought SQQQ (about $20) because the bearish score held for 10+ minutes, research leans bearish and VIX is elevated; sized small for the high-fear regime with a 1.5% software stop",
+   "exit_why": "Exiting SQQQ after the 1.5% stop was hit (tactical score +0.10)"
+  },
+  {
+   "symbol": "TQQQ",
+   "entry_time": "2026-12-09T09:40:11-05:00",
+   "exit_time": "2026-12-11T15:48:28-05:00",
+   "shares": 1.722874,
+   "cost": 84.29,
+   "proceeds": 79.22,
+   "entry_n": [
+    112,
+    113,
+    114,
+    119
+   ],
+   "exit_n": [
+    136,
+    137
+   ],
+   "id": 49,
+   "pnl": -5.07,
+   "pnl_pct": -6.02,
+   "hold_min": 3248,
+   "date": "2026-12-11",
+   "entry_why": "Bought 1 TQQQ share because the tactical score is +0.59 with a bullish research brief and semis leading; stop 1.5%, FOMC event window handled by the engine",
+   "exit_why": "Sold all TQQQ at the end-of-day flatten because core rule D is off and the tactical sleeve is not held overnight"
   }
  ],
  "open_positions": [
   {
    "symbol": "TQQQ",
    "shares": 1.793978,
-   "avg_price": 48.9558,
-   "cost": 87.83,
-   "since": "2026-12-09T09:40:11-05:00"
+   "avg_price": 46.1894,
+   "cost": 82.86,
+   "since": "2026-12-10T09:57:07-05:00"
   }
  ],
  "news": {
@@ -18000,6 +18767,969 @@
      "source": "",
      "impact": "",
      "seen": 895
+    }
+   ]
+  },
+  "2026-12-11": {
+   "bot": [
+    {
+     "time": "05:50",
+     "text": "BRENT CRUDE SLIPS UNDER $85 A BARREL FOR THE FIRST TIME SINCE AUGUST https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "05:44",
+     "text": "TRUMP SAYS EISENKOT WOULD BE 'MUCH BETTER' WITH THE OUTSIDE WORLD, AXIOS REPORTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "05:43",
+     "text": "TRUMP CALLS EISENKOT'S ELECTION A 'BIG TURN' FOR ISRAEL, AXIOS REPORTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "05:43",
+     "text": "TRUMP SAYS 'IT WAS TIME' FOR NETANYAHU TO DEPART, AXIOS REPORTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "05:42",
+     "text": "CHINA SAYS TO ENSURE STABLE ECONOMY NEXY YEAR https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "05:42",
+     "text": "CHINA SAYS IT MUST REMAIN ALERT TO RISKS FACING ITS ECONOMY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "05:42",
+     "text": "EU COUNCIL AGREES ON NEW TAX RULES FOR TOBACCO AND NICOTINE PRODUCTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "05:42",
+     "text": "FRENCH GOVERNMENT SURVIVES FIRST OF TWO NO-CONFIDENCE MOTIONS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "05:35",
+     "text": "BOE TO START NEW FUNDED REINSURANCE RULES FROM JULY 1, 2027, KEEPING STRUCTURE OF APRIL PROPOSALS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "05:27",
+     "text": "ECB SAYS BANKS TOOK OUT EU62.0 MILLION AT THE MARGINAL RATE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "05:27",
+     "text": "BANKS PARKED EU1.9 TRILLION WITH THE ECB OVERNIGHT, THE CENTRAL BANK SAID https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "06:49",
+     "text": "SPOT SILVER RISES NEARLY 3% TO $44.37 AN OUNCE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 412
+    },
+    {
+     "time": "06:47",
+     "text": "NASDAQ 100 FUTURES EXTEND GAINS, HITTING A SESSION HIGH OF 0.5% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 412
+    },
+    {
+     "time": "06:38",
+     "text": "Senate Democrat Pushes Tax Hikes On Rich In Social Security Fix – BBG https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 412
+    },
+    {
+     "time": "06:36",
+     "text": "OPENAI AND ANTHROPIC HAVE SUBMITTED REPLIES TO THE EU AI OFFICE'S QUESTIONS, AN EU COMMISSION SPOKESPERSON SAYS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 412
+    },
+    {
+     "time": "06:36",
+     "text": "PBOC CALLS FOR FASTER EXPANSION OF CROSS-BORDER YUAN PAYMENT SYSTEM https:/",
+     "source": "",
+     "impact": "",
+     "seen": 412
+    },
+    {
+     "time": "06:34",
+     "text": "PBOC SAYS IT SUPPORTS CENTRAL HUIJIN'S ROLE IN MAINTAINING STABILITY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 412
+    },
+    {
+     "time": "06:34",
+     "text": "PBOC SAYS IT WILL PUSH FORWARD DIGITAL YUAN AND YUAN INTERNATIONALIZATION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 412
+    },
+    {
+     "time": "06:34",
+     "text": "PBOC SAYS IT WILL SUPPORT THE ROLE OF CENTRAL HUIJIN'S QUASI-STABILIZATION FUND https:/",
+     "source": "",
+     "impact": "",
+     "seen": 412
+    },
+    {
+     "time": "06:34",
+     "text": "PBOC HOLDS MEETING TO DISCUSS SPIRIT OF CENTRAL ECONOMIC WORK CONFERENCE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 412
+    },
+    {
+     "time": "06:24",
+     "text": "CITIGROUP LIFTS IBM PRICE TARGET TO $345 FROM $280 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 412
+    },
+    {
+     "time": "06:15",
+     "text": "SHARES OF AMERICAN AIRLINES RISE 3.1% AS UNITED AIRLINES GAINS 3.8% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 412
+    },
+    {
+     "time": "06:13",
+     "text": "UKRAINE'S GENERAL STAFF SAYS ITS FORCES STRUCK A RUSSIAN SEMICONDUCTOR PLANT TIED TO MISSILE PRODUCTION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 412
+    },
+    {
+     "time": "07:42",
+     "text": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 471
+    },
+    {
+     "time": "07:35",
+     "text": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 471
+    },
+    {
+     "time": "07:03",
+     "text": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 471
+    },
+    {
+     "time": "05:43",
+     "text": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 471
+    },
+    {
+     "time": "01:00",
+     "text": "Forward-deployed engineers: The six-figure AI job companies can’t fill (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 471
+    },
+    {
+     "time": "19:56",
+     "text": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 471
+    },
+    {
+     "time": "07:49",
+     "text": "$GS | Goldman Looks To Cut Their Junior Banker Hires By 10% With AI Savings https:/",
+     "source": "",
+     "impact": "",
+     "seen": 471
+    },
+    {
+     "time": "07:46",
+     "text": "GOLDMAN PLANS TO CUT JUNIOR BANKER HIRING BY 10% AS IT BANKS ON AI SAVINGS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 471
+    },
+    {
+     "time": "07:44",
+     "text": "$NVDA https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 471
+    },
+    {
+     "time": "07:43",
+     "text": "VOLVO CAR SHARES SLUMP 13% TO RECORD LOW https:/",
+     "source": "",
+     "impact": "",
+     "seen": 471
+    },
+    {
+     "time": "07:43",
+     "text": "Volvo Shares Down 13%, Falling To A Record Low https:/",
+     "source": "",
+     "impact": "",
+     "seen": 471
+    },
+    {
+     "time": "07:40",
+     "text": "FIVE SOURCES SAY EU IS EXPECTED TO LIFT SANCTIONS ON VENEZUELA'S DELCY RODRIGUEZ ON MONDAY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 471
+    },
+    {
+     "time": "07:39",
+     "text": "BINANCE LAUNCHES POST-QUANTUM SECURITY HUB OUTLINING ITS PREPARATIONS FOR QUANTUM COMPUTING https:/",
+     "source": "",
+     "impact": "",
+     "seen": 471
+    },
+    {
+     "time": "07:34",
+     "text": "EU'S DOMBROVSKIS SAYS COMMISSION WILL SET FINE FOR BULGARIA NEXT YEAR https:/",
+     "source": "",
+     "impact": "",
+     "seen": 471
+    },
+    {
+     "time": "07:31",
+     "text": "YEMEN'S HOUTHIS CALL SAUDI ARABIA'S JEDDAH PORT A 'LEGITIMATE TARGET' AND URGE ITS IMMEDIATE EVACUATION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 471
+    },
+    {
+     "time": "07:31",
+     "text": "RH SHARES FALL ABOUT 10% PREMARKET AFTER JPMORGAN CUTS RATING TO 'NEUTRAL' FROM 'OVERWEIGHT' https:/",
+     "source": "",
+     "impact": "",
+     "seen": 471
+    },
+    {
+     "time": "07:30",
+     "text": "https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 471
+    },
+    {
+     "time": "07:27",
+     "text": "#OOTT | Houthi Media Official Urges Evacuation Of Jeddah Port, Calls It Legitimate Target https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 471
+    },
+    {
+     "time": "08:41",
+     "text": "Support for government stock-trading ban and corruption concerns grip post-election America, CNBC survey finds (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 535
+    },
+    {
+     "time": "08:53",
+     "text": "$NVDA - *NVIDIA PRICE TARGET CUT TO $200 FROM $270 AT STONEX; BUY RATING MAINTAINED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 535
+    },
+    {
+     "time": "08:52",
+     "text": "SAUDI-LED COALITION: DRONE TARGETING WESTERN REGION INTERCEPTED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 535
+    },
+    {
+     "time": "08:52",
+     "text": "UKRAINE SAYS IT HIT RUSSIA'S UST-LUGA PORT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 535
+    },
+    {
+     "time": "08:49",
+     "text": "German Current Account Balance (EUR) Oct: 14.18B (prev 18.7B) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 535
+    },
+    {
+     "time": "08:46",
+     "text": "UKRAINE CLAIMS STRIKE ON NOVATEK'S UST-LUGA PLANT IN RUSSIA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 535
+    },
+    {
+     "time": "08:35",
+     "text": "Merck KGaA’s Treatment For Rare Tumor Fails To Get EU Backing – BBG https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 535
+    },
+    {
+     "time": "08:34",
+     "text": "Volvo Car Falls On Reports CEO Calling Staff For Crisis Meeting – BBG https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 535
+    },
+    {
+     "time": "08:33",
+     "text": "NEW YORK FED GETS NO BIDS AT OVERNIGHT REPO OPERATION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 535
+    },
+    {
+     "time": "08:31",
+     "text": "CANADA'S BUILDING PERMITS ROSE 9.0% MONTH OVER MONTH IN OCTOBER, BEATING THE 1.0% ESTIMATE AFTER A 4.1% DROP IN THE PRIOR MONTH https:/",
+     "source": "",
+     "impact": "",
+     "seen": 535
+    },
+    {
+     "time": "08:30",
+     "text": "Canada Building Permits Oct (M/M): 9.0% (est 1.0%; prev -4.1%) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 535
+    },
+    {
+     "time": "08:30",
+     "text": "CANADA OCTOBER BUILDING PERMITS +9.0 PCT FROM SEPTEMBER; SEPTEMBER -7.6 PCT (REV FROM -4.1 PCT) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 535
+    },
+    {
+     "time": "08:07",
+     "text": "$ANT | Anthropic Set For Wall Street’s Verdict As Post-IPO Doubts Fade – BBG https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 535
+    },
+    {
+     "time": "09:46",
+     "text": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:01",
+     "text": "Jim Cramer's top 10 things to watch in the stock market Friday (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:01",
+     "text": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "08:57",
+     "text": "Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:57",
+     "text": "GOOLSBEE SAYS FED'S CREDIBILITY IS SUPER IMPORTANT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:57",
+     "text": "GOOLSBEE SAYS TAKE THE CRITIQUES OF THE FED SERIOUSLY, DOESN'T MATTER WHO MAKES THEM https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:56",
+     "text": "GOOLSBEE SAYS IT'S GOOD FOR ORGANIZATIONS WITH A LOT OF TRADITIONS, HISTORY TO 'SHAKE IT UP' https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:56",
+     "text": "GOOLSBEE SAYS WARSH HAS BROUGHT HIS LEVEL-HEADEDNESS TO THE FED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:55",
+     "text": "Iran Ghalibaf Adviser Mohammadi: US Military Strike On Iran Remains Possible https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:50",
+     "text": "GOOLSBEE SAYS SERVICES INFLATION SHOWS SHIFT FROM SUPPLY-SHOCK DRIVEN TO EXCESS-DEMAND OVERHEATING https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:50",
+     "text": "GOOLSBEE SAYS EACH OF THE THINGS THAT HAD BEEN DRIVING UP INFLATION RATE WERE SUPPOSED TO GO AWAY QUICKLY, BUT HAVEN'T https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:50",
+     "text": "GOOLSBEE SAYS ON ECONOMIC DATA, WE WERE SNIFFING, NOW WE ARE WALKING https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:50",
+     "text": "GOOLSBEE: I SUPPORT RATE INCREASE; I SUPPORTED RATE INCREASE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:50",
+     "text": "FED'S GOOLSBEE SAYS ECONOMIC GROWTH HAS BEEN SOLID; JOB MARKET STABLE; PROBLEM AREA HAS BEEN INFLATION; INFLATION AT BEST HAS STALLED OUT, MAYBE GOING WRONG WAY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:49",
+     "text": "GOOLSBEE: EACH OF THE THINGS THAT HAD BEEN DRIVING UP INFLATION RATE WERE SUPPOSED TO GO AWAY QUICKLY, BUT HAVEN'T https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:48",
+     "text": "GOOLSBEE: ON ECONOMIC DATA, WE WERE SNIFFING, NOW WE ARE WALKING https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:56",
+     "text": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift? (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 655
+    },
+    {
+     "time": "10:45",
+     "text": "RUSSIA'S LAVROV AND NORWAY'S FOREIGN MINISTER HOLD TALKS ON BILATERAL TIES AND OSCE MATTERS, TASS REPORTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 655
+    },
+    {
+     "time": "10:44",
+     "text": "France Unbowed Party To Call New No-Confidence Motion In Govt https:/",
+     "source": "",
+     "impact": "",
+     "seen": 655
+    },
+    {
+     "time": "10:41",
+     "text": "ISRAEL'S AMBASSADOR TO THE US WILL STEP DOWN IN THE COMING WEEKS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 655
+    },
+    {
+     "time": "10:39",
+     "text": "US HOUSE HAS ENOUGH VOTES TO PASS FIVE-YEAR FARM BILL AS VOTING CONTINUES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 655
+    },
+    {
+     "time": "10:34",
+     "text": "RUSSIA PLANS TO LIFT GAS EXPORT CAPACITY TO CENTRAL ASIA TO 11 BILLION CUBIC METERS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 655
+    },
+    {
+     "time": "10:33",
+     "text": "FRENCH PM PUSHES PART OF STATE BUDGET BILL THROUGH PARLIAMENT WITHOUT A VOTE, INVOKING ARTICLE 49.3 OF THE CONSTITUTION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 655
+    },
+    {
+     "time": "10:31",
+     "text": "RUSSIA WILL EXPAND GAS EXPORT CAPACITY TO CENTRAL ASIA, NOVAK SAYS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 655
+    },
+    {
+     "time": "10:28",
+     "text": "Fed’s Barkin: Currently In An \"Odd\" Labour Market With The Workforce Not Growing - Employers Today See The Labour Market As Balanced - AI Will Be Transformative To Labour https:/",
+     "source": "",
+     "impact": "",
+     "seen": 655
+    },
+    {
+     "time": "10:28",
+     "text": "Fed's Goolsbee: Economic Growth Has Been Solid, The Job Market Is Stable - The Problem Area Has Been Inflation, At Best It Has Stalled Out - Several Inflation Indicators https:/",
+     "source": "",
+     "impact": "",
+     "seen": 655
+    },
+    {
+     "time": "10:28",
+     "text": "EU Diplomats: EU Envoys Agree On 22nd Package Of Russia Sanctions - Agreed To Extend The Sanctions Against Russia For 36 Months https:/",
+     "source": "",
+     "impact": "",
+     "seen": 655
+    },
+    {
+     "time": "10:24",
+     "text": "EU ENVOYS AGREE ON 22ND SANCTIONS PACKAGE AGAINST RUSSIA, DIPLOMATS SAY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 655
+    },
+    {
+     "time": "10:22",
+     "text": "BARKIN SAYS THE KEY ISSUE FOR THE AI WORKFORCE TRANSITION IS HOW FAST IT HAPPENS AND HOW MUCH JOB TO SKILLS MISMATCH THERE IS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 655
+    },
+    {
+     "time": "11:39",
+     "text": "Jim Cramer unpacks why he feels market 'negativity is at a strangely high level' (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:23",
+     "text": "Chicago Fed President Goolsbee worries that inflation is 'getting worse' (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:07",
+     "text": "U.S. hemp THC restrictions take effect after shoppers rush to stock up (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:52",
+     "text": "FRENCH PM SAYS FRANCE HAS, FOR NOW, AVERTED THE RISK OF A FINANCIAL CRISIS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:40",
+     "text": "NETFLIX OUTBIDS FOX TO WIN RIGHTS TO NEXT FIFA WORLD CUP https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:40",
+     "text": "$NFLX | Netflix Wins FIFA World Cup Streaming Rights In Deal Valued Up To $4B - NY Post https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:31",
+     "text": "BRITAIN'S FTSE 100 DOWN 0.89%; GERMANY'S DAX DOWN 1.31%; FRANCE'S CAC 40 DOWN 0.55%; SPAIN'S IBEX DOWN 1.16% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:25",
+     "text": "CENTCOM: AN MH-60 SEA HAWK HELICOPTER TAKES OFF FROM THE FLIGHT DECK OF USS DECATUR (DDG 73) WHILE THE SHIP SAILS IN THE ARABIAN SEA. CENTCOM FORCES CONTINUE TO STRICTLY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:22",
+     "text": "NASDAQ 100 EXTENDS GAINS TO 1.5% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:11",
+     "text": "WHITE HOUSE HEARING DRAWS NEW CONCERNS FROM COUNSEL FOR FED'S COOK https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:10",
+     "text": "APPEALS COURT RULES TRUMP ADMINISTRATION WRONGLY WITHHELD CALIFORNIA HIGHWAY FUNDS OVER NON-CITIZEN COMMERCIAL DRIVER LICENSES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:04",
+     "text": "Fed's Barkin Sees Broad-Based Price Pressures, Favors Gradual Rate Increases Federal Reserve's Barkin said businesses are experiencing broad-based price pressures and rem https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:01",
+     "text": "FED'S BARKIN WARNS OF BROAD PRICE PRESSURES, DEFENDS RATE HIKE Fed official Thomas Barkin says businesses face widespread cost pressures and remain determined to pass the https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "10:59",
+     "text": "French National Rally's Tanguy: No Reason To Back No-Confidence Motion Against Govt https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "10:55",
+     "text": "HOUSE PASSES FIVE-YEAR FARM BILL AND SENDS IT TO THE SENATE FOR A VOTE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "12:59",
+     "text": "CLOUDFLARE CEO MATTHEW PRINCE SAYS COMPANY HAS ADDED A WAF RULE TO SHIELD CUSTOMERS FROM MICROSOFT IIS FLAW https:/",
+     "source": "",
+     "impact": "",
+     "seen": 781
+    },
+    {
+     "time": "12:56",
+     "text": "FRANCE'S MACRON: WANTS ZELENSKIY TO COME TO THE G20 MEETING IF RUSSIA CONFIRMS THE HOLIDAY TRUCE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 781
+    },
+    {
+     "time": "12:47",
+     "text": "US NY FED GDP NOWCAST Q4: 3.00% (PREV 2.97%) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 781
+    },
+    {
+     "time": "12:46",
+     "text": "US NY Fed GDP Nowcast Q4: 3.00% (prev 2.97%) https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 781
+    },
+    {
+     "time": "12:32",
+     "text": "US WEIGHS HIGHER ANTI-DUMPING DUTY ON JAPANESE HOT-ROLLED STEEL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 781
+    },
+    {
+     "time": "12:32",
+     "text": "US Senate Advances Funding Bill To Avert Shutdown, Passage Expected Later Friday https:/",
+     "source": "",
+     "impact": "",
+     "seen": 781
+    },
+    {
+     "time": "12:28",
+     "text": "META EXECUTIVE WHO HAS TO MAKE ZUCKERBERG’S HUGE AI BETS ADD UP – WSJ https:/",
+     "source": "WSJ",
+     "impact": "",
+     "seen": 781
+    },
+    {
+     "time": "12:27",
+     "text": "USHAKOV: PUTIN PROPOSED A NEW YEAR CEASEFIRE ALONG THE ENTIRE FRONTLINE IN UKRAINE FROM DEC 31 UNTIL JAN 2 AND FROM JAN 6 UNTIL JAN 8, AND REITERATED RUSSIA'S READINESS T https:/",
+     "source": "",
+     "impact": "",
+     "seen": 781
+    },
+    {
+     "time": "12:27",
+     "text": "KREMLIN AIDE USHAKOV: PUTIN INITIATED A 45-MINUTE CALL WITH TRUMP THAT WAS \"CONSTRUCTIVE AND SINCERE,\" COVERING CONTACTS WITH US ENVOY WITKOFF AND MILITARY AND SPECIAL SE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 781
+    },
+    {
+     "time": "12:17",
+     "text": "SENATE IS POISED TO TAKE KEY PROCEDURAL STEP TO FUND THE GOVERNMENT; SENATE PROCEDURAL VOTE ON STOPGAP FUNDING BILL IS ONGOING. VOTING CONTINUES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 781
+    },
+    {
+     "time": "12:17",
+     "text": "TRUMP: A PRISONER EXCHANGE AGREED IN ABU DHABI HAS BEEN FINALIZED, LETTING 3,404 PRISONERS RETURN HOME, 1,702 FROM EACH COUNTRY, WITH THE GOAL OF BRINGING HOME ALL PRISON https:/",
+     "source": "",
+     "impact": "",
+     "seen": 781
+    },
+    {
+     "time": "12:17",
+     "text": "TRUMP SAYS PUTIN AGREED TO HOLIDAY CEASEFIRES FROM DEC 31 THROUGH JAN 2 AND JAN 6 THROUGH JAN 8, EACH STARTING ONE MINUTE PAST MIDNIGHT, WITH ADDITIONAL CEASEFIRES ON THE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 781
+    },
+    {
+     "time": "13:52",
+     "text": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 834
+    },
+    {
+     "time": "12:59",
+     "text": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 834
+    },
+    {
+     "time": "13:46",
+     "text": "NY Fed Accepts $1 Mln Of $1 Mln Submitted To SRF https:/",
+     "source": "",
+     "impact": "",
+     "seen": 834
+    },
+    {
+     "time": "13:43",
+     "text": "FITCH SAYS GLOBAL OIL AND GAS PRICES WILL EASE BUT STILL SUPPORT SOLID CREDIT PROFILES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 834
+    },
+    {
+     "time": "13:31",
+     "text": "WATCH LIVE | Fed's Waller In A Discussion On Payments At the Atlantic Council's 2026 Transatlantic Forum on Geoeconomics Approx 19:00 GMT https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 834
+    },
+    {
+     "time": "13:30",
+     "text": "US ENERGY SECRETARY WRIGHT: THE US ASKED FOR MORE SHIPS IN MEETING WITH OIL TRADERS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 834
+    },
+    {
+     "time": "13:28",
+     "text": "US ENERGY SECRETARY WRIGHT: US WANTS MORE OIL TANKERS IN THE STRAIT OF HORMUZ. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 834
+    },
+    {
+     "time": "13:28",
+     "text": "US ENERGY SECRETARY WRIGHT: THERE IS 'ROOM' FOR US FUEL PRICES TO DECREASE FURTHER https:/",
+     "source": "",
+     "impact": "",
+     "seen": 834
+    },
+    {
+     "time": "13:27",
+     "text": "US ENERGY SECRETARY WRIGHT: MINES ARE NOT A 'ZERO' ISSUE IN THE STRAIT OF HORMUZ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 834
+    },
+    {
+     "time": "13:24",
+     "text": "Richmond Fed President Tom Barkin warns of a possible inflation setback in Q1 after businesses are being overwhelmed by cost pressures. Barkin told me companies he talks https:/",
+     "source": "",
+     "impact": "",
+     "seen": 834
+    },
+    {
+     "time": "13:18",
+     "text": "2 Counterparties Take $0.376 Bln At Fed Reverse Repo (prev $2.645 Bln, 16 Bids) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 834
+    },
+    {
+     "time": "13:16",
+     "text": "US BACKS LATAM TECH FUND WITH UP TO $400 MLN TO COUNTER CHINA. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 834
+    },
+    {
+     "time": "14:52",
+     "text": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:48",
+     "text": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:23",
+     "text": "Meta soars in a tough week for the market. What's going right there (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:44",
+     "text": "Fed's Cook: Fed Has To Get Inflation Under Control - Inflation Has Become More Broad Based - Job Market Is Broadly Balanced - Fed's Main Focus Is On Inflation, That Drove https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:42",
+     "text": "Fed's Waller: Unemployment Rate Has Been \"Amazingly Stable,\" But That Does Not Necessarily Mean It Is Healthy - Concerned There Is Not Enough Churn In The Labor Market, B https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:35",
+     "text": "US CRUDE OIL FUTURES FALL $4.71 TO SETTLE AT $77.20 A BARREL, DOWN 5.75% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:32",
+     "text": "Fed's Waller: US Households Are Facing A Very High Price To Income Ratio When It Comes To Buying A House; Cutting Interest Rates Won't Automatically Improve Affordability https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:31",
+     "text": "US Crude Oil Futures Settle At $77.20/Bbl, Down $4.71, 5.75 Pct https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:28",
+     "text": "IRAN REJECTS U.S. OFFER OF $300 MILLION IN HUMANITARIAN AID - AXIOS Iran's Revolutionary reportedly rejected a U.S. proposal to deliver $200M–$300M in medicine, fun https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:27",
+     "text": "Fed's Waller: If There Is A Correction In Ai Through Equities Or Corporate Bonds That Is Fine, And Involves Losses That Are Part Of Capitalism - Biggest Concern Is How Re https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:26",
+     "text": "Fed's Cook: Financial Resilience Tied To Strong Household, Business Balance Sheets - 'High' Capital Levels Have Also Aided Resilience https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:25",
+     "text": "WALLER: AIM OF \"CRYPTO BROS\" OF BUILDING A \"TRUSTLESS\" SYSTEM OUTSIDE OF CENTRAL INSTITUTIONS IS \"LONG GONE\" https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:24",
+     "text": "FED'S WALLER WARNS MORE RATE HIKES MAY BE NEEDED Waller says the Fed could deliver a few more hikes and tighten further if inflation remains stubborn. He supported Decemb https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:23",
+     "text": "IRGC Rejected US Offer Of $200m-$300m In Gulf-funded Medicine - Axios - US Offer Included Proposed 72-hour Pause In Iran Attacks On Ships https:/",
+     "source": "Axios",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:23",
+     "text": "Fed's Waller: Core Inflation Has Not Changed Much And Is Still Not Getting Where The Fed Needs It To Be - The Fed Can \"Do A Few\" Rate Hikes And See If Inflation Falls; If https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
     }
    ]
   }
