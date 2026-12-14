@@ -65,12 +65,13 @@ function deltaHTML(line) {
   return '<p class="delta ' + line.dir + '"><span>' + esc(parts[1]) + '</span>' + ARROW[line.dir] + '<span>' + esc(parts[2]) + '</span></p>';
 }
 
-function geometry(points, baseline, w, h) {
+function geometry(points, baseline, w, h, extra) {
   const padT = 10, padB = 10;
   if (!points.length) {
     return { dot: { x: w / 2, y: h / 2 }, y0: h / 2, x: () => w / 2, y: () => h / 2 };
   }
   const vals = points.map(p => Number(p.v));
+  (extra || []).forEach(v => { if (Number.isFinite(v)) vals.push(v); });
   let lo = Math.min(baseline, ...vals);
   let hi = Math.max(baseline, ...vals);
   if (hi - lo < 0.4) {
@@ -98,12 +99,12 @@ const DAY_MS = 22000, WEEK_MS = 34000, ALL_MS = 22000, HOLD_MS = 4200, HOLD_CLOS
 const SPEEDS = [1, 2, 4];
 const replay = {
   playing: false, p: 1, hold: 0, next: 0, speed: 0, last: 0, token: 0,
-  marks: [], samples: [], baseline: 100, range: 'all', finalText: '', pinned: false, activeN: '',
+  marks: [], samples: [], bench: [], baseline: 100, range: 'all', finalText: '', pinned: false, activeN: '',
   looping: false
 };
 
 function prefixD(samples, xLimit) {
-  if (!samples.length) return '';
+  if (!samples.length || xLimit < samples[0].x) return '';
   let d = '';
   for (let i = 0; i < samples.length; i++) {
     const s = samples[i];
@@ -120,6 +121,7 @@ function prefixD(samples, xLimit) {
 }
 function sampleAt(samples, xLimit) {
   if (!samples.length) return null;
+  if (xLimit < samples[0].x - 0.4) return null;
   if (xLimit <= samples[0].x) return samples[0];
   for (let i = 1; i < samples.length; i++) {
     const b = samples[i];
@@ -137,12 +139,13 @@ function placeDot(el, s, viewH) {
   el.style.top = (s.y / viewH * 100) + '%';
   el.hidden = false;
 }
-function growSpark(path, samples, dot) {
+function growSpark(path, samples, dot, benchPath, benchSamples) {
   const token = ++sparkTok.n;
   const dur = 4200;
   function apply(frac) {
     const x = samples[0].x + (samples[samples.length - 1].x - samples[0].x) * frac;
     path.setAttribute('d', prefixD(samples, x));
+    if (benchPath) benchPath.setAttribute('d', prefixD(benchSamples || [], x));
     placeDot(dot, sampleAt(samples, x), 76);
   }
   if (motionOff || samples.length < 2) { apply(1); return; }
@@ -169,7 +172,13 @@ function paintReplay(now) {
   if (!path || samples.length < 2) return;
   const x = samples[0].x + (samples[samples.length - 1].x - samples[0].x) * replay.p;
   path.setAttribute('d', prefixD(samples, x));
+  const benchPath = $('#chart path.bench');
+  if (benchPath) benchPath.setAttribute('d', prefixD(replay.bench, x));
   placeDot($('#chartDot'), sampleAt(samples, x), 260);
+  const benchDot = $('#benchDot');
+  const bs = sampleAt(replay.bench, x);
+  if (bs) placeDot(benchDot, bs, 260);
+  else if (benchDot) benchDot.hidden = true;
   replay.marks.forEach(m => {
     if (m.x > x + 0.4) { m.el.style.opacity = '0'; m.el.classList.remove('on'); return; }
     const age = m.born ? Math.min(1, ((now || performance.now()) - m.born) / 220) : 1;
@@ -187,9 +196,7 @@ function paintReplay(now) {
   if (!replay.pinned) {
     const s = sampleAt(samples, x);
     if (s && replay.p < 0.999) {
-      const move = T.round2(s.v - replay.baseline);
-      const bit = Math.abs(move) < 0.005 ? '$0.00 flat' : T.fmtDol(move, true);
-      $('#readout').textContent = dayLabel(String(s.t).slice(0, 10)) + ', ' + (T.fmtTime(s.t) || '') + ' ET. ' + T.fmtDol(s.v) + ', ' + bit + '.';
+      $('#readout').textContent = describePoint(s, bs && bs.v, replay.baseline, replay.range);
     } else if (replay.finalText) $('#readout').textContent = replay.finalText;
   }
 }
@@ -272,6 +279,35 @@ function armReplay(opts) {
   }, delay);
 }
 
+function describePoint(s, benchV, baseline, kind) {
+  const from = kind === 'all' ? 'the $100 start' : 'the open';
+  const move = T.round2(Number(s.v) - Number(baseline));
+  const bit = Math.abs(move) < 0.005 ? '$0.00 flat from ' + from : T.fmtDol(move, true) + ' from ' + from;
+  let text = dayLabel(String(s.t).slice(0, 10)) + ', ' + (T.fmtTime(s.t) || '') + ' ET. ' + T.fmtDol(s.v) + ', ' + bit + '.';
+  if (Number.isFinite(Number(benchV))) {
+    const bmove = T.round2(Number(benchV) - Number(baseline));
+    const bbit = Math.abs(bmove) < 0.005 ? '$0.00 flat from ' + from : T.fmtDol(bmove, true) + ' from ' + from;
+    const gap = T.round2(Number(s.v) - Number(benchV));
+    let rel = 'About even.';
+    if (gap >= 0.005) rel = 'Ahead of it by ' + T.fmtDol(gap) + '.';
+    else if (gap <= -0.005) rel = 'Behind it by ' + T.fmtDol(Math.abs(gap)) + '.';
+    text += ' S&P 500 ' + T.fmtDol(benchV) + ', ' + bbit + '. ' + rel;
+  }
+  return text;
+}
+function benchSamples(pts, g, values) {
+  const out = [];
+  if (!values) return out;
+  pts.forEach((p, i) => {
+    if (!Number.isFinite(values[i])) return;
+    out.push({ x: g.x(i), y: g.y(values[i]), t: p.t, v: values[i] });
+  });
+  return out.length >= 2 ? out : [];
+}
+function pathFrom(samples) {
+  return samples.map((s, i) => (i ? 'L' : 'M') + s.x.toFixed(1) + ',' + s.y.toFixed(1)).join('');
+}
+
 function drawSpark(rep) {
   const svg = $('#spark');
   const btn = $('#sparkBtn');
@@ -291,15 +327,19 @@ function drawSpark(rep) {
     } else $('#caption').hidden = true;
   } else {
     svg.setAttribute('preserveAspectRatio', 'none');
-    const g = geometry(pts, base, w, h);
+    const rebased = T.rebaseBenchmark(pts, pts, base);
+    const g = geometry(pts, base, w, h, rebased);
     const d = pathD(pts, g);
     const samples = pts.map((p, i) => ({ x: g.x(i), y: g.y(Number(p.v)), t: p.t, v: Number(p.v) }));
+    const bSamples = benchSamples(pts, g, rebased);
+    const bd = pathFrom(bSamples);
     $('#caption').hidden = true;
-    if (d !== sparkDrawn || !svg.querySelector('path.line')) {
-      sparkDrawn = d;
+    if (d + bd !== sparkDrawn || !svg.querySelector('path.line')) {
+      sparkDrawn = d + bd;
       svg.innerHTML = '<line class="base" x1="0" x2="640" y1="' + g.y0.toFixed(1) + '" y2="' + g.y0.toFixed(1) + '" stroke-dasharray="2 4" stroke-width="1" vector-effect="non-scaling-stroke"/>' +
+        (bd ? '<path class="bench" d="' + bd + '" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" vector-effect="non-scaling-stroke"/>' : '') +
         '<path class="line" d="' + d + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>';
-      growSpark(svg.querySelector('path.line'), samples, $('#sparkDot'));
+      growSpark(svg.querySelector('path.line'), samples, $('#sparkDot'), svg.querySelector('path.bench'), bSamples);
     }
   }
   const end = rep.last ? dayLabel(rep.last.date) : 'the latest price';
@@ -307,7 +347,9 @@ function drawSpark(rep) {
   const verb = chartOpen ? 'Close the chart.' : 'Open the chart.';
   const from = Number.isFinite(rep.life.start) ? T.fmtDol(rep.life.start) : 'the start';
   const to = Number.isFinite(rep.life.current) ? T.fmtDol(rep.life.current) : 'the latest price';
-  btn.setAttribute('aria-label', 'Equity from ' + start + ' to ' + end + ', ' + from + ' to ' + to + '. Dotted line is the $100 start. ' + verb);
+  const cmp = EQ ? T.benchLine(EQ) : null;
+  const versus = cmp ? ' Dashed line is the S&P 500. ' + cmp.text : '';
+  btn.setAttribute('aria-label', 'Equity from ' + start + ' to ' + end + ', ' + from + ' to ' + to + '. Dotted line is the $100 start.' + versus + ' ' + verb);
 }
 
 function tradesIn(pack, dates) {
@@ -324,7 +366,8 @@ function drawChart() {
   const svg = $('#chart');
   const w = 640, h = 260;
   const pts = spec.points;
-  const g = geometry(pts, spec.baseline, w, h);
+  const rebased = pts.length > 1 ? T.rebaseBenchmark(EQ.points || [], pts, spec.baseline) : null;
+  const g = geometry(pts, spec.baseline, w, h, rebased);
   let marks = '';
   const dates = range === '1d' && spec.day ? [spec.day.date] : (spec.days ? spec.days.map(d => d.date) : []);
   if (range !== 'all' && pts.length > 1) {
@@ -347,6 +390,9 @@ function drawChart() {
     });
   }
   if (pts.length < 2) {
+    replay.samples = [];
+    replay.bench = [];
+    if ($('#benchDot')) $('#benchDot').hidden = true;
     svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
     svg.innerHTML = '<circle cx="320" cy="130" r="5" fill="currentColor"/>';
     svg.setAttribute('aria-label', 'One price so far, ' + T.fmtDol(pts.length ? pts[0].v : spec.baseline) + '.');
@@ -354,12 +400,17 @@ function drawChart() {
     svg.setAttribute('preserveAspectRatio', 'none');
     const line = pathD(pts, g);
     const samples = pts.map((p, i) => ({ x: g.x(i), y: g.y(Number(p.v)), t: p.t, v: Number(p.v) }));
-    const rebuild = line !== chartDrawn || !svg.querySelector('path.line');
+    const bSamples = benchSamples(pts, g, rebased);
+    const benchD = pathFrom(bSamples);
+    const sig = line + '|' + benchD;
+    const rebuild = sig !== chartDrawn || !svg.querySelector('path.line');
     if (rebuild) {
-      chartDrawn = line;
+      chartDrawn = sig;
       svg.innerHTML = '<line class="base" x1="0" x2="640" y1="' + g.y0.toFixed(1) + '" y2="' + g.y0.toFixed(1) + '" stroke-dasharray="3 5" stroke-width="1" vector-effect="non-scaling-stroke"/>' +
+        (benchD ? '<path class="bench" d="' + benchD + '" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" vector-effect="non-scaling-stroke"/>' : '') +
         '<path class="line" d="' + line + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>' + marks;
       replay.samples = samples;
+      replay.bench = bSamples;
       replay.baseline = Number(spec.baseline);
       replay.range = range;
       replay.marks = [...svg.querySelectorAll('g.mk')].map(el => ({
@@ -372,18 +423,36 @@ function drawChart() {
       rebuilt = true;
     }
     const baseWord = spec.kind === 'all' ? 'Dotted line is the $100 start.' : 'Dotted line is the open of this view, ' + T.fmtDol(spec.baseline) + '.';
-    svg.setAttribute('aria-label', 'Account value, ' + pts.length + ' prices, from ' + T.fmtDol(pts[0].v) + ' to ' + T.fmtDol(pts[pts.length - 1].v) + '. ' + baseWord);
+    const versus = bSamples.length >= 2
+      ? ' Dashed line is the S&P 500, from ' + T.fmtDol(bSamples[0].v) + ' to ' + T.fmtDol(bSamples[bSamples.length - 1].v) + ', on the same scale.'
+      : '';
+    svg.setAttribute('aria-label', 'Account value, ' + pts.length + ' prices, from ' + T.fmtDol(pts[0].v) + ' to ' + T.fmtDol(pts[pts.length - 1].v) + '. ' + baseWord + versus);
   }
   const last = pts[pts.length - 1];
   const first = pts[0];
-  if (last && first) {
+  let dir = 'flat';
+  if (last && first && replay.samples.length) {
     const move = T.round2(Number(last.v) - Number(spec.baseline));
-    const dir = Math.abs(move) < 0.005 ? 'flat' : (move > 0 ? 'up' : 'down');
+    dir = Math.abs(move) < 0.005 ? 'flat' : (move > 0 ? 'up' : 'down');
+    svg.style.color = dir === 'flat' ? 'var(--ink)' : dir === 'up' ? 'var(--up)' : 'var(--down)';
+    const end = replay.samples[replay.samples.length - 1];
+    const endB = sampleAt(replay.bench, end.x);
+    replay.finalText = describePoint(end, endB && endB.v, spec.baseline, spec.kind);
+  } else if (last && first) {
+    const move = T.round2(Number(last.v) - Number(spec.baseline));
+    dir = Math.abs(move) < 0.005 ? 'flat' : (move > 0 ? 'up' : 'down');
     svg.style.color = dir === 'flat' ? 'var(--ink)' : dir === 'up' ? 'var(--up)' : 'var(--down)';
     const from = spec.kind === 'all' ? 'the $100 start' : 'the open';
     const bit = dir === 'flat' ? '$0.00 flat from ' + from : T.fmtDol(move, true) + ' from ' + from;
     replay.finalText = dayLabel(last.t.slice(0, 10)) + ', ' + (T.fmtTime(last.t) || '') + ' ET. ' + T.fmtDol(last.v) + ', ' + bit + '.';
   } else replay.finalText = 'No prices in this range.';
+  const panel = $('#chartPanel');
+  if (panel) {
+    panel.classList.toggle('up', dir === 'up');
+    panel.classList.toggle('down', dir === 'down');
+  }
+  const legend = $('#legend');
+  if (legend) legend.hidden = replay.bench.length < 2;
   if (rebuilt) armReplay({ delay: replayDelay });
   else if (!replay.playing && !replay.pinned) $('#readout').textContent = replay.finalText;
   const tradeList = $('#chartTrades');
@@ -403,17 +472,31 @@ function drawChart() {
     const vals = pts.map(p => Number(p.v));
     const hi = vals.length ? Math.max(...vals) : d.high;
     const lo = vals.length ? Math.min(...vals) : d.low;
+    let spyRow = '';
+    if (rebased) {
+      let lastB = null;
+      for (let i = rebased.length - 1; i >= 0; i--) if (Number.isFinite(rebased[i])) { lastB = rebased[i]; break; }
+      if (lastB != null) {
+        const gap = T.round2(lastB - Number(spec.baseline));
+        const bit = Math.abs(gap) < 0.005 ? '$0.00 flat' : T.fmtDol(gap, true);
+        spyRow = rowPair('S&P 500', T.fmtDol(T.round2(lastB)) + ', ' + bit);
+      }
+    }
     table.innerHTML = '<caption class="sr">Dec 1 session prices</caption><tbody>' +
-      rowPair('Open', T.fmtDol(d.open)) + rowPair('High', T.fmtDol(hi)) + rowPair('Low', T.fmtDol(lo)) + rowPair('Last', T.fmtDol(d.close)) + '</tbody>';
+      rowPair('Open', T.fmtDol(d.open)) + rowPair('High', T.fmtDol(hi)) + rowPair('Low', T.fmtDol(lo)) + rowPair('Last', T.fmtDol(d.close)) + spyRow + '</tbody>';
     table.querySelector('caption').textContent = dayLabel(d.date) + ' prices';
   } else {
     const days = spec.kind === '1w' ? spec.days : EQ.daily;
-    table.innerHTML = '<caption class="sr">Daily closes</caption><thead><tr><th>Session</th><th class="num">Close</th><th class="num">Change</th></tr></thead><tbody>' +
+    const benchByDay = {};
+    if (rebased) pts.forEach((p, i) => { if (Number.isFinite(rebased[i])) benchByDay[p.t.slice(0, 10)] = rebased[i]; });
+    const spyHead = rebased ? '<th class="num">S&P 500</th>' : '';
+    table.innerHTML = '<caption class="sr">Daily closes</caption><thead><tr><th>Session</th><th class="num">Close</th><th class="num">Change</th>' + spyHead + '</tr></thead><tbody>' +
       days.map(d => {
         const ch = T.round2(Number(d.close) - Number(d.open));
         const cls = Math.abs(ch) < 0.005 ? '' : (ch > 0 ? 'up' : 'down');
         const txt = Math.abs(ch) < 0.005 ? '$0.00 flat' : T.fmtDol(ch, true);
-        return '<tr><td>' + esc(dayLabel(d.date)) + '</td><td class="num">' + T.fmtDol(d.close) + '</td><td class="num ' + cls + '">' + txt + '</td></tr>';
+        const spy = rebased ? '<td class="num">' + (benchByDay[d.date] != null ? T.fmtDol(T.round2(benchByDay[d.date])) : '\u2014') + '</td>' : '';
+        return '<tr><td>' + esc(dayLabel(d.date)) + '</td><td class="num">' + T.fmtDol(d.close) + '</td><td class="num ' + cls + '">' + txt + '</td>' + spy + '</tr>';
       }).join('') + '</tbody>';
   }
 }
@@ -439,6 +522,19 @@ function renderHero(animate) {
   $('#sparkBtn').disabled = !rep.life.ok;
   $('#sessionLine').outerHTML = deltaHTML(session).replace('<p ', '<p id="sessionLine" ');
   $('#lifeLine').outerHTML = deltaHTML(life).replace('<p ', '<p id="lifeLine" ');
+  const bench = T.benchLine(EQ);
+  const benchEl = $('#benchLine');
+  if (benchEl) {
+    benchEl.replaceChildren();
+    benchEl.hidden = !bench;
+    if (bench) {
+      const spy = document.createElement('span');
+      spy.textContent = bench.spySentence;
+      const gap = document.createElement('span');
+      gap.textContent = bench.gapSentence;
+      benchEl.append(spy, gap);
+    }
+  }
   $('#sentence').textContent = status.sentence;
   $('#dot').className = 'dot ' + status.dot;
   $('#updated').textContent = status.updated;
@@ -453,7 +549,8 @@ function renderHero(animate) {
   const sessions = (EQ.daily || []).length;
   const through = rep.asOf ? (dayLabel(rep.asOf.slice(0, 10)) + ' at ' + T.fmtTime(rep.asOf) + ' ET') : 'the latest file';
   $('#footstat').textContent = n + ' orders across ' + sessions + ' sessions, through ' + through + '.';
-  $('#live').textContent = T.pageTitle(rep) + '. ' + session.text + '. ' + life.text + '. ' + status.sentence + ' ' + status.updated + '.';
+  const versus = bench ? ' ' + bench.text : '';
+  $('#live').textContent = T.pageTitle(rep) + '. ' + session.text + '. ' + life.text + '.' + versus + ' ' + status.sentence + ' ' + status.updated + '.';
 }
 
 function countUp(el, from, to) {
@@ -649,6 +746,20 @@ function seekTrade(n) {
   paintReplay(performance.now());
   showTrade(n);
 }
+$('#chart').addEventListener('pointermove', e => {
+  if (e.pointerType && e.pointerType !== 'mouse') return;
+  if (replay.playing || replay.pinned || replay.samples.length < 2) return;
+  const box = $('#chart').getBoundingClientRect();
+  if (!box.width) return;
+  const x = ((e.clientX - box.left) / box.width) * 640;
+  const span = replay.samples[replay.samples.length - 1].x - replay.samples[0].x || 1;
+  replay.hold = 0;
+  replay.p = Math.min(1, Math.max(0, (x - replay.samples[0].x) / span));
+  replay.next = replay.marks.findIndex(m => m.frac > replay.p + 1e-6);
+  if (replay.next < 0) replay.next = replay.marks.length;
+  replay.activeN = '';
+  paintReplay(performance.now());
+});
 $('#chart').addEventListener('click', e => {
   if (!PACK) return;
   const svg = $('#chart');

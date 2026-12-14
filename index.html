@@ -39,6 +39,7 @@
       <p class="value" id="value" aria-label="Account value $106.01">$106.01</p>
       <p class="delta up" id="sessionLine">Tue Dec 1 +$2.42 (+2.3%)</p>
       <p class="delta up" id="lifeLine">Since Nov 16 +$6.01 (+6.0%)</p>
+      <p class="benchline" id="benchLine" hidden></p>
       <div class="status">
         <p class="dotline" id="statusText"><i class="dot closed" id="dot" aria-hidden="true"></i><span id="sentence">Market closed. Holding cash. Back at 7:00 am ET.</span></p>
         <p class="updated" id="updated" data-dow="Tue">Updated Tue 3:58 pm ET</p>
@@ -57,13 +58,20 @@
         </span>
       </button>
       <div id="chartPanel" class="panel" hidden>
-        <div class="seg" role="group" aria-label="Account value: one day, one week, or since Nov 16">
-          <button type="button" data-range="1d" aria-pressed="false">1D</button>
-          <button type="button" data-range="1w" aria-pressed="false">1W</button>
-          <button type="button" data-range="all" aria-pressed="true">Since start</button>
+        <div class="chart-head">
+          <div class="seg" role="group" aria-label="Account value: one day, one week, or since Nov 16">
+            <button type="button" data-range="1d" aria-pressed="false">1D</button>
+            <button type="button" data-range="1w" aria-pressed="false">1W</button>
+            <button type="button" data-range="all" aria-pressed="true">Since start</button>
+          </div>
+          <p class="legend" id="legend" hidden>
+            <span><i class="swatch bot" aria-hidden="true"></i> Account</span>
+            <span><i class="swatch spx" aria-hidden="true"></i> S&P 500</span>
+          </p>
         </div>
         <div class="chartbox" id="chartBox">
           <svg id="chart" viewBox="0 0 640 260" preserveAspectRatio="none" role="img" aria-label="Teeter account value since Nov 16"></svg>
+          <span class="playdot bench" id="benchDot" hidden></span>
           <span class="playdot" id="chartDot" hidden></span>
         </div>
         <div class="replaybar">

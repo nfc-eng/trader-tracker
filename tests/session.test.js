@@ -165,6 +165,50 @@ assert.strictEqual(events[0].money, '+$2.45');
 assert.ok(events[0].when.startsWith('Tue '));
 assert.strictEqual(events.filter(e => e.side === 'sell' && e.money === '+$2.45').length, 1);
 
+const toy = {
+  starting_capital: 100,
+  points: [
+    { t: '2026-11-16T09:37-05:00', v: 100, b: 200 },
+    { t: '2026-11-16T15:00-05:00', v: 110, b: 210 },
+    { t: '2026-11-17T10:00-05:00', v: 108, b: 220 }
+  ]
+};
+assert.strictEqual(T.benchLine(toy).text, 'S&P 500 +$10.00 (+10.0%). Behind it by $2.00.');
+const withDay = JSON.parse(JSON.stringify(toy));
+withDay.points.push({ t: '2026-11-17T15:00-05:00', v: 109, b: 230 });
+const dayPts = withDay.points.filter(p => p.t.slice(0, 10) === '2026-11-17');
+const dayVals = T.rebaseBenchmark(withDay.points, dayPts, 110);
+assert.ok(Math.abs(dayVals[0] - 110 * (220 / 210)) < 1e-6);
+assert.ok(Math.abs(dayVals[1] - 110 * (230 / 210)) < 1e-6);
+const week = T.benchSummary(toy.points, toy.points.slice(1), 110);
+assert.strictEqual(week.text, 'S&P 500 +$11.00 (+10.0%). Behind it by $13.00.');
+const ahead = JSON.parse(JSON.stringify(toy));
+ahead.points[2].v = 112;
+assert.strictEqual(T.benchLine(ahead).text, 'S&P 500 +$10.00 (+10.0%). Ahead of it by $2.00.');
+const even = JSON.parse(JSON.stringify(toy));
+even.points[2].v = 110;
+assert.strictEqual(T.benchLine(even).text, 'S&P 500 +$10.00 (+10.0%). About even.');
+assert.strictEqual(T.benchLine({ starting_capital: 100, points: [{ t: '2026-11-16T09:37-05:00', v: 100, b: 5 }] }), null);
+assert.strictEqual(T.benchLine({}), null);
+const gapPts = [
+  { t: '2026-11-16T09:37-05:00', v: 100, b: 200 },
+  { t: '2026-11-16T12:00-05:00', v: 101 },
+  { t: '2026-11-16T15:00-05:00', v: 103, b: 206 }
+];
+const gapped = T.rebaseBenchmark(gapPts, gapPts, 100);
+assert.strictEqual(gapped[1], null);
+assert.ok(Math.abs(gapped[2] - 103) < 1e-9);
+const stripped = JSON.parse(JSON.stringify(equity));
+stripped.points.forEach(p => { delete p.b; });
+delete stripped.benchmark;
+assert.strictEqual(T.benchLine(stripped), null);
+assert.strictEqual(T.lifeLine(T.report(stripped, at('2026-12-02T01:00:00Z'))).text, 'Since Nov 16 +$6.01 (+6.0%)');
+if (equity.points.some(p => Number.isFinite(p.b))) {
+  const line = T.benchLine(equity);
+  assert.ok(line && line.text.indexOf('S&P 500 ') === 0);
+  assert.ok(/Ahead of it by|Behind it by|About even/.test(line.text));
+}
+
 console.log('session tests ok');
 console.log(T.pageTitle(evening));
 console.log(T.sessionLine(evening).text);

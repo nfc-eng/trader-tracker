@@ -15,26 +15,29 @@ it is sanitized and published as trade["logged"] (and "plain" overrides the
 auto-translated sentence).
 Outputs (public): data/trades.json, data/equity.json
 
+The equity file also carries a public S&P 500 comparison: each point may have
+"b", the SPY price at that mark. The page rebases it. This script fetches those
+prices. The browser does not. If the fetch fails, the last saved prices are
+kept and the export still succeeds.
+
 Never published: account numbers, order/instrument/ref ids, cash, buying power,
 deposits, raw broker JSON, shell commands or file paths.
 """
-import argparse, json, os, re, sys
+import argparse, bisect, json, os, re, sys, urllib.request
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--trader-dir", default=os.environ.get("TRADER_DIR"))
 ap.add_argument("--out", default=str(Path(__file__).resolve().parent.parent / "data"))
-ARGS = ap.parse_args()
-if not ARGS.trader_dir:
-    sys.exit("set TRADER_DIR or pass --trader-dir")
-TRADER = Path(ARGS.trader_dir)
-OUT = Path(ARGS.out)
+ap.add_argument("--benchmark-only", action="store_true",
+                help="refresh S&P prices on the existing equity file and exit")
+ARGS = None
+TRADER = None
+OUT = None
 ET = timezone(timedelta(hours=-5))  # Nov-Mar is EST; broker timestamps carry their own offset
-
-cfg = json.loads((TRADER / "config.json").read_text())
-ACCOUNT = str(cfg.get("account_number", "")).strip()
-STARTING_CAPITAL = float(cfg.get("starting_capital", 100.0))
+ACCOUNT = ""
+STARTING_CAPITAL = 100.0
 
 UUID = re.compile(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}", re.I)
 SHORT_ID = re.compile(r"\b[0-9a-f]{8}\b")
@@ -330,7 +333,191 @@ def round_trips(trades):
     return rts, open_pos
 
 
+# ---------------------------------------------------------------- S&P 500 (SPY)
+# SPY, not the cash index: the account is marked from 7:00 am ET, and the index
+# does not trade then. SPY is also what the $100 could actually sit in.
+# Yahoo's chart API is the free source. A browser-like user agent is required;
+# the default Python agent is rejected. Only bar times and closes are kept.
+YAHOO_CHART = "https://query1.finance.yahoo.com/v8/finance/chart/SPY"
+YAHOO_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+            "(KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36")
+BAR_MINUTES = {"5m": 5, "1h": 60}
+
+
+def _point_time(p):
+    try:
+        return datetime.fromisoformat(p["t"])
+    except Exception:
+        return None
+
+
+def bars_from_chart(payload, interval):
+    """Completed-bar (end time, close) pairs. Ignores everything else in the payload."""
+    result = (payload.get("chart") or {}).get("result") or []
+    if not result:
+        raise ValueError("no chart")
+    step = BAR_MINUTES[interval]
+    ts = result[0].get("timestamp") or []
+    closes = ((result[0].get("indicators") or {}).get("quote") or [{}])[0].get("close") or []
+    bars = []
+    for t, c in zip(ts, closes):
+        if c is None:
+            continue
+        end = datetime.fromtimestamp(int(t), timezone.utc) + timedelta(minutes=step)
+        bars.append((end, float(c)))
+    bars.sort(key=lambda b: b[0])
+    return bars
+
+
+def fetch_spy_bars(start, end, interval):
+    if interval == "5m" and end - start > timedelta(days=55):
+        start = end - timedelta(days=55)
+    url = f"{YAHOO_CHART}?interval={interval}&period1={int(start.timestamp())}&period2={int(end.timestamp())}&includePrePost=true"
+    req = urllib.request.Request(url, headers={"User-Agent": YAHOO_UA, "Accept": "application/json"})
+    last = None
+    for attempt in (1, 2):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                payload = json.load(r)
+            return bars_from_chart(payload, interval)
+        except Exception as e:
+            last = e
+            if attempt == 1:
+                continue
+            raise last
+
+
+def price_at(bars, when):
+    """Close of the last bar that had finished by `when` (no lookahead)."""
+    if not bars or when is None:
+        return None
+    ends = [b[0] for b in bars]
+    i = bisect.bisect_right(ends, when) - 1
+    if i < 0:
+        return None
+    return bars[i][1]
+
+
+def _saved_prices(previous):
+    saved = {}
+    for p in (previous or {}).get("points") or []:
+        if isinstance(p, dict) and isinstance(p.get("b"), (int, float)) and p.get("t"):
+            saved[p["t"]] = round(float(p["b"]), 4)
+    return saved
+
+
+def attach_benchmark(equity, previous=None, fetch=None):
+    """Add SPY prices to equity points. Never raises; a failed fetch keeps saved prices."""
+    fetch = fetch or fetch_spy_bars
+    points = [p for p in (equity.get("points") or []) if isinstance(p, dict)]
+    times = [t for t in (_point_time(p) for p in points) if t is not None]
+    fresh = {}
+    used_hour = False
+    saved = _saved_prices(previous)
+
+    def take(bars, interval):
+        nonlocal used_hour
+        for i, p in enumerate(points):
+            if i in fresh:
+                continue
+            px = price_at(bars, _point_time(p))
+            if px is None:
+                continue
+            fresh[i] = round(px, 4)
+            if interval == "1h":
+                used_hour = True
+
+    if len(times) >= 1:
+        start, end = min(times) - timedelta(days=1), max(times) + timedelta(hours=2)
+        try:
+            take(fetch(start, end, "5m"), "5m")
+        except Exception as e:
+            print(f"benchmark: 5m unavailable ({type(e).__name__})", file=sys.stderr)
+    for i, p in enumerate(points):
+        if i not in fresh and saved.get(p.get("t")) is not None:
+            fresh[i] = saved[p["t"]]
+    if len(times) >= 1 and any(i not in fresh for i in range(len(points))):
+        start, end = min(times) - timedelta(days=1), max(times) + timedelta(hours=2)
+        try:
+            take(fetch(start, end, "1h"), "1h")
+        except Exception as e:
+            print(f"benchmark: 1h unavailable ({type(e).__name__})", file=sys.stderr)
+    for i, p in enumerate(points):
+        if i in fresh:
+            p["b"] = fresh[i]
+        else:
+            p.pop("b", None)
+    if fresh:
+        align = "SPY 5-minute bars, last completed bar at or before each mark"
+        if used_hour:
+            align = "SPY 5-minute bars where the feed has them; older marks use a 1-hour bar or the last saved price"
+        equity["benchmark"] = {"label": "S&P 500", "symbol": "SPY", "align": align}
+    else:
+        equity.pop("benchmark", None)
+    return len(fresh)
+
+
+def load_equity(path):
+    try:
+        return json.loads(Path(path).read_text())
+    except Exception:
+        return None
+
+
+def privacy_failures(blob):
+    bad = []
+    if ACCOUNT and ACCOUNT in blob:
+        bad.append("account number")
+    if TRADER is not None and (str(TRADER.resolve()) in blob or str(TRADER) in blob):
+        bad.append("private path")
+    if UUID.search(blob):
+        bad.append("uuid")
+    for w in ("buying_power", "account_number", "deposit", "ref_id", "instrument"):
+        if w in blob.lower():
+            bad.append(w)
+    if re.search(r"cash\W{0,3}\$?\d", blob, re.I):
+        bad.append("cash amount")
+    return bad
+
+
+def write_equity(equity):
+    OUT.mkdir(parents=True, exist_ok=True)
+    text = json.dumps(equity, indent=1)
+    (OUT / "equity.json").write_text(text)
+    return text
+
+
+def benchmark_only():
+    global OUT
+    OUT = Path(ARGS.out)
+    path = OUT / "equity.json"
+    equity = load_equity(path)
+    if not equity:
+        sys.exit(f"no equity file at {path.name}")
+    previous = load_equity(path)
+    n = attach_benchmark(equity, previous)
+    text = write_equity(equity)
+    # trades.json is not rewritten; check both files the site publishes
+    trades = OUT / "trades.json"
+    blob = text + (trades.read_text() if trades.exists() else "")
+    bad = privacy_failures(blob)
+    if bad:
+        print("SANITIZE FAIL:", bad, file=sys.stderr)
+        sys.exit(2)
+    filled = sum(1 for p in equity.get("points") or [] if isinstance(p, dict) and "b" in p)
+    print(f"benchmark: {filled} of {len(equity.get('points') or [])} points, wrote {n} prices")
+
+
 def main():
+    global TRADER, OUT, ACCOUNT, STARTING_CAPITAL
+    if not ARGS.trader_dir:
+        sys.exit("set TRADER_DIR or pass --trader-dir")
+    TRADER = Path(ARGS.trader_dir)
+    OUT = Path(ARGS.out)
+    cfg = json.loads((TRADER / "config.json").read_text())
+    ACCOUNT = str(cfg.get("account_number", "")).strip()
+    STARTING_CAPITAL = float(cfg.get("starting_capital", 100.0))
+
     rows = [json.loads(l) for l in (TRADER / "trades.jsonl").read_text().splitlines() if l.strip()]
     latest = {}
     for r in rows:
@@ -435,18 +622,15 @@ def main():
         "points": points,
     }
 
+    previous = load_equity(OUT / "equity.json")
+    attach_benchmark(equity, previous)
+
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "trades.json").write_text(json.dumps({"trades": trades, "round_trips": rts, "open_positions": open_pos, "news": news}, indent=1, ensure_ascii=False))
-    (OUT / "equity.json").write_text(json.dumps(equity, indent=1))
+    write_equity(equity)
 
     blob = (OUT / "trades.json").read_text() + (OUT / "equity.json").read_text()
-    bad = []
-    if ACCOUNT and ACCOUNT in blob: bad.append("account number")
-    if str(TRADER.resolve()) in blob or str(TRADER) in blob: bad.append("private path")
-    if UUID.search(blob): bad.append("uuid")
-    for w in ("buying_power", "account_number", "deposit", "ref_id", "instrument"):
-        if w in blob.lower(): bad.append(w)
-    if re.search(r"cash\W{0,3}\$?\d", blob, re.I): bad.append("cash amount")
+    bad = privacy_failures(blob)
     if bad:
         print("SANITIZE FAIL:", bad, file=sys.stderr); sys.exit(2)
     nb = sum(len(v["bot"]) for v in news.values()); nl = sum(1 for t in trades if t.get("logged"))
@@ -455,4 +639,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    ARGS = ap.parse_args()
+    if ARGS.benchmark_only:
+        benchmark_only()
+    else:
+        main()
