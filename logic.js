@@ -418,6 +418,90 @@
     return out;
   }
 
+  function rawBench(p) {
+    const b = Number(p && p.b);
+    return Number.isFinite(b) && b > 0 ? b : null;
+  }
+
+  // Dollar value of the S&P series on this chart's own baseline.
+  // The anchor is the last saved price before the window, so a 1D or 1W
+  // view includes the overnight move. With no earlier price, the first
+  // mark in the window is the anchor (the $100 start).
+  function rebaseBenchmark(allPoints, visiblePoints, baseline) {
+    const all = allPoints || [];
+    const vis = visiblePoints || [];
+    const base = Number(baseline);
+    if (!vis.length || !Number.isFinite(base)) return null;
+    const startT = vis[0].t;
+    let anchor = null;
+    for (let i = 0; i < all.length; i++) {
+      if (!all[i] || typeof all[i].t !== 'string') continue;
+      if (all[i].t >= startT) break;
+      const b = rawBench(all[i]);
+      if (b != null) anchor = b;
+    }
+    if (anchor == null) {
+      for (let i = 0; i < vis.length; i++) {
+        const b = rawBench(vis[i]);
+        if (b != null) { anchor = b; break; }
+      }
+    }
+    if (anchor == null) return null;
+    const values = vis.map(p => {
+      const b = rawBench(p);
+      return b == null ? null : base * (b / anchor);
+    });
+    let n = 0;
+    for (let i = 0; i < values.length; i++) if (values[i] != null) n++;
+    return n >= 2 ? values : null;
+  }
+
+  function benchParts(pnl, pct, gap) {
+    const spyText = isFlat(pnl) ? '$0.00 flat' : fmtDol(pnl, true) + ' (' + fmtPct(pct) + ')';
+    const spySentence = 'S&P 500 ' + spyText + '.';
+    const gapSentence = isFlat(gap)
+      ? 'About even.'
+      : (gap > 0 ? 'Ahead of it by ' : 'Behind it by ') + fmtDol(Math.abs(gap)) + '.';
+    return { text: spySentence + ' ' + gapSentence, spySentence, gapSentence };
+  }
+
+  function benchSummary(allPoints, visiblePoints, baseline) {
+    const values = rebaseBenchmark(allPoints, visiblePoints, baseline);
+    if (!values) return null;
+    let last = null;
+    let lastBot = null;
+    for (let i = values.length - 1; i >= 0; i--) {
+      if (values[i] != null && visiblePoints[i] && Number.isFinite(Number(visiblePoints[i].v))) {
+        last = values[i];
+        lastBot = Number(visiblePoints[i].v);
+        break;
+      }
+    }
+    if (last == null) return null;
+    const spy = round2(last);
+    const pnl = round2(spy - Number(baseline));
+    const pct = Number(baseline) ? round2((spy / Number(baseline) - 1) * 100) : 0;
+    const gap = round2(lastBot - spy);
+    const words = benchParts(pnl, pct, gap);
+    return { text: words.text, spySentence: words.spySentence, gapSentence: words.gapSentence, spy, pnl, pct, gap, values };
+  }
+
+  function benchLine(equity) {
+    const pts = finitePoints(equity);
+    const start = Number(equity && equity.starting_capital);
+    if (!Number.isFinite(start) || start <= 0) return null;
+    const summary = benchSummary(pts, pts, start);
+    return summary ? {
+      text: summary.text,
+      spySentence: summary.spySentence,
+      gapSentence: summary.gapSentence,
+      spy: summary.spy,
+      pnl: summary.pnl,
+      pct: summary.pct,
+      gap: summary.gap
+    } : null;
+  }
+
   function rangePoints(equity, range) {
     const points = finitePoints(equity);
     const daily = (equity && equity.daily) || [];
@@ -447,6 +531,7 @@
 
   return {
     DOW, MON, FLAT, round2, partsOf, etNow, fmtTime, fmtDol, fmtPct, trimShares, holdWords,
-    report, sessionLine, lifeLine, pageTitle, metaDescription, statusLine, doingCopy, noteList, rangePoints, recentEvents, tradeEvents, clockStamp
+    report, sessionLine, lifeLine, pageTitle, metaDescription, statusLine, doingCopy, noteList, rangePoints, recentEvents, tradeEvents, clockStamp,
+    rebaseBenchmark, benchSummary, benchLine
   };
 });

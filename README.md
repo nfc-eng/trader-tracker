@@ -24,6 +24,15 @@ What the site shows, in this order:
 private records (`TRADER_DIR=... python3 scripts/export.py`). They never contain account numbers, order or
 instrument ids, cash or buying power, deposits, or raw broker data.
 
+Equity points can include `b`, a SPY price fetched while exporting, and a `benchmark`
+object naming that series. The page draws it as the S&P 500, rebased onto the same
+dollars as the account line. The browser never calls a market-data API. The daily job
+still pushes only those two files. It does need to reach Yahoo Finance
+(`query1.finance.yahoo.com`) during the export. If that fetch fails, the export still
+writes both files and keeps the last saved `b` on timestamps it already had.
+`python3 scripts/export.py --benchmark-only` refreshes the comparison on the equity
+file that is already in `data/`, without the private logs.
+
 Per-trade fields: `time, date, symbol, side, shares, price, notional, order_type, session,
 sleeve, why` (plain English), `details` (bot's note), `result` (on sells), `news` (bot research
 notes seen before the trade) and, when the bot logs it, `logged` (`reason, plain, score,
