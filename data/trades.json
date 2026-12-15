@@ -9723,6 +9723,578 @@
      "impact": ""
     }
    ]
+  },
+  {
+   "time": "2026-12-14T09:53:48-05:00",
+   "date": "2026-12-14",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 1.0,
+   "price": 47.67,
+   "notional": 47.67,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Regular. Flat Score +0.42 confirmed (ref +0.42 earlier). Placed buy limit 1 TQQQ @47.67, APPROVED,; ask moved to 47.69 so unfilled at 09:53, fractional $17.10 market leg and sell-stop wait for fill (next run cancel if stale). NQ +1.3%, leaders 8/8 up, no shock",
+   "why": "Buying TQQQ: tactical score +0.42 confirmed by an earlier run, Nasdaq futures up about 1.3% with all 8 mega-cap leaders higher",
+   "logged": {
+    "reason": "score +0.424; flags no_tactical_overnight; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.50 (60.4 min old) -> size x1.12 TQQQ / x0.70 SQQQ",
+    "plain": "Buying TQQQ: tactical score +0.42 confirmed by an earlier run, Nasdaq futures up about 1.3% with all 8 mega-cap leaders higher",
+    "score": 0.424,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.5,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "flags": "no_tactical_overnight",
+     "nq_fut_pct": 1.304,
+     "leaders_breadth": 1.0,
+     "vix9d_vix": 1.007,
+     "trend15m": 0.001,
+     "vwap": 0.004,
+     "orb30": 0.0,
+     "rsi2_15m": 95.593
+    },
+    "news": [
+     {
+      "headline": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
+      "time": "2026-12-14T08:14:07-05:00"
+     },
+     {
+      "headline": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+      "time": "2026-12-14T08:08:19-05:00"
+     },
+     {
+      "headline": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
+      "time": "2026-12-14T06:57:02-05:00"
+     }
+    ]
+   },
+   "n": 138,
+   "news": [
+    {
+     "time": "08:29",
+     "text": "MUSALEM: SEPT., DEC. HIKES WERE ABOUT REMOVING ACCOMMODATION https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "08:29",
+     "text": "MUSALEM: MY SENSE IS FINANCIAL CONDITIONS ARE NOT RESTRICTIVE https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "08:29",
+     "text": "MUSALEM SAYS BEST THING FOR ECONOMY IS TO BRING INFLATION DOWN https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-14T10:05:52-05:00",
+   "date": "2026-12-14",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.655002,
+   "price": 47.725,
+   "notional": 31.26,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Regular. Score +0.51, engine add-on: bought $31.26 TQQQ market (0.655 sh @47.725), APPROVED. Now 1.655 TQQQ avg 47.69. Replaced sell-stop: cancelled 46.95, new 1 @46.98. No shock",
+   "why": "Adding to TQQQ: score rose to +0.51 with Nasdaq futures up about 1.3% and the research brief bullish",
+   "logged": {
+    "reason": "score +0.511; flags no_tactical_overnight; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.55 (4.7 min old) -> size x1.14 TQQQ / x0.67 SQQQ",
+    "plain": "Adding to TQQQ: score rose to +0.51 with Nasdaq futures up about 1.3% and the research brief bullish",
+    "score": 0.511,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "flags": "no_tactical_overnight",
+     "nq_fut_pct": 1.292,
+     "leaders_breadth": 0.75,
+     "vix9d_vix": 1.0,
+     "trend15m": 0.002,
+     "vwap": 0.003,
+     "orb30": 0.0,
+     "rsi2_15m": 71.775
+    },
+    "news": [
+     {
+      "headline": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+      "time": "2026-12-14T09:35:08-05:00"
+     },
+     {
+      "headline": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+      "time": "2026-12-14T09:32:45-05:00"
+     },
+     {
+      "headline": "Jim Cramer's top 10 things to watch in the stock market Monday",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
+      "time": "2026-12-14T09:15:49-05:00"
+     },
+     {
+      "headline": "NASDAQ RISES 1.00% AS U.S. STOCKS EXTEND THEIR GAINS",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132485493774541154",
+      "time": "2026-12-14T14:38:56.000+0"
+     },
+     {
+      "headline": "U.S. STOCKS EXTEND GAINS, NASDAQ UP 1.00 PCT",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132485385234292977",
+      "time": "2026-12-14T14:38:30.000+0"
+     },
+     {
+      "headline": "NASDAQ UP 42.89 POINTS, OR 0.18 PERCENT, AT 23,630.86 AFTER MARKET OPEN S&amp;P 500 UP 13.98 POINTS, OR 0.20 PERCENT, AT 7,080.15 AFTER MARK",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132484140138414119",
+      "time": "2026-12-14T14:33:33.000+0"
+     }
+    ]
+   },
+   "n": 139,
+   "news": [
+    {
+     "time": "09:26",
+     "text": "BITCOIN - NEARLY $300 BILLION AT RISK FROM POTENTIAL QUANTUM ATTACKS Glassnode estimates that 6.35 million BTC, worth approximately $297.8 billion, could be vulnerable if https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:25",
+     "text": "$TSLA - STIFEL CUTS TESLA PRICE TARGET TO $426, MAINTAINS BUY Stifel lowered its Tesla price target to $426 from $491, a 13% reduction, while maintaining its Buy rating. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:24",
+     "text": "RUSSIA SAYS IT STRUCK TWO CARGO SHIPS IN THE BLACK SEA https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-14T10:52:59-05:00",
+   "date": "2026-12-14",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 1.0,
+   "price": 46.98,
+   "notional": 46.98,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Regular. Score +0.51, engine add-on: bought $31.26 TQQQ market (0.655 sh @47.725), APPROVED. Now 1.655 TQQQ avg 47.69. Replaced sell-stop: cancelled 46.95, new 1 @46.98. No shock",
+   "why": "Broker protective stop sold 1 share of TQQQ at 46.98 (1.5% below entry) as the Nasdaq-100 faded from morning highs; loss limited as planned",
+   "logged": {
+    "reason": "tactical sell-stop filled",
+    "plain": "Broker protective stop sold 1 share of TQQQ at 46.98 (1.5% below entry) as the Nasdaq-100 faded from morning highs; loss limited as planned",
+    "score": 0.235,
+    "news": [
+     {
+      "headline": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+      "time": "2026-12-14T09:35:08-05:00"
+     }
+    ]
+   },
+   "n": 140,
+   "result": {
+    "pnl": 0.78,
+    "pnl_pct": 1.69,
+    "rt": 50
+   },
+   "news": [
+    {
+     "time": "09:26",
+     "text": "BITCOIN - NEARLY $300 BILLION AT RISK FROM POTENTIAL QUANTUM ATTACKS Glassnode estimates that 6.35 million BTC, worth approximately $297.8 billion, could be vulnerable if https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:25",
+     "text": "$TSLA - STIFEL CUTS TESLA PRICE TARGET TO $426, MAINTAINS BUY Stifel lowered its Tesla price target to $426 from $491, a 13% reduction, while maintaining its Buy rating. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:24",
+     "text": "RUSSIA SAYS IT STRUCK TWO CARGO SHIPS IN THE BLACK SEA https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-14T11:01:02-05:00",
+   "date": "2026-12-14",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 0.655002,
+   "price": 46.8604,
+   "notional": 30.69,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "software stop on fractional remainder",
+   "why": "Sold the leftover 0.655 TQQQ fractional share at market after price fell through the 1.5% software stop (the broker stop had just sold the whole share)",
+   "logged": {
+    "reason": "software stop on fractional remainder",
+    "plain": "Sold the leftover 0.655 TQQQ fractional share at market after price fell through the 1.5% software stop (the broker stop had just sold the whole share)",
+    "score": 0.235
+   },
+   "n": 141,
+   "result": {
+    "pnl": 0.47,
+    "pnl_pct": 1.55,
+    "rt": 51
+   },
+   "news": [
+    {
+     "time": "10:12",
+     "text": "AI CHIP BOOM COULD FACE A MASSIVE DATA CENTER SHORTAGE BY 2030 The next major AI bottleneck may shift from semiconductor supply to data center capacity, according to Deut https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:03",
+     "text": "ECB Governing Council Has No Objection To Proposed Candidates - de Cos will start his term as President on 8 February 2027, immediately after the current President, Chris https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:03",
+     "text": "ECB GOVERNING COUNCIL RAISES NO OBJECTION TO PROPOSED CANDIDATES FOR ECB BOARD AND PRESIDENCY https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-14T12:12:44-05:00",
+   "date": "2026-12-14",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.864228,
+   "price": 47.7767,
+   "notional": 41.29,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Regular. Score -0.308 (entry confirmed, ref -0.26 12 min ago). BUY SQQQ $41.29 market, order filled 0.864228 @47.7767, APPROVED, recorded. <1 whole share so no broker stop (software stop 47.06 = 1.5%). Headlines: Goldman hedge funds AI, JPM AI capex, ASML export; no shock",
+   "why": "Bought SQQQ because the Nasdaq is trading below its VWAP and opening range with a bearish 15-minute trend (score -0.31, QQQ roughly -0.3% on the day); stop 1.5%",
+   "logged": {
+    "reason": "score -0.308; flags no_tactical_overnight",
+    "plain": "Bought SQQQ because the Nasdaq is trading below its VWAP and opening range with a bearish 15-minute trend (score -0.31, QQQ roughly -0.3% on the day); stop 1.5%",
+    "score": -0.308,
+    "signals": {
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "vwap": -0.011,
+     "orb30": -1
+    },
+    "news": [
+     {
+      "headline": "Hedge funds are all in on AI, allowing them to cut back-office staff, Goldman finds",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
+      "time": "2026-12-14T10:27:46-05:00"
+     }
+    ]
+   },
+   "n": 142,
+   "news": [
+    {
+     "time": "11:42",
+     "text": "US President Trump: Will Discuss War, Trade And Peace At G20 - US Looks To Send Oil To China For Refinement - Russia, Ukraine Agree To December 24th Christmas Ceasefire - https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:39",
+     "text": "SAUDI CROWN PRINCE MOHAMMED BIN SALMAN SAYS IN G20 VIDEO ADDRESS THAT THE STRAIT OF HORMUZ'S FREEDOM OF NAVIGATION MUST BE SECURED https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:38",
+     "text": "SAUDI CROWN PRINCE MOHAMMED BIN SALMAN VIA VIDEO LINK AT G20: WE NEED TO SECURE THE FREEDOM OF NAVIGATION OF THE STRAIT OF HORMUZ https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-14T12:17:53-05:00",
+   "date": "2026-12-14",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.310051,
+   "price": 48.379,
+   "notional": 15.0,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Regular. Holding SQQQ 0.864 (pnl +1.1%), score -0.421. Add-on BUY SQQQ $15 market filled 0.310051 @48.379, APPROVED, recorded. Held 1.174, avg 47.94. Placed broker sell-stop 1 SQQQ @47.22 gfd, recorded. No shock",
+   "why": "Added to the SQQQ position because the bearish score deepened to -0.42 as the Nasdaq slid further below VWAP; stop 1.5%",
+   "logged": {
+    "reason": "score -0.421 add-on",
+    "plain": "Added to the SQQQ position because the bearish score deepened to -0.42 as the Nasdaq slid further below VWAP; stop 1.5%",
+    "score": -0.421,
+    "signals": {
+     "stop_pct": 1.5,
+     "tp_pct": 3
+    }
+   },
+   "n": 143,
+   "news": [
+    {
+     "time": "11:42",
+     "text": "US President Trump: Will Discuss War, Trade And Peace At G20 - US Looks To Send Oil To China For Refinement - Russia, Ukraine Agree To December 24th Christmas Ceasefire - https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:39",
+     "text": "SAUDI CROWN PRINCE MOHAMMED BIN SALMAN SAYS IN G20 VIDEO ADDRESS THAT THE STRAIT OF HORMUZ'S FREEDOM OF NAVIGATION MUST BE SECURED https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:38",
+     "text": "SAUDI CROWN PRINCE MOHAMMED BIN SALMAN VIA VIDEO LINK AT G20: WE NEED TO SECURE THE FREEDOM OF NAVIGATION OF THE STRAIT OF HORMUZ https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-14T12:34:40-05:00",
+   "date": "2026-12-14",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.284738,
+   "price": 48.325,
+   "notional": 13.76,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Regular. Score -0.524. Add-on BUY SQQQ $13.76 market filled 0.284738 @48.325, APPROVED, recorded. Held 1.459 avg 48.01. Cancelled old stop (recorded), placed new sell-stop 1 SQQQ @47.29, recorded. No shock",
+   "why": "Added a little more SQQQ as the bearish score strengthened to -0.52 with QQQ still below VWAP; stop 1.5%",
+   "logged": {
+    "reason": "score -0.524 add-on",
+    "plain": "Added a little more SQQQ as the bearish score strengthened to -0.52 with QQQ still below VWAP; stop 1.5%",
+    "score": -0.524,
+    "signals": {
+     "stop_pct": 1.5,
+     "tp_pct": 3
+    }
+   },
+   "n": 144,
+   "news": [
+    {
+     "time": "11:42",
+     "text": "US President Trump: Will Discuss War, Trade And Peace At G20 - US Looks To Send Oil To China For Refinement - Russia, Ukraine Agree To December 24th Christmas Ceasefire - https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:39",
+     "text": "SAUDI CROWN PRINCE MOHAMMED BIN SALMAN SAYS IN G20 VIDEO ADDRESS THAT THE STRAIT OF HORMUZ'S FREEDOM OF NAVIGATION MUST BE SECURED https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:38",
+     "text": "SAUDI CROWN PRINCE MOHAMMED BIN SALMAN VIA VIDEO LINK AT G20: WE NEED TO SECURE THE FREEDOM OF NAVIGATION OF THE STRAIT OF HORMUZ https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-14T12:48:14-05:00",
+   "date": "2026-12-14",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.352562,
+   "price": 48.19,
+   "notional": 16.99,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "CORRECTION to 12:48 line: engine did order add-on BUY SQQQ $16.99 market (score -0.65, NQ futures -0.6%). 352562 @48.19, recorded. Held ~1.81 avg 48.05; broker stop 1 @47.29 unchanged (stopplan: qty 1, 47.33, no change needed). No shock",
+   "why": "Added to the SQQQ position because the tactical score stayed bearish (-0.65): Nasdaq futures down about 0.6%, QQQ below VWAP and the 30-minute range",
+   "logged": {
+    "reason": "score -0.650; add-on to engine target",
+    "plain": "Added to the SQQQ position because the tactical score stayed bearish (-0.65): Nasdaq futures down about 0.6%, QQQ below VWAP and the 30-minute range",
+    "score": -0.65
+   },
+   "n": 145,
+   "news": [
+    {
+     "time": "11:42",
+     "text": "US President Trump: Will Discuss War, Trade And Peace At G20 - US Looks To Send Oil To China For Refinement - Russia, Ukraine Agree To December 24th Christmas Ceasefire - https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:39",
+     "text": "SAUDI CROWN PRINCE MOHAMMED BIN SALMAN SAYS IN G20 VIDEO ADDRESS THAT THE STRAIT OF HORMUZ'S FREEDOM OF NAVIGATION MUST BE SECURED https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:38",
+     "text": "SAUDI CROWN PRINCE MOHAMMED BIN SALMAN VIA VIDEO LINK AT G20: WE NEED TO SECURE THE FREEDOM OF NAVIGATION OF THE STRAIT OF HORMUZ https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-14T13:04:59-05:00",
+   "date": "2026-12-14",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.139299,
+   "price": 48.5286,
+   "notional": 6.76,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Regular. Research brief turned bearish (bias -1 conf 0.55). Add-on BUY SQQQ $6.76 market, APPROVED, recorded. Broker stop 1 @47.29 open, unchanged. No shock",
+   "why": "Small add-on to SQQQ: score stays bearish and the hourly research brief turned bearish (bias -1), with Nasdaq futures down",
+   "logged": {
+    "reason": "add-on to engine target; research bias -1",
+    "plain": "Small add-on to SQQQ: score stays bearish and the hourly research brief turned bearish (bias -1), with Nasdaq futures down",
+    "score": -0.65
+   },
+   "n": 146,
+   "news": [
+    {
+     "time": "12:40",
+     "text": "MUSK, ALTMAN, TIM COOK ON G-20 DINNER GUEST LIST: FOX https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "12:30",
+     "text": "IRAN'S NAVY SAYS A SIXTH TANKER CAUGHT FIRE AFTER HITTING A MINE EAST OF HORMUZ, TASNIM REPORTS. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "12:30",
+     "text": "IRAN SECURITY CHIEF REZAEI: ANY COUNTRY USED TO LAUNCH US OR ISRAELI ATTACKS WILL BE TARGETED, NOURNEWS REPORTS. https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-14T15:45:17-05:00",
+   "date": "2026-12-14",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 0.950878,
+   "price": 48.525,
+   "notional": 46.14,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "EOD run. Cancelled stop (recorded), flattened SQQQ: market 0.950878 @48.525 + limit 1 @48.52 (; first limit @48.55 cancelled unfilled and repriced). Flat, cash only, Rule D OFF. One BLOCK/ALERT at 15:4x (\"cash exceeds tracked cash\") was a false alert: I passed post-fill cash before recording the…",
+   "why": "End-of-day flatten: SQQQ must not be held overnight, so the fractional remainder was sold at market before the close",
+   "logged": {
+    "plain": "End-of-day flatten: SQQQ must not be held overnight, so the fractional remainder was sold at market before the close"
+   },
+   "n": 147,
+   "result": {
+    "pnl": 0.86,
+    "pnl_pct": 0.92,
+    "rt": 52
+   },
+   "news": [
+    {
+     "time": "14:19",
+     "text": "S&amp;P AFFIRMS CANADA'S 'AAA/A-1+' CREDIT RATINGS, EXPECTING ITS CREDITWORTHINESS TO REMAIN STRONG DESPITE TRADE UNCERTAINTIES AND GEOPOLITICAL RISKS. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:19",
+     "text": "Canada 'AAA/A-1+' Credit Ratings Affirmed; Outlook Is Stable – S&amp;P https:/ https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:06",
+     "text": "OPENAI LAUNCHES SKYDIVE, A COMPUTER-USE INTERFACE, ROLLING IT OUT TO CHATGPT PRO USERS OUTSIDE THE EEA, UK AND SWITZERLAND, AS WELL AS ALL BUSINESS PREMIUM USERS. https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-14T15:45:55-05:00",
+   "date": "2026-12-14",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 1.0,
+   "price": 48.5208,
+   "notional": 48.52,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "EOD run. Cancelled stop (recorded), flattened SQQQ: market 0.950878 @48.525 + limit 1 @48.52 (; first limit @48.55 cancelled unfilled and repriced). Flat, cash only, Rule D OFF. One BLOCK/ALERT at 15:4x (\"cash exceeds tracked cash\") was a false alert: I passed post-fill cash before recording the…",
+   "why": "End-of-day flatten: SQQQ must not be held overnight, so the fractional remainder was sold at market before the close",
+   "logged": {
+    "plain": "End-of-day flatten: SQQQ must not be held overnight, so the fractional remainder was sold at market before the close"
+   },
+   "n": 148,
+   "result": {
+    "pnl": 0.86,
+    "pnl_pct": 0.92,
+    "rt": 52
+   },
+   "news": [
+    {
+     "time": "14:19",
+     "text": "S&amp;P AFFIRMS CANADA'S 'AAA/A-1+' CREDIT RATINGS, EXPECTING ITS CREDITWORTHINESS TO REMAIN STRONG DESPITE TRADE UNCERTAINTIES AND GEOPOLITICAL RISKS. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:19",
+     "text": "Canada 'AAA/A-1+' Credit Ratings Affirmed; Outlook Is Stable – S&amp;P https:/ https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:06",
+     "text": "OPENAI LAUNCHES SKYDIVE, A COMPUTER-USE INTERFACE, ROLLING IT OUT TO CHATGPT PRO USERS OUTSIDE THE EEA, UK AND SWITZERLAND, AS WELL AS ALL BUSINESS PREMIUM USERS. https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
   }
  ],
  "round_trips": [
@@ -10801,15 +11373,87 @@
    "date": "2026-12-11",
    "entry_why": "Bought 1 TQQQ share because the tactical score is +0.59 with a bullish research brief and semis leading; stop 1.5%, FOMC event window handled by the engine",
    "exit_why": "Sold all TQQQ at the end-of-day flatten because core rule D is off and the tactical sleeve is not held overnight"
+  },
+  {
+   "symbol": "TQQQ",
+   "entry_time": "2026-12-10T09:57:07-05:00",
+   "exit_time": "2026-12-14T10:52:59-05:00",
+   "shares": 1.0,
+   "cost": 46.2,
+   "proceeds": 46.98,
+   "entry_n": [
+    119,
+    132,
+    133
+   ],
+   "exit_n": [
+    140
+   ],
+   "id": 50,
+   "pnl": 0.78,
+   "pnl_pct": 1.69,
+   "hold_min": 5816,
+   "date": "2026-12-14",
+   "entry_why": "Bought a small TQQQ stake because the tactical score turned strongly positive (+0.53) after the CPI reaction, with Nasdaq futures recovering and most mega-cap leaders up; protected by a 1.5% software stop",
+   "exit_why": "Broker protective stop sold 1 share of TQQQ at 46.98 (1.5% below entry) as the Nasdaq-100 faded from morning highs; loss limited as planned"
+  },
+  {
+   "symbol": "TQQQ",
+   "entry_time": "2026-12-11T11:18:59-05:00",
+   "exit_time": "2026-12-14T11:01:02-05:00",
+   "shares": 0.655002,
+   "cost": 30.23,
+   "proceeds": 30.69,
+   "entry_n": [
+    133,
+    134,
+    135
+   ],
+   "exit_n": [
+    141
+   ],
+   "id": 51,
+   "pnl": 0.47,
+   "pnl_pct": 1.55,
+   "hold_min": 4302,
+   "date": "2026-12-14",
+   "entry_why": "Added to the TQQQ position because the tactical score rose to +0.52, with Nasdaq futures up about 1.1% and the opening-range and VWAP signals bullish",
+   "exit_why": "Sold the leftover 0.655 TQQQ fractional share at market after price fell through the 1.5% software stop (the broker stop had just sold the whole share)"
+  },
+  {
+   "symbol": "SQQQ",
+   "entry_time": "2026-12-14T12:12:44-05:00",
+   "exit_time": "2026-12-14T15:45:17-05:00",
+   "shares": 1.950878,
+   "cost": 93.8,
+   "proceeds": 94.66,
+   "entry_n": [
+    142,
+    143,
+    144,
+    145,
+    146
+   ],
+   "exit_n": [
+    147,
+    148
+   ],
+   "id": 52,
+   "pnl": 0.86,
+   "pnl_pct": 0.92,
+   "hold_min": 213,
+   "date": "2026-12-14",
+   "entry_why": "Bought SQQQ because the Nasdaq is trading below its VWAP and opening range with a bearish 15-minute trend (score -0.31, QQQ roughly -0.3% on the day); stop 1.5%",
+   "exit_why": "End-of-day flatten: SQQQ must not be held overnight, so the fractional remainder was sold at market before the close"
   }
  ],
  "open_positions": [
   {
    "symbol": "TQQQ",
    "shares": 1.793978,
-   "avg_price": 46.1894,
-   "cost": 82.86,
-   "since": "2026-12-10T09:57:07-05:00"
+   "avg_price": 47.5862,
+   "cost": 85.37,
+   "since": "2026-12-11T11:55:29-05:00"
   }
  ],
  "news": {
@@ -19730,6 +20374,906 @@
      "source": "",
      "impact": "",
      "seen": 892
+    }
+   ]
+  },
+  "2026-12-14": {
+   "bot": [
+    {
+     "time": "05:48",
+     "text": "UKMTO: REPORTS ON TANKER INCIDENT IN HORMUZ ON DEC 13 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "05:48",
+     "text": "HEZBOLLAH LAWMAKER FADLALLAH SAYS WE ARE NOT LEAVING THE STREETS BEFORE A SOLUTION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "05:38",
+     "text": "UKMTO Reports Time Late Incident In Strait Of Hormuz On Dec 13, Via https:/ https:/ https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "05:29",
+     "text": "ALUMINUM SQUEEZE DEEPENS AS ONE-MONTH BORROWING COST HITS 10 PCT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "05:25",
+     "text": "French Government Survives First No-Confidence Motion Filed On Monday https:/",
+     "source": "",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "05:24",
+     "text": "Nasdaq Futures Trimming Gains, Unchanged On The Day - @gocharting https:/ $NDX $QQQ https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "05:15",
+     "text": "After Falling ~4% Overnight, $ANT Trims Premarket Loses To -1.8% As Citi Overtake Morgan Stanley As Most Bullish https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "05:10",
+     "text": "$ANT | Citigroup Initiates Anthropic Coverage With Buy Rating; Target Price $185 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "05:06",
+     "text": "Citigroup Initiates Anthropic Coverage With Buy Rating; Target Price $185 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "05:04",
+     "text": "Senators Will Call On Lutnick To Launch Nvidia Chip Export Crackdown – WaPo https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "04:50",
+     "text": "UK ONS TO BEGIN PUBLISHING SEASONALLY ADJUSTED MONTHLY CPI DATA FROM WEDNESDAY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "04:50",
+     "text": "SEFCOVIC SAYS EXPECT APPROPRIATE, POSITIVE OUTCOME WITH US ON MATCH https:/",
+     "source": "",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "06:52",
+     "text": "$NVDA - BANK OF AMERICA CUTS NVIDIA PRICE TARGET TO $180 FROM $280 BofA Securities lowered its Nvidia price target by 36% to $180, while maintaining its Buy rating. Analy https:/",
+     "source": "",
+     "impact": "",
+     "seen": 415
+    },
+    {
+     "time": "06:52",
+     "text": "https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 415
+    },
+    {
+     "time": "06:27",
+     "text": "EU'S FOREIGN POLICY CHIEF SAYS EU, MEMBER STATES INTENDS TO IMPOSE FURTHER COSTS ON RUSSIA FOR HYBRID ACTIVITY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 415
+    },
+    {
+     "time": "06:27",
+     "text": "EU'S FOREIGN POLICY CHIEF SAYS EU STRONGLY CONDEMNS RUSSIA’S INTENSIFIED CAMPAIGN OF HYBRID ACTIVITY AGAINST EU, MEMBER STATES AND PARTNERS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 415
+    },
+    {
+     "time": "06:18",
+     "text": "Image Attribution: 1. Photo: \"New York - Lower Manhattan 'Wall Street Bull'\" by David Paul Ohmer · CC BY 2.0 · (resized) https:/ https:/ 2 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 415
+    },
+    {
+     "time": "06:18",
+     "text": "Featured Stories: 1. Anthropic Scores Fresh Wave Of Buy Ratings As Research Curbs End - @business https:/ 2. OpenAI Announces Gpt-6.3 Astra After Lukewarm https:/",
+     "source": "",
+     "impact": "",
+     "seen": 415
+    },
+    {
+     "time": "06:15",
+     "text": "LiveSquawk Mid-Morning Rundown (14) https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 415
+    },
+    {
+     "time": "06:08",
+     "text": "US Space, Energy And Patent Agencies Hit By New AI Hacking Wave, Data Shows – RTRS https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 415
+    },
+    {
+     "time": "06:04",
+     "text": "Bessent got involved because he thought JGBs were leading the sell-off in US bonds. Stop the rot in JGBs and you stop it in Treasuries. A serious move would have sold a f https:/",
+     "source": "",
+     "impact": "",
+     "seen": 415
+    },
+    {
+     "time": "07:46",
+     "text": "Meta outage disrupts Instagram, Facebook and WhatsApp (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "06:57",
+     "text": "Rio Tinto bets $4 billion on copper growth despite AI jitters (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "03:57",
+     "text": "India's largest airline cancels hundreds of flights amid global Microsoft outage (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "02:36",
+     "text": "Microsoft president warns lack of public trust could hold back AI innovation (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "01:49",
+     "text": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "10:46",
+     "text": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:55",
+     "text": "https:/ https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:54",
+     "text": "OpenAI Plans New Texas Data Centers On Land Owned By Billionaire Fracking Family – Semafor https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:40",
+     "text": "AMUNDI WARNS MARKETS ARE UNDERESTIMATING LONG-TERM INFLATION Amundi, Europe's largest asset manager, warns investors are placing too much confidence in central banks brin https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:40",
+     "text": "The White House committee weighing whether Trump can fire Fed governor Lisa Cook told her Friday it had been told there's no active criminal investigation into her. Her l https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:37",
+     "text": "$ANT - MORGAN STANLEY NAMES ANTHROPIC A TOP PICK, SEES 44% UPSIDE Morgan Stanley initiates Anthropic at Overweight with a $175 price target, implying approximately 44% up https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:37",
+     "text": "META'S ANDY STONE POSTS COMMENT ON EARLIER OUTAGE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:37",
+     "text": "META'S STONE SAYS EARLIER TECHNICAL ISSUE WAS NOT A CYBERATTACK https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:36",
+     "text": "$META - META'S ANDY STONE: EARLIER TODAY, A TECHNICAL ISSUE IN AN INTERNAL SYSTEM DISRUPTED SOME OF OUR SERVICES META'S ANDY STONE ON OUTAGES: THIS WAS NOT A CYBER ATTACK https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:36",
+     "text": "Meta's Andy Stone On Outages: This Was Not A Cyber Attack https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:34",
+     "text": "HSBC SETS YEAR-END 2027 TARGET FOR S&amp;P 500 INDEX AT 8,500 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:28",
+     "text": "$AAPL : CITIGROUP RAISES TARGET PRICE TO $400 FROM $365 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "08:14",
+     "text": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 533
+    },
+    {
+     "time": "08:51",
+     "text": "German investor confidence is expected to slip this month amid rising economic concerns. $EUR European Editor @EricCulpLS previews Tuesday's report from #Germany's #ZEW t https:/",
+     "source": "",
+     "impact": "",
+     "seen": 533
+    },
+    {
+     "time": "08:40",
+     "text": "LME STEPS IN FOR A THIRD TIME TO CURB ALUMINUM SQUEEZE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 533
+    },
+    {
+     "time": "08:40",
+     "text": "AI DATA CENTER BOOM PUSHES INSURERS TOWARD CATASTROPHE BONDS Insurers are exploring catastrophe bonds to transfer risks from massive AI data centers to investors, with th https:/",
+     "source": "",
+     "impact": "",
+     "seen": 533
+    },
+    {
+     "time": "08:39",
+     "text": "LME Aluminium Backwardation Cap, Delivery Deferral Mech. To Be Cut By 50%; Effective Dec 15th https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 533
+    },
+    {
+     "time": "08:32",
+     "text": "CANADA INFLATION FALLS TO 2.4%, BELOW ALL MAJOR FORECASTS Canada's November inflation slowed sharply to 2.4% YoY from 3.1%, below the 2.6% consensus and its lowest level https:/",
+     "source": "",
+     "impact": "",
+     "seen": 533
+    },
+    {
+     "time": "08:31",
+     "text": "Canada Manufacturing Sales (M/M) Oct: 2.0% (est 2.0%; prev 0.0%) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 533
+    },
+    {
+     "time": "08:31",
+     "text": "Canada CPI (M/M) Nov: -0.6% (est -0.4%; prev 0.2%) - CPI (Y/Y): 2.4% (est 2.6%; prev 3.1%) - CPI Ex Food And Energy (Y/Y): 1.9% (est 2.1%; prev 1.8%) - CPI Core Median (Y https:/",
+     "source": "",
+     "impact": "",
+     "seen": 533
+    },
+    {
+     "time": "08:30",
+     "text": "MUSALEM: LIKELY SCENARIO IS FOR CONTINUED STRONG ECONOMY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 533
+    },
+    {
+     "time": "08:30",
+     "text": "MUSALEM: ECONOMY IS STRONG, CAN SUPPORT HIGHER RATES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 533
+    },
+    {
+     "time": "08:29",
+     "text": "MUSALEM: SEPT., DEC. HIKES WERE ABOUT REMOVING ACCOMMODATION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 533
+    },
+    {
+     "time": "08:29",
+     "text": "MUSALEM: MY SENSE IS FINANCIAL CONDITIONS ARE NOT RESTRICTIVE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 533
+    },
+    {
+     "time": "08:29",
+     "text": "MUSALEM SAYS BEST THING FOR ECONOMY IS TO BRING INFLATION DOWN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 533
+    },
+    {
+     "time": "09:35",
+     "text": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 601
+    },
+    {
+     "time": "09:32",
+     "text": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20 (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 601
+    },
+    {
+     "time": "09:15",
+     "text": "Jim Cramer's top 10 things to watch in the stock market Monday (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 601
+    },
+    {
+     "time": "09:53",
+     "text": "SAUDI CIVIL DEFENCE ISSUES ALERT OVER POTENTIAL DANGER IN JAZAN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 601
+    },
+    {
+     "time": "09:48",
+     "text": "$ORCL - ORACLE SHARES UP 5.6% AHEAD OF RESULTS AFTER MARKET CLOSE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 601
+    },
+    {
+     "time": "09:46",
+     "text": "$MSTR - STRATEGY'S BITCOIN LOSSES REACH $24 BILLION AS SHARE SALES FUND PREFERRED STOCK BUYBACKS Strategy is sitting on approximately $24 billion in unrealized Bitcoin lo https:/",
+     "source": "",
+     "impact": "",
+     "seen": 601
+    },
+    {
+     "time": "09:41",
+     "text": "KALLAS HOPES RUSSIANS WILL NOT TAKE PART IN NEXT YEAR'S VENICE BIENNALE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 601
+    },
+    {
+     "time": "09:38",
+     "text": "NASDAQ RISES 1.00% AS U.S. STOCKS EXTEND THEIR GAINS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 601
+    },
+    {
+     "time": "09:38",
+     "text": "U.S. STOCKS EXTEND GAINS, NASDAQ UP 1.00 PCT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 601
+    },
+    {
+     "time": "09:35",
+     "text": "$ANT - ANTHROPIC SHARES FALL 1.5 % AS LOCKUP EXPIRY OUTWEIGHS WALL STREET OPTIMISM https:/",
+     "source": "",
+     "impact": "",
+     "seen": 601
+    },
+    {
+     "time": "09:33",
+     "text": "NASDAQ UP 42.89 POINTS, OR 0.18 PERCENT, AT 23,630.86 AFTER MARKET OPEN S&amp;P 500 UP 13.98 POINTS, OR 0.20 PERCENT, AT 7,080.15 AFTER MARKET OPEN DOW JONES UP 0.37 POIN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 601
+    },
+    {
+     "time": "09:31",
+     "text": "AI-POWERED CYBERATTACKS HIT NASA, U.S. ENERGY DEPARTMENT AND DOZENS OF GOVERNMENT AGENCIES Nearly 80 U.S. government agencies have been targeted in a new wave of AI-assis https:/",
+     "source": "",
+     "impact": "",
+     "seen": 601
+    },
+    {
+     "time": "09:26",
+     "text": "BITCOIN - NEARLY $300 BILLION AT RISK FROM POTENTIAL QUANTUM ATTACKS Glassnode estimates that 6.35 million BTC, worth approximately $297.8 billion, could be vulnerable if https:/",
+     "source": "",
+     "impact": "",
+     "seen": 601
+    },
+    {
+     "time": "09:25",
+     "text": "$TSLA - STIFEL CUTS TESLA PRICE TARGET TO $426, MAINTAINS BUY Stifel lowered its Tesla price target to $426 from $491, a 13% reduction, while maintaining its Buy rating. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 601
+    },
+    {
+     "time": "09:24",
+     "text": "RUSSIA SAYS IT STRUCK TWO CARGO SHIPS IN THE BLACK SEA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 601
+    },
+    {
+     "time": "10:45",
+     "text": "Invest in gold?: The pricing outlook for 2027 as the market, U.S. dollar and rates weigh on metals (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 661
+    },
+    {
+     "time": "10:27",
+     "text": "Hedge funds are all in on AI, allowing them to cut back-office staff, Goldman finds (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 661
+    },
+    {
+     "time": "10:32",
+     "text": "Postscript: Neither Cook nor her attorney, Abbe Lowell, are attending the White House proceeding. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 661
+    },
+    {
+     "time": "10:31",
+     "text": "*US ALLOWS SOME RUSSIA TRANSACTIONS TIED TO CIVIL NUCLEAR ENERGY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 661
+    },
+    {
+     "time": "10:30",
+     "text": "FED JANUARY RATE HIKE ODDS SURGE TO 80% Following December's unanimous 25bps rate hike to 4.00%–4.25%, prediction markets increasingly expect further monetary tightening https:/",
+     "source": "",
+     "impact": "",
+     "seen": 661
+    },
+    {
+     "time": "10:26",
+     "text": "US PATENT OFFICE CONFIRMS CYBER BREACH, SAYS IMPACT WAS 'VERY LIMITED' https:/",
+     "source": "",
+     "impact": "",
+     "seen": 661
+    },
+    {
+     "time": "10:25",
+     "text": "US PATENT OFFICE CONFIRMS CYBER BREACH, CALLING ITS IMPACT 'VERY LIMITED' https:/",
+     "source": "",
+     "impact": "",
+     "seen": 661
+    },
+    {
+     "time": "10:14",
+     "text": "SAUDI-LED COALITION SAYS IT INTERCEPTED A HOUTHI DRONE ATTACK AIMED AT A CIVILIAN SITE IN RIYADH https:/",
+     "source": "",
+     "impact": "",
+     "seen": 661
+    },
+    {
+     "time": "10:12",
+     "text": "AI CHIP BOOM COULD FACE A MASSIVE DATA CENTER SHORTAGE BY 2030 The next major AI bottleneck may shift from semiconductor supply to data center capacity, according to Deut https:/",
+     "source": "",
+     "impact": "",
+     "seen": 661
+    },
+    {
+     "time": "10:03",
+     "text": "ECB Governing Council Has No Objection To Proposed Candidates - de Cos will start his term as President on 8 February 2027, immediately after the current President, Chris https:/",
+     "source": "",
+     "impact": "",
+     "seen": 661
+    },
+    {
+     "time": "10:03",
+     "text": "ECB GOVERNING COUNCIL RAISES NO OBJECTION TO PROPOSED CANDIDATES FOR ECB BOARD AND PRESIDENCY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 661
+    },
+    {
+     "time": "11:32",
+     "text": "Jim Cramer says these are two stocks to buy for your kids (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 712
+    },
+    {
+     "time": "11:51",
+     "text": "PUTIN: HUMANITY SHOULD CONTROL AI https:/",
+     "source": "",
+     "impact": "",
+     "seen": 712
+    },
+    {
+     "time": "11:51",
+     "text": "Russia President Putin: What Awaits Us Is Either A Growing Economic Chaos Or A Well-structured Development Based On Cooperation - Severing Ties With Russia Has Burdened E https:/",
+     "source": "",
+     "impact": "",
+     "seen": 712
+    },
+    {
+     "time": "11:50",
+     "text": "PUTIN: WE HAVE NEVER REFUSED TO SUPPLY ANYONE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 712
+    },
+    {
+     "time": "11:50",
+     "text": "PUTIN, ADDRESSING G20 SUMMIT: SEVERING OF TIES WITH RUSSIA IS LEADING TO WORSENING SOCIAL PROBLEMS IN EUROPE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 712
+    },
+    {
+     "time": "11:50",
+     "text": "JAPAN PM TAKAICHI WARNS ARBITRARY EXPORT CURBS ON CRITICAL MINERALS THREATEN SUPPLY CHAINS VITAL TO GLOBAL ECONOMIC DEVELOPMENT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 712
+    },
+    {
+     "time": "11:50",
+     "text": "JAPAN'S PM TAKAICHI SAYS OVERCAPACITY FROM NON-MARKET POLICIES, INCLUDING OPAQUE AND EXCESSIVE SUBSIDIES, IS WORSENING GLOBAL IMBALANCES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 712
+    },
+    {
+     "time": "11:49",
+     "text": "JAPAN PM TAKAICHI SAYS STABILIZING THE MIDDLE EAST IS INDISPENSABLE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 712
+    },
+    {
+     "time": "11:46",
+     "text": "$TSLA - *TESLA RAISES US MODEL Y PRICE BY $2,000 TO $39,990 *TESLA RAISES US MODEL Y PREMIUM BASE PRICE BY $500 TO $45,990 *TESLA RAISES US MODEL Y L PREMIUM PRICE BY $50 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 712
+    },
+    {
+     "time": "11:42",
+     "text": "UK PM Burnham Says The UK Condemns The Illegal Invasion Of Ukraine Unreservedly, And We Will Stand By Ukraine For As Long As It Takes - Calls On Putin To End The War Now https:/",
+     "source": "",
+     "impact": "",
+     "seen": 712
+    },
+    {
+     "time": "11:42",
+     "text": "US President Trump: Will Discuss War, Trade And Peace At G20 - US Looks To Send Oil To China For Refinement - Russia, Ukraine Agree To December 24th Christmas Ceasefire - https:/",
+     "source": "",
+     "impact": "",
+     "seen": 712
+    },
+    {
+     "time": "11:39",
+     "text": "SAUDI CROWN PRINCE MOHAMMED BIN SALMAN SAYS IN G20 VIDEO ADDRESS THAT THE STRAIT OF HORMUZ'S FREEDOM OF NAVIGATION MUST BE SECURED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 712
+    },
+    {
+     "time": "11:38",
+     "text": "SAUDI CROWN PRINCE MOHAMMED BIN SALMAN VIA VIDEO LINK AT G20: WE NEED TO SECURE THE FREEDOM OF NAVIGATION OF THE STRAIT OF HORMUZ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 712
+    },
+    {
+     "time": "12:51",
+     "text": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:48",
+     "text": "Google overhauls its Gemini AI agent to better compete with Muse and Dots (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:00",
+     "text": "Oracle set to report earnings after the bell. Investors are nervous about capital costs (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:57",
+     "text": "DEUTSCHE BANK WARNS AI STOCK SELLOFF COULD TRIGGER A SHARP U.S. DOLLAR DECLINE Deutsche Bank sees striking parallels between today's AI boom and the dot-com bubble, warni https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:54",
+     "text": "FITCH: HIGH MORTGAGE RATES TO KEEP GLOBAL HOUSING MARKETS UNDER PRESSURE MORTGAGE RATES ARE EXPECTED TO REMAIN ELEVATED THROUGH 2027 AS INFLATION AND HEAVY GOVERNMENT BOR https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:49",
+     "text": "FITCH EXPECTS AUSTRALIAN HOME PRICES TO BOTTOM OUT IN THE FIRST HALF OF 2027 FOLLOWING A SHARP DECLINE IN 2026. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:49",
+     "text": "FITCH EXPECTS HOME PRICE GROWTH TO REMAIN SUBDUED ACROSS MOST MARKETS IN 2027, WITH SLOWER PRICE INCREASES OFFERING LIMITED RELIEF TO BUYERS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:49",
+     "text": "FITCH RATINGS: HIGH MORTGAGE RATES TO DAMPEN GLOBAL HOUSING MARKETS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:46",
+     "text": "US SENATOR RICHARD BLUMENTHAL SEEKS INFORMATION FROM TWO DOZEN COMPANIES, INCLUDING GOOGLE, APPLE, MICROSOFT, COMCAST AND T-MOBILE, ON WHETHER THEY DONATED TO TRUMP'S WHI https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:42",
+     "text": "NVIDIA CEO JENSEN HUANG AND NVIDIA REPRESENTATIVES ARE NOT ON THE G20 DINNER GUEST LIST, ACCORDING TO FOX. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:42",
+     "text": "ELON MUSK, SAM ALTMAN, TIM COOK, ANTHROPIC CEO DARIO AMODEI AND GOOGLE CEO SUNDAR PICHAI ARE ON THE G20 DINNER GUEST LIST, ACCORDING TO FOX. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:41",
+     "text": "BOEING WILL CUT ABOUT 835 EMPLOYEES AT WASHINGTON STATE LOCATIONS, PER A WARN NOTICE DATED DEC 10, WITH 831 LAYOFFS EXPECTED TO BEGIN ON FEB 12, 2027 AND 4 ON JAN 22, 202 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:40",
+     "text": "MUSK, ALTMAN, TIM COOK ON G-20 DINNER GUEST LIST: FOX https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:30",
+     "text": "IRAN'S NAVY SAYS A SIXTH TANKER CAUGHT FIRE AFTER HITTING A MINE EAST OF HORMUZ, TASNIM REPORTS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:30",
+     "text": "IRAN SECURITY CHIEF REZAEI: ANY COUNTRY USED TO LAUNCH US OR ISRAELI ATTACKS WILL BE TARGETED, NOURNEWS REPORTS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "09:31",
+     "text": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 833
+    },
+    {
+     "time": "13:36",
+     "text": "US COAL PRICES REMAIN UNCHANGED FOR THE WEEK ENDING DECEMBER 11, WITH NORTHERN APPALACHIAN AT $68.00/TON, ILLINOIS BASIN AT $56.00/TON, POWDER RIVER BASIN AT $14.65/TON A https:/",
+     "source": "",
+     "impact": "",
+     "seen": 833
+    },
+    {
+     "time": "13:35",
+     "text": "UK'S CMA ORDERS META TO ALLOW RIVAL AI ASSISTANTS AND AI AGENTS TO OPERATE ON WHATSAPP WHILE ITS INVESTIGATION INTO POSSIBLE UK COMPETITION LAW BREACHES REMAINS ONGOING. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 833
+    },
+    {
+     "time": "13:13",
+     "text": "UK CMA Orders $META To Allow Rival AI Agents Access To WhatsApp https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 833
+    },
+    {
+     "time": "13:13",
+     "text": "SOCAR EXPECTS TO RECEIVE 4.4B ILLION CUBIC METERS OF US GAS IN 2027 FOLLOWING THE COMSTOCK DEAL, ACCORDING TO AN AZERBAIJANI GOVT SOURCE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 833
+    },
+    {
+     "time": "13:00",
+     "text": "AMAZON TO INVEST S$12 BILLION IN SINGAPORE BETWEEN 2024 AND 2028. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 833
+    },
+    {
+     "time": "13:00",
+     "text": "TRUMP MEDIA SHAREHOLDERS APPROVE MERGER WITH NUCLEAR FUSION COMPANY, NYT REPORTS. https:/",
+     "source": "NYT",
+     "impact": "",
+     "seen": 833
+    },
+    {
+     "time": "14:47",
+     "text": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 894
+    },
+    {
+     "time": "14:46",
+     "text": "OpenAI rolls out AI that lets users control a computer by talking to it (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 894
+    },
+    {
+     "time": "14:46",
+     "text": "Apple delays AI listening features for Apple Watch to 'address feedback' (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 894
+    },
+    {
+     "time": "14:34",
+     "text": "Options traders see big moves for Oracle's earnings. Here are the trades (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 894
+    },
+    {
+     "time": "14:49",
+     "text": "US MILITARY AIRCRAFT PATROL THE STRAIT OF HORMUZ 24/7, PROTECTING COMMERCIAL SHIPPING AND ENFORCING THE US BLOCKADE AGAINST IRAN; OVER 4,500 COMMERCIAL VESSELS HAVE TRANS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 894
+    },
+    {
+     "time": "14:49",
+     "text": "WHITE HOUSE INVITED NVIDIA CEO JENSEN HUANG TO A G20 GATHERING AT MAR-A-LAGO, BUT HUANG WILL NOT ATTEND, ACCORDING TO PUNCHBOWL. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 894
+    },
+    {
+     "time": "14:39",
+     "text": "TRUMP SAYS THE US WILL SIGN TRADE DEALS WITH INDIA AND VIETNAM. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 894
+    },
+    {
+     "time": "14:31",
+     "text": "GERMANY'S CHANCELLOR MERZ: JAMIE DIMON LIKENED AI RISKS TO PEARL HARBOR https:/",
+     "source": "",
+     "impact": "",
+     "seen": 894
+    },
+    {
+     "time": "14:31",
+     "text": "US CRUDE OIL FUTURES SETTLE AT $77.52/BBL, UP 0.41%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 894
+    },
+    {
+     "time": "14:28",
+     "text": "FRANCE’S PRESIDENT MACRON CALLS FOR REPORTING MODEL ON MAJOR AI INCIDENTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 894
+    },
+    {
+     "time": "14:26",
+     "text": "GERMAN CHANCELLOR MERZ TELLS RUSSIA'S LAVROV THAT RUSSIA HAS NOT GAINED ANY TERRITORY THIS YEAR AND WILL FACE EUROPEAN RESISTANCE IF THE WAR CONTINUES; MERZ SAYS EUROPE I https:/",
+     "source": "",
+     "impact": "",
+     "seen": 894
+    },
+    {
+     "time": "14:25",
+     "text": "GERMAN CHANCELLOR MERZ SAYS THE EU'S TRADE POLICY IS ON A HIGHLY SUCCESSFUL PATH, MORE SUCCESSFUL THAN AT ANY TIME IN DECADES. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 894
+    },
+    {
+     "time": "14:20",
+     "text": "MEXICO'S PRESIDENT SHEINBAUM SAYS MEXICO AND THE US AGREED NOT TO SIGN A BILATERAL TRADE AGREEMENT AT THE G20 SUMMIT, ACCORDING TO LOCAL MEDIA. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 894
+    },
+    {
+     "time": "14:19",
+     "text": "S&amp;P AFFIRMS CANADA'S 'AAA/A-1+' CREDIT RATINGS, EXPECTING ITS CREDITWORTHINESS TO REMAIN STRONG DESPITE TRADE UNCERTAINTIES AND GEOPOLITICAL RISKS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 894
+    },
+    {
+     "time": "14:19",
+     "text": "Canada 'AAA/A-1+' Credit Ratings Affirmed; Outlook Is Stable – S&amp;P https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 894
+    },
+    {
+     "time": "14:06",
+     "text": "OPENAI LAUNCHES SKYDIVE, A COMPUTER-USE INTERFACE, ROLLING IT OUT TO CHATGPT PRO USERS OUTSIDE THE EEA, UK AND SWITZERLAND, AS WELL AS ALL BUSINESS PREMIUM USERS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 894
     }
    ]
   }
