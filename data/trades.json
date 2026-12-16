@@ -10295,6 +10295,733 @@
      "impact": ""
     }
    ]
+  },
+  {
+   "time": "2026-12-15T08:05:25-05:00",
+   "date": "2026-12-15",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 1.0,
+   "price": 45.5,
+   "notional": 45.5,
+   "order_type": "limit",
+   "session": "pre-market",
+   "sleeve": "tactical",
+   "details": "Premarket. Broker flat, no open orders, QQQ 638.79, TQQQ. Score +0.50 >= 0.35 -> BUY 1 TQQQ limit 45.50 extended_hours gfd, APPROVED, reviewed, placed; unfilled at 08:05 (ask ticked to 45.52) -> cancel next run if still open. Context NQ fut +1.01%, leaders 4/8, VIX 23.4, VIX9D/VIX 1.08. X 429…",
+   "why": "Premarket buy of 1 TQQQ share with a limit at the ask: the engine score hit +0.50 (above the 0.35 premarket bar) as Nasdaq futures traded about 1% higher on Oracle's strong results easing AI worries. It's a small position and the engine flattens before the 8:30 ET PPI print",
+   "logged": {
+    "reason": "score +0.499; flags no_tactical_overnight; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.35 (6.1 min old) -> size x1.00 TQQQ / x1.00 SQQQ",
+    "plain": "Premarket buy of 1 TQQQ share with a limit at the ask: the engine score hit +0.50 (above the 0.35 premarket bar) as Nasdaq futures traded about 1% higher on Oracle's strong results easing AI worries. It's a small position and the engine flattens before the 8:30 ET PPI print",
+    "score": 0.499,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.35,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "flags": "no_tactical_overnight",
+     "nq_fut_pct": 1.014,
+     "leaders_breadth": 0.5,
+     "vix9d_vix": 1.081,
+     "trend15m": 0.001,
+     "rsi2_15m": 64.101,
+     "premarket_gap": 0.011,
+     "premarket_trend": 0.004
+    },
+    "news": [
+     {
+      "headline": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
+      "time": "2026-12-15T07:45:08-05:00"
+     },
+     {
+      "headline": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html",
+      "time": "2026-12-15T07:24:43-05:00"
+     },
+     {
+      "headline": "Apple starts shipping first U.S.-made Mac minis from Houston",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+      "time": "2026-12-15T07:00:01-05:00"
+     },
+     {
+      "headline": "NASDAQ 100 FUTURES CLIMB FURTHER, RISING 1% ON THE SESSION",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132819366588891212",
+      "time": "2026-12-15T12:45:37.000+0"
+     }
+    ]
+   },
+   "n": 149,
+   "news": [
+    {
+     "time": "07:25",
+     "text": "BULK CARRIER HIT BY A PROJECTILE WHILE IN TRANSIT, UKMTO SAYS https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "07:25",
+     "text": "UKMTO SAYS AN INCIDENT TOOK PLACE ON DEC. 14 https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "07:25",
+     "text": "UKMTO RECEIVES REPORT OF INCIDENT 17 NAUTICAL MILES NORTHEAST OF KHASAB, OMAN https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-15T08:24:31-05:00",
+   "date": "2026-12-15",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 1.0,
+   "price": 45.51,
+   "notional": 45.51,
+   "order_type": "limit",
+   "session": "pre-market",
+   "sleeve": "tactical",
+   "details": "Premarket. PPI event-window flatten: sell 1 TQQQ limit 45.56 unfilled as bid fell -> cancelled, re-placed at bid 45.51 filled 1 @ 45.51 at 08:24:31 ET. Round trip +$0.01. Flat, Tactical flat through PPI window, trade reaction after",
+   "why": "Premarket sale of the 1 TQQQ share to go flat before the 8:30 ET PPI inflation release, per the event-window rule. It closed the morning trade about flat, up a cent a share",
+   "logged": {
+    "reason": "score +0.520; flags no_tactical_overnight,tactical_flat; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.35 (25.7 min old) -> size x1.00 TQQQ / x1.00 SQQQ",
+    "plain": "Premarket sale of the 1 TQQQ share to go flat before the 8:30 ET PPI inflation release, per the event-window rule. It closed the morning trade about flat, up a cent a share",
+    "score": 0.52,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.35,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "flags": "no_tactical_overnight,tactical_flat",
+     "nq_fut_pct": 1.186,
+     "leaders_breadth": 0.5,
+     "vix9d_vix": 1.084,
+     "trend15m": 0.001,
+     "rsi2_15m": 85.316,
+     "premarket_gap": 0.012,
+     "premarket_trend": 0.004
+    },
+    "news": [
+     {
+      "headline": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
+      "time": "2026-12-15T07:45:08-05:00"
+     },
+     {
+      "headline": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html",
+      "time": "2026-12-15T07:24:43-05:00"
+     },
+     {
+      "headline": "Apple starts shipping first U.S.-made Mac minis from Houston",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+      "time": "2026-12-15T07:00:01-05:00"
+     },
+     {
+      "headline": "NASDAQ 100 FUTURES CLIMB FURTHER, RISING 1% ON THE SESSION",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132819366588891212",
+      "time": "2026-12-15T12:45:37.000+0"
+     }
+    ]
+   },
+   "n": 150,
+   "result": {
+    "pnl": -1.97,
+    "pnl_pct": -4.16,
+    "rt": 53
+   },
+   "news": [
+    {
+     "time": "07:25",
+     "text": "BULK CARRIER HIT BY A PROJECTILE WHILE IN TRANSIT, UKMTO SAYS https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "07:25",
+     "text": "UKMTO SAYS AN INCIDENT TOOK PLACE ON DEC. 14 https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "07:25",
+     "text": "UKMTO RECEIVES REPORT OF INCIDENT 17 NAUTICAL MILES NORTHEAST OF KHASAB, OMAN https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-15T10:02:32-05:00",
+   "date": "2026-12-15",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.781203,
+   "price": 48.7069,
+   "notional": 38.05,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Regular. TACTICAL BUY SQQQ $38.05 market (fractional, 0.781203 sh) filled @ 48.7069. Score -0.494, entry confirmed (ref -0.441 13.5 min ago); research bias +1 conf 0.55 -> SQQQ x0.67. Stopplan: <1 whole share -> software stop only @ 47.98 (1.5%), TP 3% ~50.17. Context: NQ fut +0.72%, 6/8 leaders…",
+   "why": "Bought about $38 of SQQQ because Nasdaq-100 trend signals turned bearish in the first half hour (engine score -0.49, confirmed by the 09:48 reading of -0.44) as QQQ slid from about 638 to 634. Size was trimmed because the latest research brief leans bullish",
+   "logged": {
+    "reason": "score -0.494; flags no_tactical_overnight; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.55 (11.2 min old) -> size x1.14 TQQQ / x0.67 SQQQ",
+    "plain": "Bought about $38 of SQQQ because Nasdaq-100 trend signals turned bearish in the first half hour (engine score -0.49, confirmed by the 09:48 reading of -0.44) as QQQ slid from about 638 to 634. Size was trimmed because the latest research brief leans bullish",
+    "score": -0.494,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "flags": "no_tactical_overnight",
+     "nq_fut_pct": 0.718,
+     "leaders_breadth": 0.75,
+     "vix9d_vix": 0.995,
+     "trend15m": -0.003,
+     "vwap": -0.005,
+     "orb30": 0,
+     "rsi2_15m": 37.318
+    },
+    "news": [
+     {
+      "headline": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "time": "2026-12-15T09:43:24-05:00"
+     },
+     {
+      "headline": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+      "time": "2026-12-15T09:07:49-05:00"
+     },
+     {
+      "headline": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
+      "time": "2026-12-15T08:43:57-05:00"
+     },
+     {
+      "headline": "German investor confidence fell more than expected this month amid weaker stock markets and federal reforms failing to meet expectations. $E",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132850456112361821",
+      "time": "2026-12-15T14:49:09.000+0"
+     },
+     {
+      "headline": "DOW JONES UP 125.75 POINTS, OR 0.26 PERCENT, AT 48,625.30 AFTER MARKET OPEN NASDAQ UP 210.92 POINTS, OR 0.91 PERCENT, AT 23,519.67 AFTER MAR",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132846382902034803",
+      "time": "2026-12-15T14:32:58.000+0"
+     },
+     {
+      "headline": "GOLDMAN SACHS RAISES RECESSION ODDS AS FED RISKS MOUNT Goldman Sachs has raised its 12-month US recession probability from 15% to 20%, while",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132846113572987312",
+      "time": "2026-12-15T14:31:54.000+0"
+     }
+    ]
+   },
+   "n": 151,
+   "news": [
+    {
+     "time": "09:31",
+     "text": "GOLDMAN SACHS RAISES RECESSION ODDS AS FED RISKS MOUNT Goldman Sachs has raised its 12-month US recession probability from 15% to 20%, while prediction markets price a 27 https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:15",
+     "text": "#OATT | NZ Change In GDT Price Index 15-Dec: -3.0% (prev -3.6%) - Dairy Auction Avg. Winning Price (MT) (USD): 3,902 (prev 4,020) - Change In Whole Milk Powder: -3.3% (pr https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:12",
+     "text": "WATCH HERE | President Trump Participates In A Multilateral Signing Ceremony https:/ https:/ https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-15T10:12:54-05:00",
+   "date": "2026-12-15",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.258127,
+   "price": 49.3167,
+   "notional": 12.73,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Regular. Step0 SQQQ 0.781203 bid 49.25 > stop 47.98 ok. TACTICAL ADD-ON BUY SQQQ $12.73 market filled 0.258127 @ 49.3167. Score -0.662; research bias +1 conf 0.55 -> SQQQ x0.67. Now 1.03933 sh avg 48.858. Broker sell-stop 1 sh @ 48.13 placed (, confirmed, recorded); fractional 0.03933 on…",
+   "why": "Adding $12.73 to the SQQQ position because the tactical score deepened to -0.66 as QQQ slipped below VWAP and its opening range, even with Nasdaq futures still up 0.4%. Goldman raising recession odds added to the cautious tone",
+   "logged": {
+    "reason": "score -0.662; flags no_tactical_overnight; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.55 (21.5 min old) -> size x1.14 TQQQ / x0.67 SQQQ",
+    "plain": "Adding $12.73 to the SQQQ position because the tactical score deepened to -0.66 as QQQ slipped below VWAP and its opening range, even with Nasdaq futures still up 0.4%. Goldman raising recession odds added to the cautious tone",
+    "score": -0.662,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "flags": "no_tactical_overnight",
+     "nq_fut_pct": 0.379,
+     "leaders_breadth": 0.625,
+     "vix9d_vix": 1.005,
+     "trend15m": -0.003,
+     "vwap": -0.007,
+     "orb30": -1,
+     "rsi2_15m": 37.318
+    },
+    "news": [
+     {
+      "headline": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "time": "2026-12-15T09:43:24-05:00"
+     },
+     {
+      "headline": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+      "time": "2026-12-15T09:07:49-05:00"
+     },
+     {
+      "headline": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
+      "time": "2026-12-15T08:43:57-05:00"
+     },
+     {
+      "headline": "German investor confidence fell more than expected this month amid weaker stock markets and federal reforms failing to meet expectations. $E",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132850456112361821",
+      "time": "2026-12-15T14:49:09.000+0"
+     },
+     {
+      "headline": "DOW JONES UP 125.75 POINTS, OR 0.26 PERCENT, AT 48,625.30 AFTER MARKET OPEN NASDAQ UP 210.92 POINTS, OR 0.91 PERCENT, AT 23,519.67 AFTER MAR",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132846382902034803",
+      "time": "2026-12-15T14:32:58.000+0"
+     },
+     {
+      "headline": "GOLDMAN SACHS RAISES RECESSION ODDS AS FED RISKS MOUNT Goldman Sachs has raised its 12-month US recession probability from 15% to 20%, while",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132846113572987312",
+      "time": "2026-12-15T14:31:54.000+0"
+     }
+    ]
+   },
+   "n": 152,
+   "news": [
+    {
+     "time": "09:31",
+     "text": "GOLDMAN SACHS RAISES RECESSION ODDS AS FED RISKS MOUNT Goldman Sachs has raised its 12-month US recession probability from 15% to 20%, while prediction markets price a 27 https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:15",
+     "text": "#OATT | NZ Change In GDT Price Index 15-Dec: -3.0% (prev -3.6%) - Dairy Auction Avg. Winning Price (MT) (USD): 3,902 (prev 4,020) - Change In Whole Milk Powder: -3.3% (pr https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:12",
+     "text": "WATCH HERE | President Trump Participates In A Multilateral Signing Ceremony https:/ https:/ https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-15T11:00:01-05:00",
+   "date": "2026-12-15",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.598727,
+   "price": 49.505,
+   "notional": 29.64,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Regular. Step0 SQQQ 1.03933 bid 49.46 > stop 48.13 ok. Research flipped bias -1 conf 0.50 (SQQQ x1.12). Score -0.623 -> TACTICAL ADD-ON BUY SQQQ $29.64 market filled 0.598727 @ 49.505. Now 1.638057 sh avg 49.09. Sell-stop @48.13 cancelled (recorded), re-placed 1 sh @ 48.36 (, confirmed,…",
+   "why": "Added to the SQQQ position: the signal engine stayed firmly bearish (score -0.62) and the fresh hourly research brief flipped to a bearish bias, raising the allowed SQQQ size. QQQ is slipping with Nasdaq futures about -0.1% and VIX near 25",
+   "logged": {
+    "reason": "score -0.623; flags no_tactical_overnight; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.50 (2.5 min old) -> size x0.70 TQQQ / x1.12 SQQQ",
+    "plain": "Added to the SQQQ position: the signal engine stayed firmly bearish (score -0.62) and the fresh hourly research brief flipped to a bearish bias, raising the allowed SQQQ size. QQQ is slipping with Nasdaq futures about -0.1% and VIX near 25",
+    "score": -0.623,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.5,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "flags": "no_tactical_overnight",
+     "nq_fut_pct": -0.113,
+     "leaders_breadth": 0.5,
+     "vix9d_vix": 1.013,
+     "trend15m": -0.004,
+     "vwap": -0.002,
+     "orb30": -1,
+     "rsi2_15m": 40.965
+    },
+    "news": [
+     {
+      "headline": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "time": "2026-12-15T09:43:24-05:00"
+     },
+     {
+      "headline": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+      "time": "2026-12-15T09:07:49-05:00"
+     },
+     {
+      "headline": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
+      "time": "2026-12-15T08:43:57-05:00"
+     },
+     {
+      "headline": "TRUMP: I'M AN EXPERT ON THE NORTH SEA TRUMP: UK NOW DRILLING OIL IN THE NORTH SEA",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132864872493047817",
+      "time": "2026-12-15T15:46:26.000+0"
+     },
+     {
+      "headline": "TRUMP: S-400 PROBLEM IS SOLVED",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132864124417970554",
+      "time": "2026-12-15T15:43:28.000+0"
+     },
+     {
+      "headline": "TRUMP SAYS ISRAEL'S EISENKOT IS COMING NEXT WEEK",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132863522552140244",
+      "time": "2026-12-15T15:41:05.000+0"
+     }
+    ]
+   },
+   "n": 153,
+   "news": [
+    {
+     "time": "10:40",
+     "text": "TRUMP SAYS XI HAS ORDERED 250 BRAND-NEW BOEING PLANES https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:40",
+     "text": "TRUMP SAYS XI HAS JUST STEPPED UP SOYBEAN PURCHASES https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:38",
+     "text": "TRUMP ON ISRAEL'S EISENKOT: WE HAVE A VERY GOOD RELATIONSHIP TRUMP ON ISRAEL'S EISENKOT: WE'LL GET ALONG WITH HIM VERY WELL https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-15T12:58:30-05:00",
+   "date": "2026-12-15",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.123569,
+   "price": 49.365,
+   "notional": 6.1,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Regular. Step0 SQQQ 1.638057 bid 49.39 > stop 48.36 ok; sell-stop confirmed. Score -0.662, new research brief bias -1 conf 0.55 -> engine add-on BUY SQQQ $6.10 market. Placed filled 0.123569 @ 49.365. Now SQQQ 1.761626 (avg 49.11). Stopplan 48.38 vs open stop 48.36 (same 1 sh): kept existing…",
+   "why": "Small SQQQ add-on ($6.10) because the tactical score stayed bearish at -0.66 and the fresh hourly research brief turned bearish (NVDA at a 1-year low, Nasdaq slipping below its prior close)",
+   "logged": {
+    "reason": "score -0.662; flags no_tactical_overnight; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.55 (3.2 min old) -> size x0.67 TQQQ / x1.14 SQQQ",
+    "plain": "Small SQQQ add-on ($6.10) because the tactical score stayed bearish at -0.66 and the fresh hourly research brief turned bearish (NVDA at a 1-year low, Nasdaq slipping below its prior close)",
+    "score": -0.662,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "flags": "no_tactical_overnight",
+     "nq_fut_pct": -0.07,
+     "leaders_breadth": 0.5,
+     "vix9d_vix": 1.01,
+     "trend15m": -0.002,
+     "vwap": -0.003,
+     "orb30": -1,
+     "rsi2_15m": 12.917
+    },
+    "news": [
+     {
+      "headline": "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/15/heres-what-jim-cramer-says-nvidia-must-do-after-the-stock-hit-a-1-year-low.html",
+      "time": "2026-12-15T11:49:18-05:00"
+     },
+     {
+      "headline": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "time": "2026-12-15T09:43:24-05:00"
+     },
+     {
+      "headline": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+      "time": "2026-12-15T09:07:49-05:00"
+     },
+     {
+      "headline": "ITALY'S PM MELONI SAYS SHE WOULD HAVE INVITED ZELENSKY TO THE G20 SUMMIT. MELONI: THERE WERE SEVERAL OPPORTUNITIES TO SPEAK WITH TRUMP ON TH",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132897201252880460",
+      "time": "2026-12-15T17:54:54.000+0"
+     },
+     {
+      "headline": "@dampedspring Thanks, Andy. And no, I believe you're completely mistaken on precedent. The precedent has NOT been for the first vice preside",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132895144907067678",
+      "time": "2026-12-15T17:46:44.000+0"
+     },
+     {
+      "headline": "MEXICAN PRESIDENT SHEINBAUM SAYS SHE HAS AGREED WITH TRUMP TO HOLD TALKS SOON",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132894336761352378",
+      "time": "2026-12-15T17:43:31.000+0"
+     }
+    ]
+   },
+   "n": 154,
+   "news": [
+    {
+     "time": "12:27",
+     "text": "ANTHROPIC, OPENAI AND META DISRUPT RUSSIA-LINKED RECRUITMENT OPERATION TARGETING UKRAINE SUPPORT ANTHROPIC IDENTIFIED SKALA TECHNOLOGIES LLC AS THE COMPANY BEHIND THE DEC https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "12:24",
+     "text": "Again, if/when Powell leaves the Fed, unless there is either some miracle by which Trump and Warren can agree on a Fed candidate and/or additional vacancies, the board ma https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "12:22",
+     "text": "@darioperkins \"Claude, find the hidden NIPA tables.\" 🙃 https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-15T15:50:47-05:00",
+   "date": "2026-12-15",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 1.0,
+   "price": 49.91,
+   "notional": 49.91,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "EOD run (eod_run true). Cancelled SQQQ sell-stop (recorded). Flattened SQQQ: 1 sh limit @49.91 filled + 0.761626 market @49.955 filled, both recorded. Flat overnight., realized day P&L +1.47 vs day open 99.63; tactical 2 round trips, 0 losses. Rule D OFF (BEAR, rv20 41%). Next: Retail Sales 8:30…",
+   "why": "End-of-day flatten: SQQQ is never held overnight, so the bearish hedge opened this morning is sold before the 3:50 PM ET cutoff",
+   "logged": {
+    "reason": "score -0.555; flags no_tactical_overnight; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias -1 conf 0.50 (58.1 min old) -> size x0.70 TQQQ / x1.12 SQQQ",
+    "plain": "End-of-day flatten: SQQQ is never held overnight, so the bearish hedge opened this morning is sold before the 3:50 PM ET cutoff",
+    "score": -0.555,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.5,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "flags": "no_tactical_overnight",
+     "nq_fut_pct": -0.21,
+     "leaders_breadth": 0.375,
+     "vix9d_vix": 1.017,
+     "trend15m": -0.001,
+     "vwap": -0.005,
+     "orb30": -1,
+     "rsi2_15m": 47.012
+    },
+    "news": [
+     {
+      "headline": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "time": "2026-12-15T14:39:56-05:00"
+     },
+     {
+      "headline": "People from all walks of life are using AI more than ever before, CNBC survey finds",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
+      "time": "2026-12-15T14:37:12-05:00"
+     },
+     {
+      "headline": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+      "time": "2026-12-15T14:25:23-05:00"
+     },
+     {
+      "headline": "TRUMP: G20 DEVELOPED A STATEMENT, THE \"DORA DECLARATION\"",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132923180373483654",
+      "time": "2026-12-15T19:38:08.000+0"
+     },
+     {
+      "headline": "$NVDA $ORCL - NVIDIA REPORTEDLY BEHIND ORACLE'S $15.7 BILLION VENDOR FINANCING Nvidia provided $15.7 billion in vendor financing to Oracle",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132923131539145166",
+      "time": "2026-12-15T19:37:57.000+0"
+     },
+     {
+      "headline": "NVIDIA PROVIDED VENDOR FINANCING FOR ORACLE'S $15.7 BILLION DEAL, ACCORDING TO SEMAFOR",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132922924680315290",
+      "time": "2026-12-15T19:37:07.000+0"
+     }
+    ]
+   },
+   "n": 155,
+   "result": {
+    "pnl": 1.44,
+    "pnl_pct": 1.66,
+    "rt": 54
+   },
+   "news": [
+    {
+     "time": "14:34",
+     "text": "US CRUDE OIL FUTURES SETTLE AT $76.08 PER BARREL, DOWN $1.44 (1.86%). https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:32",
+     "text": "DOW ERASES ALL 2026 GAINS AS WALL STREET SELLOFF DEEPENS The Dow Jones has fallen roughly 1% year-to-date, wiping out its entire 2026 advance, while the Nasdaq Composite https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:28",
+     "text": "US TRADE REPRESENTATIVE GREER SAYS CHINA'S CRITICAL MINERALS SUPPLIES HAVE IMPROVED, BUT NOT AT THE PACE OR SCALE THE US WANTS; TRUMP WILL RAISE CONCERNS OVER RARE EARTHS https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-15T15:51:04-05:00",
+   "date": "2026-12-15",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 0.761626,
+   "price": 49.955,
+   "notional": 38.05,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "EOD run (eod_run true). Cancelled SQQQ sell-stop (recorded). Flattened SQQQ: 1 sh limit @49.91 filled + 0.761626 market @49.955 filled, both recorded. Flat overnight., realized day P&L +1.47 vs day open 99.63; tactical 2 round trips, 0 losses. Rule D OFF (BEAR, rv20 41%). Next: Retail Sales 8:30…",
+   "why": "End-of-day flatten: SQQQ is never held overnight, so the bearish hedge opened this morning is sold before the 3:50 PM ET cutoff",
+   "logged": {
+    "reason": "score -0.555; flags no_tactical_overnight; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias -1 conf 0.50 (58.1 min old) -> size x0.70 TQQQ / x1.12 SQQQ",
+    "plain": "End-of-day flatten: SQQQ is never held overnight, so the bearish hedge opened this morning is sold before the 3:50 PM ET cutoff",
+    "score": -0.555,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.5,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "flags": "no_tactical_overnight",
+     "nq_fut_pct": -0.21,
+     "leaders_breadth": 0.375,
+     "vix9d_vix": 1.017,
+     "trend15m": -0.001,
+     "vwap": -0.005,
+     "orb30": -1,
+     "rsi2_15m": 47.012
+    },
+    "news": [
+     {
+      "headline": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "time": "2026-12-15T14:39:56-05:00"
+     },
+     {
+      "headline": "People from all walks of life are using AI more than ever before, CNBC survey finds",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
+      "time": "2026-12-15T14:37:12-05:00"
+     },
+     {
+      "headline": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+      "time": "2026-12-15T14:25:23-05:00"
+     },
+     {
+      "headline": "TRUMP: G20 DEVELOPED A STATEMENT, THE \"DORA DECLARATION\"",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132923180373483654",
+      "time": "2026-12-15T19:38:08.000+0"
+     },
+     {
+      "headline": "$NVDA $ORCL - NVIDIA REPORTEDLY BEHIND ORACLE'S $15.7 BILLION VENDOR FINANCING Nvidia provided $15.7 billion in vendor financing to Oracle",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132923131539145166",
+      "time": "2026-12-15T19:37:57.000+0"
+     },
+     {
+      "headline": "NVIDIA PROVIDED VENDOR FINANCING FOR ORACLE'S $15.7 BILLION DEAL, ACCORDING TO SEMAFOR",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2132922924680315290",
+      "time": "2026-12-15T19:37:07.000+0"
+     }
+    ]
+   },
+   "n": 156,
+   "result": {
+    "pnl": 1.44,
+    "pnl_pct": 1.66,
+    "rt": 54
+   },
+   "news": [
+    {
+     "time": "14:34",
+     "text": "US CRUDE OIL FUTURES SETTLE AT $76.08 PER BARREL, DOWN $1.44 (1.86%). https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:32",
+     "text": "DOW ERASES ALL 2026 GAINS AS WALL STREET SELLOFF DEEPENS The Dow Jones has fallen roughly 1% year-to-date, wiping out its entire 2026 advance, while the Nasdaq Composite https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:28",
+     "text": "US TRADE REPRESENTATIVE GREER SAYS CHINA'S CRITICAL MINERALS SUPPLIES HAVE IMPROVED, BUT NOT AT THE PACE OR SCALE THE US WANTS; TRUMP WILL RAISE CONCERNS OVER RARE EARTHS https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
   }
  ],
  "round_trips": [
@@ -11445,15 +12172,62 @@
    "date": "2026-12-14",
    "entry_why": "Bought SQQQ because the Nasdaq is trading below its VWAP and opening range with a bearish 15-minute trend (score -0.31, QQQ roughly -0.3% on the day); stop 1.5%",
    "exit_why": "End-of-day flatten: SQQQ must not be held overnight, so the fractional remainder was sold at market before the close"
+  },
+  {
+   "symbol": "TQQQ",
+   "entry_time": "2026-12-11T11:55:29-05:00",
+   "exit_time": "2026-12-15T08:24:31-05:00",
+   "shares": 1.0,
+   "cost": 47.48,
+   "proceeds": 45.51,
+   "entry_n": [
+    135,
+    138
+   ],
+   "exit_n": [
+    150
+   ],
+   "id": 53,
+   "pnl": -1.97,
+   "pnl_pct": -4.16,
+   "hold_min": 5549,
+   "date": "2026-12-15",
+   "entry_why": "Small add-on to TQQQ as the tactical score climbed to +0.69 with bullish research and strong Nasdaq futures",
+   "exit_why": "Premarket sale of the 1 TQQQ share to go flat before the 8:30 ET PPI inflation release, per the event-window rule. It closed the morning trade about flat, up a cent a share"
+  },
+  {
+   "symbol": "SQQQ",
+   "entry_time": "2026-12-15T10:02:32-05:00",
+   "exit_time": "2026-12-15T15:50:47-05:00",
+   "shares": 1.761626,
+   "cost": 86.52,
+   "proceeds": 87.96,
+   "entry_n": [
+    151,
+    152,
+    153,
+    154
+   ],
+   "exit_n": [
+    155,
+    156
+   ],
+   "id": 54,
+   "pnl": 1.44,
+   "pnl_pct": 1.66,
+   "hold_min": 348,
+   "date": "2026-12-15",
+   "entry_why": "Bought about $38 of SQQQ because Nasdaq-100 trend signals turned bearish in the first half hour (engine score -0.49, confirmed by the 09:48 reading of -0.44) as QQQ slid from about 638 to 634. Size was trimmed because the latest research brief leans bullish",
+   "exit_why": "End-of-day flatten: SQQQ is never held overnight, so the bearish hedge opened this morning is sold before the 3:50 PM ET cutoff"
   }
  ],
  "open_positions": [
   {
    "symbol": "TQQQ",
    "shares": 1.793978,
-   "avg_price": 47.5862,
-   "cost": 85.37,
-   "since": "2026-12-11T11:55:29-05:00"
+   "avg_price": 46.4805,
+   "cost": 83.38,
+   "since": "2026-12-14T09:53:48-05:00"
   }
  ],
  "news": {
@@ -21274,6 +22048,990 @@
      "source": "",
      "impact": "",
      "seen": 894
+    }
+   ]
+  },
+  "2026-12-15": {
+   "bot": [
+    {
+     "time": "05:00",
+     "text": "Exxon told senators a proposed oil windfall tax would raise fuel costs (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "04:10",
+     "text": "Nvidia shares erase all gains since Jensen Huang returned as CEO (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "03:58",
+     "text": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "02:26",
+     "text": "Treasury yields steady as traders brace for wholesale inflation data (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "19:30",
+     "text": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "19:06",
+     "text": "Coalition of 24 states seek to halt federal regulator’s prediction market rule (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "05:59",
+     "text": "DISNEY JOINS BOFA'S US 1 LIST AS SPOTIFY IS TAKEN OFF https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "05:54",
+     "text": "JPMORGAN ADDS MICROSOFT TO ITS ANALYST FOCUS LIST WITH A $625 PRICE TARGET https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "05:44",
+     "text": "IRAN HAS NO PROBLEMS WITH ITS OIL, ACTING OIL MINISTER BOVARD SAYS: 'WE HAVE OIL, WE SELL IT' https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "05:42",
+     "text": "EUROPEAN UNION APPROVES EUROPE-WIDE ASSISTED DRIVING, TESLA SAYS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "05:35",
+     "text": "STAKE SALE OF 15% IN ARMANI, AT ABOUT €800 MILLION, GETS NOD FROM ARMANI FOUNDATION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "05:33",
+     "text": "US OIL FUTURES SLIDE 1% TO $76.73 A BARREL AMID OVERSUPPLY CONCERNS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "05:31",
+     "text": "META IS DISAPPOINTED BY FRENCH COMPETITION WATCHDOG'S ANNOUNCEMENT AND WILL REVIEW ITS OPTIONS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "05:31",
+     "text": "META SAYS IT IS DISAPPOINTED BY FRENCH COMPETITION WATCHDOG'S ANNOUNCEMENT AND WILL REVIEW ITS OPTIONS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "05:30",
+     "text": "TESLA SAYS ITS SOFTWARE IS READY AND ROLLOUT WILL START ONCE THE EUROPEAN COMMISSION PUBLISHES APPROVAL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "05:30",
+     "text": "EU COUNTRIES BACK ASSISTED DRIVING ACROSS THE BLOC, TESLA SAYS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "05:29",
+     "text": "Tesla: EU Countries Vote To Approve Assisted Driving Across Continent - Rollout Will Begin Once European Commission Publishes Approval - Software Is Ready To Go https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "05:28",
+     "text": "KORETSKYI SAYS UKRAINE HAS RECEIVED $700 MILLION FROM WORLD BANK https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "06:56",
+     "text": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 420
+    },
+    {
+     "time": "06:00",
+     "text": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 420
+    },
+    {
+     "time": "06:52",
+     "text": "FT REPORTS IMF SET TO APPROVE $1.6 BILLION FUNDING TRANCHE FOR UKRAINE https:/",
+     "source": "FT",
+     "impact": "",
+     "seen": 420
+    },
+    {
+     "time": "06:51",
+     "text": "Some Fed personnel comings and goings: • Beth Anne Wilson, who has led the board's division of international finance since 2020, has set plans to retire next spring. • Ti https:/",
+     "source": "",
+     "impact": "",
+     "seen": 420
+    },
+    {
+     "time": "06:51",
+     "text": "FRENCH TRANSPORT MINISTER SAYS FRANCE HAS WON SEVERAL TECHNICAL CHANGES TO ADAPT TESLA TECHNOLOGY TO EUROPEAN TRAFFIC CONDITIONS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 420
+    },
+    {
+     "time": "06:50",
+     "text": "FT REPORTS IMF IS SET TO APPROVE NEW TRANCHE OF UKRAINE FUNDING NEXT WEEK https:/",
+     "source": "FT",
+     "impact": "",
+     "seen": 420
+    },
+    {
+     "time": "06:48",
+     "text": "PFIZER FORECASTS 2027 REVENUE OF $58.0 BILLION TO $61.0 BILLION, WITH ESTIMATES AT $60.79 BILLION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 420
+    },
+    {
+     "time": "06:48",
+     "text": "One forecast in last week's FOMC projections stood out: a single participant expected interest rates to be lower at the end of 2027, while everyone else saw them higher. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 420
+    },
+    {
+     "time": "06:47",
+     "text": "$PFE | Pfizer 2027 Guidance Update - Sees 2027 Adj EPS: $2.70 To $2.90 (est $2.96) - Sees 2027 Revenue: $58.0B To $61.0B (est $60.79B) - Expects $5B Negative Impact From https:/",
+     "source": "",
+     "impact": "",
+     "seen": 420
+    },
+    {
+     "time": "06:31",
+     "text": "AMERICAN INDUSTRIAL PARTNERS CLOSES LATEST FUND AT $8 BILLION, WSJ REPORTS https:/",
+     "source": "WSJ",
+     "impact": "",
+     "seen": 420
+    },
+    {
+     "time": "06:31",
+     "text": "JAPAN SIGNS CYBERSECURITY MEMORANDUM OF UNDERSTANDING WITH OPENAI, KYODO REPORTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 420
+    },
+    {
+     "time": "06:25",
+     "text": "AXIOS REPORTS ALTMAN AND BROCKMAN WILL BE IN WASHINGTON, DC ON TUESDAY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 420
+    },
+    {
+     "time": "06:25",
+     "text": "OPENAI PLANS TO PITCH US OFFICIALS ON A NEW FEDERAL AGENCY FOR AI, AXIOS REPORTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 420
+    },
+    {
+     "time": "06:17",
+     "text": "LME EXTENDS ITS ELECTRONIC VOLUME PROGRAMME BY ONE MORE YEAR https:/",
+     "source": "",
+     "impact": "",
+     "seen": 420
+    },
+    {
+     "time": "07:45",
+     "text": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 478
+    },
+    {
+     "time": "07:24",
+     "text": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 478
+    },
+    {
+     "time": "07:00",
+     "text": "Apple starts shipping first U.S.-made Mac minis from Houston (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 478
+    },
+    {
+     "time": "07:48",
+     "text": "NIGERIA'S CONSUMER PRICES ROSE 13.92% YEAR ON YEAR IN NOVEMBER, ABOVE THE 13.6% ESTIMATE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 478
+    },
+    {
+     "time": "07:45",
+     "text": "NASDAQ 100 FUTURES CLIMB FURTHER, RISING 1% ON THE SESSION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 478
+    },
+    {
+     "time": "07:44",
+     "text": "SIMMONS SAYS NO FINAL DECISIONS HAVE BEEN MADE ON EV MANDATE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 478
+    },
+    {
+     "time": "07:44",
+     "text": "SIMMONS SAYS UK POSITION ON RUSSIA WILL NOT SOFTEN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 478
+    },
+    {
+     "time": "07:44",
+     "text": "UK'S SIMMONS SAYS LONDON WANTS RUSSIA TO FAIL IN UKRAINE, NOT BE DEFEATED OVERALL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 478
+    },
+    {
+     "time": "07:30",
+     "text": "BP SHARES SLIDE 3.8% AFTER IT FLAGS CONDITIONAL BUYBACKS AND A WEAK OIL TRADING OUTLOOK https:/",
+     "source": "",
+     "impact": "",
+     "seen": 478
+    },
+    {
+     "time": "07:30",
+     "text": "BP To Cut Costs, Boost Shareholder Returns Under Updated Strategy – @WSJ https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 478
+    },
+    {
+     "time": "07:27",
+     "text": "CORRECT: UKMTO: BULK CARRIER STRUCK BY PROJECTILE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 478
+    },
+    {
+     "time": "07:25",
+     "text": "UKMTO SAYS CREW STATUS REMAINS UNCONFIRMED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 478
+    },
+    {
+     "time": "07:25",
+     "text": "BULK CARRIER HIT BY A PROJECTILE WHILE IN TRANSIT, UKMTO SAYS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 478
+    },
+    {
+     "time": "07:25",
+     "text": "UKMTO SAYS AN INCIDENT TOOK PLACE ON DEC. 14 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 478
+    },
+    {
+     "time": "07:25",
+     "text": "UKMTO RECEIVES REPORT OF INCIDENT 17 NAUTICAL MILES NORTHEAST OF KHASAB, OMAN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 478
+    },
+    {
+     "time": "08:30",
+     "text": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 536
+    },
+    {
+     "time": "08:44",
+     "text": "CARNEY SAYS TRUMP SHARES HIS VIEW THAT A 'LANDING ZONE' ON TRADE IS POSSIBLE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 536
+    },
+    {
+     "time": "08:44",
+     "text": "CARNEY SAYS US TRADE TALKS HAVE NEITHER ADVANCED NOR RETREATED AT G20 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 536
+    },
+    {
+     "time": "08:44",
+     "text": "CARNEY SAYS HE AND LULA HAVE AGREED TO SPEED UP TRADE TALKS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 536
+    },
+    {
+     "time": "08:44",
+     "text": "CARNEY SAYS CANADA WILL RAISE A TECHNOLOGY STABILITY BOARD CONCEPT AT THE G20 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 536
+    },
+    {
+     "time": "08:44",
+     "text": "CARNEY SAYS FINANCE MINISTER WILL MEET WITH BANKS ON CYBER ISSUES TUESDAY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 536
+    },
+    {
+     "time": "08:43",
+     "text": "CARNEY: WE'RE NOT GOING TO SIGN A BAD DEAL WITH US https:/",
+     "source": "",
+     "impact": "",
+     "seen": 536
+    },
+    {
+     "time": "08:43",
+     "text": "CANADA'S CARNEY ON TRADE DEAL WITH US: WE'RE NOT GOING TO SIGN BAD DEAL TO AVOID A WORSE OUTCOME FOR US AUTO INDUSTRY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 536
+    },
+    {
+     "time": "08:35",
+     "text": "$TSLA - TESLA'S ASSISTED DRIVING SYSTEM SET FOR EU-WIDE APPROVAL BY JANUARY Tesla's assisted driving system is expected to receive EU-wide approval by the end of January https:/",
+     "source": "",
+     "impact": "",
+     "seen": 536
+    },
+    {
+     "time": "08:33",
+     "text": "Canada Wholesale Sales (M/M) Oct: -0.8% (est -1.8%; prev 0.7%; prev R 0.8%) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 536
+    },
+    {
+     "time": "08:33",
+     "text": "US Empire Manufacturing Dec: 15.9 (est 10.8; prev 7.8) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 536
+    },
+    {
+     "time": "08:33",
+     "text": "US PPI Final Demand (M/M) Nov: -0.1% (est -0.1%; prev 0.3%; prev R 0.1%) - PPI Final Demand (Y/Y): 5.7% (est 5.9%; prev 6.5%; prev R 6.3%) - PPI Ex Food And Energy (M/M): https:/",
+     "source": "",
+     "impact": "",
+     "seen": 536
+    },
+    {
+     "time": "08:32",
+     "text": "SPOT GOLD PARES GAINS AFTER US PPI DATA, LAST UP 1% AT $3,701.15/OZ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 536
+    },
+    {
+     "time": "09:43",
+     "text": "OpenAI's Altman, Brockman try to shape DC's AI regulation push (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 591
+    },
+    {
+     "time": "08:43",
+     "text": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 591
+    },
+    {
+     "time": "09:49",
+     "text": "German investor confidence fell more than expected this month amid weaker stock markets and federal reforms failing to meet expectations. $EUR #ZEW European Editor @EricC https:/",
+     "source": "",
+     "impact": "",
+     "seen": 591
+    },
+    {
+     "time": "09:44",
+     "text": "BOFA SURVEY: GLOBAL INVESTORS REMAIN BULLISH DESPITE AI BUBBLE FEARS Bank of America's December fund manager survey shows investors remain bullish, with 59% expecting a s https:/",
+     "source": "",
+     "impact": "",
+     "seen": 591
+    },
+    {
+     "time": "09:42",
+     "text": "TESLA SHARES CLIMB 4.1% AFTER EU COUNTRIES APPROVE ASSISTED DRIVING SYSTEM ACROSS EUROPE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 591
+    },
+    {
+     "time": "09:39",
+     "text": "WHITAKER SAYS IT IS INDISPUTABLE THAT RUSSIA INVADED UKRAINE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 591
+    },
+    {
+     "time": "09:39",
+     "text": "WHITAKER SAYS PUTIN DID NOT LOOK STRONG BY JOINING G20 BY VIDEO CALL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 591
+    },
+    {
+     "time": "09:37",
+     "text": "$DIS | BofA Global Research Raises Disney Price Target To $195 From $135, Adds Stock To Its US1 List https:/",
+     "source": "",
+     "impact": "",
+     "seen": 591
+    },
+    {
+     "time": "09:36",
+     "text": "PFIZER SHARES FALL 3.4% AFTER COMPANY FORECASTS FISCAL 2027 PROFIT BELOW EXPECTATIONS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 591
+    },
+    {
+     "time": "09:35",
+     "text": "@jturek18 Yes. A fractured board doesn’t help. I think about what Yellen said about Greenspan. https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 591
+    },
+    {
+     "time": "09:32",
+     "text": "DOW JONES UP 125.75 POINTS, OR 0.26 PERCENT, AT 48,625.30 AFTER MARKET OPEN NASDAQ UP 210.92 POINTS, OR 0.91 PERCENT, AT 23,519.67 AFTER MARKET OPEN S&amp;P 500 UP 34.80 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 591
+    },
+    {
+     "time": "09:31",
+     "text": "GOLDMAN SACHS RAISES RECESSION ODDS AS FED RISKS MOUNT Goldman Sachs has raised its 12-month US recession probability from 15% to 20%, while prediction markets price a 27 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 591
+    },
+    {
+     "time": "09:15",
+     "text": "#OATT | NZ Change In GDT Price Index 15-Dec: -3.0% (prev -3.6%) - Dairy Auction Avg. Winning Price (MT) (USD): 3,902 (prev 4,020) - Change In Whole Milk Powder: -3.3% (pr https:/",
+     "source": "",
+     "impact": "",
+     "seen": 591
+    },
+    {
+     "time": "09:12",
+     "text": "WATCH HERE | President Trump Participates In A Multilateral Signing Ceremony https:/ https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 591
+    },
+    {
+     "time": "10:46",
+     "text": "TRUMP: I'M AN EXPERT ON THE NORTH SEA TRUMP: UK NOW DRILLING OIL IN THE NORTH SEA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:43",
+     "text": "TRUMP: S-400 PROBLEM IS SOLVED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:41",
+     "text": "TRUMP SAYS ISRAEL'S EISENKOT IS COMING NEXT WEEK https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:41",
+     "text": "TRUMP SAYS HE WILL GET ALONG VERY WELL WITH ISRAEL'S EISENKOT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:40",
+     "text": "TRUMP SAYS HE HAS A VERY GOOD RELATIONSHIP WITH ISRAEL'S EISENKOT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:40",
+     "text": "TRUMP PLANS TO MAKE A DETERMINATION ON THE PATH FORWARD ON IRAN AFTER MEETING ISRAEL'S EISENKOT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:40",
+     "text": "TRUMP GIVES NO FURTHER DETAILS OR TIMING ON XI, BOEING https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:40",
+     "text": "TRUMP SAYS HE WILL TRY TO GET XI TO ORDER ANOTHER 250 BOEING JETS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:40",
+     "text": "TRUMP DOES NOT SAY WHEN SOYBEAN PURCHASES WERE INCREASED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:40",
+     "text": "TRUMP SAYS XI HAS ORDERED 250 BRAND-NEW BOEING PLANES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:40",
+     "text": "TRUMP SAYS XI HAS JUST STEPPED UP SOYBEAN PURCHASES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "10:38",
+     "text": "TRUMP ON ISRAEL'S EISENKOT: WE HAVE A VERY GOOD RELATIONSHIP TRUMP ON ISRAEL'S EISENKOT: WE'LL GET ALONG WITH HIM VERY WELL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 657
+    },
+    {
+     "time": "09:27",
+     "text": "We're buying more of a newer position as the market enters oversold territory (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:53",
+     "text": "BITCOIN - OVER $250 MILLION IN BUY ORDERS CLUSTER NEAR $40,000 More than $250 million in Bitcoin buy orders are concentrated between $38,000 and $41,000 on Binance and Co https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:48",
+     "text": "EU GAS COORDINATION GROUP SAYS BLOC IS READY FOR WINTER https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:47",
+     "text": "BITCOIN REALIZED LOSSES HIT HIGHEST LEVEL SINCE 2016 Bitcoin's 7-day average realized losses surged to $5.15 billion per day for the week ending December 9, the highest l https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:32",
+     "text": "BRITAIN'S FTSE 100 DOWN 1.23%; GERMANY'S DAX DOWN 0.77%; FRANCE'S CAC 40 DOWN 1.03%; SPAIN'S IBEX DOWN 0.48% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:31",
+     "text": "TRUMP SAYS US TOTALLY REJECTS ANY GLOBAL EFFORT TO OVERREGULATE ARTIFICIAL INTELLIGENCE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:31",
+     "text": "TRUMP SAYS US COULD SET AI GUARDRAILS SEPARATELY FROM CHINA OR JOINTLY WITH IT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:31",
+     "text": "OIL FUTURES EXTEND LOSSES AS BRENT CRUDE FALLS $2 A BARREL TO FOUR-MONTH LOW ON DEMAND WORRIES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:27",
+     "text": "TRUMP ON ARTIFICIAL INTELLIGENCE: COULD BE WE DO GUARDRAILS SEPERATELY OR TOGETHER WITH CHINA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:27",
+     "text": "TRUMP: US TOTALLY REJECTS ANY GLOBAL ATTEMPT TO OVERRGULATE ARTIFICAL INTELLIGENCE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:27",
+     "text": "US President Trump: We'll Be Talking To China And Others About Potential Guardrails On AI - We Want To See If Guardrails Will Be Necessary - US Rejects Globalist Regime T https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:25",
+     "text": "TRUMP: WE WANT TO SEE IF GUARDRAILS WILL BE NECESSARY https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:24",
+     "text": "TRUMP: WILL TALK TO CHINA, OTHERS ABOUT POTENTIAL GUARDRAILS ON ARTIFICIAL INTELLIGENCE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:49",
+     "text": "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 775
+    },
+    {
+     "time": "12:54",
+     "text": "ITALY'S PM MELONI SAYS SHE WOULD HAVE INVITED ZELENSKY TO THE G20 SUMMIT. MELONI: THERE WERE SEVERAL OPPORTUNITIES TO SPEAK WITH TRUMP ON THE SIDELINES OF THE G20, AND TH https:/",
+     "source": "",
+     "impact": "",
+     "seen": 775
+    },
+    {
+     "time": "12:46",
+     "text": "@dampedspring Thanks, Andy. And no, I believe you're completely mistaken on precedent. The precedent has NOT been for the first vice president to vote at FOMC meetings (e https:/",
+     "source": "",
+     "impact": "",
+     "seen": 775
+    },
+    {
+     "time": "12:43",
+     "text": "VOLKSWAGEN SEEKS GREATER FLEXIBILITY IN EMPLOYEE WORKING HOURS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 775
+    },
+    {
+     "time": "12:43",
+     "text": "VOLKSWAGEN MAINTAINS ITS PROPOSAL FOR A PAY FREEZE IN 2027 AND 2028 AND SEEKS TO END COLLECTIVELY AGREED SPECIAL PAYMENTS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 775
+    },
+    {
+     "time": "12:43",
+     "text": "VOLKSWAGEN AND IG METALL TO HOLD THEIR THIRD ROUND OF TALKS ON JANUARY 7, 2027; VOLKSWAGEN SAYS IT REMAINS COMMITTED TO REACHING SWIFT AND SUSTAINABLE SOLUTIONS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 775
+    },
+    {
+     "time": "12:43",
+     "text": "MEXICAN PRESIDENT SHEINBAUM SAYS SHE HAS AGREED WITH TRUMP TO HOLD TALKS SOON. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 775
+    },
+    {
+     "time": "12:41",
+     "text": "TOYOTA RECALLS APPROXIMATELY 122,000 TUNDRA AND SEQUOIA VEHICLES IN THE US DUE TO ENGINE MACHINING DEBRIS; THE COMPANY ALSO RECALLS AROUND 25,000 VEHICLES OVER A FAULTY C https:/",
+     "source": "",
+     "impact": "",
+     "seen": 775
+    },
+    {
+     "time": "12:39",
+     "text": "AMERICAN EXPRESS' NOVEMBER CHARGE-OFF RATE STANDS AT 1.7%, WHILE THE DELINQUENCY RATE IS 1.2%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 775
+    },
+    {
+     "time": "12:36",
+     "text": "@RenMacLLC Over under on the lockout first https:/",
+     "source": "",
+     "impact": "",
+     "seen": 775
+    },
+    {
+     "time": "12:27",
+     "text": "ANTHROPIC, OPENAI AND META DISRUPT RUSSIA-LINKED RECRUITMENT OPERATION TARGETING UKRAINE SUPPORT ANTHROPIC IDENTIFIED SKALA TECHNOLOGIES LLC AS THE COMPANY BEHIND THE DEC https:/",
+     "source": "",
+     "impact": "",
+     "seen": 775
+    },
+    {
+     "time": "12:24",
+     "text": "Again, if/when Powell leaves the Fed, unless there is either some miracle by which Trump and Warren can agree on a Fed candidate and/or additional vacancies, the board ma https:/",
+     "source": "",
+     "impact": "",
+     "seen": 775
+    },
+    {
+     "time": "12:22",
+     "text": "@darioperkins \"Claude, find the hidden NIPA tables.\" 🙃 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 775
+    },
+    {
+     "time": "13:30",
+     "text": "Oracle pops 10% as analysts applaud earnings momentum (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:22",
+     "text": "New York Fed President Williams points to more rate hikes, cites AI's impact (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:56",
+     "text": "CHINESE PRESIDENT XI SAYS THE GLOBAL ENERGY LANDSCAPE IS UNDERGOING PROFOUND CHANGES AND CALLS FOR PRIORITISING ENERGY DEVELOPMENT IN DEVELOPING COUNTRIES. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:54",
+     "text": "CHINESE PRESIDENT XI CALLS FOR EXPANDING ENERGY ACCESSIBILITY, STRENGTHENING ENERGY MARKET MONITORING AND MAINTAINING MARKET STABILITY. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:54",
+     "text": "CHINESE PRESIDENT XI: WE SHOULD STRENGTHEN THE MONITORING OF ENERGY MARKETS AND KEEP ENERGY MARKETS STABLE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:48",
+     "text": "AMAZON IS CONSIDERING A LAWSUIT AGAINST NEW YORK CITY AS THE CITY COUNCIL NEARS A VOTE ON THE DELIVERY PROTECTION ACT, ACCORDING TO SOURCES. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:46",
+     "text": "FITCH SAYS UNCERTAINTY REMAINS OVER THE TIMING AND NATURE OF ANY DE-ESCALATION IN US-IRAN TENSIONS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:45",
+     "text": "FITCH EXPECTS EASING US-IRAN TENSIONS TO REDUCE GEOPOLITICAL PRESSURES ON GLOBAL CREDIT CONDITIONS IN 2027 UNDER ITS BASE-CASE SCENARIO. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:43",
+     "text": "Fed's Williams: AI Build Out Expected To Continue, Will Be A ‘Big Driver’ Of Good Growth - No Growth In Labour Force Is A ‘Big Change’ For Job Market - Unclear What Break https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:37",
+     "text": "$AMZN | Amazon Weighs Lawsuit Against NYC As City Council Nears Vote On Delivery Protection Act: Sources – @nypost https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:34",
+     "text": "FED'S WILLIAMS: EXPECTS AI BUILD OUT TO CONTINUE, WILL BE A BIG DRIVER OF GOOD GROWTH https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:34",
+     "text": "USTR JAMIESON GREER SAID TRUMP AND XI JINPING ARE EXPECTED TO DISCUSS AI, TRADE, RUSSIA AND IRAN, WHILE WASHINGTON DOES NOT EXPECT A MAJOR ANNOUNCEMENT WITH MEXICO TODAY. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:28",
+     "text": "USTR JAMIESON GREER SAID US-CHINA TRADE RELATIONS ARE ON THE RIGHT TRAJECTORY, WITH EXPORT CONTROLS EXCLUDED FROM CURRENT TRADE NEGOTIATIONS; HE ALSO NOTED CHINESE DEMAND https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:26",
+     "text": "USTR GREER: US, CHINA ON THE 'RIGHT TRAJECTORY' ON TRADE TRUCE -FOX NEWS INTERVIEW https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "14:37",
+     "text": "People from all walks of life are using AI more than ever before, CNBC survey finds (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:25",
+     "text": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:45",
+     "text": "IRAN'S TOP SECURITY OFFICIAL REZAEI SAYS ORDERS HAVE BEEN ISSUED TO THE ARMED FORCES AND THE OPERATION WILL BEGIN AS SCHEDULED. HE ADDS THAT CONCRETE STEPS ARE UNDERWAY T https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:44",
+     "text": "BRENT CRUDE FUTURES SETTLE AT $83.17 PER BARREL, DOWN $1.61 (1.9%). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:43",
+     "text": "BREMWORTH WITHDRAWS ITS SEPTEMBER FINANCIAL FORECAST, SAYING IT NO LONGER PROVIDES A SUFFICIENTLY CURRENT OR RELIABLE INDICATION OF EXPECTED PERFORMANCE. THE COMPANY IS R https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:43",
+     "text": "US TRADE REPRESENTATIVE GREER SAYS HE IS NOT CONCERNED ABOUT BRAZIL, MEXICO AND CANADA'S AGREEMENT TO STRENGTHEN TRADE AND CRITICAL MINERALS COOPERATION, ACCORDING TO A R https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:38",
+     "text": "TRUMP: G20 DEVELOPED A STATEMENT, THE \"DORA DECLARATION\" https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:37",
+     "text": "$NVDA $ORCL - NVIDIA REPORTEDLY BEHIND ORACLE'S $15.7 BILLION VENDOR FINANCING Nvidia provided $15.7 billion in vendor financing to Oracle, according to sources cited by https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:37",
+     "text": "G20 AFFIRMS THAT FORCED LABOUR HAS NO PLACE IN GLOBAL SUPPLY CHAINS AND REITERATES ITS APRIL 2020 COMMITMENTS ON EXCHANGE RATE POLICIES. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:37",
+     "text": "NVIDIA PROVIDED VENDOR FINANCING FOR ORACLE'S $15.7 BILLION DEAL, ACCORDING TO SEMAFOR. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:36",
+     "text": "ISRAEL'S EISENKOT HOLDS HIS FIRST SECURITY CABINET MEETING. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:34",
+     "text": "US CRUDE OIL FUTURES SETTLE AT $76.08 PER BARREL, DOWN $1.44 (1.86%). https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:32",
+     "text": "DOW ERASES ALL 2026 GAINS AS WALL STREET SELLOFF DEEPENS The Dow Jones has fallen roughly 1% year-to-date, wiping out its entire 2026 advance, while the Nasdaq Composite https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
+    },
+    {
+     "time": "14:28",
+     "text": "US TRADE REPRESENTATIVE GREER SAYS CHINA'S CRITICAL MINERALS SUPPLIES HAVE IMPROVED, BUT NOT AT THE PACE OR SCALE THE US WANTS; TRUMP WILL RAISE CONCERNS OVER RARE EARTHS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 892
     }
    ]
   }
