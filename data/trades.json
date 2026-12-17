@@ -11022,6 +11022,686 @@
      "impact": ""
     }
    ]
+  },
+  {
+   "time": "2026-12-16T07:33:39-05:00",
+   "date": "2026-12-16",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 1.0,
+   "price": 44.74,
+   "notional": 44.74,
+   "order_type": "limit",
+   "session": "pre-market",
+   "sleeve": "tactical",
+   "details": "Premarket. Step0 flat, no open orders. Score +0.421 >= 0.35 premarket entry (size x0.85, eff conviction 0.36 -> 1 sh). 75), PLACED buy 1 TQQQ limit 44.75 extended_hours -> filled 1 @44.74 07:33 ET, recorded tactical. Stop 1.5% (~44.07), TP 3%. NQ fut +1.14%, leaders 3/8 (NVDA weak), SOXX strong,…",
+   "why": "Bought 1 TQQQ share premarket as the engine score rose to +0.42 with Nasdaq futures up about 1.1% and semiconductors strong; the Retail Sales report at 8:30 ET may briefly flatten it",
+   "logged": {
+    "reason": "score +0.421; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.35 (40.2 min old) -> size x1.00 TQQQ / x1.00 SQQQ; PREMARKET session: tactical only, whole-share limit orders (extended_hours); core unchanged",
+    "plain": "Bought 1 TQQQ share premarket as the engine score rose to +0.42 with Nasdaq futures up about 1.1% and semiconductors strong; the Retail Sales report at 8:30 ET may briefly flatten it",
+    "score": 0.421,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.35,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": 1.143,
+     "leaders_breadth": 0.375,
+     "vix9d_vix": 1.059,
+     "trend15m": 0.001,
+     "rsi2_15m": 79.252,
+     "premarket_gap": 0.006,
+     "premarket_trend": 0.004,
+     "premarket_reaction": 0
+    },
+    "news": [
+     {
+      "headline": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html",
+      "time": "2026-12-16T05:30:01-05:00"
+     },
+     {
+      "headline": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+      "time": "2026-12-16T05:21:11-05:00"
+     },
+     {
+      "headline": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+      "time": "2026-12-16T05:12:03-05:00"
+     }
+    ]
+   },
+   "n": 157,
+   "news": [
+    {
+     "time": "06:20",
+     "text": "DELEGATIONS FROM THE US, RUSSIA AND UKRAINE HAVE BEGUN A MEETING, TASS REPORTS https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "06:14",
+     "text": "FRENCH PREMIER WINS FIRST OF FOUR NO-CONFIDENCE VOTES SCHEDULED FOR WEDNESDAY https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "06:13",
+     "text": "CHEVRON EXPECTS TO REACH AGREEMENTS ON IRAQ FIELDS IN THE COMING MONTHS https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-16T08:23:03-05:00",
+   "date": "2026-12-16",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 1.0,
+   "price": 44.72,
+   "notional": 44.72,
+   "order_type": "limit",
+   "session": "pre-market",
+   "sleeve": "tactical",
+   "details": "Premarket. Step0 TQQQ 1 sh bid 44.69 > stop ok. Score +0.373 but engine flag tactical_flat (Retail Sales 8:30 window starts 08:25). 69), PLACED sell 1 TQQQ limit 44.69 extended_hours -> filled 1 @44.72 08:23 ET, recorded tactical. Round trip ---.02. Now flat. NQ fut +1.35%, VIX 24.24",
+   "why": "Selling the 1 TQQQ share bought at 7:33 ET to go flat ahead of the 8:30 ET Retail Sales report, as the event rule requires; the position was roughly breakeven. Nasdaq futures were up about 1.3% premarket",
+   "logged": {
+    "reason": "score +0.373; flags tactical_flat; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.35 (22.8 min old) -> size x1.00 TQQQ / x1.00 SQQQ",
+    "plain": "Selling the 1 TQQQ share bought at 7:33 ET to go flat ahead of the 8:30 ET Retail Sales report, as the event rule requires; the position was roughly breakeven. Nasdaq futures were up about 1.3% premarket",
+    "score": 0.373,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.35,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "flags": "tactical_flat",
+     "nq_fut_pct": 1.348,
+     "leaders_breadth": 0.375,
+     "vix9d_vix": 1.074,
+     "trend15m": 0.001,
+     "rsi2_15m": 34.112,
+     "premarket_gap": 0.005,
+     "premarket_trend": 0.003
+    },
+    "news": [
+     {
+      "headline": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+      "time": "2026-12-16T07:55:28-05:00"
+     },
+     {
+      "headline": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+      "time": "2026-12-16T07:48:14-05:00"
+     },
+     {
+      "headline": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html",
+      "time": "2026-12-16T07:35:53-05:00"
+     }
+    ]
+   },
+   "n": 158,
+   "result": {
+    "pnl": -2.54,
+    "pnl_pct": -5.37,
+    "rt": 55
+   },
+   "news": [
+    {
+     "time": "07:48",
+     "text": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns (CNBC) https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "07:35",
+     "text": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market (CNBC) https:/",
+     "source": "CNBC",
+     "impact": ""
+    },
+    {
+     "time": "07:00",
+     "text": "The mortgage market is 'frozen,' says MBA economist (CNBC) https:/",
+     "source": "CNBC",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-16T09:50:31-05:00",
+   "date": "2026-12-16",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.643335,
+   "price": 49.3366,
+   "notional": 31.74,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Regular. Step0 flat, no open orders/stops; not paused. Score -0.545, entry confirmed (ref -0.053 @14.9m) -> BUY SQQQ $31.74 market: APPROVED, filled 0.643335 @ 49.3366. Recorded w/ why. Stopplan: <1 whole share -> software stop only, stop 48.60 (1.5%). QQQ 632.02, NQ fut +1.38%, leaders 3/8, VIX…",
+   "why": "Bought about $32 of SQQQ (inverse Nasdaq) as QQQ slipped from its open, about 635 to 632, even though futures were still green. The engine score fell to -0.54 and was confirmed by a bearish reading 15 minutes earlier, with only 3 of 8 mega-cap leaders up",
+   "logged": {
+    "reason": "score -0.545; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.35 (52.2 min old) -> size x1.00 TQQQ / x1.00 SQQQ; TACTICAL entry SQQQ (bear trend + bear intraday): score -0.54",
+    "plain": "Bought about $32 of SQQQ (inverse Nasdaq) as QQQ slipped from its open, about 635 to 632, even though futures were still green. The engine score fell to -0.54 and was confirmed by a bearish reading 15 minutes earlier, with only 3 of 8 mega-cap leaders up",
+    "score": -0.545,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.35,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": 1.376,
+     "leaders_breadth": 0.375,
+     "vix9d_vix": 0.992,
+     "trend15m": -0.002,
+     "vwap": -0.005,
+     "orb30": 0,
+     "rsi2_15m": 73.343,
+     "intraday_mom": -0.005
+    },
+    "news": [
+     {
+      "headline": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+      "time": "2026-12-16T08:28:10-05:00"
+     },
+     {
+      "headline": "Apple is capping Siri AI just as it gives users more reasons to try it",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+      "time": "2026-12-16T08:00:01-05:00"
+     },
+     {
+      "headline": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+      "time": "2026-12-16T07:55:28-05:00"
+     },
+     {
+      "headline": "YIELD CURVE BETWEEN TWO-YEAR AND 10-YEAR TREASURY NOTES LAST AT A POSITIVE 17.3 BASIS POINTS TWO-YEAR US TREASURY YIELDS LAST UP 0.5 BASIS P",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133193808078868581",
+      "time": "2026-12-16T13:33:31.000+0"
+     },
+     {
+      "headline": "US NY Fed Services Business Activity Index Dec: -8.3 (est -5.6; prev -10.6)",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133193314707087788",
+      "time": "2026-12-16T13:31:33.000+0"
+     }
+    ]
+   },
+   "n": 159,
+   "news": [
+    {
+     "time": "08:31",
+     "text": "US Retail Sales Advance (M/M) Nov: 0.0% (est 0.0%; prev 0.2%; prev R 0.3%) - Retail Sales Ex Auto (M/M): 0.0% (est -0.1%; prev 0.6%) - Retail Sales Ex Gas/Autos: 0.7% (es https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "08:30",
+     "text": "U.S.CORE RETAIL SALES (MOM)ACTUAL: 0.0% VS 0.6% PREVIOUS;EST-0.1% https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "08:30",
+     "text": "U.S. RETAIL SALES STALL IN NOVEMBER, BUT UNDERLYING SPENDING BEATS EXPECTATIONS U.S. retail sales were unchanged in November, matching expectations, following an upwardly https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-16T10:00:45-05:00",
+   "date": "2026-12-16",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.389809,
+   "price": 49.46,
+   "notional": 19.28,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Regular. Step0 holding SQQQ 0.643335, bid 49.56 > stop. Score -0.438 -> add-on BUY SQQQ $19.28 market: APPROVED, filled 0.389809 @ 49.46. Now 1.033144 sh avg 49.38. Stopplan -> placed broker sell-stop 1 sh @48.64 gfd regular, recorded. Fractional 0.033 on software stop. Account 101",
+   "why": "Added about $19 to the SQQQ (inverse Nasdaq) position as QQQ stayed weak near 631, well below its open, with the engine still bearish at -0.44 and only 3 of 8 mega-cap leaders up",
+   "logged": {
+    "reason": "score -0.438; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.35 (0.5 min old) -> size x1.00 TQQQ / x1.00 SQQQ",
+    "plain": "Added about $19 to the SQQQ (inverse Nasdaq) position as QQQ stayed weak near 631, well below its open, with the engine still bearish at -0.44 and only 3 of 8 mega-cap leaders up",
+    "score": -0.438,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.35,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": 1.198,
+     "leaders_breadth": 0.375,
+     "vix9d_vix": 0.991,
+     "trend15m": -0.001,
+     "vwap": -0.005,
+     "orb30": 0,
+     "rsi2_15m": 50.686,
+     "intraday_mom": -0.007
+    },
+    "news": [
+     {
+      "headline": "Apple is capping Siri AI just as it gives users more reasons to try it",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+      "time": "2026-12-16T09:58:27-05:00"
+     },
+     {
+      "headline": "Apple announces $8.5 billion deal with Micron for memory",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+      "time": "2026-12-16T09:53:36-05:00"
+     },
+     {
+      "headline": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+      "time": "2026-12-16T07:55:28-05:00"
+     },
+     {
+      "headline": "NASDAQ 100 TRIMS GAINS TO UNDER 0.7%",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133214787962356040",
+      "time": "2026-12-16T14:56:53.000+0"
+     },
+     {
+      "headline": "BITCOIN SLIDES AS ODDS OF A DROP BELOW $40K SURGE Bitcoin fell 3.9% to $43,455 amid mounting expectations of further Fed rate hikes and pers",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133213716795568513",
+      "time": "2026-12-16T14:52:37.000+0"
+     }
+    ]
+   },
+   "n": 160,
+   "news": [
+    {
+     "time": "09:49",
+     "text": "U.S. S&amp;P GLOBAL DECEMBER FLASH COMPOSITE PMI AT 51.3 (VS 53.7 IN NOVEMBER) U.S. S&amp;P GLOBAL DECEMBER FLASH SERVICES PMI AT 51.7 (FORECAST 54.4) U.S. S&amp;P GLOBAL https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:45",
+     "text": "US S&amp;P Global Manufacturing PMI Dec P: 52.2 (est 54.0; prev 53.8) - Services PMI: 51.7 (est 54.4; prev 53.8) - Composite PMI: 51.3 (est 54.2; prev 53.7) https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:43",
+     "text": "ISRAELI MILITARY SAYS IT REGRETS THE UNINTENDED HIT ON THE UN FACILITY https:/ https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-16T10:08:11-05:00",
+   "date": "2026-12-16",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 1.0,
+   "price": 48.64,
+   "notional": 48.64,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Regular. Step0 holding SQQQ 0.643335, bid 49.56 > stop. Score -0.438 -> add-on BUY SQQQ $19.28 market: APPROVED, filled 0.389809 @ 49.46. Now 1.033144 sh avg 49.38. Stopplan -> placed broker sell-stop 1 sh @48.64 gfd regular, recorded. Fractional 0.033 on software stop. Account 101",
+   "why": "The protective sell-stop on 1 SQQQ share triggered as the Nasdaq bounced back toward its open, cutting the loss at about 1.5%",
+   "logged": {
+    "plain": "The protective sell-stop on 1 SQQQ share triggered as the Nasdaq bounced back toward its open, cutting the loss at about 1.5%"
+   },
+   "n": 161,
+   "result": {
+    "pnl": -0.77,
+    "pnl_pct": -1.5,
+    "rt": 56
+   },
+   "news": [
+    {
+     "time": "09:49",
+     "text": "U.S. S&amp;P GLOBAL DECEMBER FLASH COMPOSITE PMI AT 51.3 (VS 53.7 IN NOVEMBER) U.S. S&amp;P GLOBAL DECEMBER FLASH SERVICES PMI AT 51.7 (FORECAST 54.4) U.S. S&amp;P GLOBAL https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:45",
+     "text": "US S&amp;P Global Manufacturing PMI Dec P: 52.2 (est 54.0; prev 53.8) - Services PMI: 51.7 (est 54.4; prev 53.8) - Composite PMI: 51.3 (est 54.2; prev 53.7) https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:43",
+     "text": "ISRAELI MILITARY SAYS IT REGRETS THE UNINTENDED HIT ON THE UN FACILITY https:/ https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-16T10:09:21-05:00",
+   "date": "2026-12-16",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 0.033144,
+   "price": 48.685,
+   "notional": 1.61,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Broker sell-stop filled 1 SQQQ @48.64 (10:08:11 ET) as QQQ bounced to 634.5; recorded (stop-out, 30-min cooldown). Sold fractional remainder 0.033144 @48.685 market ( APPROVED, order), recorded. Flat. SQQQ round trip ~-0.77; tactical today 2 losses, pnl -0.79. Score -0.145. Account 100.29",
+   "why": "Sold the small fractional SQQQ remainder left after the protective stop filled, closing the position as the Nasdaq rebounded",
+   "logged": {
+    "plain": "Sold the small fractional SQQQ remainder left after the protective stop filled, closing the position as the Nasdaq rebounded"
+   },
+   "n": 162,
+   "result": {
+    "pnl": -0.77,
+    "pnl_pct": -1.5,
+    "rt": 56
+   },
+   "news": [
+    {
+     "time": "09:49",
+     "text": "U.S. S&amp;P GLOBAL DECEMBER FLASH COMPOSITE PMI AT 51.3 (VS 53.7 IN NOVEMBER) U.S. S&amp;P GLOBAL DECEMBER FLASH SERVICES PMI AT 51.7 (FORECAST 54.4) U.S. S&amp;P GLOBAL https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:45",
+     "text": "US S&amp;P Global Manufacturing PMI Dec P: 52.2 (est 54.0; prev 53.8) - Services PMI: 51.7 (est 54.4; prev 53.8) - Composite PMI: 51.3 (est 54.2; prev 53.7) https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:43",
+     "text": "ISRAELI MILITARY SAYS IT REGRETS THE UNINTENDED HIT ON THE UN FACILITY https:/ https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-16T10:44:39-05:00",
+   "date": "2026-12-16",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.775978,
+   "price": 49.589,
+   "notional": 38.48,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Regular. Step0 flat, no open orders/stops; not paused; SQQQ cooldown ended 10:39. Score -0.333, entry confirmed (ref -0.228 @11.3m) -> BUY SQQQ $38.48 market: APPROVED, filled 0.775978 @ 49.589. Recorded w/ why. Stopplan: <1 whole share -> software stop only, stop 48.85 (1.5%). QQQ 631.78, NQ…",
+   "why": "Bought SQQQ (bets on the Nasdaq falling) after the engine score turned bearish again at -0.33 once the cooldown from this morning's stop-out ended: QQQ is fading off its highs and sitting below VWAP, and only 3 of 8 mega-cap leaders are up",
+   "logged": {
+    "reason": "score -0.333; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.35 (44.1 min old) -> size x1.00 TQQQ / x1.00 SQQQ; TACTICAL entry SQQQ (bear trend + bear intraday): score -0.33",
+    "plain": "Bought SQQQ (bets on the Nasdaq falling) after the engine score turned bearish again at -0.33 once the cooldown from this morning's stop-out ended: QQQ is fading off its highs and sitting below VWAP, and only 3 of 8 mega-cap leaders are up",
+    "score": -0.333,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.35,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": 0.991,
+     "leaders_breadth": 0.375,
+     "vix9d_vix": 0.992,
+     "trend15m": -0.0,
+     "vwap": -0.003,
+     "orb30": 0.0,
+     "rsi2_15m": 50.863,
+     "intraday_mom": -0.006
+    },
+    "news": [
+     {
+      "headline": "Apple is capping Siri AI just as it gives users more reasons to try it",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+      "time": "2026-12-16T09:58:27-05:00"
+     },
+     {
+      "headline": "Apple announces $8.5 billion deal with Micron for memory",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+      "time": "2026-12-16T09:53:36-05:00"
+     },
+     {
+      "headline": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+      "time": "2026-12-16T07:55:28-05:00"
+     },
+     {
+      "headline": "NASDAQ 100 TRIMS GAINS TO UNDER 0.7%",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133214787962356040",
+      "time": "2026-12-16T14:56:53.000+0"
+     },
+     {
+      "headline": "BITCOIN SLIDES AS ODDS OF A DROP BELOW $40K SURGE Bitcoin fell 3.9% to $43,455 amid mounting expectations of further Fed rate hikes and pers",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133213716795568513",
+      "time": "2026-12-16T14:52:37.000+0"
+     }
+    ]
+   },
+   "n": 163,
+   "news": [
+    {
+     "time": "09:49",
+     "text": "U.S. S&amp;P GLOBAL DECEMBER FLASH COMPOSITE PMI AT 51.3 (VS 53.7 IN NOVEMBER) U.S. S&amp;P GLOBAL DECEMBER FLASH SERVICES PMI AT 51.7 (FORECAST 54.4) U.S. S&amp;P GLOBAL https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:45",
+     "text": "US S&amp;P Global Manufacturing PMI Dec P: 52.2 (est 54.0; prev 53.8) - Services PMI: 51.7 (est 54.4; prev 53.8) - Composite PMI: 51.3 (est 54.2; prev 53.7) https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:43",
+     "text": "ISRAELI MILITARY SAYS IT REGRETS THE UNINTENDED HIT ON THE UN FACILITY https:/ https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-16T11:18:07-05:00",
+   "date": "2026-12-16",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.07133,
+   "price": 49.9086,
+   "notional": 3.56,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Regular. Step0 holding SQQQ 0.775978 @49.59, bid 49.94 > stop; no open orders/stops. Score -0.521 -> add-on BUY SQQQ $3.56 market: APPROVED, filled 0.07133 @ 49.9086. Recorded w/ why. Now 0.847308 sh avg 49.62; stopplan <1 sh -> software stop 48.87 (1.5%). QQQ 629.59, NQ fut +0.47%, leaders 2/8,…",
+   "why": "Small add-on to the SQQQ position: the bearish signal strengthened to -0.52 as QQQ slid to about 629 with only 2 of 8 mega-cap leaders up; size stays reduced because the research brief leans bullish",
+   "logged": {
+    "reason": "score -0.521; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.50 (25.8 min old) -> size x1.12 TQQQ / x0.70 SQQQ",
+    "plain": "Small add-on to the SQQQ position: the bearish signal strengthened to -0.52 as QQQ slid to about 629 with only 2 of 8 mega-cap leaders up; size stays reduced because the research brief leans bullish",
+    "score": -0.521,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.5,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": 0.468,
+     "leaders_breadth": 0.25,
+     "vix9d_vix": 0.996,
+     "trend15m": -0.001,
+     "vwap": -0.004,
+     "orb30": -1.0,
+     "rsi2_15m": 17.459,
+     "intraday_mom": -0.009
+    },
+    "news": [
+     {
+      "headline": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+      "time": "2026-12-16T10:27:07-05:00"
+     },
+     {
+      "headline": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+      "time": "2026-12-16T10:20:25-05:00"
+     },
+     {
+      "headline": "Apple announces $8.5 billion deal with Micron for memory",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+      "time": "2026-12-16T10:18:58-05:00"
+     },
+     {
+      "headline": "SAMSUNG UPS TEXAS INVESTMENT TO $133 BILLION, WILL BUILD THREE MORE CHIP FABS - CNBC SAMSUNG'S NEW TEXAS FABS WILL MAKE ADVANCED CHIPS AT TH",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133221853254779221",
+      "time": "2026-12-16T15:24:57.000+0"
+     },
+     {
+      "headline": "SENATOR WARREN: NVIDIA CHIPS POTENTIALLY WENT TO CHINESE MILITARY",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133221730214613482",
+      "time": "2026-12-16T15:24:28.000+0"
+     },
+     {
+      "headline": "Samsung Ups Texas Investment To $133 Bln, Will Build Three More Chip Fabs - @CNBC https:/",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133220713083314669",
+      "time": "2026-12-16T15:20:25.000+0"
+     }
+    ]
+   },
+   "n": 164,
+   "news": [
+    {
+     "time": "10:20",
+     "text": "Samsung Ups Texas Investment To $133 Bln, Will Build Three More Chip Fabs - @CNBC https:/ https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:20",
+     "text": "OPENAI FACES BANK RESISTANCE AS IT SEEKS MORE CREDIT AHEAD OF IPO OpenAI is facing pushback from some major banks as it seeks to expand its $5.2 billion revolving credit https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:10",
+     "text": "INDIA AND EU CONCLUDE FREE TRADE AGREEMENT https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-16T12:15:27-05:00",
+   "date": "2026-12-16",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 0.847308,
+   "price": 48.9908,
+   "notional": 41.51,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Regular. Step0 SQQQ bid 48.91 > stop 48.87, no open orders/stops. Score +0.104 >= 0.1 -> TACTICAL EXIT: SELL SQQQ 0.847308 market, APPROVED, filled @ 48.9908 ($41.51, order). Recorded w/ why. Round trip -$0.53. Tactical today 3 round trips, 3 losses, -$1.32 -> 3-loss limit hit, tactical done for…",
+   "why": "Sold the whole SQQQ position because the tactical score turned positive (+0.10), passing the exit line as the Nasdaq rallied over 1% with chip stocks leading and the research outlook bullish",
+   "logged": {
+    "reason": "score +0.104; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.55 (21.2 min old) -> size x1.14 TQQQ / x0.67 SQQQ; TACTICAL exit SQQQ: score +0.10 >= 0.1",
+    "plain": "Sold the whole SQQQ position because the tactical score turned positive (+0.10), passing the exit line as the Nasdaq rallied over 1% with chip stocks leading and the research outlook bullish",
+    "score": 0.104,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": 1.226,
+     "leaders_breadth": 0.625,
+     "vix9d_vix": 0.983,
+     "trend15m": 0.0,
+     "vwap": 0.003,
+     "orb30": 0.0,
+     "rsi2_15m": 87.711,
+     "intraday_mom": -0.003
+    },
+    "news": [
+     {
+      "headline": "Apple announces $8.5 billion deal with Micron for memory",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+      "time": "2026-12-16T11:42:26-05:00"
+     },
+     {
+      "headline": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+      "time": "2026-12-16T11:39:42-05:00"
+     },
+     {
+      "headline": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+      "time": "2026-12-16T10:57:09-05:00"
+     },
+     {
+      "headline": "JPMORGAN AND BOFA SET TO FINANCE $21 BILLION IN JAPAN-BACKED CHIP FABS IN NEW YORK, NIKKEI REPORTS",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133244373634875463",
+      "time": "2026-12-16T16:54:27.000+0"
+     },
+     {
+      "headline": "*GOLDMAN, APOLLO WEIGH $17 BILLION CHIP DEBT DEAL FOR ANTHROPIC",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133236104560074817",
+      "time": "2026-12-16T16:21:35.000+0"
+     }
+    ]
+   },
+   "n": 165,
+   "result": {
+    "pnl": -0.53,
+    "pnl_pct": -1.26,
+    "rt": 57
+   },
+   "news": [
+    {
+     "time": "11:18",
+     "text": "IRAN'S PRESIDENT SAYS TEHRAN IS WORKING TO OPEN TRADE ROUTES THROUGH NEIGHBORING COUNTRIES https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:09",
+     "text": "AP REPORTS US IS WORKING WITH GOOGLE, MICROSOFT AND OPENAI ON AN AI INITIATIVE https:/",
+     "source": "AP",
+     "impact": ""
+    },
+    {
+     "time": "11:07",
+     "text": "Copper has imploded, and it is a good barometer. Energy and gas prices are falling and AI investment may cool, so central banks should do one more hike, then wait and see https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
   }
  ],
  "round_trips": [
@@ -12219,15 +12899,83 @@
    "date": "2026-12-15",
    "entry_why": "Bought about $38 of SQQQ because Nasdaq-100 trend signals turned bearish in the first half hour (engine score -0.49, confirmed by the 09:48 reading of -0.44) as QQQ slid from about 638 to 634. Size was trimmed because the latest research brief leans bullish",
    "exit_why": "End-of-day flatten: SQQQ is never held overnight, so the bearish hedge opened this morning is sold before the 3:50 PM ET cutoff"
+  },
+  {
+   "symbol": "TQQQ",
+   "entry_time": "2026-12-14T09:53:48-05:00",
+   "exit_time": "2026-12-16T08:23:03-05:00",
+   "shares": 1.0,
+   "cost": 47.26,
+   "proceeds": 44.72,
+   "entry_n": [
+    138,
+    139,
+    149
+   ],
+   "exit_n": [
+    158
+   ],
+   "id": 55,
+   "pnl": -2.54,
+   "pnl_pct": -5.37,
+   "hold_min": 2789,
+   "date": "2026-12-16",
+   "entry_why": "Buying TQQQ: tactical score +0.42 confirmed by an earlier run, Nasdaq futures up about 1.3% with all 8 mega-cap leaders higher",
+   "exit_why": "Selling the 1 TQQQ share bought at 7:33 ET to go flat ahead of the 8:30 ET Retail Sales report, as the event rule requires; the position was roughly breakeven. Nasdaq futures were up about 1.3% premarket"
+  },
+  {
+   "symbol": "SQQQ",
+   "entry_time": "2026-12-16T09:50:31-05:00",
+   "exit_time": "2026-12-16T10:08:11-05:00",
+   "shares": 1.033144,
+   "cost": 51.02,
+   "proceeds": 50.25,
+   "entry_n": [
+    159,
+    160
+   ],
+   "exit_n": [
+    161,
+    162
+   ],
+   "id": 56,
+   "pnl": -0.77,
+   "pnl_pct": -1.5,
+   "hold_min": 18,
+   "date": "2026-12-16",
+   "entry_why": "Bought about $32 of SQQQ (inverse Nasdaq) as QQQ slipped from its open, about 635 to 632, even though futures were still green. The engine score fell to -0.54 and was confirmed by a bearish reading 15 minutes earlier, with only 3 of 8 mega-cap leaders up",
+   "exit_why": "The protective sell-stop on 1 SQQQ share triggered as the Nasdaq bounced back toward its open, cutting the loss at about 1.5%"
+  },
+  {
+   "symbol": "SQQQ",
+   "entry_time": "2026-12-16T10:44:39-05:00",
+   "exit_time": "2026-12-16T12:15:27-05:00",
+   "shares": 0.847308,
+   "cost": 42.04,
+   "proceeds": 41.51,
+   "entry_n": [
+    163,
+    164
+   ],
+   "exit_n": [
+    165
+   ],
+   "id": 57,
+   "pnl": -0.53,
+   "pnl_pct": -1.26,
+   "hold_min": 91,
+   "date": "2026-12-16",
+   "entry_why": "Bought SQQQ (bets on the Nasdaq falling) after the engine score turned bearish again at -0.33 once the cooldown from this morning's stop-out ended: QQQ is fading off its highs and sitting below VWAP, and only 3 of 8 mega-cap leaders are up",
+   "exit_why": "Sold the whole SQQQ position because the tactical score turned positive (+0.10), passing the exit line as the Nasdaq rallied over 1% with chip stocks leading and the research outlook bullish"
   }
  ],
  "open_positions": [
   {
    "symbol": "TQQQ",
    "shares": 1.793978,
-   "avg_price": 46.4805,
-   "cost": 83.38,
-   "since": "2026-12-14T09:53:48-05:00"
+   "avg_price": 45.0764,
+   "cost": 80.87,
+   "since": "2026-12-15T08:05:25-05:00"
   }
  ],
  "news": {
@@ -23032,6 +23780,808 @@
      "source": "",
      "impact": "",
      "seen": 892
+    }
+   ]
+  },
+  "2026-12-16": {
+   "bot": [
+    {
+     "time": "05:30",
+     "text": "Trump's handling of AI gets low marks from most voters, CNBC survey shows (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "05:21",
+     "text": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "05:12",
+     "text": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "02:58",
+     "text": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "02:25",
+     "text": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "15:34",
+     "text": "New York Fed President Williams points to more rate hikes, cites AI's impact (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "05:44",
+     "text": "EUROPEAN NATURAL GAS DROPS AS MUCH AS 5.1% TO €68.01/MWH https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "05:29",
+     "text": "ECB EXCESS LIQUIDITY DROPS BELOW €2 TRILLION FOR FIRST TIME SINCE 2020 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "05:21",
+     "text": "The Hidden Weak Link In AI Encryption Upgrades – Axios https:/ https:/",
+     "source": "Axios",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "05:19",
+     "text": "LOBBY GROUP FOR MONDELEZ, PERFETTI AND MARS SAYS INDIA'S PROPOSED SCHOOL-AREA JUNK FOOD SALES BAN WOULD BE UNCONSTITUTIONAL, LETTER SAYS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "05:02",
+     "text": "RUSSIAN JET DIVERTED TO ANTALYA, TURKEY, AFTER BOMB THREAT, NTV REPORTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "05:01",
+     "text": "Italy Trade Balance Total (EUR) Oct: 0.913B (prev 2.083B) - Trade Balance EU: -1544M (prev -784M) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "05:00",
+     "text": "Eurozone Trade Balance (EUR) SA Oct: -20.6B (prev -8.7B) - Trade Balance NSA: -18.3B (est -9.6B; prev -10.3B) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "04:52",
+     "text": "NAFTOGAZ SAYS RUSSIAN STRIKES HIT GAS PRODUCTION FACILITIES IN SUMY REGION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "04:46",
+     "text": "ANTHROPIC SHARES RISE 3.7% PREMARKET, SET TO ADVANCE FOR FOURTH STRAIGHT SESSION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "04:32",
+     "text": "U.K. MANUFACTURING PURCHASING MANAGERS INDEX (PMI) ACTUAL : 51.5 VS 53.0 PREVIOUS; EST 52.9 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "04:32",
+     "text": "U.K. SERVICES PURCHASING MANAGERS INDEX (PMI) ACTUAL : 50.5 VS 53.3 PREVIOUS; EST 53.0 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "04:31",
+     "text": "U.K. COMPOSITE PURCHASING MANAGERS' INDEX (PMI) ACTUAL : 50.5 VS 53.4 PREVIOUS; EST 52.8 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 358
+    },
+    {
+     "time": "06:51",
+     "text": "MERCK SAYS LIPFENDRA (ENLICITIDE) MET ALL PRIMARY AND KEY SECONDARY ENDPOINTS IN PHASE 3 CORALREEF COMBINATION STUDY WITH ROSUVASTATIN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "06:51",
+     "text": "NO NEW SAFETY SIGNALS IDENTIFIED AS LIPFENDRA AND ROSUVASTATIN SAFETY PROFILES STAY CONSISTENT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "06:51",
+     "text": "MERCK SAYS LIPFENDRA COMBINED WITH ROSUVASTATIN HIT ALL ENDPOINTS IN PHASE 3 CORALREEF STUDY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "06:51",
+     "text": "MERCK SAYS LIPFENDRA COMBINED WITH ROSUVASTATIN CUTS LDL-C MORE THAN MONOTHERAPY AT WEEK 8 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "06:43",
+     "text": "$UNH | UnitedHealth 2027 Guidance - Sees Share Repurchases Of About $5B - Sees Total Optum Operating Earnings Over $15.2B - Sees Medical Care Ratio 86.9% To 87.9% - Sees https:/",
+     "source": "",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "06:41",
+     "text": "FRENCH PREMIER WINS SURVIVAL IN SECOND OF FOUR NO-CONFIDENCE VOTES HELD WEDNESDAY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "06:31",
+     "text": "ZELENSKYY MEETS MACRON AFTER ARRIVING IN FRANCE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "06:20",
+     "text": "VOLKSWAGEN WORKS COUNCIL HEAD CAVALLO SAYS EXECUTIVE BOARD HAS PRESENTED A POSITIVE BUSINESS PLAN BACKING THE DECISION IN FAVOUR OF THE US PLANT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "06:20",
+     "text": "AUDI AG PLANS TO INVEST ABOUT US$4 BILLION AND CREATE AROUND 4,500 NEW JOBS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "06:20",
+     "text": "DELEGATIONS FROM THE US, RUSSIA AND UKRAINE HAVE BEGUN A MEETING, TASS REPORTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "06:14",
+     "text": "FRENCH PREMIER WINS FIRST OF FOUR NO-CONFIDENCE VOTES SCHEDULED FOR WEDNESDAY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "06:13",
+     "text": "CHEVRON EXPECTS TO REACH AGREEMENTS ON IRAQ FIELDS IN THE COMING MONTHS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "07:48",
+     "text": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 480
+    },
+    {
+     "time": "07:35",
+     "text": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 480
+    },
+    {
+     "time": "07:00",
+     "text": "The mortgage market is 'frozen,' says MBA economist (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 480
+    },
+    {
+     "time": "08:00",
+     "text": "Apple is capping Siri AI just as it gives users more reasons to try it (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "08:52",
+     "text": "LUTNICK CALLS FOR RETRACTION OF REPORT ABOUT SAMSUNG ELECTRONICS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "08:45",
+     "text": "Lagarde hands over to Pablo Hernández de Cos on 8 February 2027, and the ECB and the Bank of England both decide on Thursday. Will her words sound hollow as the outgoing https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "08:45",
+     "text": "BESSENT AND HEALEY DISCUSS MARKET IMPLICATIONS OF UK'S 10-YEAR VISION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "08:43",
+     "text": "BESSENT BACKS UK'S EFFORTS TO LIFT ITS ECONOMIC OUTLOOK https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "08:43",
+     "text": "BESSENT AND HEALEY HOLD TALKS ON DEVELOPMENTS IN EUROPEAN BOND MARKETS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "08:43",
+     "text": "BESSENT HOLDS MEETING WITH UK'S HEALEY ON SHARED ECONOMIC PRIORITIES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "08:33",
+     "text": "YIELD CURVE BETWEEN TWO-YEAR AND 10-YEAR TREASURY NOTES LAST AT A POSITIVE 17.3 BASIS POINTS TWO-YEAR US TREASURY YIELDS LAST UP 0.5 BASIS POINTS AT 4.7% US TREASURY YIEL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "08:31",
+     "text": "SPOT GOLD EXTENDS LOSSES, LAST DOWN OVER 2% AT $3,633.45/OZ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "08:31",
+     "text": "US NY Fed Services Business Activity Index Dec: -8.3 (est -5.6; prev -10.6) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "08:31",
+     "text": "US Retail Sales Advance (M/M) Nov: 0.0% (est 0.0%; prev 0.2%; prev R 0.3%) - Retail Sales Ex Auto (M/M): 0.0% (est -0.1%; prev 0.6%) - Retail Sales Ex Gas/Autos: 0.7% (es https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "08:30",
+     "text": "U.S.CORE RETAIL SALES (MOM)ACTUAL: 0.0% VS 0.6% PREVIOUS;EST-0.1% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "08:30",
+     "text": "U.S. RETAIL SALES STALL IN NOVEMBER, BUT UNDERLYING SPENDING BEATS EXPECTATIONS U.S. retail sales were unchanged in November, matching expectations, following an upwardly https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "09:53",
+     "text": "Apple announces $8.5 billion deal with Micron for memory (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:57",
+     "text": "BOWMAN SAYS IT IS IMPORTANT TO ADJUST POLICY GRADUALLY WHEN THE TIME COMES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:56",
+     "text": "NASDAQ 100 TRIMS GAINS TO UNDER 0.7% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:55",
+     "text": "OpenAI Says More Websites Grant Access To ChatGPT AI Agents – @business https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:54",
+     "text": "OPENAI CUTS WEBSITE BLOCKING OF CHATGPT AI AGENTS BY MORE THAN HALF OpenAI says it reduced AI agent blocking rates by more than 50% across the world's top 1,000 websites https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:54",
+     "text": "US S&amp;P GLOBAL SERVICES PMI (DEC) ACTUAL: 51.7 VS 53.8 PREVIOUS; EST 54.4 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:54",
+     "text": "US S&amp;P GLOBAL MANUFACTURING PMI (DEC) ACTUAL: 52.2 VS 53.8 PREVIOUS; EST 54.0 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:54",
+     "text": "OPENAI SAYS MORE WEBSITES ARE GRANTING ACCESS TO ITS CHATGPT AI AGENTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:52",
+     "text": "BITCOIN SLIDES AS ODDS OF A DROP BELOW $40K SURGE Bitcoin fell 3.9% to $43,455 amid mounting expectations of further Fed rate hikes and persistent ETF outflows. Predictio https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:50",
+     "text": "U.S. BUSINESS ACTIVITY SLUMPS AS FACTORY OUTPUT CONTRACTS AND INFLATION PRESSURES RISE U.S. economic activity slowed sharply in December, with S&amp;P Global's Composite https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:49",
+     "text": "U.S. S&amp;P GLOBAL DECEMBER FLASH COMPOSITE PMI AT 51.3 (VS 53.7 IN NOVEMBER) U.S. S&amp;P GLOBAL DECEMBER FLASH SERVICES PMI AT 51.7 (FORECAST 54.4) U.S. S&amp;P GLOBAL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:45",
+     "text": "US S&amp;P Global Manufacturing PMI Dec P: 52.2 (est 54.0; prev 53.8) - Services PMI: 51.7 (est 54.4; prev 53.8) - Composite PMI: 51.3 (est 54.2; prev 53.7) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:43",
+     "text": "ISRAELI MILITARY SAYS IT REGRETS THE UNINTENDED HIT ON THE UN FACILITY https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "10:27",
+     "text": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "10:20",
+     "text": "Samsung ups Texas investment to $133 billion, will build three more chip fabs (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "10:46",
+     "text": "ISRAELI ATTACK IN SYRIA LEAVES AT LEAST TWO DEAD AND TEN WOUNDED, SYRIA SAYS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "10:45",
+     "text": "SYRIA CONDEMNS ISRAELI ATTACK ON UN SITE IN SOUTHERN SYRIA, FOREIGN MINISTRY SAYS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "10:34",
+     "text": "$TSLA - TESLA SEEKS CALIFORNIA APPROVAL FOR DRIVERLESS ROBOTAXI TESTING Tesla has applied for a permit to test fully driverless vehicles in California, Bloomberg reports. https:/",
+     "source": "Bloomberg",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "10:33",
+     "text": "US CUSHING CRUDE OIL INVENTORIES ACTUAL: -257K VS -532K PREVIOUS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "10:33",
+     "text": "US CRUDE OIL INVENTORIES ACTUAL: -2074K VS 2361K PREVIOUS; EST 2284.75K https:/",
+     "source": "",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "10:31",
+     "text": "#OOTT | US DoE Crude Oil Inventories (W/W) 11-Dec: -2.074M (est +2.170M; prev +2.361M) - Distillate: +637K (est +1.800M; prev +5.894M) - Cushing: -257K (prev -532K) - Gas https:/",
+     "source": "",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "10:29",
+     "text": "TESLA SEEKS DRIVERLESS VEHICLE TESTING PERMIT IN CALIFORNIA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "10:24",
+     "text": "SENATOR WARREN: NVIDIA CHIPS POTENTIALLY WENT TO CHINESE MILITARY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "10:20",
+     "text": "Samsung Ups Texas Investment To $133 Bln, Will Build Three More Chip Fabs - @CNBC https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "10:20",
+     "text": "OPENAI FACES BANK RESISTANCE AS IT SEEKS MORE CREDIT AHEAD OF IPO OpenAI is facing pushback from some major banks as it seeks to expand its $5.2 billion revolving credit https:/",
+     "source": "",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "10:10",
+     "text": "INDIA AND EU CONCLUDE FREE TRADE AGREEMENT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "11:39",
+     "text": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:54",
+     "text": "JPMORGAN AND BOFA SET TO FINANCE $21 BILLION IN JAPAN-BACKED CHIP FABS IN NEW YORK, NIKKEI REPORTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:49",
+     "text": "OPENAI EXECUTIVES DISCUSS PUBLICLY FILING IPO PAPERWORK AS EARLY AS LATE FEBRUARY, THE INFORMATION REPORTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:48",
+     "text": "OPENAI EXECUTIVES REPORTEDLY DISCUSSED AN IPO IN FEBRUARY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:48",
+     "text": "OPENAI EXECUTIVES HELD DISCUSSIONS ABOUT A SPRINGTIME IPO, ACCORDING TO INFORMATION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:34",
+     "text": "BRITAIN'S FTSE 100 DOWN 0.97%; GERMANY'S DAX DOWN 1.37%; FRANCE'S CAC 40 DOWN 1.43%; SPAIN'S IBEX DOWN 1.4% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:27",
+     "text": "NATO'S RUTTE TO HOLD TALKS WITH UKRAINE'S ZELENSKYY IN BRUSSELS ON THURSDAY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:21",
+     "text": "*GOLDMAN, APOLLO WEIGH $17 BILLION CHIP DEBT DEAL FOR ANTHROPIC https:/",
+     "source": "",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:19",
+     "text": "IRAN'S PRESIDENT SAYS THE COUNTRY IS IN AN ECONOMIC WAR WITH THE US AND EU https:/",
+     "source": "",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:18",
+     "text": "IRAN'S PRESIDENT SAYS 75%-80% OF THE COUNTRY'S TRADE WAS CONDUCTED BY SEA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:18",
+     "text": "IRAN'S PRESIDENT SAYS TEHRAN IS WORKING TO OPEN TRADE ROUTES THROUGH NEIGHBORING COUNTRIES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:09",
+     "text": "AP REPORTS US IS WORKING WITH GOOGLE, MICROSOFT AND OPENAI ON AN AI INITIATIVE https:/",
+     "source": "AP",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:07",
+     "text": "Copper has imploded, and it is a good barometer. Energy and gas prices are falling and AI investment may cool, so central banks should do one more hike, then wait and see https:/",
+     "source": "",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "12:52",
+     "text": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:37",
+     "text": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:30",
+     "text": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:49",
+     "text": "THE US PROBES UNAUTHORIZED DRONE NEAR DORAL AFTER THE G20 SUMMIT - CBS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:46",
+     "text": "UKMTO REPORTS AN ATTACK ON A TANKER 33 NAUTICAL MILES NORTHEAST OF DJIBOUTI. THE VESSEL WAS STRUCK BY AN UNKNOWN PROJECTILE, SUFFERED MAJOR DAMAGE AND SUBSEQUENTLY SANK, https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:38",
+     "text": "L'OREAL AGREES TO ACQUIRE A 10% STAKE IN GIORGIO ARMANI https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:32",
+     "text": "INCOMING DEMOCRATIC HOUSE SPEAKER JEFFRIES ENDORSES 10 PRINCIPLES FOR AI LEGISLATION, INCLUDING THAT ADVANCED AI MODELS MUST PASS INDEPENDENT SAFETY TESTS BEFORE PUBLIC R https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:31",
+     "text": "DEMOCRATS PUSH STRICT AI SAFETY RULES AND DATA CENTER LABOR REQUIREMENTS Incoming House Speaker Hakeem Jeffries has endorsed 10 principles for federal AI legislation, acc https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:30",
+     "text": "UKRAINE'S ZELENSKIY SAYS HE SUPPORTS EXTENDING THE CEASEFIRE AFTER THE HOLIDAYS AND CAN MEET PUTIN OUTSIDE UKRAINE, RUSSIA AND BELARUS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:28",
+     "text": "INCOMING SENATE INTEL CHAIR WARNER SAYS HE PLANS TO LOOK INTO COUNTERINTELLIGENCE THREATS ASSOCIATED WITH NON-GOVERNMENT EMPLOYEES LIKE KUSHNER AND WITKOFF. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:15",
+     "text": "U.S. JUSTICE DEPARTMENT TARGETED IN MASSIVE AI-POWERED CYBERATTACK Hackers reportedly compromised a Justice Department emergency alert system, potentially exposing federa https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:04",
+     "text": "Burnham To Set Out Four Options To Reverse Brexit – Including Rejoining EU – @theipaper https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "11:56",
+     "text": "INITIAL LOAN DISBURSEMENT INTO A SPECIAL-PURPOSE VEHICLE EXPECTED TO BE ANNOUNCED SOON, NIKKEI REPORTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "11:56",
+     "text": "NIPPON EXPORT AND INVESTMENT INSURANCE TO GUARANTEE JPMORGAN AND BOFA'S SHARE OF FUNDING, LIMITING LOSS RISK https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "11:55",
+     "text": "TWO COMPANIES TO SHARE LENDING FOR TWO NEW YORK STATE CHIP PLANTS UNDER JAPAN'S $550 BILLION US INVESTMENT PLEDGE, NIKKEI REPORTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "13:19",
+     "text": "The 'Santa Claus' rally looks in doubt. Here's how to hedge (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "13:52",
+     "text": "Commerce Officials Asked BIS To Prepare Companies For Blacklisting, Sources Say - @TheAtlantic $NVDA https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "13:47",
+     "text": "VENEZUELA'S PDVSA HEAD HECTOR OBREGON: VENEZUELA HAS EXPORTED AN AVERAGE OF 22 MILLION BARRELS OF OIL PER MONTH THIS YEAR https:/",
+     "source": "",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "13:46",
+     "text": "US TREASURY SECRETARY BESSENT TO SPEAK AT MIAMI FORUM AT 2 PM - TREASURY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "13:23",
+     "text": "FITCH SAYS THE US PRIVATE CREDIT DEFAULT RATE DECLINED TO 5.8% IN NOVEMBER 2026, THOUGH OVERALL US DEFAULT ACTIVITY EASED WHILE CREDIT RISKS BUILD FOR 2027. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "13:14",
+     "text": "GOLD GAINS AS BITCOIN CRASHES, BUT CITI QUESTIONS ITS HEDGE VALUE Bitcoin plunged roughly 33% following warnings about quantum-computing risks to blockchain encryption, w https:/",
+     "source": "",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "13:03",
+     "text": "APPLE SCALES BACK VISION PRO SALES AMID WEAKENING DEMAND BUT CONTINUES TO OFFER THE HEADSET, WITH IN-STORE PICKUP UNAVAILABLE AT 99% OF STORES DUE TO DWINDLING INVENTORY. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 838
+    },
+    {
+     "time": "14:55",
+     "text": "Principal CEO: Signs ‘AI was involved’ in cyberattack (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 897
+    },
+    {
+     "time": "14:47",
+     "text": "Operation Legoland: Secret Spy Force Set Up To Attack Russia – @Telegraph https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 897
+    },
+    {
+     "time": "14:44",
+     "text": "BRENT CRUDE FUTURES SETTLE AT $86.18/BBL, UP $3.01, 3.62% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 897
+    },
+    {
+     "time": "14:31",
+     "text": "US CRUDE OIL FUTURES SETTLE AT $78.34 A BARREL, UP 2.97%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 897
+    },
+    {
+     "time": "14:30",
+     "text": "US Treasury Sec. Bessent: The US Will End Up With 3% Economic Growth For 2026 - Iran War Is Short-term Action For Long-term Gain - US Growth Is Not Just In AI This Year, https:/",
+     "source": "",
+     "impact": "",
+     "seen": 897
+    },
+    {
+     "time": "14:24",
+     "text": "PERPLEXITY LAUNCHES GUARDIAN 1 DECIDER, A CYBERSECURITY DECISION MODEL AVAILABLE THROUGH ITS DECISIONS API, BATCH API AND OPENROUTER. GUARDIAN 1 DECIDER AND DECIDER V1.3 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 897
+    },
+    {
+     "time": "14:04",
+     "text": "CANADIAN PRIME MINISTER MARK CARNEY SAYS FURTHER TALKS WILL TAKE PLACE BETWEEN CANADA AND THE US, ADDING THAT NO OTHER COUNTRY HAS A ZERO-TARIFF TRADE DEAL WITH WASHINGTO https:/",
+     "source": "",
+     "impact": "",
+     "seen": 897
     }
    ]
   }
