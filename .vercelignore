@@ -1,0 +1,2 @@
+# Keep the private trading toolkit backup out of the public Vercel deployment
+trader/

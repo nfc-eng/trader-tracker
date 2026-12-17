@@ -1,0 +1,67 @@
+{
+  "bias": "bullish",
+  "confidence": 0.55,
+  "updated": "2026-12-17T14:56:00-05:00",
+  "headlines": [
+    {
+      "headline": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+      "time": "2026-12-17T14:47:04-05:00"
+    },
+    {
+      "headline": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "time": "2026-12-17T14:40:59-05:00"
+    },
+    {
+      "headline": "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+      "time": "2026-12-17T14:27:45-05:00"
+    },
+    {
+      "headline": "TRUMP DENIES BEING FRIENDS WITH JEFFREY EPSTEIN, SAYS HE WAS \"THE OPPOSITE\" AND CLAIMS THE ISSUE GAINED ATTENTION ONLY AFTER HIS ELECTION; A",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133652624042021285",
+      "time": "2026-12-17T19:56:41.000+00:00"
+    },
+    {
+      "headline": "TRUMP SAYS CONGRESS' OVERRIDE OF HIS VETO OF THE EPSTEIN FILES BILL WAS NOT SURPRISING, ADDS THE JUSTICE DEPARTMENT MUST FOCUS ON OTHER MATT",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133649759709917398",
+      "time": "2026-12-17T19:45:18.000+00:00"
+    },
+    {
+      "headline": "Trump Believes That Lutnick Defended Himself Very Well",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133649717418422725",
+      "time": "2026-12-17T19:45:08.000+00:00"
+    }
+  ],
+  "context": {
+    "nq_fut_pct": 4.119,
+    "es_fut_pct": 3.11,
+    "nq_fut_30m_pct": 0.181,
+    "leaders_breadth": 1.0,
+    "leaders_up": 8,
+    "leaders_wavg_pct": 5.308,
+    "smh_pct": 7.328,
+    "soxx_pct": 7.538,
+    "semis_vs_qqq_pct": 3.206,
+    "rsp_pct": 1.598,
+    "tnx": 4.979,
+    "tnx_chg_bp": 8.4,
+    "dxy_pct": -0.51,
+    "vix_live": 20.35,
+    "vix9d_vix": 0.921,
+    "vix_vix3m_live": 0.917,
+    "pcr_total": 1.04,
+    "pcr_equity": 0.69,
+    "pcr_date": "2026-12-16",
+    "megacap_earnings": [
+      "12-17 MU after-hours"
+    ]
+  }
+}

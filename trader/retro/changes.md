@@ -1,0 +1,11 @@
+# Applied-change scorecard
+Backtest numbers are as reported in the retro that applied the change (replay windows differ by date). "Live since" is judged from live trades after the change.
+
+| Date | Change | Type | Backtest before -> after | Expected effect | Live results since | Verdict |
+|---|---|---|---|---|---|---|
+| 2026-11-25 | TP trim once per position (`tp_once=True`), approved by Nicholas | behavior | 59d -3.44% / DD -6.87% -> +0.31% / DD -7.28% | stop repeated halving of the residual | Trim fired 12/10 and 12/17 once each; on both days the engine re-bought after the trim (12/10 SQQQ add-ons, 12/17 10:17 + 10:33). 12/17 re-buys were profitable | OK; watch trim->re-buy churn (tested 12/17: blocking re-buys is worse, +7.94%) |
+| 2026-12-02 | Entry confirmation: new regular-session entry needs same-direction score >= 0.05 from 10-30 min earlier | behavior | +3.03% / Sharpe 0.80 / DD -5.60% -> +4.62% / 1.23 / -5.05% | block one-bar spike entries | No spike entries flagged since; 12/17 entries were premarket + add-ons | OK |
+| 2026-12-04 | guard dust closes round trip; ov_events 5-min run lead | bug fixes | unchanged +5.41% / DD -3.65% | follow existing rules | 3-loss day stop worked 12/16 | OK |
+| 2026-12-04 (weekly) | Regular-session entry 0.35 -> 0.28 (premarket stays 0.35) | behavior | +5.41% / 1.50 / -3.65% -> +8.07% / 2.08 / -3.31% | earlier entries | Revert trigger: live trips opened at 0.28 <= \|score\| < 0.35 net negative over 10 sessions through 12/18 -> check at weekly retro 12/18 | Pending check |
+| 2026-12-16 | Gap block: no new regular-session tactical entry against a >= 1% QQQ opening gap in the first 90 min | behavior | +3.88% / DD -3.31% -> +9.34% / DD -3.31% (to 12/16) | stop counter-gap fades (11/10, 12/10, 12/16) | 12/17 (1st live day): QQQ gap +1.85%, but no counter-gap entry signal appeared -> did not fire, neutral. Replay without it on data through 12/17: +4.78% vs +10.31% | OK, keep; 1 live day (< 5, no revert review yet) |
+| 2026-12-17 | Exit hold band -0.10 -> -0.20 (score-flip exit only beyond -/+0.20) | behavior | +10.31% / Sharpe 2.65 / DD -3.25% -> +10.68% / 2.75 / -3.03%; halves +$0.22 / +$0.36 | fewer whipsaw exits on mild score flips (12/04, 12/07, 12/08, 12/16) | not live yet | Watch |

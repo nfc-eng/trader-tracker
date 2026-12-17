@@ -1,0 +1,10 @@
+# Trader venv (/workspace/venv). Recreate with: bash /workspace/trader/setup_venv.sh
+# Pinned 2026-11-30 from the venv rebuilt after the box replacement (~12:25 ET); pytest added (it was missing).
+beautifulsoup4==4.15.0
+curl_cffi==0.17.0
+lxml==6.2.1
+numpy==2.5.5
+pandas==3.1.2
+requests==2.34.2
+yfinance==1.8.0
+pytest
