@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "title": "How it trades",
   "summary": "The bot holds TQQQ, SQQQ, or cash. A long-term mode would keep TQQQ for weeks in a calm rising market, and that mode is parked in cash. The mode that is on trades during the day and gets out before the close.",
   "holds": [
@@ -70,7 +70,7 @@
     "signals": {
       "title": "How it decides",
       "nav": "How it decides",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-18",
       "summary": "Two modes. The long-term hold would keep TQQQ for weeks when the market is calm and rising, and it is in cash. Day trading is the mode that is on: it buys TQQQ or SQQQ and is out before the close.",
       "layers": [
         {
@@ -79,9 +79,18 @@
           "status_label": "Off, in cash",
           "detail": "Would hold TQQQ for weeks, and only when the trend, the recent swings, and financial stress all say the market is calm. If one of them fails, this mode holds cash. It never buys SQQQ. It is checked again at 3:30 pm ET. It has held nothing since Nov 16.",
           "points": [
-            {"name": "Uptrend", "detail": "The Nasdaq-100 fund is above its average price of the last 200 days, with a 2% cushion."},
-            {"name": "Calm swings", "detail": "Day-to-day moves over the last 20 days are quieter than a 30% yearly pace."},
-            {"name": "Less stress", "detail": "The weekly stress reading is below its own average of the last 13 weeks."}
+            {
+              "name": "Uptrend",
+              "detail": "The Nasdaq-100 fund is above its average price of the last 200 days, with a 2% cushion."
+            },
+            {
+              "name": "Calm swings",
+              "detail": "Day-to-day moves over the last 20 days are quieter than a 30% yearly pace."
+            },
+            {
+              "name": "Less stress",
+              "detail": "The weekly stress reading is below its own average of the last 13 weeks."
+            }
           ]
         },
         {
@@ -100,35 +109,90 @@
             "name": "After the open",
             "detail": "Reads used once the market is open.",
             "modules": [
-              {"name": "Short-term direction", "role": "Which way the Nasdaq-100 fund has moved over recent 15-minute stretches."},
-              {"name": "Since the open", "role": "How far price has moved since the 9:30 am open."},
-              {"name": "Today's average price", "role": "Whether price is holding above or below the average price so far today."},
-              {"name": "First 30 minutes", "role": "After 10:00 am, whether price has left the high-to-low range of that first half hour."},
-              {"name": "Stretched moves", "role": "Whether the latest moves look overdone, judged on the last two 15-minute stretches."},
-              {"name": "Opening jump", "role": "A small vote to trade against the gap at the open. The 90-minute rule below is the hard block."},
-              {"name": "Last half hour", "role": "A small vote, and only after 3:30 pm ET."}
+              {
+                "name": "Short-term direction",
+                "role": "Which way the Nasdaq-100 fund has moved over recent 15-minute stretches."
+              },
+              {
+                "name": "Since the open",
+                "role": "How far price has moved since the 9:30 am open."
+              },
+              {
+                "name": "Today's average price",
+                "role": "Whether price is holding above or below the average price so far today."
+              },
+              {
+                "name": "First 30 minutes",
+                "role": "After 10:00 am, whether price has left the high-to-low range of that first half hour."
+              },
+              {
+                "name": "Stretched moves",
+                "role": "Whether the latest moves look overdone, judged on the last two 15-minute stretches."
+              },
+              {
+                "name": "Opening jump",
+                "role": "A small vote to trade against the gap at the open. The 90-minute rule below is the hard block."
+              },
+              {
+                "name": "Last half hour",
+                "role": "A small vote, and only after 3:30 pm ET."
+              }
             ]
           },
           {
             "name": "Before the open",
             "detail": "These stand in for the open-only reads before 9:30 am ET.",
             "modules": [
-              {"name": "Gap before the open", "role": "The Nasdaq-100 fund compared with yesterday's close."},
-              {"name": "Drift before the open", "role": "The average price so far, and the short push before 9:30 am."},
-              {"name": "Reaction to a release", "role": "The move after a scheduled number, while that window is still open."}
+              {
+                "name": "Gap before the open",
+                "role": "The Nasdaq-100 fund compared with yesterday's close."
+              },
+              {
+                "name": "Drift before the open",
+                "role": "The average price so far, and the short push before 9:30 am."
+              },
+              {
+                "name": "Reaction to a release",
+                "role": "The move after a scheduled number, while that window is still open."
+              }
             ]
           },
           {
             "name": "Size, and when to stand aside",
             "detail": "These change how large a trade is, or keep the bot out. One of them is only written down.",
             "modules": [
-              {"name": "How wild the day is", "role": "Fear gauges and the expected size of today's swing. They change size, not direction."},
-              {"name": "Interest rates", "role": "A falling rate on the 10-year Treasury leans a little toward TQQQ. A sharp rise makes a TQQQ trade smaller."},
-              {"name": "Money at the Fed", "role": "If the pool of money moving through the Federal Reserve has shrunk for 13 weeks, TQQQ trades get smaller."},
-              {"name": "The last five days", "role": "After a drop, lean toward buying. After a surge, do not chase."},
-              {"name": "The calendar", "role": "A major scheduled event can force the bot out or shrink the trade. On the third Friday, when options expire, TQQQ trades get smaller."},
-              {"name": "Big tech together", "role": "How many of the largest tech stocks agree. It is written down. It does not vote."},
-              {"name": "The hourly note", "role": "Its lean and its confidence change size. They do not open a trade on their own."}
+              {
+                "name": "How wild the day is",
+                "role": "Fear gauges and the expected size of today's swing. They change size, not direction."
+              },
+              {
+                "name": "Interest rates",
+                "role": "A falling rate on the 10-year Treasury leans a little toward TQQQ. A sharp rise makes a TQQQ trade smaller."
+              },
+              {
+                "name": "Money at the Fed",
+                "role": "If the pool of money moving through the Federal Reserve has shrunk for 13 weeks, TQQQ trades get smaller."
+              },
+              {
+                "name": "The last five days",
+                "role": "After a drop, lean toward buying. After a surge, do not chase."
+              },
+              {
+                "name": "The calendar",
+                "role": "A major scheduled event can force the bot out or shrink the trade. On the third Friday, when options expire, TQQQ trades get smaller."
+              },
+              {
+                "name": "Big tech together",
+                "role": "How many of the largest tech stocks agree. It is written down. It does not vote."
+              },
+              {
+                "name": "The hourly note",
+                "role": "Its lean and its confidence change size. They do not open a trade on their own."
+              },
+              {
+                "name": "Quiet first hour",
+                "role": "After 10:30 am ET, compares the Nasdaq-100 fund's first-hour high-to-low swing with its usual 20-day pace. When it is abnormally narrow, the bot pauses new day trades and add-ons for the rest of the day."
+              }
             ]
           }
         ]
@@ -159,6 +223,15 @@
           "lines": [
             "In the first 90 minutes after the open, the bot will not start a new trade against a gap of 1% or more in the Nasdaq-100 fund.",
             "No SQQQ if that gap is up. No TQQQ if that gap is down. Trades it already holds, add-ons, exits, and premarket orders are left alone."
+          ]
+        },
+        {
+          "name": "Pause after a quiet first hour",
+          "status": "watch",
+          "status_label": "Watch",
+          "lines": [
+            "After 10:30 am ET, if the Nasdaq-100 fund's first-hour range (9:30–10:30 am ET) is less than 85% of its 20-day median, the bot pauses new day-trading entries and add-ons for the rest of the session.",
+            "Loss limits, partial sales, score-flip exits, and the end-of-day close still run."
           ]
         },
         {
@@ -226,12 +299,30 @@
         }
       ],
       "risks": [
-        {"name": "Only two funds", "detail": "TQQQ or SQQQ only. A check in front of the broker refuses options, crypto, and every other symbol."},
-        {"name": "No extra money", "detail": "The account is not topped up, and it does not borrow."},
-        {"name": "Day-trading cap", "detail": "No day trade larger than 95% of the account."},
-        {"name": "Long-term cap", "detail": "If the long-term mode were on, it would hold at most 80% in TQQQ, and never SQQQ."},
-        {"name": "Three losses", "detail": "After three losing trades that have been closed, no new trade that day."},
-        {"name": "Smaller when it is wild", "detail": "Size comes down when prices are swinging hard, ahead of a major scheduled event, and when the hourly note disagrees."}
+        {
+          "name": "Only two funds",
+          "detail": "TQQQ or SQQQ only. A check in front of the broker refuses options, crypto, and every other symbol."
+        },
+        {
+          "name": "No extra money",
+          "detail": "The account is not topped up, and it does not borrow."
+        },
+        {
+          "name": "Day-trading cap",
+          "detail": "No day trade larger than 95% of the account."
+        },
+        {
+          "name": "Long-term cap",
+          "detail": "If the long-term mode were on, it would hold at most 80% in TQQQ, and never SQQQ."
+        },
+        {
+          "name": "Three losses",
+          "detail": "After three losing trades that have been closed, no new trade that day."
+        },
+        {
+          "name": "Smaller when it is wild",
+          "detail": "Size comes down when prices are swinging hard, ahead of a major scheduled event, and when the hourly note disagrees."
+        }
       ]
     },
     "backtesting": {
@@ -244,27 +335,86 @@
         "sessions_15m": 76,
         "sessions_daily": 769
       },
-      "slippage_bp": [3, 7, 10, 15],
-      "regimes": ["Rising markets", "Falling markets", "Sideways markets"],
+      "slippage_bp": [
+        3,
+        7,
+        10,
+        15
+      ],
+      "regimes": [
+        "Rising markets",
+        "Falling markets",
+        "Sideways markets"
+      ],
       "methods": [
-        {"name": "Replay the saved days", "detail": "Archived prices run through the same decisions the live bot uses."},
-        {"name": "Replay the live window", "detail": "The same decisions, limited to the days this account has actually traded."},
-        {"name": "Split by market type", "detail": "Results are broken out for rising markets, falling markets, and sideways markets."}
+        {
+          "name": "Replay the saved days",
+          "detail": "Archived prices run through the same decisions the live bot uses."
+        },
+        {
+          "name": "Replay the live window",
+          "detail": "The same decisions, limited to the days this account has actually traded."
+        },
+        {
+          "name": "Split by market type",
+          "detail": "Results are broken out for rising markets, falling markets, and sideways markets."
+        }
       ],
       "evidence": [
-        {"name": "Sit out large opening gaps", "result": "pass", "detail": "Replay moved from +3.88% to +9.34%. Worst drop 3.31%. This rule is live."},
-        {"name": "Wait for confirmation", "result": "pass", "detail": "Replay moved from +3.03% to +4.62%. Worst drop improved from 5.60% to 5.05%. Live."},
-        {"name": "Sell half once", "result": "pass", "detail": "On a 59-day replay, −3.44% became +0.31%. Live."},
-        {"name": "Extra trading cost", "result": "pass", "detail": "The late-day cutoff still comes out ahead at every cost level that was tested."},
-        {"name": "Wider exit line", "result": "watch", "detail": "Replay moved from +10.31% to +10.68%. Worst drop from 3.25% to 3.03%."},
-        {"name": "Adding to winners", "result": "watch", "detail": "On its own, the replay moved from +10.68% to +16.01%."},
-        {"name": "Lower bar at 0.28", "result": "watch", "detail": "Replay moved from +5.41% to +8.07%. Waiting on the weekly review."},
-        {"name": "Dec 17 rules together", "result": "watch", "detail": "Reported at +16.33%. Worst drop 3.03%."}
+        {
+          "name": "Sit out large opening gaps",
+          "result": "pass",
+          "detail": "Replay moved from +3.88% to +9.34%. Worst drop 3.31%. This rule is live."
+        },
+        {
+          "name": "Wait for confirmation",
+          "result": "pass",
+          "detail": "Replay moved from +3.03% to +4.62%. Worst drop improved from 5.60% to 5.05%. Live."
+        },
+        {
+          "name": "Sell half once",
+          "result": "pass",
+          "detail": "On a 59-day replay, −3.44% became +0.31%. Live."
+        },
+        {
+          "name": "Extra trading cost",
+          "result": "pass",
+          "detail": "The late-day cutoff still comes out ahead at every cost level that was tested."
+        },
+        {
+          "name": "Wider exit line",
+          "result": "watch",
+          "detail": "Replay moved from +10.31% to +10.68%. Worst drop from 3.25% to 3.03%."
+        },
+        {
+          "name": "Adding to winners",
+          "result": "watch",
+          "detail": "On its own, the replay moved from +10.68% to +16.01%."
+        },
+        {
+          "name": "Lower bar at 0.28",
+          "result": "watch",
+          "detail": "Replay moved from +5.41% to +8.07%. Waiting on the weekly review."
+        },
+        {
+          "name": "Dec 17 rules together",
+          "result": "watch",
+          "detail": "Reported at +16.33%. Worst drop 3.03%."
+        }
       ],
       "gaps": [
-        {"name": "Days the rules never saw", "detail": "The published replays are not a later stretch of days the rules never saw, and they do not step forward through time and re-fit."},
-        {"name": "Fills inside one price bar", "detail": "Stops and fills are not yet modeled in the middle of a price bar, or at the next morning's open."},
-        {"name": "A longer minute-by-minute history", "detail": "The archive is 76 days of 15-minute prices and 769 daily sessions, not years of minute-by-minute prices."}
+        {
+          "name": "Days the rules never saw",
+          "detail": "The published replays are not a later stretch of days the rules never saw, and they do not step forward through time and re-fit."
+        },
+        {
+          "name": "Fills inside one price bar",
+          "detail": "Stops and fills are not yet modeled in the middle of a price bar, or at the next morning's open."
+        },
+        {
+          "name": "A longer minute-by-minute history",
+          "detail": "The archive is 76 days of 15-minute prices and 769 daily sessions, not years of minute-by-minute prices."
+        }
       ]
     },
     "runtime": {
@@ -279,12 +429,30 @@
           "note": "Before 9:30 am ET the premarket rules apply. The check itself does not change.",
           "primary": true,
           "steps": [
-            {"name": "Check stops", "detail": "If a position has hit its loss limit, that sale happens before anything else."},
-            {"name": "Read prices and the account", "detail": "Read what the account is holding, and pull live stock and options prices."},
-            {"name": "Gather the market and the news", "detail": "Take in recent prices, futures, whether big tech is moving together, fear gauges, interest rates, the calendar, and headlines since the last check."},
-            {"name": "Score the setup", "detail": "Turn those reads into one score. Each mode says what it would hold."},
-            {"name": "Run the safety checks", "detail": "Refuse anything other than TQQQ or SQQQ, then preview the order."},
-            {"name": "Place the trade and the protective stop", "detail": "Send the order only when the score, the clock, and the risk limits agree. Write the decision down, and place or refresh a sell order under an open position."}
+            {
+              "name": "Check stops",
+              "detail": "If a position has hit its loss limit, that sale happens before anything else."
+            },
+            {
+              "name": "Read prices and the account",
+              "detail": "Read what the account is holding, and pull live stock and options prices."
+            },
+            {
+              "name": "Gather the market and the news",
+              "detail": "Take in recent prices, futures, whether big tech is moving together, fear gauges, interest rates, the calendar, and headlines since the last check."
+            },
+            {
+              "name": "Score the setup",
+              "detail": "Turn those reads into one score. Each mode says what it would hold."
+            },
+            {
+              "name": "Run the safety checks",
+              "detail": "Refuse anything other than TQQQ or SQQQ, then preview the order."
+            },
+            {
+              "name": "Place the trade and the protective stop",
+              "detail": "Send the order only when the score, the clock, and the risk limits agree. Write the decision down, and place or refresh a sell order under an open position."
+            }
           ]
         },
         {
@@ -293,9 +461,18 @@
           "note": "",
           "primary": false,
           "steps": [
-            {"name": "Read the news", "detail": "Financial headlines, posts on X, and the economic and earnings calendars."},
-            {"name": "Write the note", "detail": "One short note: a lean, and how confident it is."},
-            {"name": "Use it for size", "detail": "Later checks use that note when they choose how large a trade is. They still need the score."}
+            {
+              "name": "Read the news",
+              "detail": "Financial headlines, posts on X, and the economic and earnings calendars."
+            },
+            {
+              "name": "Write the note",
+              "detail": "One short note: a lean, and how confident it is."
+            },
+            {
+              "name": "Use it for size",
+              "detail": "Later checks use that note when they choose how large a trade is. They still need the score."
+            }
           ]
         },
         {
@@ -304,15 +481,31 @@
           "note": "",
           "primary": false,
           "steps": [
-            {"name": "Close the day trades", "detail": "Be out by the close. SQQQ does not stay overnight."},
-            {"name": "Save the day", "detail": "Add today's prices to the archive. Leave older days as they were."},
-            {"name": "Update the notes", "detail": "If a rule, a data source, or a test changed, this page and the technical notes are updated together."}
+            {
+              "name": "Close the day trades",
+              "detail": "Be out by the close. SQQQ does not stay overnight."
+            },
+            {
+              "name": "Save the day",
+              "detail": "Add today's prices to the archive. Leave older days as they were."
+            },
+            {
+              "name": "Update the notes",
+              "detail": "If a rule, a data source, or a test changed, this page and the technical notes are updated together."
+            }
           ]
         }
       ]
     }
   },
   "changelog": [
+    {
+      "date": "2026-12-18",
+      "title": "Pause after a quiet first hour",
+      "status": "watch",
+      "status_label": "Watch",
+      "detail": "After 10:30 am ET, if the Nasdaq-100 fund's first-hour high-to-low range is below 85% of its 20-day median, the bot stops opening new day trades and add-ons for the rest of the session. On a 77-session replay (Sep 1 to Dec 18), total return moved from +22.40% to +28.23%, the worst drop improved from 6.26% to 5.82%, trades fell from 417 to 314, and it beat the prior rules at 0.03%, 0.07%, 0.10%, and 0.15% extra trading cost."
+    },
     {
       "date": "2026-12-17",
       "title": "Can add to a winner",
