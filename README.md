@@ -26,7 +26,10 @@ instrument ids, cash or buying power, deposits, or raw broker data.
 
 Equity points can include `b`, a SPY price fetched while exporting, and a `benchmark`
 object naming that series. The page draws it as the S&P 500, rebased onto the same
-dollars as the account line. The browser never calls a market-data API. The daily job
+dollars as the account line. The one-day chart pins that line to the first price of
+the day, so both lines start together and the overnight gap stays out of the comparison.
+The week and since-start charts keep the gap: they anchor to the last price before the
+window, or to the $100 start when the window is the whole account. The browser never calls a market-data API. The daily job
 still pushes only those two files. It does need to reach Yahoo Finance
 (`query1.finance.yahoo.com`) during the export. If that fetch fails, the export still
 writes both files and keeps the last saved `b` on timestamps it already had.

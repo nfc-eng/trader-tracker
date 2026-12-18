@@ -423,33 +423,51 @@
     return Number.isFinite(b) && b > 0 ? b : null;
   }
 
-  // Dollar value of the S&P series on this chart's own baseline.
-  // The anchor is the last saved price before the window, so a 1D or 1W
-  // view includes the overnight move. With no earlier price, the first
-  // mark in the window is the anchor (the $100 start).
-  function rebaseBenchmark(allPoints, visiblePoints, baseline) {
+  // Dollar value of the S&P series on this chart.
+  // mode 'session' (1D): anchor to the first benchmark price inside the
+  // window and pin that print to the account value at the same mark, so the
+  // two lines start together. The overnight gap is left out — the account
+  // is cash overnight.
+  // mode 'window' (1W and since start, the default): anchor to the last
+  // benchmark price before the window when one exists, otherwise the first
+  // price in the window, and pin it to the window baseline. Overnight gaps
+  // stay in the line, including the gap into the first session.
+  function rebaseBenchmark(allPoints, visiblePoints, baseline, mode) {
     const all = allPoints || [];
     const vis = visiblePoints || [];
     const base = Number(baseline);
     if (!vis.length || !Number.isFinite(base)) return null;
-    const startT = vis[0].t;
+    const session = mode === 'session';
     let anchor = null;
-    for (let i = 0; i < all.length; i++) {
-      if (!all[i] || typeof all[i].t !== 'string') continue;
-      if (all[i].t >= startT) break;
-      const b = rawBench(all[i]);
-      if (b != null) anchor = b;
-    }
-    if (anchor == null) {
+    let level = base;
+    if (session) {
       for (let i = 0; i < vis.length; i++) {
         const b = rawBench(vis[i]);
-        if (b != null) { anchor = b; break; }
+        if (b == null) continue;
+        anchor = b;
+        const v = Number(vis[i] && vis[i].v);
+        if (Number.isFinite(v)) level = v;
+        break;
+      }
+    } else {
+      const startT = vis[0].t;
+      for (let i = 0; i < all.length; i++) {
+        if (!all[i] || typeof all[i].t !== 'string') continue;
+        if (all[i].t >= startT) break;
+        const b = rawBench(all[i]);
+        if (b != null) anchor = b;
+      }
+      if (anchor == null) {
+        for (let i = 0; i < vis.length; i++) {
+          const b = rawBench(vis[i]);
+          if (b != null) { anchor = b; break; }
+        }
       }
     }
     if (anchor == null) return null;
     const values = vis.map(p => {
       const b = rawBench(p);
-      return b == null ? null : base * (b / anchor);
+      return b == null ? null : level * (b / anchor);
     });
     let n = 0;
     for (let i = 0; i < values.length; i++) if (values[i] != null) n++;
@@ -465,8 +483,8 @@
     return { text: spySentence + ' ' + gapSentence, spySentence, gapSentence };
   }
 
-  function benchSummary(allPoints, visiblePoints, baseline) {
-    const values = rebaseBenchmark(allPoints, visiblePoints, baseline);
+  function benchSummary(allPoints, visiblePoints, baseline, mode) {
+    const values = rebaseBenchmark(allPoints, visiblePoints, baseline, mode);
     if (!values) return null;
     let last = null;
     let lastBot = null;
@@ -529,9 +547,184 @@
     return { points: points.slice(), baseline: Number(equity.starting_capital), kind: 'all' };
   }
 
+  function fmtAxisDollar(n) {
+    const v = round2(n);
+    if (!Number.isFinite(v)) return '';
+    const neg = v < 0;
+    const abs = Math.abs(v);
+    const body = Math.abs(abs - Math.round(abs)) < 0.001 ? String(Math.round(abs)) : abs.toFixed(2);
+    return (neg ? '\u2212$' : '$') + body;
+  }
+
+  // Dollar ticks for a padded y-range. Whole dollars stay bare ($101);
+  // fractional steps keep cents ($99.50). The baseline is marked when it
+  // sits in range, merged onto a nearby tick so the labels do not stack.
+  function yAxisTicks(lo, hi, baseline, plotHeight) {
+    lo = Number(lo);
+    hi = Number(hi);
+    if (!Number.isFinite(lo) || !Number.isFinite(hi) || hi <= lo) return [];
+    const span = hi - lo;
+    const steps = [0.1, 0.25, 0.5, 1, 2, 5, 10, 25, 50, 100];
+    let step = steps[steps.length - 1];
+    for (let i = 0; i < steps.length; i++) {
+      if (span / steps[i] <= 5) { step = steps[i]; break; }
+    }
+    const inset = span * 0.02;
+    const start = Math.ceil((lo + inset) / step - 1e-9) * step;
+    const end = Math.floor((hi - inset) / step + 1e-9) * step;
+    const ticks = [];
+    if (start <= end) {
+      const n = Math.round((end - start) / step);
+      for (let i = 0; i <= n; i++) {
+        const value = round2(start + i * step);
+        if (value < lo - 1e-6 || value > hi + 1e-6) continue;
+        ticks.push({ value, label: fmtAxisDollar(value), baseline: false });
+      }
+    }
+    if (Number.isFinite(Number(baseline)) && baseline >= lo && baseline <= hi) {
+      const base = round2(baseline);
+      let host = null;
+      for (let i = 0; i < ticks.length; i++) {
+        if (Math.abs(ticks[i].value - base) < step * 0.35) { host = ticks[i]; break; }
+      }
+      if (host) host.baseline = true;
+      else ticks.push({ value: base, label: fmtAxisDollar(base), baseline: true });
+    }
+    ticks.sort((a, b) => a.value - b.value);
+    const height = Number(plotHeight);
+    if (!Number.isFinite(height) || height < 16) return ticks;
+    const yOf = v => (1 - (v - lo) / span) * height;
+    const kept = [];
+    const topDown = ticks.slice().sort((a, b) => b.value - a.value);
+    topDown.forEach(t => {
+      const y = yOf(t.value);
+      const hit = kept.find(k => Math.abs(yOf(k.value) - y) < 16);
+      if (!hit) { kept.push(t); return; }
+      if (t.baseline && !hit.baseline) {
+        kept[kept.indexOf(hit)] = t;
+      }
+    });
+    kept.sort((a, b) => a.value - b.value);
+    return kept;
+  }
+
+  const AXIS_GAP = 6;
+  function axisLabelWidth(label) {
+    return String(label).length * 6.6 + 12;
+  }
+  function nudgeAxisLabel(frac, label, plotWidth) {
+    const w = axisLabelWidth(label);
+    const half = w / 2;
+    let x = frac * plotWidth;
+    if (w >= plotWidth) x = plotWidth / 2;
+    else {
+      if (x < half) x = half;
+      if (x > plotWidth - half) x = plotWidth - half;
+    }
+    return { x, left: x - half, right: x + half };
+  }
+  function ticksClear(c, kept) {
+    return kept.every(k => c.right + AXIS_GAP <= k.left || k.right + AXIS_GAP <= c.left);
+  }
+  function layoutAxisTicks(cands, plotWidth, cap) {
+    const placed = cands.map(c => Object.assign({ label: c.label, frac: c.frac }, nudgeAxisLabel(c.frac, c.label, plotWidth)));
+    placed.sort((a, b) => a.x - b.x);
+    if (!placed.length) return [];
+    const limit = Math.max(1, cap || placed.length);
+    const first = placed[0];
+    const last = placed[placed.length - 1];
+    const kept = [first];
+    if (last !== first && last.left >= first.right + AXIS_GAP && kept.length < limit) kept.push(last);
+    const pool = placed.filter(c => kept.indexOf(c) === -1);
+    while (kept.length < limit) {
+      let best = null;
+      let bestGap = 0;
+      pool.forEach(c => {
+        if (kept.indexOf(c) !== -1 || !ticksClear(c, kept)) return;
+        let gap = Infinity;
+        kept.forEach(k => { gap = Math.min(gap, Math.abs(k.x - c.x)); });
+        if (gap > bestGap) { bestGap = gap; best = c; }
+      });
+      if (!best) break;
+      kept.push(best);
+    }
+    kept.sort((a, b) => a.x - b.x);
+    return kept.map(k => ({ label: k.label, frac: k.frac, x: Math.round(k.x * 10) / 10 }));
+  }
+
+  function atMinutes(iso, minutes) {
+    const m = String(iso || '').match(/^(\d{4}-\d{2}-\d{2})T\d{2}:\d{2}(?::\d{2})?(Z|[+-]\d{2}:\d{2})/);
+    if (!m) return NaN;
+    const h = String(Math.floor(minutes / 60)).padStart(2, '0');
+    const min = String(minutes % 60).padStart(2, '0');
+    return Date.parse(m[1] + 'T' + h + ':' + min + m[2]);
+  }
+
+  function axisClockLabel(minutes) {
+    const h = Math.floor(minutes / 60);
+    const min = minutes % 60;
+    const h12 = (h % 12) || 12;
+    const ap = h < 12 ? 'a' : 'p';
+    return min ? h12 + ':' + String(min).padStart(2, '0') + ap : h12 + ap;
+  }
+
+  function intradayTicks(points, plotWidth) {
+    const t0 = Date.parse(points[0].t);
+    const t1 = Date.parse(points[points.length - 1].t);
+    if (!Number.isFinite(t0) || !Number.isFinite(t1) || t1 <= t0) return [];
+    const targets = [7 * 60, 9 * 60 + 30, 12 * 60, 16 * 60];
+    const tol = 8 * 60 * 1000;
+    const cands = [];
+    targets.forEach(mins => {
+      const t = atMinutes(points[0].t, mins);
+      if (!Number.isFinite(t) || t < t0 - tol || t > t1 + tol) return;
+      const clamped = Math.min(t1, Math.max(t0, t));
+      cands.push({ frac: (clamped - t0) / (t1 - t0), label: axisClockLabel(mins) });
+    });
+    return layoutAxisTicks(cands, plotWidth, 4);
+  }
+
+  function dayTickLabel(date, kind, count) {
+    const p = partsOf(date);
+    if (kind === '1w' || count <= 7) return p.dowName + ' ' + p.d;
+    return p.mon + ' ' + p.d;
+  }
+
+  function multiDayTicks(points, plotWidth, kind) {
+    const t0 = Date.parse(points[0].t);
+    const t1 = Date.parse(points[points.length - 1].t);
+    if (!Number.isFinite(t0) || !Number.isFinite(t1) || t1 <= t0) return [];
+    const days = [];
+    points.forEach(p => {
+      const date = String(p.t).slice(0, 10);
+      if (!days.length || days[days.length - 1].date !== date) {
+        const t = Date.parse(p.t);
+        if (Number.isFinite(t)) days.push({ date, t });
+      }
+    });
+    if (!days.length) return [];
+    const cands = days.map(d => ({
+      frac: Math.min(1, Math.max(0, (d.t - t0) / (t1 - t0))),
+      label: dayTickLabel(d.date, kind, days.length)
+    }));
+    return layoutAxisTicks(cands, plotWidth, kind === '1w' ? 5 : 6);
+  }
+
+  // X ticks in plot pixels. plotWidth is the width of the line area, not
+  // the whole chart. 1D uses the session clocks (7a, 9:30a, 12p, 4p) when
+  // they fall in the day. Longer ranges use day labels, thinned so they
+  // neither collide nor hang off a narrow screen.
+  function xAxisTicks(points, kind, plotWidth) {
+    const pts = points || [];
+    const width = Number(plotWidth);
+    if (pts.length < 2 || !Number.isFinite(width) || width < 48) return [];
+    if (kind === '1d') return intradayTicks(pts, width);
+    return multiDayTicks(pts, width, kind === '1w' ? '1w' : 'all');
+  }
+
   return {
     DOW, MON, FLAT, round2, partsOf, etNow, fmtTime, fmtDol, fmtPct, trimShares, holdWords,
     report, sessionLine, lifeLine, pageTitle, metaDescription, statusLine, doingCopy, noteList, rangePoints, recentEvents, tradeEvents, clockStamp,
-    rebaseBenchmark, benchSummary, benchLine
+    rebaseBenchmark, benchSummary, benchLine, yAxisTicks, xAxisTicks
   };
 });
