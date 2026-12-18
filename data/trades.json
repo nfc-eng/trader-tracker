@@ -11702,6 +11702,647 @@
      "impact": ""
     }
    ]
+  },
+  {
+   "time": "2026-12-17T07:04:59-05:00",
+   "date": "2026-12-17",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 1.0,
+   "price": 48.03,
+   "notional": 48.03,
+   "order_type": "limit",
+   "session": "pre-market",
+   "sleeve": "tactical",
+   "details": "Premarket, first run of day. Step0 flat, no open orders/stops; not paused; day_open_equity 99.78. Rule D OFF. Score +0.486 >= 0.35 premarket entry (size x0.85, research bullish 0.55 x1.14, eff conviction 0.47 -> 1 sh). NQ fut +1.93%, ES +1.26%, leaders 8/8, VIX 22.2. No events today in…",
+   "why": "Premarket buy of 1 TQQQ share with a limit at the ask ($48.03): Nasdaq futures were up about 1.9% with all 8 mega-cap leaders higher, and the engine score (+0.49) and the bullish research brief both cleared the premarket entry bar",
+   "logged": {
+    "reason": "score +0.486; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.55 (4.3 min old) -> size x1.14 TQQQ / x0.67 SQQQ; PREMARKET session: tactical only, whole-share limit orders (extended_hours); core unchanged",
+    "plain": "Premarket buy of 1 TQQQ share with a limit at the ask ($48.03): Nasdaq futures were up about 1.9% with all 8 mega-cap leaders higher, and the engine score (+0.49) and the bullish research brief both cleared the premarket entry bar",
+    "score": 0.486,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3.0,
+     "nq_fut_pct": 1.932,
+     "leaders_breadth": 1.0,
+     "vix9d_vix": 1.05,
+     "trend15m": 0.006,
+     "rsi2_15m": 77.112,
+     "premarket_gap": 0.019,
+     "premarket_trend": 0.001,
+     "premarket_reaction": 0.0
+    },
+    "news": [
+     {
+      "headline": "Moderna stock jumps 40% after individualized cancer vaccine with Merck shows promising signs in bladder cancer trial",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+      "time": "2026-12-17T06:58:29-05:00"
+     },
+     {
+      "headline": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+      "time": "2026-12-17T06:40:02-05:00"
+     },
+     {
+      "headline": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+      "time": "2026-12-17T06:08:12-05:00"
+     }
+    ]
+   },
+   "n": 166,
+   "news": [
+    {
+     "time": "06:55",
+     "text": "MODERNA SHARES CLIMB AS MUCH AS 15% https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "06:51",
+     "text": "Merck &amp; Co And Moderna: Announce Phase 2 Interpath-005 Trial Data - Data Supports Clinical Program Expansion - Cancer Shot Shows Early Promise In Bladder Cancer https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "06:48",
+     "text": "EARLY RESULTS SHOW PROMISE FOR MERCK-MODERNA CANCER SHOT IN BLADDER CANCER https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-17T09:32:12-05:00",
+   "date": "2026-12-17",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.09789,
+   "price": 48.3194,
+   "notional": 4.73,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "score +0.404; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.55 (32.7 min old) -> size x1.14 TQQQ / x0.67 SQQQ",
+   "why": "Added a small fractional slice to the TQQQ position at the open because the tactical score is +0.40 with Nasdaq futures up about 1.7% and 7 of 8 mega-cap leaders higher, led by semiconductors",
+   "logged": {
+    "reason": "score +0.404; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.55 (32.7 min old) -> size x1.14 TQQQ / x0.67 SQQQ",
+    "plain": "Added a small fractional slice to the TQQQ position at the open because the tactical score is +0.40 with Nasdaq futures up about 1.7% and 7 of 8 mega-cap leaders higher, led by semiconductors",
+    "score": 0.404,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": 1.718,
+     "leaders_breadth": 0.875,
+     "vix9d_vix": 1.055,
+     "trend15m": 0.004,
+     "rsi2_15m": 15.824,
+     "premarket_gap": 0,
+     "premarket_trend": 0,
+     "premarket_reaction": 0
+    },
+    "news": [
+     {
+      "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "time": "2026-12-17T08:56:54-05:00"
+     },
+     {
+      "headline": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+      "time": "2026-12-17T08:53:21-05:00"
+     },
+     {
+      "headline": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+      "time": "2026-12-17T08:51:23-05:00"
+     },
+     {
+      "headline": "FED’S GOOLSBEE: INFLATION REMAINS A CONCERN Labor market 🔸 Job market remains relatively stable. 🔸 Hiring and layoffs remain low. 🔸 Weak",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133560521668378684",
+      "time": "2026-12-17T13:50:42.000+0"
+     },
+     {
+      "headline": "FED'S GOOLSBEE: IT FEELS LIKE THE JOB MARKET IS PRETTY STABLE - CNBC GOOLSBEE: JOB MARKET STABILITY DOESN'T MEAN SECTOR FEELS GREAT GIVEN LO",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133558279158767651",
+      "time": "2026-12-17T13:41:48.000+0"
+     },
+     {
+      "headline": "US Philadelphia Fed Business Outlook Dec: 2.3 (est 12.0; prev 6.3)",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133556429596311688",
+      "time": "2026-12-17T13:34:27.000+0"
+     }
+    ]
+   },
+   "n": 167,
+   "news": [
+    {
+     "time": "08:34",
+     "text": "US Philadelphia Fed Business Outlook Dec: 2.3 (est 12.0; prev 6.3) https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "08:34",
+     "text": "US Initial Jobless Claims Dec 12: 181K (est 195K; prev 193K; prev R 195K) - Continuing Jobless Claims: 1683K (est 1690K; prev 1661K; prev R 1653K) https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "08:34",
+     "text": "US Import Price Index (M/M) Nov: 0.8% (est -0.4%; prev 1.1%) - Import Price Index Ex Petroleum (M/M): 0.8% (est 0.2%; prev 0.8%) - Import Price Index (Y/Y): 9.7% (est 8.6 https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-17T10:07:28-05:00",
+   "date": "2026-12-17",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 0.548897,
+   "price": 49.8037,
+   "notional": 27.34,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "TP TRIM. TQQQ +3.31% >= 3%. Cancelled sell-stop (recorded), sold 0.548897 TQQQ market @49.8037. Left 0.548993 sh @48.09, no whole share -> no broker stop, software stop 47.33. Score +0.534. trades_today=3",
+   "why": "Sold about half of the TQQQ position to lock in gains after it rose more than 3% above cost on a broad Nasdaq rally; the rest stays on with its stop",
+   "logged": {
+    "reason": "score +0.534; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.55 (14.0 min old) -> size x1.14 TQQQ / x0.67 SQQQ; TACTICAL take-profit trim: TQQQ +3.31% >= 3.00%",
+    "plain": "Sold about half of the TQQQ position to lock in gains after it rose more than 3% above cost on a broad Nasdaq rally; the rest stays on with its stop",
+    "score": 0.534,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": 2.97,
+     "leaders_breadth": 1,
+     "vix9d_vix": 0.955,
+     "trend15m": 0.009,
+     "vwap": 0.007,
+     "orb30": 1,
+     "rsi2_15m": 94.959,
+     "intraday_mom": 0.012
+    },
+    "news": [
+     {
+      "headline": "New York City Council votes on delivery bill Amazon has fought for months",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+      "time": "2026-12-17T09:39:23-05:00"
+     },
+     {
+      "headline": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+      "time": "2026-12-17T09:30:01-05:00"
+     },
+     {
+      "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "time": "2026-12-17T09:09:02-05:00"
+     },
+     {
+      "headline": "An interesting exchange yesterday between CNBC's @steveliesman and Fed Vice Chair for Supervision Miki Bowman. Bowman called the dot plot \"a",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133575684760936499",
+      "time": "2026-12-17T14:50:57.000+0"
+     },
+     {
+      "headline": "$NVDA - NVIDIA SHARES EXTEND GAINS, LAST UP 9%",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133575596189880579",
+      "time": "2026-12-17T14:50:36.000+0"
+     },
+     {
+      "headline": "US Commerce Sec. Lutnick Says He Learnt Commerce Was Investigating Megaspeed For Chip Smuggling From NY Times, Says He Did Not Discuss That",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133575024019906714",
+      "time": "2026-12-17T14:48:20.000+0"
+     }
+    ]
+   },
+   "n": 168,
+   "result": {
+    "pnl": 2.36,
+    "pnl_pct": 9.46,
+    "rt": 58
+   },
+   "news": [
+    {
+     "time": "09:45",
+     "text": "US Commerce Sec. Lutnick: Some, Not All Of Megaspeed Chips Were Diverted To China - Unlikely The Chips Went Directly From Nvidia To Megaspeed $NVDA https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:44",
+     "text": "LUTNICK: UNLIKELY CHIPS WENT DIRECTLY FROM NVIDIA TO MEGASPEED https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:43",
+     "text": "Standard Chartered Sees BoE 25bp Rate Hike In February 2027 https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-17T10:17:19-05:00",
+   "date": "2026-12-17",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.451192,
+   "price": 49.8457,
+   "notional": 22.49,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Step0: TQQQ 0.548993 @48.09, bid 49.84 > stop 47.33, no open orders. Score +0.534 (research bias +1, x1.14): engine add-on BUY TQQQ $22.49 market -> order filled 0.451192 @49.8457. Now 1.000185 sh avg 48.86. Sell-stop placed 1 sh @48.13 (stopplan, APPROVED). QQQ +3.2%, NQ fut +3.05%, leaders…",
+   "why": "Added $22.49 of TQQQ back after this morning's take-profit trim because the engine score stayed strongly bullish (+0.53) with the Nasdaq 100 up about 3% and all 8 mega-cap leaders higher",
+   "logged": {
+    "reason": "score +0.534; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.55 (23.9 min old) -> size x1.14 TQQQ / x0.67 SQQQ",
+    "plain": "Added $22.49 of TQQQ back after this morning's take-profit trim because the engine score stayed strongly bullish (+0.53) with the Nasdaq 100 up about 3% and all 8 mega-cap leaders higher",
+    "score": 0.534,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": 3.048,
+     "leaders_breadth": 1,
+     "vix9d_vix": 0.953,
+     "trend15m": 0.011,
+     "vwap": 0.007,
+     "orb30": 1,
+     "rsi2_15m": 96.405,
+     "intraday_mom": 0.013
+    },
+    "news": [
+     {
+      "headline": "New York City Council votes on delivery bill Amazon has fought for months",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+      "time": "2026-12-17T09:39:23-05:00"
+     },
+     {
+      "headline": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+      "time": "2026-12-17T09:30:01-05:00"
+     },
+     {
+      "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "time": "2026-12-17T09:09:02-05:00"
+     },
+     {
+      "headline": "An interesting exchange yesterday between CNBC's @steveliesman and Fed Vice Chair for Supervision Miki Bowman. Bowman called the dot plot \"a",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133575684760936499",
+      "time": "2026-12-17T14:50:57.000+0"
+     },
+     {
+      "headline": "$NVDA - NVIDIA SHARES EXTEND GAINS, LAST UP 9%",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133575596189880579",
+      "time": "2026-12-17T14:50:36.000+0"
+     },
+     {
+      "headline": "US Commerce Sec. Lutnick Says He Learnt Commerce Was Investigating Megaspeed For Chip Smuggling From NY Times, Says He Did Not Discuss That",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133575024019906714",
+      "time": "2026-12-17T14:48:20.000+0"
+     }
+    ]
+   },
+   "n": 169,
+   "news": [
+    {
+     "time": "09:45",
+     "text": "US Commerce Sec. Lutnick: Some, Not All Of Megaspeed Chips Were Diverted To China - Unlikely The Chips Went Directly From Nvidia To Megaspeed $NVDA https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:44",
+     "text": "LUTNICK: UNLIKELY CHIPS WENT DIRECTLY FROM NVIDIA TO MEGASPEED https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:43",
+     "text": "Standard Chartered Sees BoE 25bp Rate Hike In February 2027 https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-17T10:33:27-05:00",
+   "date": "2026-12-17",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.239025,
+   "price": 49.5762,
+   "notional": 11.85,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "Step0: TQQQ 1.000185 @48.88, bid 49.64 > stop 48.13. Score +0.66 (research bias +1, x1.14): engine add-on BUY TQQQ $11.85 market -> order filled 0.239025 @49.5762. Now 1.23921 sh avg 49.00. Stop re-placed: cancelled @48.13 (recorded), new sell-stop 1 sh @48.27 (stopplan, APPROVED). QQQ +3.1%, NQ…",
+   "why": "Added a small $11.85 to the TQQQ position because the engine score rose to +0.66 with Nasdaq up about 3% and all 8 mega-cap leaders higher, plus a bullish research brief. The position stays protected by the 1.5% stop",
+   "logged": {
+    "reason": "score +0.660; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.55 (40.2 min old) -> size x1.14 TQQQ / x0.67 SQQQ",
+    "plain": "Added a small $11.85 to the TQQQ position because the engine score rose to +0.66 with Nasdaq up about 3% and all 8 mega-cap leaders higher, plus a bullish research brief. The position stays protected by the 1.5% stop",
+    "score": 0.66,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": 3.065,
+     "leaders_breadth": 1,
+     "vix9d_vix": 0.962,
+     "trend15m": 0.012,
+     "vwap": 0.005,
+     "orb30": 1,
+     "rsi2_15m": 74.15,
+     "intraday_mom": 0.012
+    },
+    "news": [
+     {
+      "headline": "New York City Council votes on delivery bill Amazon has fought for months",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+      "time": "2026-12-17T09:39:23-05:00"
+     },
+     {
+      "headline": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+      "time": "2026-12-17T09:30:01-05:00"
+     },
+     {
+      "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "time": "2026-12-17T09:09:02-05:00"
+     },
+     {
+      "headline": "An interesting exchange yesterday between CNBC's @steveliesman and Fed Vice Chair for Supervision Miki Bowman. Bowman called the dot plot \"a",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133575684760936499",
+      "time": "2026-12-17T14:50:57.000+0"
+     },
+     {
+      "headline": "$NVDA - NVIDIA SHARES EXTEND GAINS, LAST UP 9%",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133575596189880579",
+      "time": "2026-12-17T14:50:36.000+0"
+     },
+     {
+      "headline": "US Commerce Sec. Lutnick Says He Learnt Commerce Was Investigating Megaspeed For Chip Smuggling From NY Times, Says He Did Not Discuss That",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133575024019906714",
+      "time": "2026-12-17T14:48:20.000+0"
+     }
+    ]
+   },
+   "n": 170,
+   "news": [
+    {
+     "time": "09:45",
+     "text": "US Commerce Sec. Lutnick: Some, Not All Of Megaspeed Chips Were Diverted To China - Unlikely The Chips Went Directly From Nvidia To Megaspeed $NVDA https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:44",
+     "text": "LUTNICK: UNLIKELY CHIPS WENT DIRECTLY FROM NVIDIA TO MEGASPEED https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:43",
+     "text": "Standard Chartered Sees BoE 25bp Rate Hike In February 2027 https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-17T15:51:34-05:00",
+   "date": "2026-12-17",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 1.0,
+   "price": 50.865,
+   "notional": 50.87,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "EOD run (eod_run true, rule D OFF -> TQQQ target 0). Cancelled sell-stop (confirmed cancelled, recorded). 86 (, filled @50.865) and 0.23921 TQQQ market (, filled @50.834). Flat, no open orders. Day: 7 trades, realized tactical +$3.26, +$3.27 vs open 99.76. EOD summary sent",
+   "why": "End-of-day flatten: rule D is off, so the engine closes the tactical TQQQ position before the close instead of holding it overnight (MU earnings after hours). The protective stop was cancelled first",
+   "logged": {
+    "reason": "score +0.665; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias +1 conf 0.55 (54.9 min old) -> size x1.14 TQQQ / x0.67 SQQQ; EOD: tactical TQQQ flattened (core OFF or overnight event)",
+    "plain": "End-of-day flatten: rule D is off, so the engine closes the tactical TQQQ position before the close instead of holding it overnight (MU earnings after hours). The protective stop was cancelled first",
+    "score": 0.665,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": 4.136,
+     "leaders_breadth": 1,
+     "vix9d_vix": 0.93,
+     "trend15m": 0.005,
+     "vwap": 0.003,
+     "orb30": 1,
+     "rsi2_15m": 24.039,
+     "intraday_mom": 0.021
+    },
+    "news": [
+     {
+      "headline": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+      "time": "2026-12-17T14:47:04-05:00"
+     },
+     {
+      "headline": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "time": "2026-12-17T14:40:59-05:00"
+     },
+     {
+      "headline": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+      "time": "2026-12-17T14:27:45-05:00"
+     },
+     {
+      "headline": "TRUMP DENIES BEING FRIENDS WITH JEFFREY EPSTEIN, SAYS HE WAS \"THE OPPOSITE\" AND CLAIMS THE ISSUE GAINED ATTENTION ONLY AFTER HIS ELECTION; A",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133652624042021285",
+      "time": "2026-12-17T19:56:41.000+0"
+     },
+     {
+      "headline": "TRUMP SAYS CONGRESS' OVERRIDE OF HIS VETO OF THE EPSTEIN FILES BILL WAS NOT SURPRISING, ADDS THE JUSTICE DEPARTMENT MUST FOCUS ON OTHER MATT",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133649759709917398",
+      "time": "2026-12-17T19:45:18.000+0"
+     },
+     {
+      "headline": "Trump Believes That Lutnick Defended Himself Very Well",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133649717418422725",
+      "time": "2026-12-17T19:45:08.000+0"
+     }
+    ]
+   },
+   "n": 171,
+   "result": {
+    "pnl": 7.4,
+    "pnl_pct": 13.3,
+    "rt": 59
+   },
+   "news": [
+    {
+     "time": "14:35",
+     "text": "DISNEY SAYS ITS LATEST AVENGERS MOVIE HAS RECORDED THE HIGHEST-EVER OPENING DAY FOR A FILM IN THE UK, GENERATING JUST OVER $100 MILLION AT INTERNATIONAL BOX OFFICES. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:33",
+     "text": "Meta Plans Enterprise Version Of Its Muse Assistant In H1 2027 - @theinformation $META https:/ https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:33",
+     "text": "US CRUDE OIL FUTURES SETTLE AT $81.51 A BARREL, UP 4.05%. https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-17T15:51:57-05:00",
+   "date": "2026-12-17",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 0.23921,
+   "price": 50.834,
+   "notional": 12.16,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "EOD run (eod_run true, rule D OFF -> TQQQ target 0). Cancelled sell-stop (confirmed cancelled, recorded). 86 (, filled @50.865) and 0.23921 TQQQ market (, filled @50.834). Flat, no open orders. Day: 7 trades, realized tactical +$3.26, +$3.27 vs open 99.76. EOD summary sent",
+   "why": "End-of-day flatten: rule D is off, so the engine closes the tactical TQQQ position before the close instead of holding it overnight (MU earnings after hours). The protective stop was cancelled first",
+   "logged": {
+    "reason": "score +0.665; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias +1 conf 0.55 (54.9 min old) -> size x1.14 TQQQ / x0.67 SQQQ; EOD: tactical TQQQ flattened (core OFF or overnight event)",
+    "plain": "End-of-day flatten: rule D is off, so the engine closes the tactical TQQQ position before the close instead of holding it overnight (MU earnings after hours). The protective stop was cancelled first",
+    "score": 0.665,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": 4.136,
+     "leaders_breadth": 1,
+     "vix9d_vix": 0.93,
+     "trend15m": 0.005,
+     "vwap": 0.003,
+     "orb30": 1,
+     "rsi2_15m": 24.039,
+     "intraday_mom": 0.021
+    },
+    "news": [
+     {
+      "headline": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+      "time": "2026-12-17T14:47:04-05:00"
+     },
+     {
+      "headline": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "time": "2026-12-17T14:40:59-05:00"
+     },
+     {
+      "headline": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+      "time": "2026-12-17T14:27:45-05:00"
+     },
+     {
+      "headline": "TRUMP DENIES BEING FRIENDS WITH JEFFREY EPSTEIN, SAYS HE WAS \"THE OPPOSITE\" AND CLAIMS THE ISSUE GAINED ATTENTION ONLY AFTER HIS ELECTION; A",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133652624042021285",
+      "time": "2026-12-17T19:56:41.000+0"
+     },
+     {
+      "headline": "TRUMP SAYS CONGRESS' OVERRIDE OF HIS VETO OF THE EPSTEIN FILES BILL WAS NOT SURPRISING, ADDS THE JUSTICE DEPARTMENT MUST FOCUS ON OTHER MATT",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133649759709917398",
+      "time": "2026-12-17T19:45:18.000+0"
+     },
+     {
+      "headline": "Trump Believes That Lutnick Defended Himself Very Well",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2133649717418422725",
+      "time": "2026-12-17T19:45:08.000+0"
+     }
+    ]
+   },
+   "n": 172,
+   "result": {
+    "pnl": 7.4,
+    "pnl_pct": 13.3,
+    "rt": 59
+   },
+   "news": [
+    {
+     "time": "14:35",
+     "text": "DISNEY SAYS ITS LATEST AVENGERS MOVIE HAS RECORDED THE HIGHEST-EVER OPENING DAY FOR A FILM IN THE UK, GENERATING JUST OVER $100 MILLION AT INTERNATIONAL BOX OFFICES. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:33",
+     "text": "Meta Plans Enterprise Version Of Its Muse Assistant In H1 2027 - @theinformation $META https:/ https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:33",
+     "text": "US CRUDE OIL FUTURES SETTLE AT $81.51 A BARREL, UP 4.05%. https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
   }
  ],
  "round_trips": [
@@ -12967,15 +13608,59 @@
    "date": "2026-12-16",
    "entry_why": "Bought SQQQ (bets on the Nasdaq falling) after the engine score turned bearish again at -0.33 once the cooldown from this morning's stop-out ended: QQQ is fading off its highs and sitting below VWAP, and only 3 of 8 mega-cap leaders are up",
    "exit_why": "Sold the whole SQQQ position because the tactical score turned positive (+0.10), passing the exit line as the Nasdaq rallied over 1% with chip stocks leading and the research outlook bullish"
+  },
+  {
+   "symbol": "TQQQ",
+   "entry_time": "2026-12-15T08:05:25-05:00",
+   "exit_time": "2026-12-17T10:07:28-05:00",
+   "shares": 0.548897,
+   "cost": 24.97,
+   "proceeds": 27.34,
+   "entry_n": [
+    149
+   ],
+   "exit_n": [
+    168
+   ],
+   "id": 58,
+   "pnl": 2.36,
+   "pnl_pct": 9.46,
+   "hold_min": 3002,
+   "date": "2026-12-17",
+   "entry_why": "Premarket buy of 1 TQQQ share with a limit at the ask: the engine score hit +0.50 (above the 0.35 premarket bar) as Nasdaq futures traded about 1% higher on Oracle's strong results easing AI worries. It's a small position and the engine flattens before the 8:30 ET PPI print",
+   "exit_why": "Sold about half of the TQQQ position to lock in gains after it rose more than 3% above cost on a broad Nasdaq rally; the rest stays on with its stop"
+  },
+  {
+   "symbol": "TQQQ",
+   "entry_time": "2026-12-15T08:05:25-05:00",
+   "exit_time": "2026-12-17T15:51:34-05:00",
+   "shares": 1.23921,
+   "cost": 55.63,
+   "proceeds": 63.03,
+   "entry_n": [
+    149,
+    157
+   ],
+   "exit_n": [
+    171,
+    172
+   ],
+   "id": 59,
+   "pnl": 7.4,
+   "pnl_pct": 13.3,
+   "hold_min": 3346,
+   "date": "2026-12-17",
+   "entry_why": "Premarket buy of 1 TQQQ share with a limit at the ask: the engine score hit +0.50 (above the 0.35 premarket bar) as Nasdaq futures traded about 1% higher on Oracle's strong results easing AI worries. It's a small position and the engine flattens before the 8:30 ET PPI print",
+   "exit_why": "End-of-day flatten: rule D is off, so the engine closes the tactical TQQQ position before the close instead of holding it overnight (MU earnings after hours). The protective stop was cancelled first"
   }
  ],
  "open_positions": [
   {
    "symbol": "TQQQ",
    "shares": 1.793978,
-   "avg_price": 45.0764,
-   "cost": 80.87,
-   "since": "2026-12-15T08:05:25-05:00"
+   "avg_price": 48.6977,
+   "cost": 87.36,
+   "since": "2026-12-16T07:33:39-05:00"
   }
  ],
  "news": {
@@ -24582,6 +25267,1004 @@
      "source": "",
      "impact": "",
      "seen": 897
+    }
+   ]
+  },
+  "2026-12-17": {
+   "bot": [
+    {
+     "time": "05:12",
+     "text": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:07",
+     "text": "Wall Street is growing wary of AI debt. Here’s what it will still finance (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:00",
+     "text": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "03:01",
+     "text": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "20:39",
+     "text": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "20:22",
+     "text": "Microsoft and Amazon join Trump's voluntary AI safety pact (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:52",
+     "text": "EU POSTPONES FOR SIX MONTHS A TRANSACTION BAN ON TURKMENISTAN'S STATE BANK FOR FOREIGN ECONOMIC AFFAIRS UNDER NEW RUSSIA SANCTIONS PACKAGE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:52",
+     "text": "EU BARS TRANSACTIONS WITH KYRGYZSTAN'S LARGEST PRIVATE BANK, MBANK, UNDER NEW RUSSIA SANCTIONS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:50",
+     "text": "FRENCH ARMED FORCES MINISTRY AWARDS MBDA CONTRACT TO DEVELOP NEW SCALP MISSILE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:46",
+     "text": "UKRAINE CLAIMS STRIKE ON RUSSIA'S RYAZAN OIL REFINERY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:35",
+     "text": "MICROSOFT SAYS AUTO-RETRY MECHANISMS ARE OPERATING AS INTENDED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:30",
+     "text": "EU IMPOSES BAN ON ALL TRANSACTIONS WITH KYRGYZ CRYPTO ENTITIES OVER AID TO RUSSIA SANCTIONS EVASION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:27",
+     "text": "ECB SAYS 93 MLN EUROS WERE BORROWED THROUGH OVERNIGHT LOAN FACILITY WHILE 1,797.07 BLN EUROS WERE DEPOSITED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:25",
+     "text": "WELLS FARGO DOWNGRADES MICRON TECHNOLOGY TO EQUAL WEIGHT FROM OVERWEIGHT AND LOWERS ITS TARGET PRICE TO $860 FROM $1,400 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:23",
+     "text": "EU ADOPTS 22ND SANCTIONS PACKAGE AGAINST RUSSIA, ACCORDING TO A STATEMENT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:20",
+     "text": "KAZAKHSTAN'S ENERGY MINISTRY PUTS 2026 OIL OUTPUT AT 95 MILLION TONS, WITH JANUARY-NOVEMBER OUTPUT AT 86.2 MILLION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:15",
+     "text": "IRAN SAYS TWO TANKERS ENGAGED IN AN OIL TRANSFER STRUCK MINES IN THE STRAIT OF HORMUZ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:15",
+     "text": "CHINA HITS KUAISHOU WITH 417 MILLION YUAN FINE OVER FOOD SAFETY VIOLATIONS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "06:58",
+     "text": "Moderna stock jumps 40% after individualized cancer vaccine with Merck shows promising signs in bladder cancer trial (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:40",
+     "text": "Stellantis hits fresh low as China competition bites, investors question turnaround plan (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:08",
+     "text": "Principal CEO: Signs ‘AI was involved’ in cyberattack (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:00",
+     "text": "New York City Council votes on delivery bill Amazon has fought for months (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:58",
+     "text": "BURNHAM SAYS PUBLIC SERVICES SHOULD BE FUNCTIONAL AND AFFORDABLE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:56",
+     "text": "MERCK &amp; CO SHARES EXTEND GAINS, NOW UP 7.3% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:55",
+     "text": "BURNHAM SAYS POWER WILL BE MOVED OUT OF WESTMINSTER AND HANDED TO THE REGIONS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:55",
+     "text": "MODERNA SHARES CLIMB FURTHER, NOW UP 35% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:55",
+     "text": "BURNHAM'S 10-YEAR PLAN WOULD ABOLISH THE HOUSE OF LORDS, PA REPORTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:55",
+     "text": "BURNHAM OPENS PARLIAMENT STATEMENT ON TEN-YEAR PLAN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:55",
+     "text": "MODERNA SHARES JUMP 26.7% PREMARKET AFTER COMPANY AND MERCK REPORT MID-STAGE BLADDER CANCER VACCINE TRIAL DATA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:55",
+     "text": "FITCH SAYS VOLKSWAGEN AND STELLANTIS ARE RELATIVELY WELL POSITIONED IN PRINCIPLE UNDER NEW EU AUTO LOCALISATION RULES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:55",
+     "text": "MODERNA SHARES CLIMB AS MUCH AS 15% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:51",
+     "text": "Merck &amp; Co And Moderna: Announce Phase 2 Interpath-005 Trial Data - Data Supports Clinical Program Expansion - Cancer Shot Shows Early Promise In Bladder Cancer https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:48",
+     "text": "EARLY RESULTS SHOW PROMISE FOR MERCK-MODERNA CANCER SHOT IN BLADDER CANCER https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "07:34",
+     "text": "Bank of England holds interest rates at 4%, against expectations (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:00",
+     "text": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:00",
+     "text": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:55",
+     "text": "https:/ https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:54",
+     "text": "https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:54",
+     "text": "DOLLAR/YEN FALLS SHARPLY, LAST DOWN 0.67% AT 161.22 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:48",
+     "text": "GOLDMAN SACHS WARNS AI AND FED RISKS STILL THREATEN MARKETS Goldman Sachs identifies three major market risks: AI spending, interest rates and oil, with only lower energy https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:43",
+     "text": "TRUMP VETOES EPSTEIN FILES BILL, SETTING UP SHOWDOWN WITH CONGRESS President Trump vetoed legislation requiring the release of additional Jeffrey Epstein records, despite https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:39",
+     "text": "Cleveland Fed President Beth Hammack says she's worrying about \"an inflationary mindset\" taking hold: \"I expect the Committee will need to raise rates a few more times in https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:37",
+     "text": "S&amp;P 500 HAS NOT BOTTOMED YET — BTIG SEES DROP TO 6,600 BTIG strategist Jonathan Krinsky warns the S&amp;P 500 could fall to 6,600 before establishing a durable bottom https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:34",
+     "text": "Fed's Hammack: Fed Will Need To Raise Rates 'A Few More Times In 2027' - LinkedIn - Bringing Down Inflation Is The Fed's Top Priority https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:30",
+     "text": "BURNHAM SAYS AI INFRASTRUCTURE COULD BE COUNTED TOWARD NATIONAL SECURITY SPENDING https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:23",
+     "text": "UK TO PRIORITIZE INVESTMENT IN AI HARDWARE AT SPENDING REVIEW https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:23",
+     "text": "UK AIMS TO TAKE STAKES IN BRITISH AI COS, PROJECTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "08:56",
+     "text": "European Central Bank follows Fed with rate hike after surprise UK hold (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 539
+    },
+    {
+     "time": "08:53",
+     "text": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 539
+    },
+    {
+     "time": "08:59",
+     "text": "LAGARDE: WILL CLOSELY MONITOR WAGE DEALS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 539
+    },
+    {
+     "time": "08:59",
+     "text": "LAGARDE: WAGE PRESSURES MODERATE IN Q3 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 539
+    },
+    {
+     "time": "08:59",
+     "text": "LAGARDE: ENERGY SHOCK IMPACT LIMITED, IT'S DRIVING UP PRODUCTION COSTS FOR INTERMEDIATE GOODS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 539
+    },
+    {
+     "time": "08:57",
+     "text": "ECB's Lagarde: Exports Should Also Pick Up As Foreign Demand Strengthens Energy Prices Remained The Most Important Driver Of Inflation Energy Shock Impact Limited, It's D https:/",
+     "source": "",
+     "impact": "",
+     "seen": 539
+    },
+    {
+     "time": "08:54",
+     "text": "ECB'S LAGARDE: LABOUR MARKET SOLID, SHOWING SOME SOFTENING; ECB'S LAGARDE: DEMAND FOR LABOUR COOLED FURTHER; ECB'S LAGARDE: IN NEAR TERM, ECON TO GROW MODESTLY, UNEVENLY; https:/",
+     "source": "",
+     "impact": "",
+     "seen": 539
+    },
+    {
+     "time": "08:50",
+     "text": "FED’S GOOLSBEE: INFLATION REMAINS A CONCERN Labor market 🔸 Job market remains relatively stable. 🔸 Hiring and layoffs remain low. 🔸 Weak hiring began before the AI inv https:/",
+     "source": "",
+     "impact": "",
+     "seen": 539
+    },
+    {
+     "time": "08:41",
+     "text": "FED'S GOOLSBEE: IT FEELS LIKE THE JOB MARKET IS PRETTY STABLE - CNBC GOOLSBEE: JOB MARKET STABILITY DOESN'T MEAN SECTOR FEELS GREAT GIVEN LOW HIRING GOOLSBEE: LOW HIRE, L https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 539
+    },
+    {
+     "time": "08:34",
+     "text": "Canada Int’l Securities Transactions (CAD) Oct: 28.8B (prev 19.46B; prev R 19.51B) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 539
+    },
+    {
+     "time": "08:34",
+     "text": "Canada Industrial Product Price (M/M) Nov: -2.9% (est -0.1%; prev 0.3%; prev R 0.4%) - Raw Materials Price Index (M/M): -7.2% (est -2.3%; prev -1.0%; prev R -0.6%) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 539
+    },
+    {
+     "time": "08:34",
+     "text": "US Philadelphia Fed Business Outlook Dec: 2.3 (est 12.0; prev 6.3) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 539
+    },
+    {
+     "time": "08:34",
+     "text": "US Initial Jobless Claims Dec 12: 181K (est 195K; prev 193K; prev R 195K) - Continuing Jobless Claims: 1683K (est 1690K; prev 1661K; prev R 1653K) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 539
+    },
+    {
+     "time": "08:34",
+     "text": "US Import Price Index (M/M) Nov: 0.8% (est -0.4%; prev 1.1%) - Import Price Index Ex Petroleum (M/M): 0.8% (est 0.2%; prev 0.8%) - Import Price Index (Y/Y): 9.7% (est 8.6 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 539
+    },
+    {
+     "time": "09:30",
+     "text": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:04",
+     "text": "Jim Cramer's top 10 things to watch in the stock market Thursday (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:52",
+     "text": "ECB: Eurosystem Staff Macroeconomic Projections For The Euro Area, December 2026 https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:51",
+     "text": "LUTNICK, ASKED ON RUBIO BRIEFING, SAYS DOESN'T KNOW ABOUT IT; LUTNICK RESPONDS TO QUESTION ABOUT REPORTED BRIEFING BY RUBIO; LUTNICK: DON'T THINK RUBIO BRIEFING HAPPENED; https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:50",
+     "text": "An interesting exchange yesterday between CNBC's @steveliesman and Fed Vice Chair for Supervision Miki Bowman. Bowman called the dot plot \"a distraction\" that \"provides o https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:50",
+     "text": "$NVDA - NVIDIA SHARES EXTEND GAINS, LAST UP 9% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:48",
+     "text": "U.S. STOCKS EXTEND GAINS, DOW JONES &lt;.DJI&gt; UP 1.00 PCT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:48",
+     "text": "US Commerce Sec. Lutnick Says He Learnt Commerce Was Investigating Megaspeed For Chip Smuggling From NY Times, Says He Did Not Discuss That With Nvidia's Huang $NVDA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:45",
+     "text": "LUTNICK: UNLIKELY CHIPS WENT DIRECTLY FROM NVIDIA TO MEGASPEED; LUTNICK GIVES DELL AS EXAMPLE OF MID-STREAM PACKAGER OF CHIPS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:45",
+     "text": "LUTNICK: OF COURSE THERE ARE SMUGGLERS, WE ALL KNOW THAT; LUTNICK: NVIDIA CHIPS WERE SMUGGLED INTO CHINA BY MEGASPEED; LUTNICK: SOME, NOT ALL, OF MEGASPEED'S CHIPS DIVERT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:45",
+     "text": "LUTNICK: SMUGGLED CHIPS ARE SELLING FOR MORE MONEY NOW IN CHINA; LUTNICK: SMUGGLED CHIPS WORTH MORE IN CHINA DUE TO OUR RULES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:45",
+     "text": "US Commerce Sec. Lutnick: Some, Not All Of Megaspeed Chips Were Diverted To China - Unlikely The Chips Went Directly From Nvidia To Megaspeed $NVDA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:44",
+     "text": "LUTNICK: UNLIKELY CHIPS WENT DIRECTLY FROM NVIDIA TO MEGASPEED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:43",
+     "text": "Standard Chartered Sees BoE 25bp Rate Hike In February 2027 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:46",
+     "text": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "09:32",
+     "text": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:59",
+     "text": "@grok @Sailguy2 @mortgagetruth @grok have inflation traders done a good job of predicting inflation since 2021? https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:58",
+     "text": "LUTNICK: DENIES HIS SON SOLD NVIDIA STOCK AFTER LUTNICK WAS BRIEFED ON ITS POTENTIAL CHIP SMUGGLING CHINA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:58",
+     "text": "@grok @Sailguy2 @mortgagetruth @grok do businesses set prices or inflation traders? https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:57",
+     "text": "US House Passes Bill On Banning Chinese Cars From US Market https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:56",
+     "text": "US HOUSE APPROVES LEGISLATION THAT WOULD BAR CHINESE-MADE CARS FROM THE AMERICAN MARKET https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:55",
+     "text": "LUTNICK SAYS DOCUMENTS THAT PROVE THE POINT WILL BECOME VISIBLE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:55",
+     "text": "LUTNICK SAYS MEGASPEED WAS NOT HELD UP FROM BEING ADDED TO THE LIST https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:52",
+     "text": "LUTNICK: DOES NOT THINK HUANG PUT NATIONAL SECURITY AT RISK https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:52",
+     "text": "LUTNICK: DOES NOT THING JENSEN HUANG SHOULD BE INDICTED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:48",
+     "text": "HOUSE VOTES TO OVERRIDE TRUMP'S VETO OF LATEST EPSTEIN BILL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:47",
+     "text": "ECB OFFICIALS ARE CONSIDERING FURTHER TIGHTENING AS INFLATION PROVES STICKY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:44",
+     "text": "Oil Prices Will Fall In 2027, But Geopolitical Risk Premium Will Stay - @FitchRatings https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "11:47",
+     "text": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:26",
+     "text": "How to protect your money and data from AI threats — and prepare for outages (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:04",
+     "text": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:56",
+     "text": "LUTNICK: IF CHINA EVER ATTACKS TAIWAN, WE ARE IN BIG TROUBLE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:50",
+     "text": "LUTNICK: I SAID \"I EXPECT\" ALICE HUANG WILL BE INDICTED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:48",
+     "text": "LUTNICK SAYS HE EXPECTED ALICE HUANG TO BE INDICTED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:40",
+     "text": "US Atlanta Fed GDPNow Q4: 1.47% (prev 1.66%) https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:37",
+     "text": "SAUDI-LED COALITION SAYS IT DOWNED TWO HOUTHI DRONES FIRED TOWARD RIYADH PROVINCE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:37",
+     "text": "US Commerce Sec. Lutnick: Jensen Huang Should Be Investigated And Chips Built In America https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:36",
+     "text": "JENSEN HUANG SHOULD BE INVESTIGATED, LUTNICK SAYS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:34",
+     "text": "US SENATE CLEARS FINAL PROCEDURAL HURDLE, SETTING UP VOTE ON FARM BILL PASSAGE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:33",
+     "text": "LUTNICK SAYS NVIDIA WOULD FACE CIVIL LIABILITY IF IT FAILED TO MEET 'KNOW YOUR CUSTOMER' REQUIREMENTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:30",
+     "text": "@DeanBaker13 I talked to the Richmond Fed president about this a bit last week, and I'll share that part of the conversation below because it speaks to a lot of what we'r https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:29",
+     "text": "LUTNICK: JENSEN HUANG SHOULD BE INVESTIGATED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:29",
+     "text": "@DeanBaker13 The mindset doesn't create the cost increases, but it shapes how hard the management team pushes back on what vendors want to invoice and how much of them en https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "12:00",
+     "text": "Nike is set to report earnings after the bell. Here's what to expect (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:56",
+     "text": "US SEN. WARREN: SHE WANTS TO HEAR FROM NVIDIA'S LAWYER, ITS BOARD MEMBERS, THE USTR, BESSENT AND RUBIO. WARREN: LETTERS ARE GOING OUT NOW TO THE PEOPLE SHE WANTS TO HEAR https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:56",
+     "text": "White House trade adviser Peter Navarro, on Steve Bannon's War Room, says the Fed's Dec. 9 rate hike is setting up a downturn that will get pinned on the president: \"Six https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:56",
+     "text": "ISRAELI PM EISENKOT WILL MEET CENTCOM'S COOPER TONIGHT, WITH IRAN ON THE AGENDA, AXIOS REPORTS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:55",
+     "text": "US STATE DEPARTMENT TAKES SOME SYSTEMS OFFLINE FOLLOWING 'POTENTIAL SECURITY INCIDENT,' INTERNAL MEMO SHOWS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:54",
+     "text": "UK PM BURNHAM SAYS HE WILL TAKE BUCKINGHAM PALACE'S POINTS 'SERIOUSLY' https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:34",
+     "text": "U.S. STATE DEPARTMENT TAKES SYSTEMS OFFLINE AFTER POTENTIAL CYBERSECURITY INCIDENT The U.S. State Department has taken some of its systems offline following a potential s https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:28",
+     "text": "PREDICTOR AND KALSHI PARTNER TO BRING PREDICTION MARKETS CLOSER TO THE NEWS AND DIGITAL CONTENT DRIVING TODAY’S CONVERSATIONS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:27",
+     "text": "US Sen. Warren On Lutnick Testimony: We Want To Hear From Bessent And Rubio https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:24",
+     "text": "SENATOR WARREN ON LUTNICK: EVERYTHING IN HIS TESTIMONY WAS A VARIATION OF 'NOT ME' https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:21",
+     "text": "$MSFT - MICROSOFT WITHHELD COPILOT FIGURE AFTER SEAT GROWTH SLOWED SHARPLY - THE INFORMATION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "12:21",
+     "text": "EXCLUSIVE: US STATE DEPARTMENT TAKES SOME SYSTEMS OFFLINE FOLLOWING 'POTENTIAL SECURITY INCIDENT', INTERNAL MEMO SHOWS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 779
+    },
+    {
+     "time": "13:52",
+     "text": "On CNBC, @steveliesman asks @Austan_Goolsbee to react to Bessent's comment and concern about the Fed. Goolsbee: \"I agree with that sentiment… you especially don't want to https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 837
+    },
+    {
+     "time": "13:46",
+     "text": "NVIDIA PROPOSES NEW REVENUE-SHARING TERMS TO CLOUD PROVIDERS, SEEKING MULTI-YEAR COMMITMENTS TO USE ITS LATEST VERA RUBIN 200 CHIPS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 837
+    },
+    {
+     "time": "13:41",
+     "text": "NVIDIA PROPOSES REVENUE-SHARING ARRANGEMENTS WITH CLOUD COMPUTING FIRMS FOR ITS NEW CHIPS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 837
+    },
+    {
+     "time": "13:38",
+     "text": "Treasury Secretary Scott Bessent says the Fed is \"looking too much in the rearview mirror.\" \"I hope the Fed doesn’t over-tighten,\" he said at a conference Wednesday in Mi https:/",
+     "source": "",
+     "impact": "",
+     "seen": 837
+    },
+    {
+     "time": "13:33",
+     "text": "U.S. STOCKS EXTEND GAINS, NASDAQ &lt;.IXIC&gt; UP 4.00% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 837
+    },
+    {
+     "time": "13:25",
+     "text": "JENSEN HUANG EXIT ODDS COLLAPSE AS NVIDIA SURGES 12% Following Howard Lutnick's hearing, prediction market odds of Jensen Huang leaving as Nvidia CEO before 2028 have plu https:/",
+     "source": "",
+     "impact": "",
+     "seen": 837
+    },
+    {
+     "time": "13:23",
+     "text": "U.S. STOCKS EXTEND GAINS, S&amp;P 500 &lt;.SPX&gt; UP 3.00 PCT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 837
+    },
+    {
+     "time": "13:22",
+     "text": "IRAN CLAIMS VESSEL HIT MINE, CAUGHT FIRE IN EASTERN HORMUZ - IRNA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 837
+    },
+    {
+     "time": "13:18",
+     "text": "ANTHROPIC LAUNCHES QUICK WRITE IN BETA ON CLAUDE DESKTOP FOR FREE, PRO, MAX AND ULTRA USERS, WHILE LIVE TRANSLATION BECOMES AVAILABLE IN BETA ON IPHONE AND ANDROID FOR PR https:/",
+     "source": "",
+     "impact": "",
+     "seen": 837
+    },
+    {
+     "time": "13:18",
+     "text": "US SENATE BEGINS VOTE ON OVERTURNING TRUMP VETO OF EPSTEIN DOCUMENTS BILL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 837
+    },
+    {
+     "time": "13:17",
+     "text": "SENATE STARTS VOTE TO OVERRIDE TRUMP'S VETO OF EPSTEIN DOCUMENTS BILL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 837
+    },
+    {
+     "time": "13:14",
+     "text": "LAWMAKERS QUERY OPENAI, GOOGLE AND META OVER THE AI THREAT TO PRIVACY, WITH LETTERS ALSO SENT TO TECH FIRMS INCLUDING META AND SPACEXAI, POLITICO REPORTS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 837
+    },
+    {
+     "time": "14:47",
+     "text": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 896
+    },
+    {
+     "time": "14:19",
+     "text": "Nvidia options did something interesting during Lutnick's testimony (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 896
+    },
+    {
+     "time": "14:56",
+     "text": "TRUMP DENIES BEING FRIENDS WITH JEFFREY EPSTEIN, SAYS HE WAS \"THE OPPOSITE\" AND CLAIMS THE ISSUE GAINED ATTENTION ONLY AFTER HIS ELECTION; ADDS THAT ALLEGED VICTIMS DECLI https:/",
+     "source": "",
+     "impact": "",
+     "seen": 896
+    },
+    {
+     "time": "14:46",
+     "text": "BRENT CRUDE FUTURES SETTLE AT $89.66 A BARREL, UP 4.04%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 896
+    },
+    {
+     "time": "14:45",
+     "text": "TRUMP SAYS CONGRESS' OVERRIDE OF HIS VETO OF THE EPSTEIN FILES BILL WAS NOT SURPRISING, ADDS THE JUSTICE DEPARTMENT MUST FOCUS ON OTHER MATTERS AND SAYS HE HAS \"NOTHING T https:/",
+     "source": "",
+     "impact": "",
+     "seen": 896
+    },
+    {
+     "time": "14:45",
+     "text": "Trump Believes That Lutnick Defended Himself Very Well https:/",
+     "source": "",
+     "impact": "",
+     "seen": 896
+    },
+    {
+     "time": "14:40",
+     "text": "ANTHROPIC LAUNCHES ENTERPRISE FRONTIER SAFEGUARDS WITH ZERO DATA RETENTION IN BETA. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 896
+    },
+    {
+     "time": "14:38",
+     "text": "ANTHROPIC ALLOWS COMPANIES BUILDING PRODUCTS ON CLAUDE TO OFFER ZERO DATA RETENTION TO ELIGIBLE CUSTOMERS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 896
+    },
+    {
+     "time": "14:38",
+     "text": "META PLANS TO EXPAND WHATSAPP OFFERINGS AND LAUNCH AN ENTERPRISE VERSION OF ITS MUSE AI ASSISTANT IN THE FIRST HALF OF 2027, THE INFORMATION REPORTS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 896
+    },
+    {
+     "time": "14:36",
+     "text": "MICROSOFT WITHHELD COPILOT FIGURE AFTER SEAT GROWTH SLOWED SHARPLY – INFORMATION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 896
+    },
+    {
+     "time": "14:35",
+     "text": "AMAZON OVERTURNS A $525 MILLION PATENT INFRINGEMENT VERDICT ON APPEAL. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 896
+    },
+    {
+     "time": "14:35",
+     "text": "DISNEY SAYS ITS LATEST AVENGERS MOVIE HAS RECORDED THE HIGHEST-EVER OPENING DAY FOR A FILM IN THE UK, GENERATING JUST OVER $100 MILLION AT INTERNATIONAL BOX OFFICES. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 896
+    },
+    {
+     "time": "14:33",
+     "text": "Meta Plans Enterprise Version Of Its Muse Assistant In H1 2027 - @theinformation $META https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 896
+    },
+    {
+     "time": "14:33",
+     "text": "US CRUDE OIL FUTURES SETTLE AT $81.51 A BARREL, UP 4.05%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 896
     }
    ]
   }

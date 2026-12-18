@@ -472,9 +472,12 @@ def privacy_failures(blob):
         bad.append("private path")
     if UUID.search(blob):
         bad.append("uuid")
-    for w in ("buying_power", "account_number", "deposit", "ref_id", "instrument"):
+    for w in ("buying_power", "account_number", "ref_id", "instrument"):
         if w in blob.lower():
             bad.append(w)
+    # whole word only, so a news headline saying "deposited" is not treated as an account deposit
+    if re.search(r"\bdeposits?\b", blob, re.I):
+        bad.append("deposit")
     if re.search(r"cash\W{0,3}\$?\d", blob, re.I):
         bad.append("cash amount")
     return bad
