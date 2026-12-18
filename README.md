@@ -17,6 +17,8 @@ What the site shows, in this order:
 - how MCP trades the $100, collapsed
 - a short disclaimer
 
+`/system` is a separate page for the living architecture: data sources, signals and rules, backtests, and the clocks the bot runs on. `data/system.json` feeds it. The daily retro edits that file when a signal, rule, data source, or backtest tool changes. `scripts/export.py` does not write it. It follows the same public-file standard as the other data files.
+
 `node scripts/og.mjs` (needs the `sharp` dependency) rebuilds `og.png` and the share text from `data/equity.json` at deploy time. The daily push does not need to change.
 
 ## Data

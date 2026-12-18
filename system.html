@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Teeter system</title>
+<meta name="description" content="How Teeter reads the market, scores TQQQ and SQQQ, and checks itself every five minutes.">
+<link rel="canonical" href="https://trader-tracker-murex.vercel.app/system">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Teeter">
+<meta property="og:title" content="Teeter system">
+<meta property="og:description" content="How Teeter reads the market, scores TQQQ and SQQQ, and checks itself every five minutes.">
+<meta property="og:url" content="https://trader-tracker-murex.vercel.app/system">
+<meta property="og:image" content="https://trader-tracker-murex.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Teeter">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Teeter system">
+<meta name="twitter:description" content="How Teeter reads the market, scores TQQQ and SQQQ, and checks itself every five minutes.">
+<meta name="twitter:image" content="https://trader-tracker-murex.vercel.app/og.png">
+<meta name="theme-color" content="#f4f5f2">
+<link rel="preload" href="/fonts/newsreader-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/hanken-grotesk-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/system.css">
+</head>
+<body>
+<a class="skip" href="#system">Skip to the system</a>
+<main>
+  <header class="masthead is-doc">
+    <nav class="sitenav" aria-label="Site">
+      <a href="/">Tracker</a>
+      <a href="/system" aria-current="page">System</a>
+    </nav>
+    <div class="brand">
+      <p class="lockup"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 19.5 27 11.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><path d="M16 17.2 21.6 26.5H10.4Z" fill="currentColor"/></svg><span class="word">Teeter</span></p>
+      <p class="tag">An AI bot trading $100 of real money</p>
+    </div>
+  </header>
+  <div id="system" aria-busy="true">
+    <p class="lede">Loading the system file.</p>
+  </div>
+  <footer>
+    <p><strong>Not financial advice.</strong> Teeter is a public log of one small account that trades only TQQQ and SQQQ. Those funds aim for about 3 times the daily move of the Nasdaq-100, up or down, and can lose value fast. This page describes the rules. It is not a recommendation. Times are US Eastern unless a line says MT.</p>
+  </footer>
+</main>
+<script src="/system.js"></script>
+</body>
+</html>
