@@ -1,297 +1,301 @@
 {
   "schema_version": 1,
   "last_updated": "2026-12-17",
-  "title": "System architecture",
-  "summary": "Where the bot looks, how a score becomes an order, how that same logic is replayed, and what runs on each clock. When a signal, a rule, a data source, or a backtest tool changes, the daily retro edits this file.",
-  "changelog_note": "Newest first. Add a line when a signal, a rule, a data source, or a backtest tool changes, and bump last_updated on anything that changed.",
+  "title": "How it trades",
+  "summary": "The bot holds TQQQ, SQQQ, or cash. A long-term mode would keep TQQQ for weeks in a calm rising market, and that mode is parked in cash. The mode that is on trades during the day and gets out before the close.",
+  "holds": [
+    {
+      "name": "TQQQ",
+      "detail": "Goes up when Nasdaq tech stocks rise, about three times the daily move."
+    },
+    {
+      "name": "SQQQ",
+      "detail": "Its inverse. Goes up when those stocks fall, about three times the daily move."
+    },
+    {
+      "name": "Cash",
+      "detail": "When the bot is unsure, it holds nothing."
+    }
+  ],
+  "changelog_note": "Newest first. A line is added when a rule, a data source, or a test changes.",
   "sections": {
     "data_sources": {
-      "title": "Data sources",
-      "nav": "Data sources",
+      "title": "What it watches",
+      "nav": "What it watches",
       "last_updated": "2026-12-17",
-      "summary": "What a pass can see. None of these is an order.",
+      "summary": "Eight feeds. The bot reads them, then decides. None of them is a trade by itself.",
       "items": [
         {
-          "name": "Robinhood quotes",
+          "name": "Robinhood live prices",
           "cadence": "Every 5 minutes",
-          "detail": "Live quotes, plus the QQQ option straddle. The straddle is the implied move, and it can widen a stop."
+          "detail": "Live stock prices, plus options prices. Options prices are a rough read of how big a swing traders expect today. A bigger expected swing can widen how far a trade may fall before it is sold."
         },
         {
-          "name": "Yahoo Finance bars",
+          "name": "Yahoo price history",
           "cadence": "Every 5 minutes, and daily",
-          "detail": "Intraday and daily bars for the score, and the history the archive keeps."
+          "detail": "Recent intraday and daily prices, used to score the market, plus the history saved so a later test can replay the day."
         },
         {
-          "name": "Futures and breadth",
+          "name": "Futures and big tech",
           "cadence": "Every 5 minutes",
-          "detail": "NQ and ES futures, and whether the mega-cap tech leaders are moving with the tape."
+          "detail": "Nasdaq and S&P futures, a read on where stocks may open, and whether the largest tech stocks are moving the same way."
         },
         {
-          "name": "Cboe volatility",
-          "cadence": "Every 5 minutes, ratios after the close",
-          "detail": "VIX term structure, and index, equity, and fund put/call ratios."
+          "name": "Cboe fear gauges",
+          "cadence": "Every 5 minutes, some after the close",
+          "detail": "How nervous the market looks, and whether more people are positioned for a drop or a rise."
         },
         {
-          "name": "FRED",
-          "cadence": "As published, read each pass",
-          "detail": "Yields, Fed liquidity (the balance sheet, the Treasury account, and reverse repo), and the NFCI."
+          "name": "FRED rates and stress",
+          "cadence": "When published, read on each check",
+          "detail": "Interest rates, how much money is moving through the Federal Reserve, and a weekly reading of financial stress."
         },
         {
           "name": "Calendars",
-          "cadence": "Through the session",
-          "detail": "Economic releases, and earnings for the mega-caps and the Nasdaq-100."
+          "cadence": "Through the day",
+          "detail": "Scheduled economic releases, and earnings dates for the biggest tech companies and the Nasdaq-100."
         },
         {
-          "name": "Research brief",
+          "name": "Hourly research note",
           "cadence": "About once an hour",
-          "detail": "One note with a bias and a confidence. Later passes use it to size a trade."
+          "detail": "A short note with a lean and a confidence level. Later checks use it only to choose how large a trade should be."
         },
         {
-          "name": "Wires",
+          "name": "Breaking news",
           "cadence": "Hourly, and when a headline lands",
-          "detail": "Financial RSS, and breaking posts on X."
+          "detail": "Financial news feeds, and breaking posts on X."
         }
       ]
     },
     "signals": {
-      "title": "Signals and strategy",
-      "nav": "Signals",
+      "title": "How it decides",
+      "nav": "How it decides",
       "last_updated": "2026-12-17",
-      "summary": "Two layers. A slow filter decides whether the core sleeve may hold TQQQ for weeks. A fast sleeve trades the day. Only the fast sleeve is on.",
+      "summary": "Two modes. The long-term hold would keep TQQQ for weeks when the market is calm and rising, and it is in cash. Day trading is the mode that is on: it buys TQQQ or SQQQ and is out before the close.",
       "layers": [
         {
-          "name": "Core Rule D",
+          "name": "Long-term hold",
           "status": "off",
           "status_label": "Off, in cash",
-          "detail": "A calm-bull filter. All three readings must agree, or this sleeve holds cash. It never holds SQQQ. It is reconsidered at 3:30 pm ET. It has been off since Nov 16.",
+          "detail": "Would hold TQQQ for weeks, and only when the trend, the recent swings, and financial stress all say the market is calm. If one of them fails, this mode holds cash. It never buys SQQQ. It is checked again at 3:30 pm ET. It has held nothing since Nov 16.",
           "points": [
-            {"name": "Trend", "detail": "QQQ against its 200-day average, with a 2% band."},
-            {"name": "Calm", "detail": "20-day realized volatility under 30%."},
-            {"name": "Conditions", "detail": "The NFCI below its 13-week average."}
+            {"name": "Uptrend", "detail": "The Nasdaq-100 fund is above its average price of the last 200 days, with a 2% cushion."},
+            {"name": "Calm swings", "detail": "Day-to-day moves over the last 20 days are quieter than a 30% yearly pace."},
+            {"name": "Less stress", "detail": "The weekly stress reading is below its own average of the last 13 weeks."}
           ]
         },
         {
-          "name": "Tactical sleeve",
+          "name": "Day trading",
           "status": "live",
           "status_label": "Live",
-          "detail": "Intraday TQQQ or SQQQ, flat by the close, up to a 95% cap. A positive score leans TQQQ. A negative score can lean SQQQ only when the slow trend is down and the core sleeve is flat.",
+          "detail": "Buys TQQQ or SQQQ during the day and is back in cash by the close. No position larger than 95% of the account. A positive score leans TQQQ. A negative score can lean SQQQ only when the long-term trend is down and the long-term mode is in cash.",
           "points": []
         }
       ],
       "score": {
-        "name": "Weighted composite",
-        "detail": "One signed score for the tactical sleeve. Positive leans TQQQ. Negative leans SQQQ. Core Rule D is not this score.",
+        "name": "One combined score",
+        "detail": "Day trading turns many small reads into one number. Positive leans TQQQ. Negative leans SQQQ. Further from zero is a stronger lean. The long-term mode does not use this number.",
         "groups": [
           {
-            "name": "Regular session",
-            "detail": "Votes after the open.",
+            "name": "After the open",
+            "detail": "Reads used once the market is open.",
             "modules": [
-              {"name": "15-minute trend", "role": "Short-term direction of QQQ."},
-              {"name": "Momentum", "role": "The move since the cash open."},
-              {"name": "VWAP", "role": "Whether price is holding the session average."},
-              {"name": "Opening range", "role": "A break of the first 30 minutes, from 10:00 am ET."},
-              {"name": "Fast RSI", "role": "A 2-period RSI on 15-minute bars."},
-              {"name": "Gap fade", "role": "A small vote to fade the opening gap. The 90-minute block is the hard rule."},
+              {"name": "Short-term direction", "role": "Which way the Nasdaq-100 fund has moved over recent 15-minute stretches."},
+              {"name": "Since the open", "role": "How far price has moved since the 9:30 am open."},
+              {"name": "Today's average price", "role": "Whether price is holding above or below the average price so far today."},
+              {"name": "First 30 minutes", "role": "After 10:00 am, whether price has left the high-to-low range of that first half hour."},
+              {"name": "Stretched moves", "role": "Whether the latest moves look overdone, judged on the last two 15-minute stretches."},
+              {"name": "Opening jump", "role": "A small vote to trade against the gap at the open. The 90-minute rule below is the hard block."},
               {"name": "Last half hour", "role": "A small vote, and only after 3:30 pm ET."}
             ]
           },
           {
-            "name": "Premarket",
-            "detail": "These stand in for the open-only votes before 9:30 am ET.",
+            "name": "Before the open",
+            "detail": "These stand in for the open-only reads before 9:30 am ET.",
             "modules": [
-              {"name": "Premarket gap", "role": "QQQ against the prior close."},
-              {"name": "Premarket trend", "role": "VWAP and the short push before the open."},
-              {"name": "Release reaction", "role": "The move after a scheduled print, while that window is open."}
+              {"name": "Gap before the open", "role": "The Nasdaq-100 fund compared with yesterday's close."},
+              {"name": "Drift before the open", "role": "The average price so far, and the short push before 9:30 am."},
+              {"name": "Reaction to a release", "role": "The move after a scheduled number, while that window is still open."}
             ]
           },
           {
-            "name": "Size and blocks",
-            "detail": "These change size or keep the bot out. Breadth is logged and does not vote.",
+            "name": "Size, and when to stand aside",
+            "detail": "These change how large a trade is, or keep the bot out. One of them is only written down.",
             "modules": [
-              {"name": "Volatility regime", "role": "VIX term structure and the implied move. They change size, not direction."},
-              {"name": "Yields", "role": "A falling 10-year yield leans slightly long. A sharp rise cuts long size."},
-              {"name": "Fed liquidity", "role": "A 13-week drop in net liquidity cuts long size."},
-              {"name": "Five-day reversal", "role": "After a drop, lean long. After a surge, do not chase."},
-              {"name": "Calendar", "role": "A high-impact event can flatten or cut size. Options-expiration Friday cuts long size."},
-              {"name": "Mega-cap breadth", "role": "How many leaders agree. Read and logged. It does not vote."},
-              {"name": "Research brief", "role": "Bias and confidence change size. They do not open a trade on their own."}
+              {"name": "How wild the day is", "role": "Fear gauges and the expected size of today's swing. They change size, not direction."},
+              {"name": "Interest rates", "role": "A falling rate on the 10-year Treasury leans a little toward TQQQ. A sharp rise makes a TQQQ trade smaller."},
+              {"name": "Money at the Fed", "role": "If the pool of money moving through the Federal Reserve has shrunk for 13 weeks, TQQQ trades get smaller."},
+              {"name": "The last five days", "role": "After a drop, lean toward buying. After a surge, do not chase."},
+              {"name": "The calendar", "role": "A major scheduled event can force the bot out or shrink the trade. On the third Friday, when options expire, TQQQ trades get smaller."},
+              {"name": "Big tech together", "role": "How many of the largest tech stocks agree. It is written down. It does not vote."},
+              {"name": "The hourly note", "role": "Its lean and its confidence change size. They do not open a trade on their own."}
             ]
           }
         ]
       },
       "rules": [
         {
-          "name": "Entry threshold",
+          "name": "Score needed to enter",
           "status": "pending",
           "status_label": "Pending weekly review",
           "lines": [
-            "Regular session: |score| at least 0.28. Positive is TQQQ. Negative is SQQQ.",
-            "Premarket stays at 0.35.",
-            "SQQQ also needs a downtrend on the slow filter, and the core sleeve flat."
+            "After the open, a new trade needs a score of at least 0.28. Positive is TQQQ. Negative is SQQQ. Before the open, that bar stays at 0.35.",
+            "SQQQ also needs the long-term trend to be down, and the long-term mode to be in cash."
           ]
         },
         {
-          "name": "Entry confirmation",
+          "name": "Wait for confirmation",
           "status": "live",
           "status_label": "Live",
           "lines": [
-            "The score from 10–30 minutes earlier must point the same way by at least 0.05.",
-            "If that earlier score is missing, there is no new entry.",
-            "This gates new regular-session entries. Add-ons, exits, stops, and premarket do not use it."
+            "A new trade after the open has to agree with a score from 10–30 minutes earlier, by at least 0.05 in the same direction.",
+            "If that earlier score is missing, there is no new trade. Adding to a winner, exits, loss limits, and premarket trades do not wait for this."
           ]
         },
         {
-          "name": "90-minute opening gap block",
+          "name": "Sit out large opening gaps",
           "status": "live",
           "status_label": "Live",
           "lines": [
-            "In the first 90 minutes of the regular session, do not open a new trade against a QQQ opening gap of 1% or more.",
-            "No SQQQ into a gap up of that size. No TQQQ into a gap down of that size.",
-            "Holds, add-ons, exits, and premarket are unchanged."
+            "In the first 90 minutes after the open, the bot will not start a new trade against a gap of 1% or more in the Nasdaq-100 fund.",
+            "No SQQQ if that gap is up. No TQQQ if that gap is down. Trades it already holds, add-ons, exits, and premarket orders are left alone."
           ]
         },
         {
-          "name": "90-minute late-day entry cutoff",
+          "name": "No new trades late in the day",
           "status": "watch",
           "status_label": "Watch",
           "lines": [
-            "No new entries and no add-ons after 2:30 pm ET (12:30 pm MT).",
-            "That is 90 minutes before the 4:00 pm close.",
-            "Stops, trims, exits, and the flatten still run."
+            "No new trades and no add-ons after 2:30 pm ET (12:30 pm MT).",
+            "That is 90 minutes before the 4:00 pm close. Loss limits, partial sales, exits, and the end-of-day close still run."
           ]
         },
         {
-          "name": "Exit hold band",
+          "name": "Do not exit on a small flip",
           "status": "watch",
           "status_label": "Watch",
           "lines": [
-            "A long exits when the score falls to −0.20 or below.",
-            "A short exits when the score rises to +0.20 or above.",
-            "The old line was ±0.10. The wider band is there to cut whipsaw exits."
+            "A TQQQ trade is closed when the score falls to −0.20 or below. An SQQQ trade is closed when the score rises to +0.20 or above.",
+            "The old line was ±0.10. The wider gap is there so a small wiggle does not kick the bot out."
           ]
         },
         {
-          "name": "Winner-confirmed scaling",
+          "name": "Add to confirmed winners",
           "status": "watch",
           "status_label": "Watch",
           "lines": [
-            "Only a position the bot already holds.",
-            "It is up at least 2.0%, and |score| is still at least 0.40.",
-            "The target may scale up to 85% of the 95% tactical cap."
+            "Only a position the bot already holds, and only when it is up at least 2.0% and the score is still at least 0.40 in that same direction.",
+            "The add can take the position up to 85% of the 95% day-trading cap."
           ]
         },
         {
-          "name": "Stop, sell-stop, and cooldown",
+          "name": "Loss limit and a pause",
           "status": "live",
           "status_label": "Live",
           "lines": [
-            "The stop is at least 1.5%, and wider when the expected 15-minute move is larger.",
-            "A broker sell-stop sits under the open position.",
-            "After a stop, the next entry waits 30 minutes."
+            "The loss limit is at least 1.5%, and wider when the next 15 minutes are expected to move more. A sell order sits at the broker under the open position, so the exit does not wait for the next check.",
+            "After that sale, the next new trade waits 30 minutes."
           ]
         },
         {
-          "name": "Take-profit trim",
+          "name": "Sell half on a big gain",
           "status": "live",
           "status_label": "Live",
           "lines": [
-            "At twice the stop, sell half. With a 1.5% stop, that is 3%.",
-            "The trim fires once per position.",
-            "The rest follows the stop and the exit. An add-on does not re-arm the trim."
+            "Once a trade is up by twice the loss limit, sell half. With a 1.5% limit, that is a 3% gain. This can happen only once per position.",
+            "What remains follows the loss limit and the exit rule. Adding more shares does not set up another half sale."
           ]
         },
         {
-          "name": "End-of-day flatten",
+          "name": "Out before the close",
           "status": "live",
           "status_label": "Live",
           "lines": [
-            "SQQQ is out by 3:50 pm ET and does not stay overnight.",
-            "Tactical TQQQ is flattened too while Core Rule D is off."
+            "SQQQ is sold by 3:50 pm ET and does not stay overnight.",
+            "Day-trade TQQQ is sold too, while the long-term mode is off."
           ]
         },
         {
-          "name": "Premarket",
+          "name": "Before the open",
           "status": "live",
           "status_label": "Live",
           "lines": [
-            "From 7:00 am ET until the open. The core sleeve does not change.",
-            "Limit orders only, for 1 whole share, or 2 when conviction is high.",
-            "The entry threshold stays at 0.35."
+            "From 7:00 am ET until the open. The long-term mode does not change in this window.",
+            "Limit orders only, for 1 whole share, or 2 when the read is strong. The bar to enter stays at 0.35."
           ]
         }
       ],
       "risks": [
-        {"name": "Symbols", "detail": "TQQQ or SQQQ only. A check in front of the broker refuses options, crypto, and every other symbol."},
-        {"name": "No extra capital", "detail": "The account is not topped up, and it does not borrow."},
-        {"name": "Tactical cap", "detail": "No tactical position larger than 95% of the account."},
-        {"name": "Core cap", "detail": "If Core Rule D were on, it would hold at most 80% in TQQQ, and never SQQQ."},
-        {"name": "Three losses", "detail": "After three losing round trips, no new trade that day."},
-        {"name": "Heat", "detail": "Size comes down when volatility is elevated, into a high-impact event, and when the hourly brief disagrees."}
+        {"name": "Only two funds", "detail": "TQQQ or SQQQ only. A check in front of the broker refuses options, crypto, and every other symbol."},
+        {"name": "No extra money", "detail": "The account is not topped up, and it does not borrow."},
+        {"name": "Day-trading cap", "detail": "No day trade larger than 95% of the account."},
+        {"name": "Long-term cap", "detail": "If the long-term mode were on, it would hold at most 80% in TQQQ, and never SQQQ."},
+        {"name": "Three losses", "detail": "After three losing trades that have been closed, no new trade that day."},
+        {"name": "Smaller when it is wild", "detail": "Size comes down when prices are swinging hard, ahead of a major scheduled event, and when the hourly note disagrees."}
       ]
     },
     "backtesting": {
-      "title": "Backtesting",
-      "nav": "Backtesting",
+      "title": "How changes are tested",
+      "nav": "How it is tested",
       "last_updated": "2026-12-17",
-      "summary": "The same decision engine as the live loop, replayed on an append-only archive. The Dec 17 rules together are reported at +16.33%, with a max drawdown of −3.03%. Those three rules are still on watch. A replay is not a promise about the next session.",
+      "summary": "Before a change risks real money, past market days are replayed with the same decisions the live bot makes. The replay charges realistic trading costs and checks rising, falling, and sideways markets. A change has to pass clearly before it goes live. The Dec 17 rules together are reported at +16.33%, and the worst drop along the way is 3.03%. Three of those rules are still being watched. A replay is not a promise about the next day.",
       "archive": {
-        "detail": "Bars are appended and not rewritten, so a replay only sees what was known at the time.",
+        "detail": "Saved prices are only added, never rewritten, so a replay sees only what was known that day.",
         "sessions_15m": 76,
         "sessions_daily": 769
       },
       "slippage_bp": [3, 7, 10, 15],
-      "regimes": ["Up trend", "Down trend", "Chop"],
+      "regimes": ["Rising markets", "Falling markets", "Sideways markets"],
       "methods": [
-        {"name": "Full-sequence replay", "detail": "The archived tape runs through the same decision engine the live loop uses."},
-        {"name": "Live-window replay", "detail": "The same engine, on the window the live book has actually traded."},
-        {"name": "Regime split", "detail": "Results are broken out for an up trend, a down trend, and chop."}
+        {"name": "Replay the saved days", "detail": "Archived prices run through the same decisions the live bot uses."},
+        {"name": "Replay the live window", "detail": "The same decisions, limited to the days this account has actually traded."},
+        {"name": "Split by market type", "detail": "Results are broken out for rising markets, falling markets, and sideways markets."}
       ],
       "evidence": [
-        {"name": "Opening-gap block", "result": "pass", "detail": "+3.88% to +9.34%. Max drawdown −3.31%. Live."},
-        {"name": "Entry confirmation", "result": "pass", "detail": "+3.03% to +4.62%. Max drawdown −5.60% to −5.05%. Live."},
-        {"name": "Take-profit trim", "result": "pass", "detail": "59-day replay −3.44% to +0.31%. Live."},
-        {"name": "Slippage sweep", "result": "pass", "detail": "The late-day cutoff stays ahead at 3, 7, 10, and 15 bp."},
-        {"name": "Exit hold band", "result": "watch", "detail": "+10.31% to +10.68%. Max drawdown −3.25% to −3.03%."},
-        {"name": "Winner scaling", "result": "watch", "detail": "+10.68% to +16.01% on its own."},
-        {"name": "Threshold 0.28", "result": "watch", "detail": "+5.41% to +8.07%. Pending weekly review."},
-        {"name": "Combined book", "result": "watch", "detail": "+16.33%. Max drawdown −3.03%."}
+        {"name": "Sit out large opening gaps", "result": "pass", "detail": "Replay moved from +3.88% to +9.34%. Worst drop 3.31%. This rule is live."},
+        {"name": "Wait for confirmation", "result": "pass", "detail": "Replay moved from +3.03% to +4.62%. Worst drop improved from 5.60% to 5.05%. Live."},
+        {"name": "Sell half once", "result": "pass", "detail": "On a 59-day replay, −3.44% became +0.31%. Live."},
+        {"name": "Extra trading cost", "result": "pass", "detail": "The late-day cutoff still comes out ahead at every cost level that was tested."},
+        {"name": "Wider exit line", "result": "watch", "detail": "Replay moved from +10.31% to +10.68%. Worst drop from 3.25% to 3.03%."},
+        {"name": "Adding to winners", "result": "watch", "detail": "On its own, the replay moved from +10.68% to +16.01%."},
+        {"name": "Lower bar at 0.28", "result": "watch", "detail": "Replay moved from +5.41% to +8.07%. Waiting on the weekly review."},
+        {"name": "Dec 17 rules together", "result": "watch", "detail": "Reported at +16.33%. Worst drop 3.03%."}
       ],
       "gaps": [
-        {"name": "Holdout and walk-forward", "detail": "The published replays are not a held-out window, and they are not a walk-forward."},
-        {"name": "Intrabar stops and next-open fills", "detail": "Stops and fills are not yet modeled inside the bar, or at the next open."},
-        {"name": "Multi-year minute history", "detail": "The archive is 76 fifteen-minute sessions and 769 daily sessions, not a multi-year minute tape."}
+        {"name": "Days the rules never saw", "detail": "The published replays are not a later stretch of days the rules never saw, and they do not step forward through time and re-fit."},
+        {"name": "Fills inside one price bar", "detail": "Stops and fills are not yet modeled in the middle of a price bar, or at the next morning's open."},
+        {"name": "A longer minute-by-minute history", "detail": "The archive is 76 days of 15-minute prices and 769 daily sessions, not years of minute-by-minute prices."}
       ]
     },
     "runtime": {
-      "title": "How it runs",
-      "nav": "How it runs",
+      "title": "The daily rhythm",
+      "nav": "Daily rhythm",
       "last_updated": "2026-12-17",
-      "summary": "Three clocks. The order path is the 5-minute loop, from 7:00 am to 4:00 pm ET.",
+      "summary": "On a market day the bot checks every 5 minutes from 7:00 am to 4:00 pm ET. Each check runs in the same order: stops, prices, news, a score, safety checks, then the trade. An hourly note and a review after the close sit beside that.",
       "loops": [
         {
           "name": "Every 5 minutes",
           "window": "7:00 am–4:00 pm ET",
-          "note": "Before 9:30 am ET the premarket rules apply. The loop does not change.",
+          "note": "Before 9:30 am ET the premarket rules apply. The check itself does not change.",
           "primary": true,
           "steps": [
-            {"name": "Stop check", "detail": "If a position is through its stop, that exit happens before anything else."},
-            {"name": "Broker snapshot & quote pull", "detail": "Read the broker snapshot and live quotes, including the QQQ straddle for the implied move."},
-            {"name": "Market, macro & news ingest", "detail": "Take in bars, futures, breadth, volatility, yields, the calendar, and headlines since the last pass."},
-            {"name": "Signal engine", "detail": "Build the score. Core Rule D and the tactical sleeve each say what they would hold."},
-            {"name": "Safety check & broker preview", "detail": "Refuse anything other than TQQQ or SQQQ, then preview the order."},
-            {"name": "Execution", "detail": "Send the order only when the score, the clock, and the risk limits agree."},
-            {"name": "Logging & broker sell-stop", "detail": "Write the decision down, and place or refresh the broker sell-stop under an open position."}
+            {"name": "Check stops", "detail": "If a position has hit its loss limit, that sale happens before anything else."},
+            {"name": "Read prices and the account", "detail": "Read what the account is holding, and pull live stock and options prices."},
+            {"name": "Gather the market and the news", "detail": "Take in recent prices, futures, whether big tech is moving together, fear gauges, interest rates, the calendar, and headlines since the last check."},
+            {"name": "Score the setup", "detail": "Turn those reads into one score. Each mode says what it would hold."},
+            {"name": "Run the safety checks", "detail": "Refuse anything other than TQQQ or SQQQ, then preview the order."},
+            {"name": "Place the trade and the protective stop", "detail": "Send the order only when the score, the clock, and the risk limits agree. Write the decision down, and place or refresh a sell order under an open position."}
           ]
         },
         {
-          "name": "About once an hour",
-          "window": "While the trading loop is running",
+          "name": "Once an hour",
+          "window": "While the 5-minute check is running",
           "note": "",
           "primary": false,
           "steps": [
-            {"name": "Read the wires", "detail": "Financial RSS, X, and the economic and earnings calendars."},
-            {"name": "Write the brief", "detail": "One note: a bias, and a confidence."},
-            {"name": "Hand it to size", "detail": "Later passes use that note when they size a trade. They still require the score."}
+            {"name": "Read the news", "detail": "Financial headlines, posts on X, and the economic and earnings calendars."},
+            {"name": "Write the note", "detail": "One short note: a lean, and how confident it is."},
+            {"name": "Use it for size", "detail": "Later checks use that note when they choose how large a trade is. They still need the score."}
           ]
         },
         {
@@ -300,9 +304,9 @@
           "note": "",
           "primary": false,
           "steps": [
-            {"name": "Flatten", "detail": "Be out by the close. SQQQ does not stay overnight."},
-            {"name": "Archive the session", "detail": "Append the day's bars. Leave older bars as they were."},
-            {"name": "Update this page", "detail": "If a signal, rule, data source, or backtest tool changed, edit data/system.json."}
+            {"name": "Close the day trades", "detail": "Be out by the close. SQQQ does not stay overnight."},
+            {"name": "Save the day", "detail": "Add today's prices to the archive. Leave older days as they were."},
+            {"name": "Update the notes", "detail": "If a rule, a data source, or a test changed, this page and the technical notes are updated together."}
           ]
         }
       ]
@@ -311,52 +315,52 @@
   "changelog": [
     {
       "date": "2026-12-17",
-      "title": "Winner-confirmed scaling",
+      "title": "Can add to a winner",
       "status": "watch",
       "status_label": "Watch",
-      "detail": "Scale up to 85% of the tactical cap when a held position is up at least 2.0% and |score| is at least 0.40. Backtest +10.68% to +16.01% on its own, +16.33% combined with the late-day cutoff. Max drawdown −3.03%."
+      "detail": "The bot may add to a trade it already holds when that trade is up at least 2.0% and the score is still at least 0.40 in the same direction, up to 85% of the day-trading cap. On its own, a replay moved the result from +10.68% to +16.01%. With the late-day rule, the combined result is +16.33%. The worst drop along the way is 3.03%."
     },
     {
       "date": "2026-12-17",
-      "title": "90-minute late-day entry cutoff",
+      "title": "No new trades after 2:30 pm",
       "status": "watch",
       "status_label": "Watch",
-      "detail": "No new entries or add-ons after 2:30 pm ET (12:30 pm MT). Backtest +10.68% to +11.22% on its own, +16.33% combined. It stays ahead at 3, 7, 10, and 15 bp of slippage."
+      "detail": "No new trades and no add-ons after 2:30 pm ET (12:30 pm MT). On its own, a replay moved the result from +10.68% to +11.22%. Combined with the other Dec 17 rules, +16.33%. It still comes out ahead when the extra trading cost is 0.03%, 0.07%, 0.10%, or 0.15%."
     },
     {
       "date": "2026-12-17",
-      "title": "Wider exit hold band",
+      "title": "A wider line before exiting",
       "status": "watch",
       "status_label": "Watch",
-      "detail": "Widened the score-flip exit from ±0.10 to ±0.20 to cut whipsaw exits. Backtest +10.31% to +10.68%. Max drawdown −3.25% to −3.03%."
+      "detail": "A trade used to close when the score crossed 0.10. The line is now 0.20, so a small move does not kick the bot out. A replay moved the result from +10.31% to +10.68%. The worst drop improved from 3.25% to 3.03%."
     },
     {
       "date": "2026-12-16",
-      "title": "90-minute opening gap block",
+      "title": "Sit out a large opening gap",
       "status": "live",
       "status_label": "Live",
-      "detail": "Block a new regular-session entry against a QQQ opening gap of 1% or more during the first 90 minutes. Backtest +3.88% to +9.34%. Max drawdown −3.31%."
+      "detail": "For the first 90 minutes after the open, the bot will not start a new trade against a gap of 1% or more. A replay moved the result from +3.88% to +9.34%. The worst drop is 3.31%."
     },
     {
       "date": "2026-12-04",
-      "title": "Lower regular-session entry threshold",
+      "title": "A lower bar after the open",
       "status": "pending",
       "status_label": "Pending weekly review",
-      "detail": "Lowered the regular-session entry from 0.35 to 0.28. Premarket stays at 0.35. Backtest +5.41% to +8.07%. Max drawdown −3.65% to −3.31%."
+      "detail": "After the open, the score needed to start a trade dropped from 0.35 to 0.28. Before the open it stays at 0.35. A replay moved the result from +5.41% to +8.07%. The worst drop went from 3.65% to 3.31%. This one is waiting on the weekly review."
     },
     {
       "date": "2026-12-02",
-      "title": "Entry confirmation",
+      "title": "A new trade needs a second look",
       "status": "live",
       "status_label": "Live",
-      "detail": "A new entry needs a same-direction score of at least 0.05 from 10–30 minutes earlier, so a one-bar spike cannot open a trade. Backtest +3.03% to +4.62%. Max drawdown −5.60% to −5.05%."
+      "detail": "A new trade after the open must agree with a score from 10 to 30 minutes earlier, by at least 0.05 in the same direction. One sudden bar cannot open a trade. A replay moved the result from +3.03% to +4.62%. The worst drop improved from 5.60% to 5.05%."
     },
     {
       "date": "2026-11-25",
-      "title": "Single take-profit trim per position",
+      "title": "Sell half a winner only once",
       "status": "live",
       "status_label": "Live",
-      "detail": "The 2× stop half trim can fire only once per position, so a winner is not halved again and again. On a 59-day backtest, −3.44% to +0.31%."
+      "detail": "When a trade is up by twice its loss limit, the bot sells half, and only once, so a winner is not cut again and again. On a 59-day replay, the result moved from −3.44% to +0.31%."
     }
   ]
 }

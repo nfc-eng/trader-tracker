@@ -76,6 +76,31 @@
     return sec;
   }
 
+  function renderHolds(items) {
+    if (!Array.isArray(items) || !items.length) return null;
+    var list = h("ul", "holds");
+    list.setAttribute("aria-label", "What the bot can hold");
+    items.forEach(function (item) {
+      var li = h("li");
+      li.appendChild(el("p", "hold-name", item.name || ""));
+      if (item.detail) li.appendChild(el("p", "hold-detail", item.detail));
+      list.appendChild(li);
+    });
+    return list;
+  }
+
+  function pcts(list) {
+    return list.map(function (n) {
+      return (Number(n) / 100).toFixed(2) + "%";
+    });
+  }
+
+  function costSpan(list) {
+    var parts = pcts(list);
+    if (parts.length < 2) return parts[0] || "";
+    return parts[0].replace("%", "") + "–" + parts[parts.length - 1];
+  }
+
   function renderSources(sec, block) {
     if (!block || !Array.isArray(block.items)) return fault(sec, "Data sources are missing from the system file.");
     var stack = h("div", "stack");
@@ -128,7 +153,7 @@
       sec.appendChild(score);
     }
     if (Array.isArray(block.rules)) {
-      sec.appendChild(el("h3", "subhead", "Rules"));
+      sec.appendChild(el("h3", "subhead", "The rules"));
       var rules = h("div", "stack");
       block.rules.forEach(function (rule) {
         var body = Array.isArray(rule.lines) && rule.lines.length ? lines(rule.lines) : null;
@@ -138,7 +163,7 @@
       sec.appendChild(rules);
     }
     if (Array.isArray(block.risks)) {
-      sec.appendChild(el("h3", "subhead", "Risk limits"));
+      sec.appendChild(el("h3", "subhead", "Hard limits"));
       var risks = h("div", "stack");
       block.risks.forEach(function (risk) {
         risks.appendChild(row(risk.name, risk.detail ? el("p", "prose", risk.detail) : null));
@@ -150,11 +175,12 @@
   function renderBacktest(sec, block) {
     if (!block) return fault(sec, "Backtesting is missing from the system file.");
     var archive = block.archive || {};
+    var costs = Array.isArray(block.slippage_bp) ? block.slippage_bp : [];
     var stats = h("div", "stats");
     [
-      [archive.sessions_15m, "15-minute sessions"],
-      [archive.sessions_daily, "Daily sessions"],
-      [Array.isArray(block.slippage_bp) ? block.slippage_bp.join(" / ") : "", "Slippage, bp"]
+      [archive.sessions_15m, "Days of 15-minute prices"],
+      [archive.sessions_daily, "Days of daily prices"],
+      [costs.length ? costSpan(costs) : "", "Extra cost per trade"]
     ].forEach(function (pair) {
       var cell = h("div");
       var value = pair[0] == null || pair[0] === "" ? "—" : String(pair[0]);
@@ -166,6 +192,9 @@
     if (Array.isArray(block.regimes) && block.regimes.length) {
       sec.appendChild(el("p", "regimes", block.regimes.join(" · ")));
     }
+    if (costs.length) {
+      sec.appendChild(el("p", "sec-sum", "Extra trading cost charged on each replay: " + pcts(costs).join(", ") + "."));
+    }
     if (archive.detail) sec.appendChild(el("p", "sec-sum", archive.detail));
     if (Array.isArray(block.methods)) {
       var methods = h("div", "stack");
@@ -175,7 +204,7 @@
       sec.appendChild(methods);
     }
     if (Array.isArray(block.evidence)) {
-      sec.appendChild(el("h3", "subhead", "Retro evidence"));
+      sec.appendChild(el("h3", "subhead", "What the replays showed"));
       var bar = h("ol", "bar");
       block.evidence.forEach(function (item) {
         var cell = h("li", item.result || "gap");
@@ -187,7 +216,7 @@
       sec.appendChild(bar);
     }
     if (Array.isArray(block.gaps)) {
-      sec.appendChild(el("h3", "subhead", "Still open"));
+      sec.appendChild(el("h3", "subhead", "Still to build"));
       var gaps = h("div", "stack");
       block.gaps.forEach(function (gap) {
         gaps.appendChild(row(gap.name, gap.detail ? el("p", "prose", gap.detail) : null));
@@ -266,6 +295,8 @@
     if (!data || typeof data !== "object") throw new Error("bad file");
     root.appendChild(el("h1", "doc-title", data.title || "System"));
     if (data.summary) root.appendChild(el("p", "lede", data.summary));
+    var holds = renderHolds(data.holds);
+    if (holds) root.appendChild(holds);
     var updated = h("p", "stamp");
     text(updated, "Updated ");
     updated.appendChild(time(data.last_updated));
