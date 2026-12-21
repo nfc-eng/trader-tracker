@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-21",
   "title": "How it trades",
   "summary": "The bot holds TQQQ, SQQQ, or cash. A long-term mode would keep TQQQ for weeks in a calm rising market, and that mode is parked in cash. The mode that is on trades during the day and gets out before the close.",
   "holds": [
@@ -70,7 +70,7 @@
     "signals": {
       "title": "How it decides",
       "nav": "How it decides",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-21",
       "summary": "Two modes. The long-term hold would keep TQQQ for weeks when the market is calm and rising, and it is in cash. Day trading is the mode that is on: it buys TQQQ or SQQQ and is out before the close.",
       "layers": [
         {
@@ -239,8 +239,8 @@
           "status": "watch",
           "status_label": "Watch",
           "lines": [
-            "No new trades and no add-ons after 2:30 pm ET (12:30 pm MT).",
-            "That is 90 minutes before the 4:00 pm close. Loss limits, partial sales, exits, and the end-of-day close still run."
+            "No new trades and no add-ons after 2:15 pm ET (12:15 pm MT).",
+            "That is 105 minutes before the 4:00 pm close. Loss limits, partial sales, exits, and the end-of-day close still run."
           ]
         },
         {
@@ -257,7 +257,7 @@
           "status": "watch",
           "status_label": "Watch",
           "lines": [
-            "Only a position the bot already holds, and only when it is up at least 2.0% and the score is still at least 0.40 in that same direction.",
+            "Only a position the bot already holds, and only when it is up at least 1.5% and the score is still at least 0.40 in that same direction.",
             "The add can take the position up to 85% of the 95% day-trading cap."
           ]
         },
@@ -499,6 +499,13 @@
     }
   },
   "changelog": [
+    {
+      "date": "2026-12-21",
+      "title": "Earlier afternoon cutoff (2:15 pm ET) and winner add-on at +1.5%",
+      "status": "watch",
+      "status_label": "Watch",
+      "detail": "Moved the late-day cutoff for new trades and add-ons 15 minutes earlier to 2:15 pm ET (105 minutes before the close), and lowered the winner add-on trigger from +2.0% to +1.5% unrealized gain (score still >= 0.40, 85% cap). Also fixed a bug so the quiet-first-hour pause blocks SQQQ add-ons symmetrically with TQQQ, and clarified immediate cleanup of fractional remainders after a whole-share stop fills. On the 78-session replay (Sep 1 to Dec 21, 0.07% cost/side), total return moved from +27.04% to +28.96%, Sharpe from 3.32 to 3.47, worst drop stayed at -5.82%, both halves improved (+$0.35 / +$1.58), and it beat the prior rules across all four cost levels (0.03%, 0.07%, 0.10%, 0.15%)."
+    },
     {
       "date": "2026-12-18",
       "title": "Pause after a quiet first hour",
