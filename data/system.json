@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "title": "How it trades",
   "summary": "The bot holds TQQQ, SQQQ, or cash. A long-term mode would keep TQQQ for weeks in a calm rising market, and that mode is parked in cash. The mode that is on trades during the day and gets out before the close.",
   "holds": [
@@ -22,7 +22,7 @@
     "data_sources": {
       "title": "What it watches",
       "nav": "What it watches",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-22",
       "summary": "Eight feeds. The bot reads them, then decides. None of them is a trade by itself.",
       "items": [
         {
@@ -70,7 +70,7 @@
     "signals": {
       "title": "How it decides",
       "nav": "How it decides",
-      "last_updated": "2026-12-21",
+      "last_updated": "2026-12-22",
       "summary": "Two modes. The long-term hold would keep TQQQ for weeks when the market is calm and rising, and it is in cash. Day trading is the mode that is on: it buys TQQQ or SQQQ and is out before the close.",
       "layers": [
         {
@@ -499,6 +499,13 @@
     }
   },
   "changelog": [
+    {
+      "date": "2026-12-22",
+      "title": "Tighter opening gap block (0.75%) and earnings calendar feed fix",
+      "status": "watch",
+      "status_label": "Watch",
+      "detail": "Lowered the 90-minute opening gap block threshold from 1.0% to 0.75% so the bot skips new counter-gap day trades before 11:00 am ET on moderate gaps too. On the 79-session replay (Sep 1 to Dec 22, 0.07% cost/side), total return moved from +26.05% to +27.67%, Sharpe from 3.17 to 3.31, worst drop from -5.77% to -5.82%, win rate from 42.5% to 43.0%, on a flat 0.60%–0.85% plateau that beat the prior rules across all four cost levels (0.03%, 0.07%, 0.10%, 0.15%) and with historical research notes enabled. Also switched the earnings calendar fetcher to a lightweight request header so Nasdaq's API responds cleanly instead of timing out."
+    },
     {
       "date": "2026-12-21",
       "title": "Earlier afternoon cutoff (2:15 pm ET) and winner add-on at +1.5%",
