@@ -12721,6 +12721,573 @@
      "impact": ""
     }
    ]
+  },
+  {
+   "time": "2026-12-21T10:10:47-05:00",
+   "date": "2026-12-21",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 1.0,
+   "price": 39.9281,
+   "notional": 39.93,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "[regular] | eq=$104.53 pos=SQQQ 1.195665 sh (avg $39.926) open_orders=1 open_stops=1 (SQQQ 1 sh @ $39.33) | QQQ=673.44 (673.38/673.42) TQQQ=53.11/53.12 SQQQ=40.01/40.02 -> | ruleD=OFF (BEAR rv20=38.6% nfci=+0.0265) | tac_score=-0.337 (confirmed ref=-0.203, target=SQQQ $47.83;…",
+   "why": "Entering a tactical SQQQ position as QQQ breaks below its 30-minute opening range and VWAP with semiconductors (SMH/SOXX) leading the selloff and a bearish core trend (tactical score -0.34, confirmed from prior run). Setting a 1.5% stop and 3.0% take-profit target",
+   "logged": {
+    "reason": "score -0.337; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.35 (16.8 min old) -> size x1.00 TQQQ / x1.00 SQQQ; TACTICAL entry SQQQ (bear trend + bear intraday): score -0.34",
+    "plain": "Entering a tactical SQQQ position as QQQ breaks below its 30-minute opening range and VWAP with semiconductors (SMH/SOXX) leading the selloff and a bearish core trend (tactical score -0.34, confirmed from prior run). Setting a 1.5% stop and 3.0% take-profit target",
+    "score": -0.337,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.35,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -0.305,
+     "leaders_breadth": 1,
+     "vix9d_vix": 0.891,
+     "trend15m": 0.002,
+     "vwap": -0.007,
+     "orb30": -1,
+     "rsi2_15m": 11.609,
+     "intraday_mom": -0.01
+    },
+    "news": [
+     {
+      "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "time": "2026-12-21T09:52:48-05:00"
+     },
+     {
+      "headline": "Job seekers are tired of hearing your bad advice: It’s ‘oblivious to the realities of the current market’",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/21/job-search-advice-job-seekers-are-tired-of-hiring.html",
+      "time": "2026-12-21T09:15:01-05:00"
+     },
+     {
+      "headline": "Inside Wealth: How wealthy investors use stock-market volatility to save on taxes",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
+      "time": "2026-12-21T09:06:43-05:00"
+     },
+     {
+      "headline": "TRUMP CLAIMS IRAN IS DESPERATE FOR A DEAL, BLAMES DEMOCRATS President Trump claims Iran is losing badly and seeking to surrender or negotiat",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135023411361456386",
+      "time": "2026-12-21T14:43:42.000+0"
+     },
+     {
+      "headline": "Trump on truth social Iran is losing badly and desperate to surrender, or make a deal, and the Democrats have just given them a “Hope Certif",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135020643150438823",
+      "time": "2026-12-21T14:32:42.000+0"
+     },
+     {
+      "headline": "Trump Says Iran Is Desperate To Surrender Or Make A Deal https:/",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135020434903179585",
+      "time": "2026-12-21T14:31:53.000+0"
+     }
+    ]
+   },
+   "n": 177,
+   "news": [
+    {
+     "time": "09:20",
+     "text": "PUTIN LAUNCHES GAZPROM'S KHARASAVEI GAS FIELD IN YAMAL https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:13",
+     "text": "US EXPORTERS SELL 232,000 TONS OF SOYBEAN CAKE, MEAL TO PHILIPPINES https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:10",
+     "text": "NOVAK SAYS RUSSIAN 2026 GAS EXPORTS TO REACH 155BCM https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-21T10:11:13-05:00",
+   "date": "2026-12-21",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.195665,
+   "price": 39.915,
+   "notional": 7.81,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "[regular] | eq=$104.53 pos=SQQQ 1.195665 sh (avg $39.926) open_orders=1 open_stops=1 (SQQQ 1 sh @ $39.33) | QQQ=673.44 (673.38/673.42) TQQQ=53.11/53.12 SQQQ=40.01/40.02 -> | ruleD=OFF (BEAR rv20=38.6% nfci=+0.0265) | tac_score=-0.337 (confirmed ref=-0.203, target=SQQQ $47.83;…",
+   "why": "Entering a tactical SQQQ position as QQQ breaks below its 30-minute opening range and VWAP with semiconductors (SMH/SOXX) leading the selloff and a bearish core trend (tactical score -0.34, confirmed from prior run). Setting a 1.5% stop and 3.0% take-profit target",
+   "logged": {
+    "reason": "score -0.337; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.35 (16.8 min old) -> size x1.00 TQQQ / x1.00 SQQQ; TACTICAL entry SQQQ (bear trend + bear intraday): score -0.34",
+    "plain": "Entering a tactical SQQQ position as QQQ breaks below its 30-minute opening range and VWAP with semiconductors (SMH/SOXX) leading the selloff and a bearish core trend (tactical score -0.34, confirmed from prior run). Setting a 1.5% stop and 3.0% take-profit target",
+    "score": -0.337,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.35,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -0.305,
+     "leaders_breadth": 1,
+     "vix9d_vix": 0.891,
+     "trend15m": 0.002,
+     "vwap": -0.007,
+     "orb30": -1,
+     "rsi2_15m": 11.609,
+     "intraday_mom": -0.01
+    },
+    "news": [
+     {
+      "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "time": "2026-12-21T09:52:48-05:00"
+     },
+     {
+      "headline": "Job seekers are tired of hearing your bad advice: It’s ‘oblivious to the realities of the current market’",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/21/job-search-advice-job-seekers-are-tired-of-hiring.html",
+      "time": "2026-12-21T09:15:01-05:00"
+     },
+     {
+      "headline": "Inside Wealth: How wealthy investors use stock-market volatility to save on taxes",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
+      "time": "2026-12-21T09:06:43-05:00"
+     },
+     {
+      "headline": "TRUMP CLAIMS IRAN IS DESPERATE FOR A DEAL, BLAMES DEMOCRATS President Trump claims Iran is losing badly and seeking to surrender or negotiat",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135023411361456386",
+      "time": "2026-12-21T14:43:42.000+0"
+     },
+     {
+      "headline": "Trump on truth social Iran is losing badly and desperate to surrender, or make a deal, and the Democrats have just given them a “Hope Certif",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135020643150438823",
+      "time": "2026-12-21T14:32:42.000+0"
+     },
+     {
+      "headline": "Trump Says Iran Is Desperate To Surrender Or Make A Deal https:/",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135020434903179585",
+      "time": "2026-12-21T14:31:53.000+0"
+     }
+    ]
+   },
+   "n": 178,
+   "news": [
+    {
+     "time": "09:20",
+     "text": "PUTIN LAUNCHES GAZPROM'S KHARASAVEI GAS FIELD IN YAMAL https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:13",
+     "text": "US EXPORTERS SELL 232,000 TONS OF SOYBEAN CAKE, MEAL TO PHILIPPINES https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:10",
+     "text": "NOVAK SAYS RUSSIAN 2026 GAS EXPORTS TO REACH 155BCM https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-21T10:58:00-05:00",
+   "date": "2026-12-21",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 1.0,
+   "price": 39.34,
+   "notional": 39.34,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "[regular] | eq=$104.53 pos=SQQQ 1.195665 sh (avg $39.926) open_orders=1 open_stops=1 (SQQQ 1 sh @ $39.33) | QQQ=673.44 (673.38/673.42) TQQQ=53.11/53.12 SQQQ=40.01/40.02 -> | ruleD=OFF (BEAR rv20=38.6% nfci=+0.0265) | tac_score=-0.337 (confirmed ref=-0.203, target=SQQQ $47.83;…",
+   "why": "Protective regular-hours sell-stop on 1 share of SQQQ triggered at $39.33 and filled at $39.34 (10:58 ET), capping loss on the tactical SQQQ position entered earlier at $39.92 as Nasdaq bounced",
+   "logged": {
+    "reason": "score +0.026; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.35 (5.1 min old) -> size x1.00 TQQQ / x1.00 SQQQ",
+    "plain": "Protective regular-hours sell-stop on 1 share of SQQQ triggered at $39.33 and filled at $39.34 (10:58 ET), capping loss on the tactical SQQQ position entered earlier at $39.92 as Nasdaq bounced",
+    "score": 0.026,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.35,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -0.084,
+     "leaders_breadth": 1,
+     "vix9d_vix": 0.887,
+     "trend15m": 0.001,
+     "vwap": 0.001,
+     "orb30": 0,
+     "rsi2_15m": 66.528,
+     "intraday_mom": -0.004
+    },
+    "news": [
+     {
+      "headline": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+      "time": "2026-12-21T10:09:00-05:00"
+     },
+     {
+      "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "time": "2026-12-21T10:05:13-05:00"
+     },
+     {
+      "headline": "Inside Wealth: How wealthy investors use stock-market volatility to save on taxes",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
+      "time": "2026-12-21T09:06:43-05:00"
+     },
+     {
+      "headline": "$ANT - ANTHROPIC PLUNGES 11% ON FIRST DAY IN NASDAQ 100 Anthropic shares fell as much as 11% to $138.35 on Monday, potentially marking their",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135037359997554890",
+      "time": "2026-12-21T15:39:08.000+0"
+     },
+     {
+      "headline": "US HOUSE OF REPRESENTATIVES IS SET TO VOTE TODAY ON EXPORT CONTROL LEGISLATION AIMED AT RESTRICTING CHINA'S ACCESS TO SENSITIVE US TECHNOLOG",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135032910772416723",
+      "time": "2026-12-21T15:21:27.000+0"
+     },
+     {
+      "headline": "TRUMP ADMIN WANTS TO PAY SOME PARENTS TO STAY HOME WITH KIDS: AP",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135032888852918755",
+      "time": "2026-12-21T15:21:22.000+0"
+     }
+    ]
+   },
+   "n": 179,
+   "result": {
+    "pnl": -0.59,
+    "pnl_pct": -1.47,
+    "rt": 61
+   },
+   "news": [
+    {
+     "time": "",
+     "text": "**MarketWatch, 2026-12-21T10:33:00-05:00 / DeItaone, 2026-12-21T10:39 ET**: Anthropic down ~10–11% on first day in Nasdaq-100 after >30% 6-day rally — https:/, https:/ — *QQQ impact*: direct QQQ drag",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "**CNBC, 2026-12-21T10:53:48-05:00**: \"Amazon strikes AI shopping deal with Instinct, ending ban on outside agents\" — https:/ — *QQQ impact*: mild positive for AMZN (+1.42%)",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "**Geopolitics (low/mild QQQ impact):**",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-21T12:21:56-05:00",
+   "date": "2026-12-21",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 1.0,
+   "price": 39.88,
+   "notional": 39.88,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "[regular] | step0=OK (SQQQ 0.195665 sh avg 39.92, bid 39.94 vs 1.5% stop 39.32; open_orders=0) | eq=$103.99 pos=SQQQ(1.195665 sh, avg $39.89, broker sell-stop 1 sh @ $39.29 id=, sw-stop on 0.195665 sh remainder) | QQQ=673.86 (673.86/673.87) TQQQ=53.22/53.23 SQQQ=39.94/39.95 (post-fill) |…",
+   "why": "Adding 1 share of SQQQ (limit $39.95) in the tactical sleeve as the intraday score fell to -0.34, with QQQ breaking below VWAP (-0.29%), negative intraday momentum (-0.90%), semiconductor weakness (SMH -2.1%, SOXX -2.7%), and the 10-year yield above 5%",
+   "logged": {
+    "reason": "score -0.339; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.35 (12.3 min old) -> size x1.00 TQQQ / x1.00 SQQQ",
+    "plain": "Adding 1 share of SQQQ (limit $39.95) in the tactical sleeve as the intraday score fell to -0.34, with QQQ breaking below VWAP (-0.29%), negative intraday momentum (-0.90%), semiconductor weakness (SMH -2.1%, SOXX -2.7%), and the 10-year yield above 5%",
+    "score": -0.339,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.35,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -0.325,
+     "leaders_breadth": 0.875,
+     "vix9d_vix": 0.877,
+     "trend15m": -0.0,
+     "vwap": -0.003,
+     "orb30": 0,
+     "rsi2_15m": 20.485,
+     "intraday_mom": -0.009
+    },
+    "news": [
+     {
+      "headline": "HOUSE HAS NOT YET PASSED AI CHIP EXPORT CONTROLS BILL",
+      "source": "FirstSquawk (X)",
+      "url": "https://x.com/FirstSquawk/status/2135054023749497002",
+      "time": "2026-12-21T11:45:21-05:00"
+     },
+     {
+      "headline": "10-year Treasury retakes 5%. Here's why it's rising before the holidays",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "time": "2026-12-21T11:55:44-05:00"
+     },
+     {
+      "headline": "Wall Street rises as megacaps extend rally, offset chip weakness",
+      "source": "Reuters via Kitco",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-21/wall-street-rises-megacaps-extend-rally-offset-chip-weakness",
+      "time": "2026-12-21T11:19:00-05:00"
+     },
+     {
+      "headline": "US House to vote on sweeping chips export-control legislation",
+      "source": "Reuters via Investing.com",
+      "url": "",
+      "time": "2026-12-21T11:24:00-05:00"
+     },
+     {
+      "headline": "Anthropic's stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85",
+      "time": "2026-12-21T10:33:00-05:00"
+     },
+     {
+      "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "time": "2026-12-21T10:53:48-05:00"
+     }
+    ]
+   },
+   "n": 180,
+   "news": [
+    {
+     "time": "",
+     "text": "**MarketWatch, 2026-12-21T10:33:00-05:00 / DeItaone, 2026-12-21T10:39 ET**: Anthropic down ~10–11% on first day in Nasdaq-100 after >30% 6-day rally — https:/, https:/ — *QQQ impact*: direct QQQ drag",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "**CNBC, 2026-12-21T10:53:48-05:00**: \"Amazon strikes AI shopping deal with Instinct, ending ban on outside agents\" — https:/ — *QQQ impact*: mild positive for AMZN (+1.42%)",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "",
+     "text": "**Geopolitics (low/mild QQQ impact):**",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-21T15:46:43-05:00",
+   "date": "2026-12-21",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 1.0,
+   "price": 39.52,
+   "notional": 39.52,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "2. Leg 1: SELL 1 SQQQ limit $39.52 (gfd, regular_hours) — APPROVED, order `` filled @ $39.52 ($39.52), recorded",
+   "why": "Flattening tactical SQQQ on the 3:45 PM ET end-of-day run because SQQQ is never held overnight and core rule D is OFF (QQQ bear trend, high 20-day vol, NFCI above average)",
+   "logged": {
+    "reason": "score -0.106; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias +0 conf 0.35 (48.0 min old) -> size x1.00 TQQQ / x1.00 SQQQ; SQQQ must be flat by 3:50 PM ET — never overnight",
+    "plain": "Flattening tactical SQQQ on the 3:45 PM ET end-of-day run because SQQQ is never held overnight and core rule D is OFF (QQQ bear trend, high 20-day vol, NFCI above average)",
+    "score": -0.106,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.35,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -0.05,
+     "leaders_breadth": 0.875,
+     "vix9d_vix": 0.878,
+     "trend15m": 0.001,
+     "vwap": 0.0,
+     "orb30": 0,
+     "rsi2_15m": 33.302,
+     "intraday_mom": -0.005
+    },
+    "news": [
+     {
+      "headline": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "time": "2026-12-21T14:56:26-05:00"
+     },
+     {
+      "headline": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+      "time": "2026-12-21T14:31:01-05:00"
+     },
+     {
+      "headline": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "time": "2026-12-21T14:17:13-05:00"
+     },
+     {
+      "headline": "TRUMP PRAISES UBER CEO DARA KHOSROWSHAHI, JOKING THAT HE MAY USE UBER INSTEAD OF THE SECRET SERVICE",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135101946826780926",
+      "time": "2026-12-21T19:55:47.000+0"
+     },
+     {
+      "headline": "ISRAEL PM EXPECTED TO ASK TRUMP NOT TO HALT AID, SEEK EXTENSION - N12",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135091287418437927",
+      "time": "2026-12-21T19:13:25.000+0"
+     },
+     {
+      "headline": "US SENATOR CHUCK SCHUMER JOINS ELIZABETH WARREN IN RAISING ANTITRUST CONCERNS OVER NVIDIA'S DEAL WITH HUGGING FACE. US EDUCATION DEPARTMENT",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135090585346470340",
+      "time": "2026-12-21T19:10:38.000+0"
+     }
+    ]
+   },
+   "n": 181,
+   "result": {
+    "pnl": -0.44,
+    "pnl_pct": -0.92,
+    "rt": 62
+   },
+   "news": [
+    {
+     "time": "14:10",
+     "text": "US SENATOR CHUCK SCHUMER JOINS ELIZABETH WARREN IN RAISING ANTITRUST CONCERNS OVER NVIDIA'S DEAL WITH HUGGING FACE. US EDUCATION DEPARTMENT APPROVES WAIVERS FOR SOUTH DAK https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:09",
+     "text": "SPACEX SAYS IT DISTRIBUTED ONE CLASS A SHARE TO EACH OF THE 9.2 MILLION TRUMP ACCOUNTS FOR AMERICAN CHILDREN AS OF DECEMBER 17. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "13:55",
+     "text": "Israel PM Expected To Ask Trump Not To Halt Aid, Seek Extension - N12 https:/ https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-21T15:47:06-05:00",
+   "date": "2026-12-21",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 0.195665,
+   "price": 39.515,
+   "notional": 7.73,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "3. Leg 2: SELL 0.195665 SQQQ market (gfd, regular_hours) — APPROVED, order `` filled @ $39.515 ($7.73), recorded",
+   "why": "Flattening tactical SQQQ on the 3:45 PM ET end-of-day run because SQQQ is never held overnight and core rule D is OFF (QQQ bear trend, high 20-day vol, NFCI above average)",
+   "logged": {
+    "reason": "score -0.106; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias +0 conf 0.35 (48.0 min old) -> size x1.00 TQQQ / x1.00 SQQQ; SQQQ must be flat by 3:50 PM ET — never overnight",
+    "plain": "Flattening tactical SQQQ on the 3:45 PM ET end-of-day run because SQQQ is never held overnight and core rule D is OFF (QQQ bear trend, high 20-day vol, NFCI above average)",
+    "score": -0.106,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.35,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -0.05,
+     "leaders_breadth": 0.875,
+     "vix9d_vix": 0.878,
+     "trend15m": 0.001,
+     "vwap": 0.0,
+     "orb30": 0,
+     "rsi2_15m": 33.302,
+     "intraday_mom": -0.005
+    },
+    "news": [
+     {
+      "headline": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "time": "2026-12-21T14:56:26-05:00"
+     },
+     {
+      "headline": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+      "time": "2026-12-21T14:31:01-05:00"
+     },
+     {
+      "headline": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "time": "2026-12-21T14:17:13-05:00"
+     },
+     {
+      "headline": "TRUMP PRAISES UBER CEO DARA KHOSROWSHAHI, JOKING THAT HE MAY USE UBER INSTEAD OF THE SECRET SERVICE",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135101946826780926",
+      "time": "2026-12-21T19:55:47.000+0"
+     },
+     {
+      "headline": "ISRAEL PM EXPECTED TO ASK TRUMP NOT TO HALT AID, SEEK EXTENSION - N12",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135091287418437927",
+      "time": "2026-12-21T19:13:25.000+0"
+     },
+     {
+      "headline": "US SENATOR CHUCK SCHUMER JOINS ELIZABETH WARREN IN RAISING ANTITRUST CONCERNS OVER NVIDIA'S DEAL WITH HUGGING FACE. US EDUCATION DEPARTMENT",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135090585346470340",
+      "time": "2026-12-21T19:10:38.000+0"
+     }
+    ]
+   },
+   "n": 182,
+   "result": {
+    "pnl": -0.44,
+    "pnl_pct": -0.92,
+    "rt": 62
+   },
+   "news": [
+    {
+     "time": "14:10",
+     "text": "US SENATOR CHUCK SCHUMER JOINS ELIZABETH WARREN IN RAISING ANTITRUST CONCERNS OVER NVIDIA'S DEAL WITH HUGGING FACE. US EDUCATION DEPARTMENT APPROVES WAIVERS FOR SOUTH DAK https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:09",
+     "text": "SPACEX SAYS IT DISTRIBUTED ONE CLASS A SHARE TO EACH OF THE 9.2 MILLION TRUMP ACCOUNTS FOR AMERICAN CHILDREN AS OF DECEMBER 17. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "13:55",
+     "text": "Israel PM Expected To Ask Trump Not To Halt Aid, Seek Extension - N12 https:/ https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
   }
  ],
  "round_trips": [
@@ -14056,6 +14623,50 @@
    "date": "2026-12-18",
    "entry_why": "Bought 1 TQQQ share premarket as the engine score rose to +0.42 with Nasdaq futures up about 1.1% and semiconductors strong; the Retail Sales report at 8:30 ET may briefly flatten it",
    "exit_why": "End-of-day flatten of tactical TQQQ ahead of the weekend close with Rule D OFF (bear trend, 20-day realized vol 44.2%, NFCI above 13-week average), locking in today's intraday gain"
+  },
+  {
+   "symbol": "SQQQ",
+   "entry_time": "2026-12-21T10:10:47-05:00",
+   "exit_time": "2026-12-21T10:58:00-05:00",
+   "shares": 1.0,
+   "cost": 39.93,
+   "proceeds": 39.34,
+   "entry_n": [
+    177
+   ],
+   "exit_n": [
+    179
+   ],
+   "id": 61,
+   "pnl": -0.59,
+   "pnl_pct": -1.47,
+   "hold_min": 47,
+   "date": "2026-12-21",
+   "entry_why": "Entering a tactical SQQQ position as QQQ breaks below its 30-minute opening range and VWAP with semiconductors (SMH/SOXX) leading the selloff and a bearish core trend (tactical score -0.34, confirmed from prior run). Setting a 1.5% stop and 3.0% take-profit target",
+   "exit_why": "Protective regular-hours sell-stop on 1 share of SQQQ triggered at $39.33 and filled at $39.34 (10:58 ET), capping loss on the tactical SQQQ position entered earlier at $39.92 as Nasdaq bounced"
+  },
+  {
+   "symbol": "SQQQ",
+   "entry_time": "2026-12-21T10:11:13-05:00",
+   "exit_time": "2026-12-21T15:46:43-05:00",
+   "shares": 1.195665,
+   "cost": 47.69,
+   "proceeds": 47.25,
+   "entry_n": [
+    178,
+    180
+   ],
+   "exit_n": [
+    181,
+    182
+   ],
+   "id": 62,
+   "pnl": -0.44,
+   "pnl_pct": -0.92,
+   "hold_min": 336,
+   "date": "2026-12-21",
+   "entry_why": "Entering a tactical SQQQ position as QQQ breaks below its 30-minute opening range and VWAP with semiconductors (SMH/SOXX) leading the selloff and a bearish core trend (tactical score -0.34, confirmed from prior run). Setting a 1.5% stop and 3.0% take-profit target",
+   "exit_why": "Flattening tactical SQQQ on the 3:45 PM ET end-of-day run because SQQQ is never held overnight and core rule D is OFF (QQQ bear trend, high 20-day vol, NFCI above average)"
   }
  ],
  "open_positions": [
@@ -27548,6 +28159,920 @@
      "source": "",
      "impact": "",
      "seen": 893
+    }
+   ]
+  },
+  "2026-12-21": {
+   "bot": [
+    {
+     "time": "05:29",
+     "text": "Higher yields are only half the story. Why bond pros see more upside in 2027 (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 352
+    },
+    {
+     "time": "03:28",
+     "text": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 352
+    },
+    {
+     "time": "22:38",
+     "text": "Nvidia customer Megaspeed could face further action in Singapore (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 352
+    },
+    {
+     "time": "18:45",
+     "text": "Ignore death crosses and other nonsense — signs of market resilience are everywhere (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 352
+    },
+    {
+     "time": "15:06",
+     "text": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 352
+    },
+    {
+     "time": "14:30",
+     "text": "Anthropic to block Claude from being used to pretrain new AI models (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 352
+    },
+    {
+     "time": "05:41",
+     "text": "ANTHROPIC SHARES DOWN 2% PREMARKET; CO SET TO BEGIN TRADING AS PART OF THE NASDAQ 100 INDEX https:/",
+     "source": "",
+     "impact": "",
+     "seen": 352
+    },
+    {
+     "time": "05:35",
+     "text": "FRANCE'S LISNARD MAY TIE MÉLENCHON IN ELECTION 1ST ROUND - POLL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 352
+    },
+    {
+     "time": "05:28",
+     "text": "ISRAEL'S EISENKOT PLACES CALL TO EGYPT'S SISI, EGYPTIAN PRESIDENCY SAYS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 352
+    },
+    {
+     "time": "05:28",
+     "text": "ECB SAYS BANKS TOOK OUT EU119.0 MILLION AT MARGINAL RATE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 352
+    },
+    {
+     "time": "05:28",
+     "text": "BANKS PARKED EU1.8 TRILLION WITH ECB OVERNIGHT, ECB SAYS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 352
+    },
+    {
+     "time": "05:24",
+     "text": "TRUMP’S CABINET DIGESTS LUTNICK’S FINGER-POINTING – SEMAFOR https:/",
+     "source": "",
+     "impact": "",
+     "seen": 352
+    },
+    {
+     "time": "05:13",
+     "text": "US AMBASSADOR WHITE EXPRESSES DISAPPOINTMENT OVER REPORTED DELAY IN F-35 PURCHASE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 352
+    },
+    {
+     "time": "05:13",
+     "text": "Trump’s Cabinet Digests Lutnick’s Finger-Pointing – @semafor https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 352
+    },
+    {
+     "time": "05:03",
+     "text": "X-ENERGY, AMAZON AND VISTRA REPORT PLANS FOR A 1 GW ADVANCED SMALL MODULAR REACTOR PROJECT IN PENNSYLVANIA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 352
+    },
+    {
+     "time": "05:02",
+     "text": "PAKISTAN'S PRIME MINISTER ARRIVES IN OMAN FOR TWO-DAY VISIT, ONA REPORTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 352
+    },
+    {
+     "time": "04:56",
+     "text": "HADDAD SAYS FRANCE AIMS TO REACH AN EU BUDGET AGREEMENT IN JANUARY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 352
+    },
+    {
+     "time": "05:55",
+     "text": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 418
+    },
+    {
+     "time": "06:50",
+     "text": "ECB's Pereira: Inflation Has Risen More Than Expected, Although Second-round Effects Remain Contained https:/",
+     "source": "",
+     "impact": "",
+     "seen": 418
+    },
+    {
+     "time": "06:49",
+     "text": "UNKNOWN PROJECTILE STRUCK TANKER OFF OMAN ON DEC 21, CREW SAFE - UKMTO https:/",
+     "source": "",
+     "impact": "",
+     "seen": 418
+    },
+    {
+     "time": "06:49",
+     "text": "GOLDMAN SACHS SEES UPSIDE RISK FOR OIL AFTER $30 PRICE CRASH https:/",
+     "source": "",
+     "impact": "",
+     "seen": 418
+    },
+    {
+     "time": "06:48",
+     "text": "#OOTT https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 418
+    },
+    {
+     "time": "06:46",
+     "text": "ALPHABET SHARES EXTEND GAINS TO HIT SESSION HIGH OF 4.1% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 418
+    },
+    {
+     "time": "06:43",
+     "text": "OMAN ENTERS THE GULF’S RACE TO LURE HEDGE FUNDS AND GOLDMAN, JPMORGAN AND UBS DEEPEN THEIR UAE WEALTH PUSH https:/",
+     "source": "",
+     "impact": "",
+     "seen": 418
+    },
+    {
+     "time": "06:36",
+     "text": "RUSSIA HOPES TRILAT. UKRAINE TALKS CONTINUE AFTER HOLIDAYS:TASS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 418
+    },
+    {
+     "time": "06:24",
+     "text": "EU TALKS ON ‘MADE IN EUROPE’ RULES AND CAR EMISSIONS COLLAPSE - FT https:/",
+     "source": "FT",
+     "impact": "",
+     "seen": 418
+    },
+    {
+     "time": "06:12",
+     "text": "DUPONT WILL BE BUYING NELIPAK HEALTHCARE PACKAGING FOR $1.625 BILLION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 418
+    },
+    {
+     "time": "06:07",
+     "text": "RUSSIA IS READY TO TAKE PART IN INVESTIGATION INTO EXPLOSION NEAR BELGRADE - RIA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 418
+    },
+    {
+     "time": "06:01",
+     "text": "IRAN'S IRGC SAYS IT WILL SOON BREAK US NAVAL BLOCKADE: FARS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 418
+    },
+    {
+     "time": "06:01",
+     "text": "UK CBI Retailing Reported Sales Dec: -16 (prev 9) - CBI Total Dist. Reported Sales: -20 (prev -14) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 418
+    },
+    {
+     "time": "07:39",
+     "text": "CAPITAL ONE NEARS DEAL FOR VEHICLE-SHOPPING SITE – WSJ https:/",
+     "source": "WSJ",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "07:36",
+     "text": "TRANE TECHNOLOGIES TO BUY BALTIMORE AIRCOIL COMPANY FOR $6.75B https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "07:26",
+     "text": "ISRAELI DEFENSE MINISTER: NETANYAHU IS LEADING ISRAEL TOWARD CIVIL WAR https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "07:22",
+     "text": "CHINA HOPES PRIVATE FIRMS WILL MAKE EFFORT IN STABILIZING JOBS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "07:14",
+     "text": "USD/JPY ONE-MONTH VOLATILITY HITS 6.14%, LOWEST SINCE JULY 30 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "07:12",
+     "text": "100-HOUR WORKWEEKS AND A $263B GAMBLE. INSIDE ORACLE'S AI BLITZ – BIZ INSIDER https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "07:11",
+     "text": "$ORCL | 100-Hour Workweeks And A $263B Gamble. Inside Oracle's AI Blitz – Biz Insider https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "07:11",
+     "text": "STICKY CORE PCE INFLATION AND RISING INFLATION BREADTH WILL STRENGTHEN THE FED'S HAWKISH OFFICIALS' DETERMINATION. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "06:59",
+     "text": "US Bank Regulators Shelve Long-Awaited Liquidity Rules, Sources Say – @Reuters https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "08:53",
+     "text": "Jim Cramer's top 10 things to watch in the stock market Monday (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 537
+    },
+    {
+     "time": "08:00",
+     "text": "How wealthy investors use stock-market volatility to save on taxes (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 537
+    },
+    {
+     "time": "03:41",
+     "text": "Treasury yields hold steady as holiday-shortened week begins (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 537
+    },
+    {
+     "time": "08:00",
+     "text": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 537
+    },
+    {
+     "time": "08:52",
+     "text": "AMAZON TO LET INSTINCT SHOW ALEXA RECOMMENDATIONS ON AI TOOL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 537
+    },
+    {
+     "time": "08:46",
+     "text": "$ANT | OpenAI, Anthropic Float Multi-Million Dollar Deals For Unreleased Frontier AI – Axios https:/ https:/",
+     "source": "Axios",
+     "impact": "",
+     "seen": 537
+    },
+    {
+     "time": "08:45",
+     "text": "OPENAI OFFERS EARLY MODEL ACCESS TO SHOPIFY, MAZDA, EPIC GAMES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 537
+    },
+    {
+     "time": "08:45",
+     "text": "OPENAI TO OFFER SELECT CUSTOMERS ACCESS TO UNRELEASED AI MODELS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 537
+    },
+    {
+     "time": "08:45",
+     "text": "OPENAI SAYS UNRELEASED GPT-ADA MODEL BETTER AT CHIP DESIGN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 537
+    },
+    {
+     "time": "08:45",
+     "text": "ANGLO AMERICAN: IT HAS STOPPED DISCHARGES FROM LOS BRONCES INTO THE SAN FRANCISCO ESTUARY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 537
+    },
+    {
+     "time": "08:39",
+     "text": "FRENCH BUDGET ADOPTION REDUCES UNCERTAINTY, BUT FISCAL CHALLENGES HAVE GROWN - FITCH https:/",
+     "source": "",
+     "impact": "",
+     "seen": 537
+    },
+    {
+     "time": "08:30",
+     "text": "US Chicago Fed National Activity Index Nov: -0.15 (est -0.02; prev -0.06; prevR 0.00) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 537
+    },
+    {
+     "time": "08:30",
+     "text": "CHICAGO FED NOV. NATIONAL ACTIVITY INDEX AT -0.15 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 537
+    },
+    {
+     "time": "08:19",
+     "text": "FOUR POLISH CITIZENS ARE IN CUSTODY. INVESTIGATORS SAY THE SUSPECTS WERE PROMISED PAYMENT IN CRYPTOCURRENCY. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 537
+    },
+    {
+     "time": "08:19",
+     "text": "POLAND SAYS IT HAS FOILED A RUSSIAN MILITARY INTELLIGENCE PLOT TO SET FIRE TO A WAREHOUSE IN GDANSK STORING TIRES FOR UKRAINE’S ARMED FORCES. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 537
+    },
+    {
+     "time": "09:52",
+     "text": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:15",
+     "text": "Job seekers are tired of hearing your bad advice: It’s ‘oblivious to the realities of the current market’ (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:06",
+     "text": "Inside Wealth: How wealthy investors use stock-market volatility to save on taxes (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:05",
+     "text": "Treasury yields rise as holiday-shortened week begins (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:00",
+     "text": "Duke signs jersey patch deal with AI startup Serval (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:45",
+     "text": "ISRAEL FINANCE MINISTRY RAISES 2027 GDP GROWTH FORECAST TO 6.3% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:43",
+     "text": "TRUMP CLAIMS IRAN IS DESPERATE FOR A DEAL, BLAMES DEMOCRATS President Trump claims Iran is losing badly and seeking to surrender or negotiate, while accusing Democrats of https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:42",
+     "text": "IMPERIAL REJECTS SWEETENED £38.50/SHR CASH BID FROM ALTRIA, JT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:32",
+     "text": "Trump on truth social Iran is losing badly and desperate to surrender, or make a deal, and the Democrats have just given them a “Hope Certificate” by, incredibly, blockin https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:31",
+     "text": "Trump Says Iran Is Desperate To Surrender Or Make A Deal https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:31",
+     "text": "TRUMP: IRAN IS DESPERATE TO SURRENDER, OR MAKE A DEAL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:28",
+     "text": "US TREASURY YIELDS EXTEND CLIMB AS STOCKS AND OIL ADVANCE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:27",
+     "text": "CITIGROUP RAISES PERSHING SQUARE TO BUY FROM SELL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:27",
+     "text": "VOLKSWAGEN UNION PANEL UNANIMOUSLY BACKS THE WARNING STRIKES IN JANUARY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:20",
+     "text": "PUTIN LAUNCHES GAZPROM'S KHARASAVEI GAS FIELD IN YAMAL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:13",
+     "text": "US EXPORTERS SELL 232,000 TONS OF SOYBEAN CAKE, MEAL TO PHILIPPINES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:10",
+     "text": "NOVAK SAYS RUSSIAN 2026 GAS EXPORTS TO REACH 155BCM https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "10:09",
+     "text": "Trader who made $300 million timing March low makes new bullish S&P 500 bet (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 651
+    },
+    {
+     "time": "10:41",
+     "text": "STOCKS OF CRUDE OIL IN US SPR FELL TO 259.4M BBLS LAST WEEK, LOWEST LEVEL ON RECORD https:/",
+     "source": "",
+     "impact": "",
+     "seen": 651
+    },
+    {
+     "time": "10:39",
+     "text": "$ANT - ANTHROPIC PLUNGES 11% ON FIRST DAY IN NASDAQ 100 Anthropic shares fell as much as 11% to $138.35 on Monday, potentially marking their worst session since the compa https:/",
+     "source": "",
+     "impact": "",
+     "seen": 651
+    },
+    {
+     "time": "10:28",
+     "text": "ANTHROPIC SHARES FALL 11%, SET FOR WORST SESSION SINCE IPO https:/",
+     "source": "",
+     "impact": "",
+     "seen": 651
+    },
+    {
+     "time": "10:21",
+     "text": "US HOUSE OF REPRESENTATIVES IS SET TO VOTE TODAY ON EXPORT CONTROL LEGISLATION AIMED AT RESTRICTING CHINA'S ACCESS TO SENSITIVE US TECHNOLOGY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 651
+    },
+    {
+     "time": "10:21",
+     "text": "TRUMP ADMIN WANTS TO PAY SOME PARENTS TO STAY HOME WITH KIDS: AP https:/",
+     "source": "AP",
+     "impact": "",
+     "seen": 651
+    },
+    {
+     "time": "10:10",
+     "text": "ANTHROPIC EXTENDS DROP TO 10% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 651
+    },
+    {
+     "time": "10:10",
+     "text": "NASDAQ 100 EXTENDS DROP TO 0.5% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 651
+    },
+    {
+     "time": "10:06",
+     "text": "FITCH RATINGS: NEW UK FUNDED REINSURANCE RULES TO CURB USE; RATING IMPACT LIMITED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 651
+    },
+    {
+     "time": "10:00",
+     "text": "EUROZONE CONSUMER CONFIDENCE DEC P: -16.1 (EST -16.7; PREV -16.9) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 651
+    },
+    {
+     "time": "10:00",
+     "text": "H&amp;M HAS SOLD ITS STAKE IN A TEXTILE RECYCLING STARTUP, ENDING ITS COMMERCIAL PARTNERSHIP WITH THE COMPANY LESS THAN THREE YEARS AFTER THE VENTURE WAS UNVEILED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 651
+    },
+    {
+     "time": "10:00",
+     "text": "CHINA’S DOMINANCE OF CLEAN TECHNOLOGY IS HELPING IT CAPTURE NEW EXPORT MARKETS AND EXTEND ITS GLOBAL INFLUENCE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 651
+    },
+    {
+     "time": "",
+     "text": "**FirstSquawk, 2026-12-21T11:45:21-05:00**: \"HOUSE HAS NOT YET PASSED AI CHIP EXPORT CONTROLS BILL\" — https:/ — *QQQ impact*: key pending catalyst; House voting starts ~4:00 PM ET, requires 2/3 majority; bearish semis/QQQ if passed",
+     "source": "",
+     "impact": "",
+     "seen": 651
+    },
+    {
+     "time": "",
+     "text": "**CNBC, 2026-12-21T11:55:44-05:00 (updated)**: \"10-year Treasury retakes 5%. Here's why it's rising before the holidays\" — https:/ — *QQQ impact*: rate headwind for long-duration tech",
+     "source": "",
+     "impact": "",
+     "seen": 651
+    },
+    {
+     "time": "",
+     "text": "**Reuters via Kitco, 2026-12-21T11:19:00-05:00**: \"Wall Street rises as megacaps extend rally, offset chip weakness\" — https:/ — *QQQ impact*: captures today's megacap vs. semis split; notes NVDA scrutiny (no leadership change). Mixed",
+     "source": "",
+     "impact": "",
+     "seen": 651
+    },
+    {
+     "time": "",
+     "text": "**Reuters via Investing.com, 2026-12-21T11:24:00-05:00**: \"US House to vote on sweeping chips export-control legislation\" — https:/ — *QQQ impact*: AI Overwatch, Chip Security & Match Acts including ASML limits; bearish semis",
+     "source": "",
+     "impact": "",
+     "seen": 651
+    },
+    {
+     "time": "",
+     "text": "**MarketWatch, 2026-12-21T10:33:00-05:00 / DeItaone, 2026-12-21T10:39 ET**: Anthropic down ~10–11% on first day in Nasdaq-100 after >30% 6-day rally — https:/, https:/ — *QQQ impact*: direct QQQ drag",
+     "source": "",
+     "impact": "",
+     "seen": 651
+    },
+    {
+     "time": "",
+     "text": "**CNBC, 2026-12-21T10:53:48-05:00**: \"Amazon strikes AI shopping deal with Instinct, ending ban on outside agents\" — https:/ — *QQQ impact*: mild positive for AMZN (+1.42%)",
+     "source": "",
+     "impact": "",
+     "seen": 651
+    },
+    {
+     "time": "",
+     "text": "**Geopolitics (low/mild QQQ impact):**",
+     "source": "",
+     "impact": "",
+     "seen": 651
+    },
+    {
+     "time": "12:05",
+     "text": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "11:15",
+     "text": "We're buying more shares of our other 2 financial stocks (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "12:52",
+     "text": "CODELCO SAID IT HAD RESTRICTED AND HALTED OPERATIONS AT THE ANDINA CONCENTRATOR BECAUSE ANDINA PRIORITISED ENVIRONMENTAL PROTECTION OVER PRODUCTION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "12:50",
+     "text": "JPMORGAN TO EXTEND ITS BLOCKCHAIN PAYMENT SYSTEM TO JAPANESE BANKS, NIKKEI REPORTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "12:47",
+     "text": "US CARRIED OUT ATTACK IN IRAQ THAT TARGETED IRANIAN ELEMENTS -AXIOS REPORTER ON TWITTER https:/",
+     "source": "",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "12:03",
+     "text": "BOEING SAYS 777-9 FLIGHT TESTING CONTINUES WHILE GE WORKS TO REDESIGN THE GE9X ENGINE FOLLOWING A FAILED TEST https:/",
+     "source": "",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "11:46",
+     "text": "JPM TO OPEN BLOCKCHAIN PAYMENT SYSTEM TO JAPANESE BANKS: NIKKEI https:/",
+     "source": "",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "11:45",
+     "text": "HOUSE HAS NOT YET PASSED AI CHIP EXPORT CONTROLS BILL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "11:27",
+     "text": "Israel's Eisenkot: Iran Will Be Main Topic In Meeting With US President Trump - Says They Will Do All They Can To Stop Iran From Obtaining Nuclear Arms - There Are ‘Many https:/",
+     "source": "",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "11:26",
+     "text": "EISENKOT: THERE ARE MANY STEPS THAT MUST BE TAKEN ON IRAN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "11:25",
+     "text": "EISENKOT: IRAN'S UNDERLYING CAPABILITIES REMAIN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "11:25",
+     "text": "EISENKOT: WILL DO ALL TO STOP IRAN OBTAINING NUCLEAR ARMS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "11:21",
+     "text": "ISRAEL'S EISENKOT: IRAN TO BE MAIN TOPIC IN MEETING WITH TRUMP https:/",
+     "source": "",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "11:12",
+     "text": "BAE SYSTEMS: BOUGHT 144,000 SQ FT OFFICE FACILITY IN BROOMFIELD https:/",
+     "source": "FT",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "13:45",
+     "text": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:27",
+     "text": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:45",
+     "text": "NVIDIA’S JENSEN HUANG TELLS EMPLOYEES ‘I LET YOU DOWN’ - NYT https:/",
+     "source": "NYT",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:42",
+     "text": "POLISH GRID OPERATOR PSE SAYS ITS WEBSITE WAS HIT BY A CYBERATTACK, WHILE ALL OTHER OPERATIONS REMAIN NORMAL. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:41",
+     "text": "IN AN END-OF-YEAR NOTE, NVIDIA CEO PROMISED STRICTER OVERSIGHT AND URGED EMPLOYEES TO MAINTAIN LEAD IN AI - NYT https:/",
+     "source": "NYT",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:37",
+     "text": "NVIDIA CEO JENSEN HUANG TELLS EMPLOYEES TO STEP UP EFFORTS TO PROTECT THE COMPANY'S TECHNOLOGY IN YEAR-END MESSAGE, NYT REPORTS. https:/",
+     "source": "NYT",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:24",
+     "text": "US AMBASSADOR TO BELGIUM BILL WHITE URGES THE CARETAKER GOVERNMENT TO APPROVE 11 ADDITIONAL F-35 FIGHTER JETS WITHOUT DELAY, WARNING THAT POSTPONEMENT COULD INCREASE COST https:/",
+     "source": "",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:14",
+     "text": "US DEMOCRATS PREPARE EARLY PUSH TO RESTORE OBAMACARE HEALTH INSURANCE SUBSIDIES, WSJ REPORTS. https:/",
+     "source": "WSJ",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:09",
+     "text": "DISNEY: WEEKEND TALLY FOR 'AVENGERS' WAS $977.2 MLN GLOBALLY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:08",
+     "text": "IRANIAN GOVERNOR SAYS SUNDAY'S EXPLOSION NEAR TEHRAN WAS SECURITY-RELATED; TWO PEOPLE KILLED WERE EMPLOYEES OF A PRIVATE SCIENCE-BASED COMPANY, STATE MEDIA REPORTS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:07",
+     "text": "Democrats Prepare Early Push To Restore Obamacare Subsidies – @WSJ https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:02",
+     "text": "GREENLAND AND DENMARK ALSO MADE MILITARY PREPARATIONS FOR A POTENTIAL US ATTACK, WITH LEADERS AGREEING ON CONTINGENCY MEASURES IN CASE OF A WORST-CASE SCENARIO, DR REPORT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:02",
+     "text": "GREENLAND'S LEADERS PREPARED FOR A POSSIBLE US ABDUCTION OF PRIME MINISTER JENS-FREDERIK NIELSEN FOLLOWING THE CAPTURE OF VENEZUELAN PRESIDENT MADURO IN JANUARY 2026; THE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:01",
+     "text": "TURKISH PRESIDENT ERDOGAN SAYS TRUMP HAS A 'VERY POSITIVE' APPROACH TO THE F-35 ISSUE AND THAT TÜRKİYE WANTS TO RESOLVE THE MATTER; ANKARA ALSO SEEKS TO EXPAND DEFENCE IN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "14:56",
+     "text": "AI chip export control bills up for House vote in Nvidia scandal's wake (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 898
+    },
+    {
+     "time": "14:31",
+     "text": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6 (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 898
+    },
+    {
+     "time": "14:17",
+     "text": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 898
+    },
+    {
+     "time": "14:55",
+     "text": "TRUMP PRAISES UBER CEO DARA KHOSROWSHAHI, JOKING THAT HE MAY USE UBER INSTEAD OF THE SECRET SERVICE. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 898
+    },
+    {
+     "time": "14:51",
+     "text": "BRENT CRUDE FUTURES SETTLE 0.66% HIGHER AT $90.61 A BARREL, GAINING 59 CENTS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 898
+    },
+    {
+     "time": "14:50",
+     "text": "US OFFICIALS SAY THE COUNTRY IS MOVING TO INCREASE OIL REFINING CAPACITY BY 40,000 BARRELS PER DAY. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 898
+    },
+    {
+     "time": "14:33",
+     "text": "ANTHROPIC INTRODUCES CLAUDE OPUS 5.6 AND SONNET 5.6, WITH ENHANCED SAFEGUARDS TO PREVENT MISUSE AND UNCONTROLLED AI ADVANCEMENT. ANTHROPIC PRICES SONNET 5.6 AT $2 PER MIL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 898
+    },
+    {
+     "time": "14:31",
+     "text": "US CRUDE OIL FUTURES SETTLE 0.85% HIGHER AT $81.94 A BARREL, GAINING 69 CENTS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 898
+    },
+    {
+     "time": "14:13",
+     "text": "ISRAEL PM EXPECTED TO ASK TRUMP NOT TO HALT AID, SEEK EXTENSION - N12 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 898
+    },
+    {
+     "time": "14:10",
+     "text": "US SENATOR CHUCK SCHUMER JOINS ELIZABETH WARREN IN RAISING ANTITRUST CONCERNS OVER NVIDIA'S DEAL WITH HUGGING FACE. US EDUCATION DEPARTMENT APPROVES WAIVERS FOR SOUTH DAK https:/",
+     "source": "",
+     "impact": "",
+     "seen": 898
+    },
+    {
+     "time": "14:09",
+     "text": "SPACEX SAYS IT DISTRIBUTED ONE CLASS A SHARE TO EACH OF THE 9.2 MILLION TRUMP ACCOUNTS FOR AMERICAN CHILDREN AS OF DECEMBER 17. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 898
+    },
+    {
+     "time": "13:55",
+     "text": "Israel PM Expected To Ask Trump Not To Halt Aid, Seek Extension - N12 https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 898
     }
    ]
   }

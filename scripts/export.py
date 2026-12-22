@@ -61,7 +61,9 @@ def sanitize(text: str) -> str:
     t = UUID.sub("", t)
     t = SHORT_ID.sub("", t)
     t = re.sub(r"[^.;]*\b(buying power|unleveraged|pending deposit|deposit)\b[^.;]*[.;]?", "", t, flags=re.I)
-    t = re.sub(r",?\s*\bcash\s*~?\$?[\d.]+", "", t, flags=re.I)
+    # account snapshot fields such as "cash=$56.83" or "bp=$103.54" (buying power)
+    t = re.sub(r",?\s*\bcash\s*[=:]?\s*~?\$?[\d.]+", "", t, flags=re.I)
+    t = re.sub(r",?\s*\bbp\s*[=:]\s*~?\$?[\d.]+", "", t, flags=re.I)
     t = re.sub(r"\ball cash\b", "", t, flags=re.I)
     t = re.sub(r"\bEquity\s*~?\$?[\d.]+,?", "", t, flags=re.I)
     t = re.sub(r"Guard APPROVED[^.]*\.?", "", t)
@@ -197,6 +199,9 @@ def parse_log():
             continue
         tm = re.search(r"(\d{1,2}):(\d{2})\s*ET\b", l)
         eq = re.search(r"[Ee]quity(?:/cash)?\s*[:=]?\s*~?\$?(\d{2,4}(?:\.\d+)?)", l)
+        if not eq:
+            # newer log format writes the account value as "eq=$104.57"
+            eq = re.search(r"\beq\s*=\s*\$(\d{2,4}(?:\.\d+)?)", l)
         if not (tm and eq):
             continue
         v = float(eq.group(1))
@@ -480,6 +485,8 @@ def privacy_failures(blob):
         bad.append("deposit")
     if re.search(r"cash\W{0,3}\$?\d", blob, re.I):
         bad.append("cash amount")
+    if re.search(r"\bbp\s*[=:]\s*~?\$?\d", blob, re.I):
+        bad.append("buying power amount")
     return bad
 
 
