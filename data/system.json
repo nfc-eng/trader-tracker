@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "title": "How it trades",
   "summary": "The bot holds TQQQ, SQQQ, or cash. A long-term mode would keep TQQQ for weeks in a calm rising market, and that mode is parked in cash. The mode that is on trades during the day and gets out before the close.",
   "holds": [
@@ -22,7 +22,7 @@
     "data_sources": {
       "title": "What it watches",
       "nav": "What it watches",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "summary": "Eight feeds. The bot reads them, then decides. None of them is a trade by itself.",
       "items": [
         {
@@ -33,7 +33,7 @@
         {
           "name": "Yahoo price history",
           "cadence": "Every 5 minutes, and daily",
-          "detail": "Recent intraday and daily prices, used to score the market, plus the history saved so a later test can replay the day."
+          "detail": "Recent intraday and daily prices, used to score the market, plus the history saved so a later test can replay the day. If a daily close is missing for the prior session, the bot falls back to the last completed 15-minute regular-session close."
         },
         {
           "name": "Futures and big tech",
@@ -58,7 +58,7 @@
         {
           "name": "Hourly research note",
           "cadence": "About once an hour",
-          "detail": "A short note with a lean and a confidence level. Later checks use it only to choose how large a trade should be."
+          "detail": "A short note with a lean and a confidence level. Later checks use it only to choose how large a trade should be, scaling symmetrically up or down by up to 25% based on confidence."
         },
         {
           "name": "Breaking news",
@@ -70,7 +70,7 @@
     "signals": {
       "title": "How it decides",
       "nav": "How it decides",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "summary": "Two modes. The long-term hold would keep TQQQ for weeks when the market is calm and rising, and it is in cash. Day trading is the mode that is on: it buys TQQQ or SQQQ and is out before the close.",
       "layers": [
         {
@@ -221,7 +221,7 @@
           "status": "live",
           "status_label": "Live",
           "lines": [
-            "In the first 90 minutes after the open, the bot will not start a new trade against a gap of 1% or more in the Nasdaq-100 fund.",
+            "In the first 90 minutes after the open, the bot will not start a new trade against a gap of 0.75% or more in the Nasdaq-100 fund.",
             "No SQQQ if that gap is up. No TQQQ if that gap is down. Trades it already holds, add-ons, exits, and premarket orders are left alone."
           ]
         },
@@ -258,7 +258,7 @@
           "status_label": "Watch",
           "lines": [
             "Only a position the bot already holds, and only when it is up at least 1.5% and the score is still at least 0.40 in that same direction.",
-            "The add can take the position up to 85% of the 95% day-trading cap."
+            "The add can take the position up to 100% of the 95% day-trading cap."
           ]
         },
         {
@@ -328,11 +328,11 @@
     "backtesting": {
       "title": "How changes are tested",
       "nav": "How it is tested",
-      "last_updated": "2026-12-17",
-      "summary": "Before a change risks real money, past market days are replayed with the same decisions the live bot makes. The replay charges realistic trading costs and checks rising, falling, and sideways markets. A change has to pass clearly before it goes live. The Dec 17 rules together are reported at +16.33%, and the worst drop along the way is 3.03%. Three of those rules are still being watched. A replay is not a promise about the next day.",
+      "last_updated": "2026-12-23",
+      "summary": "Before a change risks real money, past market days are replayed with the same decisions the live bot makes. The replay charges realistic trading costs and checks rising, falling, and sideways markets. A change has to pass clearly before it goes live. The Dec 23 rules together replay at +28.66% over 80 sessions (+27.77% with historical research notes), and the worst drop along the way is 5.82%. A replay is not a promise about the next day.",
       "archive": {
         "detail": "Saved prices are only added, never rewritten, so a replay sees only what was known that day.",
-        "sessions_15m": 76,
+        "sessions_15m": 80,
         "sessions_daily": 769
       },
       "slippage_bp": [
@@ -499,6 +499,13 @@
     }
   },
   "changelog": [
+    {
+      "date": "2026-12-23",
+      "title": "Symmetric research sizing (0.25), full-cap winner add-on (100%), and prior-close fallback",
+      "status": "watch",
+      "status_label": "Watch",
+      "detail": "Lowered the research-note disagreement penalty from 0.60 to 0.25 (matching the 0.25 agreement boost) so a lagging hourly note no longer slashes valid technical entries, and raised the confirmed-winner add-on target from 85% to 100% of the existing 95% day-trading cap (still requiring >= +1.5% gain and |score| >= 0.40). Also added a prior-close fallback to the last completed 15-minute regular-session close whenever the daily feed misses yesterday's close. On the 80-session replay (Sep 1 to Dec 23, 0.07% cost/side), total return moved from +27.11% to +28.66% (Sharpe 3.23 to 3.28, worst drop unchanged at -5.82%, win rate 42.0% to 43.0%), and with historical research notes from +26.28% to +27.77% (Sharpe 3.12 to 3.18), beating the prior rules across all four cost levels (0.03%, 0.07%, 0.10%, 0.15%)."
+    },
     {
       "date": "2026-12-22",
       "title": "Tighter opening gap block (0.75%) and earnings calendar feed fix",

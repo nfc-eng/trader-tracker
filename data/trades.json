@@ -13642,6 +13642,544 @@
      "impact": ""
     }
    ]
+  },
+  {
+   "time": "2026-12-23T11:04:02-05:00",
+   "date": "2026-12-23",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.695476,
+   "price": 52.2663,
+   "notional": 36.35,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "[regular] | step0=FLAT (0 TQQQ, 0 SQQQ, 0 open orders) | eq=$103.60 (pre-fill $103.60) | QQQ=671.33 (671.23/671.28, prev 669.19) TQQQ=52.33/52.34 (rev) SQQQ=39.70/39.71 | ruleD=OFF (BEAR rv20=30.2% nfci=+0.0265 -> core=$0) | tac_score=+0.420 (target=TQQQ $36.35; entry=0.28; confirmed ref=+0.465…",
+   "why": "Opening a tactical TQQQ long ($36.35) as intraday momentum, 15m trend, and VWAP turned positive (score +0.42, confirmed by prior +0.465) with calm VIX (16.7) and no shock headlines",
+   "logged": {
+    "reason": "score +0.420; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.35 (3.9 min old) -> size x1.00 TQQQ / x1.00 SQQQ; TACTICAL entry TQQQ: score +0.42, size x0.62",
+    "plain": "Opening a tactical TQQQ long ($36.35) as intraday momentum, 15m trend, and VWAP turned positive (score +0.42, confirmed by prior +0.465) with calm VIX (16.7) and no shock headlines",
+    "score": 0.42,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.35,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": 0.408,
+     "leaders_breadth": 0.25,
+     "vix9d_vix": 0.85,
+     "trend15m": 0.002,
+     "vwap": 0.002,
+     "orb30": 0,
+     "rsi2_15m": 29.837,
+     "intraday_mom": 0.005
+    },
+    "news": [
+     {
+      "headline": "Trump texted WSJ that Congress's chip export bill would likely cause a large-scale trade war and only Blackwell/future elite chips should be shielded",
+      "source": "X wire",
+      "url": "https://x.com/unusual_whales/status/2135767643928117523",
+      "time": "2026-12-23T16:01:01.000+0"
+     },
+     {
+      "headline": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
+      "time": "2026-12-23T10:52:08-05:00"
+     },
+     {
+      "headline": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "time": "2026-12-23T10:16:06-05:00"
+     },
+     {
+      "headline": "Our top 10 things to watch in the stock market Wednesday",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+      "time": "2026-12-23T09:05:59-05:00"
+     },
+     {
+      "headline": "US HOUSE DEMOCRATIC LEADER JEFFRIES URGES TRUMP TO SIGN BILL LIMITING ADVANCED CHIP EXPORTS",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135765981951918169",
+      "time": "2026-12-23T15:54:25.000+0"
+     },
+     {
+      "headline": "UAE ‘Spy Sheikh’ Gives Up 49% Trump #Crypto Stake Weeks Before Democrats Gain Power – @CNBC https:/",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135758226763170069",
+      "time": "2026-12-23T15:23:36.000+0"
+     }
+    ]
+   },
+   "n": 187,
+   "news": [
+    {
+     "time": "10:09",
+     "text": "EXPLOSION AT XINJIANG COUNTY FACTORY SITE SPARKS FIRE AND SMOKE - CCTV https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:07",
+     "text": "RENAULT GROUP: NOT BEEN INVOLVED IN, NOT AWARE OF ANY PROJECTS OR DISCUSSIONS REGARDING TOYOTA-NISSAN TIE-UP https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:07",
+     "text": "FIRST ROUND OF FRENCH PRESIDENTIAL ELECTION TO TAKE PLACE 11TH APRIL, SECOND ROUND ON 25TH APRIL - ELYSEE https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-23T11:07:40-05:00",
+   "date": "2026-12-23",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.071149,
+   "price": 52.425,
+   "notional": 3.73,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "[regular] | step0=OK (held 0.695476 TQQQ @ $52.27, bid $52.49 > stop $51.48, 0 open orders) | eq=$103.71 (pre-fill eq=$103.76) | QQQ=671.87 (671.86/671.87, prev 669.19) TQQQ=52.49/52.50 (rev) SQQQ=39.58/39.59 | ruleD=OFF (BEAR rv20=30.2% nfci=+0.0265 -> core=$0) | tac_score=+0.464 (target=TQQQ…",
+   "why": "Adding $3.73 to the tactical TQQQ position as the intraday tactical score strengthened to +0.464 (intraday momentum +1.0, 15m trend +0.90, VWAP +0.83) with NQ futures up +0.29%, QQQ up +0.38%, and VIX term structure calm at 0.85",
+   "logged": {
+    "reason": "score +0.464; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +0 conf 0.35 (7.9 min old) -> size x1.00 TQQQ / x1.00 SQQQ",
+    "plain": "Adding $3.73 to the tactical TQQQ position as the intraday tactical score strengthened to +0.464 (intraday momentum +1.0, 15m trend +0.90, VWAP +0.83) with NQ futures up +0.29%, QQQ up +0.38%, and VIX term structure calm at 0.85",
+    "score": 0.464,
+    "signals": {
+     "research_bias": "neutral",
+     "research_conf": 0.35,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": 0.293,
+     "leaders_breadth": 0.25,
+     "vix9d_vix": 0.85,
+     "trend15m": 0.002,
+     "vwap": 0.002,
+     "orb30": 0,
+     "rsi2_15m": 29.837,
+     "intraday_mom": 0.006
+    },
+    "news": [
+     {
+      "headline": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
+      "time": "2026-12-23T10:52:08-05:00"
+     },
+     {
+      "headline": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "time": "2026-12-23T10:16:06-05:00"
+     },
+     {
+      "headline": "Our top 10 things to watch in the stock market Wednesday",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+      "time": "2026-12-23T09:05:59-05:00"
+     },
+     {
+      "headline": "US HOUSE DEMOCRATIC LEADER JEFFRIES URGES TRUMP TO SIGN BILL LIMITING ADVANCED CHIP EXPORTS",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135765981951918169",
+      "time": "2026-12-23T15:54:25.000+0"
+     },
+     {
+      "headline": "UAE ‘Spy Sheikh’ Gives Up 49% Trump #Crypto Stake Weeks Before Democrats Gain Power – @CNBC https:/",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135758226763170069",
+      "time": "2026-12-23T15:23:36.000+0"
+     }
+    ]
+   },
+   "n": 188,
+   "news": [
+    {
+     "time": "10:09",
+     "text": "EXPLOSION AT XINJIANG COUNTY FACTORY SITE SPARKS FIRE AND SMOKE - CCTV https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:07",
+     "text": "RENAULT GROUP: NOT BEEN INVOLVED IN, NOT AWARE OF ANY PROJECTS OR DISCUSSIONS REGARDING TOYOTA-NISSAN TIE-UP https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "10:07",
+     "text": "FIRST ROUND OF FRENCH PRESIDENTIAL ELECTION TO TAKE PLACE 11TH APRIL, SECOND ROUND ON 25TH APRIL - ELYSEE https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-23T12:42:35-05:00",
+   "date": "2026-12-23",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.401963,
+   "price": 52.8157,
+   "notional": 21.23,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "score +0.631; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.50 (47.0 min old) -> size x1.12 TQQQ / x0.70 SQQQ",
+   "why": "Adding to the tactical TQQQ long in the regular session as the tactical score strengthened to +0.63 with positive 15-minute trend, VWAP, opening-range breakout, and bullish research bias",
+   "logged": {
+    "reason": "score +0.631; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.50 (47.0 min old) -> size x1.12 TQQQ / x0.70 SQQQ",
+    "plain": "Adding to the tactical TQQQ long in the regular session as the tactical score strengthened to +0.63 with positive 15-minute trend, VWAP, opening-range breakout, and bullish research bias",
+    "score": 0.631,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.5,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": 0.509,
+     "leaders_breadth": 0.5,
+     "vix9d_vix": 0.819,
+     "trend15m": 0.002,
+     "vwap": 0.002,
+     "orb30": 1,
+     "rsi2_15m": 82.111,
+     "intraday_mom": 0.008
+    },
+    "news": [
+     {
+      "headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "time": "2026-12-23T11:24:32-05:00"
+     },
+     {
+      "headline": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
+      "time": "2026-12-23T11:22:33-05:00"
+     },
+     {
+      "headline": "Trump leaves open whether he’ll sign AI chip export control bill",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "time": "2026-12-23T11:04:16-05:00"
+     },
+     {
+      "headline": "ASML Plans Lobbying Push Against US AI Chip Bill That Targeted Nvidia - @CNBC https:/",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135776684389310617",
+      "time": "2026-12-23T16:36:57.000+0"
+     },
+     {
+      "headline": "ASML PLANS LOBBYING PUSH AGAINST US AI CHIP BILL THAT TARGETED NVIDIA - CNBC",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135776631096795515",
+      "time": "2026-12-23T16:36:44.000+0"
+     }
+    ]
+   },
+   "n": 189,
+   "news": [
+    {
+     "time": "11:36",
+     "text": "US 1YR 10MO FRNS DISCOUNT MARGIN AT 0.075% https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:34",
+     "text": "BRITAIN'S FTSE 100 UP 0.96%; GERMANY'S DAX UP 1.44% https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:34",
+     "text": "FRANCE'S CAC 40 UP 1.05%; SPAIN'S IBEX UP 0.95% https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-23T13:03:07-05:00",
+   "date": "2026-12-23",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.100287,
+   "price": 52.9478,
+   "notional": 5.31,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "[regular] | step0=OK (held 1.168588 TQQQ @ $52.47 avg, bid $52.93 +0.88%, open stop 1sh @ $51.68 confirmed) | acct=MCP(limited_margin) pre eq=$104.15 -> post eq=$104.17 | QQQ=673.81 (673.82/673.85) TQQQ=52.93/52.94 SQQQ=39.24/39.25 | ruleD=OFF (BEAR rv20=30.1% nfci=+0.0265) | tac_score=+0.678…",
+   "why": "Adding to the tactical TQQQ position after intraday momentum, VWAP, ORB, and 15m trend all stayed bullish while 15m RSI cooled from overbought (score +0.68) alongside a bullish research brief (+0.55 confidence). Market context is supportive with Nasdaq futures up 0.72%, VIX calm at 16.14, and no…",
+   "logged": {
+    "reason": "score +0.678; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.55 (4.4 min old) -> size x1.14 TQQQ / x0.67 SQQQ",
+    "plain": "Adding to the tactical TQQQ position after intraday momentum, VWAP, ORB, and 15m trend all stayed bullish while 15m RSI cooled from overbought (score +0.68) alongside a bullish research brief (+0.55 confidence). Market context is supportive with Nasdaq futures up 0.72%, VIX calm at 16.14, and no…",
+    "score": 0.678,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": 0.721,
+     "leaders_breadth": 0.5,
+     "vix9d_vix": 0.819,
+     "trend15m": 0.002,
+     "vwap": 0.003,
+     "orb30": 1,
+     "rsi2_15m": 64.295,
+     "intraday_mom": 0.009
+    },
+    "news": [
+     {
+      "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+      "time": "2026-12-23T12:48:13-05:00"
+     },
+     {
+      "headline": "We're scooping up more of this unloved consumer staples stock",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/were-scooping-up-more-of-this-consumer-staples-stock-as-it-drifts-lower.html",
+      "time": "2026-12-23T12:47:23-05:00"
+     },
+     {
+      "headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "time": "2026-12-23T12:10:38-05:00"
+     },
+     {
+      "headline": "ASML Plans Lobbying Push Against US AI Chip Bill That Targeted Nvidia - @CNBC https:/",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135776684389310617",
+      "time": "2026-12-23T16:36:57.000+0"
+     }
+    ]
+   },
+   "n": 190,
+   "news": [
+    {
+     "time": "12:21",
+     "text": "North America Credit Outlook Balances AI-Led Growth And Higher Rates - @FitchRatings https:/ https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "12:14",
+     "text": "IRGC: Four Oil Tankers Involved In Unauthorized Oil Transfers Caught Fire After Hitting Mines On Wednesday Near Strait Of Hormuz - State Media https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "12:00",
+     "text": "US EIA NatGas Storage Change (BCF) 18-Dec: -101 (est -101; prev -55) - Salt Dome Cavern NatGas Stocks (BCF): 0 (prev +5) https:/ https:/ https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-23T15:47:29-05:00",
+   "date": "2026-12-23",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 1.0,
+   "price": 53.3913,
+   "notional": 53.39,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "' \"- 2026-12-23 15:47 ET [regular, core_decision_run, eod_run] | step0=OK (TQQQ 1.268875sh avg $52.50 bid $53.36 +1.64%, stop 1.5% $51.72; open_orders=1 TQQQ sell-stop 1sh@$51.72 id= confirmed -> cancelled & recorded for EOD flatten) | acct=MCP(limited_margin) eq=$104.69->$104.73->$104.73 |…",
+   "why": "Flattening the tactical TQQQ position at the 3:45 PM ET end-of-day run because core rule D is OFF (QQQ in bear trend, NFCI above its 13-week average), locking in an intraday gain rather than holding tactical leverage overnight",
+   "logged": {
+    "reason": "score +0.647; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias +1 conf 0.55 (53.5 min old) -> size x1.14 TQQQ / x0.67 SQQQ; TACTICAL add-on blocked: <= 105 min to close (late_entry_cutoff)",
+    "plain": "Flattening the tactical TQQQ position at the 3:45 PM ET end-of-day run because core rule D is OFF (QQQ in bear trend, NFCI above its 13-week average), locking in an intraday gain rather than holding tactical leverage overnight",
+    "score": 0.647,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": 0.986,
+     "leaders_breadth": 0.625,
+     "vix9d_vix": 0.82,
+     "trend15m": 0.002,
+     "vwap": 0.004,
+     "orb30": 1,
+     "rsi2_15m": 44.097,
+     "intraday_mom": 0.012
+    },
+    "news": [
+     {
+      "headline": "Palo Alto makes another acquisition to bolster its AI-era security toolkit",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html",
+      "time": "2026-12-23T14:04:58-05:00"
+     },
+     {
+      "headline": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "time": "2026-12-23T13:50:01-05:00"
+     },
+     {
+      "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+      "time": "2026-12-23T12:48:13-05:00"
+     },
+     {
+      "headline": "ZELENSKIY: UKRAINE HAS PROPOSED TO TRUMP ADMINISTRATION EXTENDING UKRAINE-RUSSIA CEASEFIRE BEYOND JANUARY 8 - AXIOS",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135822267930362332",
+      "time": "2026-12-23T19:38:04.000+0"
+     },
+     {
+      "headline": "TRUMP SAYS HE ASKED RUSSIA NOT TO ATTACK UKRAINE AND URGED MOSCOW TO AVOID ESCALATION BEFORE CHRISTMAS, AXIOS REPORTS",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135822209340080301",
+      "time": "2026-12-23T19:37:51.000+0"
+     },
+     {
+      "headline": "Zelensky Tells @axios He Warned Trump Hours Before Massive Russian Attack https:/",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135818820568916373",
+      "time": "2026-12-23T19:24:23.000+0"
+     }
+    ]
+   },
+   "n": 191,
+   "result": {
+    "pnl": 1.89,
+    "pnl_pct": 2.87,
+    "rt": 64
+   },
+   "news": [
+    {
+     "time": "14:32",
+     "text": "US CRUDE OIL FUTURES SETTLE AT $81.29/BBL, DOWN $3.05 OR 3.62%. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:24",
+     "text": "Zelensky Tells @axios He Warned Trump Hours Before Massive Russian Attack https:/ https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:10",
+     "text": "$SPCX - SPACEX CONFIRMS STARLINK RESTRICTIONS DISRUPTED UKRAINIAN DRONE OPERATIONS SpaceX says it imposed speed limits on Starlink connections in Ukraine in October, citi https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-23T15:47:31-05:00",
+   "date": "2026-12-23",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 0.268875,
+   "price": 53.3907,
+   "notional": 14.36,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "' \"- 2026-12-23 15:47 ET [regular, core_decision_run, eod_run] | step0=OK (TQQQ 1.268875sh avg $52.50 bid $53.36 +1.64%, stop 1.5% $51.72; open_orders=1 TQQQ sell-stop 1sh@$51.72 id= confirmed -> cancelled & recorded for EOD flatten) | acct=MCP(limited_margin) eq=$104.69->$104.73->$104.73 |…",
+   "why": "Flattening the tactical TQQQ position at the 3:45 PM ET end-of-day run because core rule D is OFF (QQQ in bear trend, NFCI above its 13-week average), locking in an intraday gain rather than holding tactical leverage overnight",
+   "logged": {
+    "reason": "score +0.647; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias +1 conf 0.55 (53.5 min old) -> size x1.14 TQQQ / x0.67 SQQQ; TACTICAL add-on blocked: <= 105 min to close (late_entry_cutoff)",
+    "plain": "Flattening the tactical TQQQ position at the 3:45 PM ET end-of-day run because core rule D is OFF (QQQ in bear trend, NFCI above its 13-week average), locking in an intraday gain rather than holding tactical leverage overnight",
+    "score": 0.647,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": 0.986,
+     "leaders_breadth": 0.625,
+     "vix9d_vix": 0.82,
+     "trend15m": 0.002,
+     "vwap": 0.004,
+     "orb30": 1,
+     "rsi2_15m": 44.097,
+     "intraday_mom": 0.012
+    },
+    "news": [
+     {
+      "headline": "Palo Alto makes another acquisition to bolster its AI-era security toolkit",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html",
+      "time": "2026-12-23T14:04:58-05:00"
+     },
+     {
+      "headline": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "time": "2026-12-23T13:50:01-05:00"
+     },
+     {
+      "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+      "time": "2026-12-23T12:48:13-05:00"
+     },
+     {
+      "headline": "ZELENSKIY: UKRAINE HAS PROPOSED TO TRUMP ADMINISTRATION EXTENDING UKRAINE-RUSSIA CEASEFIRE BEYOND JANUARY 8 - AXIOS",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135822267930362332",
+      "time": "2026-12-23T19:38:04.000+0"
+     },
+     {
+      "headline": "TRUMP SAYS HE ASKED RUSSIA NOT TO ATTACK UKRAINE AND URGED MOSCOW TO AVOID ESCALATION BEFORE CHRISTMAS, AXIOS REPORTS",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135822209340080301",
+      "time": "2026-12-23T19:37:51.000+0"
+     },
+     {
+      "headline": "Zelensky Tells @axios He Warned Trump Hours Before Massive Russian Attack https:/",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2135818820568916373",
+      "time": "2026-12-23T19:24:23.000+0"
+     }
+    ]
+   },
+   "n": 192,
+   "result": {
+    "pnl": 1.89,
+    "pnl_pct": 2.87,
+    "rt": 64
+   },
+   "news": [
+    {
+     "time": "14:32",
+     "text": "US CRUDE OIL FUTURES SETTLE AT $81.29/BBL, DOWN $3.05 OR 3.62%. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:24",
+     "text": "Zelensky Tells @axios He Warned Trump Hours Before Massive Russian Attack https:/ https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:10",
+     "text": "$SPCX - SPACEX CONFIRMS STARLINK RESTRICTIONS DISRUPTED UKRAINIAN DRONE OPERATIONS SpaceX says it imposed speed limits on Starlink connections in Ukraine in October, citi https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
   }
  ],
  "round_trips": [
@@ -15044,15 +15582,39 @@
    "date": "2026-12-22",
    "entry_why": "Buying 1 share of SQQQ in premarket as the tactical score reached -0.352 in a bearish trend, with Nasdaq futures down 1.2% and semiconductors down over 5% after the House passed tighter AI chip export controls while 10-year yields remain above 5%",
    "exit_why": "Flattening tactical SQQQ before the 4:00 PM ET close (whole-share limit leg; SQQQ is never held overnight and Rule D core remains OFF with QQQ -1.4% and semis SMH -4.9%)"
+  },
+  {
+   "symbol": "TQQQ",
+   "entry_time": "2026-12-17T10:33:27-05:00",
+   "exit_time": "2026-12-23T15:47:29-05:00",
+   "shares": 1.268875,
+   "cost": 65.85,
+   "proceeds": 67.75,
+   "entry_n": [
+    170,
+    173,
+    174
+   ],
+   "exit_n": [
+    191,
+    192
+   ],
+   "id": 64,
+   "pnl": 1.89,
+   "pnl_pct": 2.87,
+   "hold_min": 8954,
+   "date": "2026-12-23",
+   "entry_why": "Added a small $11.85 to the TQQQ position because the engine score rose to +0.66 with Nasdaq up about 3% and all 8 mega-cap leaders higher, plus a bullish research brief. The position stays protected by the 1.5% stop",
+   "exit_why": "Flattening the tactical TQQQ position at the 3:45 PM ET end-of-day run because core rule D is OFF (QQQ in bear trend, NFCI above its 13-week average), locking in an intraday gain rather than holding tactical leverage overnight"
   }
  ],
  "open_positions": [
   {
    "symbol": "TQQQ",
    "shares": 1.793978,
-   "avg_price": 52.2294,
-   "cost": 93.7,
-   "since": "2026-12-17T10:33:27-05:00"
+   "avg_price": 52.6559,
+   "cost": 94.46,
+   "since": "2026-12-18T11:33:08-05:00"
   }
  ],
  "news": {
@@ -30273,6 +30835,864 @@
      "source": "",
      "impact": "",
      "seen": 897
+    }
+   ]
+  },
+  "2026-12-23": {
+   "bot": [
+    {
+     "time": "05:06",
+     "text": "Treasury yields are little changed ahead of PCE inflation data (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "03:46",
+     "text": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "23:45",
+     "text": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "18:56",
+     "text": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "18:24",
+     "text": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "17:38",
+     "text": "Trump leaves open whether he’ll sign AI chip export control bill (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:42",
+     "text": "PGE GETS PLN650M LOAN FROM EIB FOR BATTERY STORAGE DEVELOPMENT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:42",
+     "text": "$NVDA $ASML - CHINA THREATENS RARE EARTH EXPORT BAN OVER U.S. CHIP RESTRICTIONS China is considering sweeping new rare earth export restrictions, potentially including a https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:40",
+     "text": "CHINA TO WIDEN PAYMENT FIRMS' FX SCOPE TO NEW TRADE FORMS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:40",
+     "text": "$NVDA - TRUMP OPPOSES BROAD AI CHIP EXPORT RESTRICTIONS ON CHINA President Trump says the U.S. should restrict only Nvidia’s Blackwell and future top-tier AI chips, while https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:40",
+     "text": "CHINA SAFE TO EXPAND CROSS-BORDER TRADE FX CONVENIENCE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:38",
+     "text": "IRAN’S CENTRAL BANK GOVERNOR ABDOLNASER HEMMATI ARRIVED IN MOSCOW ON WEDNESDAY AT THE HEAD OF A DELEGATION SEEKING TO STRENGTHEN AND EXPAND MONETARY AND BANKING TIES WITH https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:38",
+     "text": "ISRAELI ARMY: WE TARGETED OPERATIVES NEAR A HEZBOLLAH MILITARY SITE IN THE JANTA AREA IN THE BEKAA REGION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:38",
+     "text": "$NVDA $SPCX - SPACEX TO BUY $250 BILLION IN NVIDIA CHIPS IN 2027 SpaceX is reportedly on track to purchase approximately $250 billion in Nvidia chips next year, represent https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:32",
+     "text": "NEW AI BREAKTHROUGHS CUT ENCRYPTION'S SURVIVAL CLOCK – AXIOS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:30",
+     "text": "Most translations of the November PPI and CPI have this morning's core PCE printing at around 0.24%. That could be enough to put the 12-month reading at 3.4%, which would https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:29",
+     "text": "IDF SAYS STRUCK HEZBOLLAH SITE IN LEBANON'S BEQAA REGION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "05:21",
+     "text": "New AI Breakthroughs Cut Encryption's Survival Clock – Axios https:/ https:/",
+     "source": "Axios",
+     "impact": "",
+     "seen": 355
+    },
+    {
+     "time": "06:46",
+     "text": "POLAND HAS BROUGHT THE MIGRATION CRISIS ON ITS BORDER WITH BELARUS UNDER CONTROL, PRIME MINISTER DONALD TUSK SAID WEDNESDAY, FIVE YEARS AFTER MINSK BEGAN FUNNELING MIGRAN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 414
+    },
+    {
+     "time": "06:34",
+     "text": "Britain’s Most Powerful Woman: Louise Haigh – @FT https:/ https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 414
+    },
+    {
+     "time": "06:33",
+     "text": "https:/ https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 414
+    },
+    {
+     "time": "06:30",
+     "text": "KYIV IS UNDER BALLISTIC MISSILE ATTACK: AIR FORCE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 414
+    },
+    {
+     "time": "06:22",
+     "text": "EUROPE IS HARDLY ABLE TO MEDIATE BETWEEN UKRAINE AND RUSSIA AS MANY EUROPEAN COUNTRIES ARE INVOLVED IN THE WAR https:/",
+     "source": "",
+     "impact": "",
+     "seen": 414
+    },
+    {
+     "time": "06:22",
+     "text": "RUSSIA'S AGREEMENT WITH EUROPE WILL BE PART OF UKRAINIAN SETTLEMENT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 414
+    },
+    {
+     "time": "06:22",
+     "text": "EUROPE WILL NEED TO MAKE AN AGREEMENT WITH RUSSIA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 414
+    },
+    {
+     "time": "06:21",
+     "text": "KREMLIN: RUSSIA AND PUTIN ARE OPEN TO CONTACTS WITH EUROPE, BUT EUROPEANS DO NOT WANT TO COME TO MOSCOW https:/",
+     "source": "",
+     "impact": "",
+     "seen": 414
+    },
+    {
+     "time": "06:16",
+     "text": "IRAN ARMY CLAIMS 3 MORE TANKERS HIT MINES IN HORMUZ WEDS: FARS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 414
+    },
+    {
+     "time": "06:16",
+     "text": "FINLAND DEFENCE FORCES: USED DEFENSIVE FIRE AGAINST LIKELY UNMANNED AIRCRAFT IN FINNISH AIRSPACE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 414
+    },
+    {
+     "time": "06:04",
+     "text": "THE US TAKEOVER OF VENEZUELA: BACKROOM DEALS AND DEMOCRACY DEFERRED – NY TIMES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 414
+    },
+    {
+     "time": "06:04",
+     "text": "ALLSTATE CUT HUNDREDS OF TECH JOBS THE WEEK BEFORE ITS CYBER NIGHTMARE BEGAN – BIZ INSIDER https:/",
+     "source": "",
+     "impact": "",
+     "seen": 414
+    },
+    {
+     "time": "07:00",
+     "text": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:56",
+     "text": "PETROBRAS P-88 TO PRODUCE UP TO 120K BARRELS OF OIL/DAY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:54",
+     "text": "SENATE DEMOCRATS ASK WATCHDOG TO PROBE THE INTEGRITY OF US STATISTICS UNDER TRUMP - NPR https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:51",
+     "text": "BNP IS SAID TO TARGET MORE THAN 15% RETURN IN NEXT STRATEGY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:35",
+     "text": "DANGOTE REFINERY WEIGHS FREE-FLOAT BOOST TO MEET NEW BOURSE RULE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:33",
+     "text": "AI AGENTS LOSE A THIRD OF $1,000 PORTFOLIO IN WSJ STOCK-TRADING TEST https:/",
+     "source": "WSJ",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:19",
+     "text": "UKMTO: ALL CREW ARE SAFE, ACCOUNTED FOR https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:19",
+     "text": "UKMTO: LNG TANKER REPORTED BEING STRUCK BY UNKNOWN PROJECTILE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:02",
+     "text": "US MBA MORTGAGE APPLICATIONS DEC 18: -6.0% (PREV -0.9%) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "07:00",
+     "text": "US MBA Mortgage Applications Dec 18: -6.0% (prev -0.9%) - MBA 30-Year Mortgage Rate: 7.30% (prev 7.32%) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "06:56",
+     "text": "SWEDEN HAS SIGNED A MEMORANDUM WITH GERMANY TO DEVELOP AND BUY THE NEXT-GENERATION TAURUS NEO CRUISE MISSILE. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "06:56",
+     "text": "ANDY BURNHAM \"WRONG\" TO FOCUS ON LORDS BUT NOT SET OUT DEFENCE FUNDING, SAYS KEMI BADENOCH https:/",
+     "source": "",
+     "impact": "",
+     "seen": 477
+    },
+    {
+     "time": "08:52",
+     "text": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 532
+    },
+    {
+     "time": "08:41",
+     "text": "10-year Treasury yield rises above 5.02% as inflation remains elevated (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 532
+    },
+    {
+     "time": "08:47",
+     "text": "Core goods inflation, which was around zero before the pandemic and briefly returned to that rate in 2024, was up 2.4% for the year ended November. https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 532
+    },
+    {
+     "time": "08:45",
+     "text": "US PCE SUPERCORE (M/M) NOV: 0.362% (PREV 0.270%) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 532
+    },
+    {
+     "time": "08:44",
+     "text": "56% of the 177 PCE price categories in the Dallas Fed's trimmed mean measure had price increases of at least 3% on a year-over-year basis in November, the most so far thi https:/",
+     "source": "",
+     "impact": "",
+     "seen": 532
+    },
+    {
+     "time": "08:41",
+     "text": "US Core PCE Unrounded (M/M) Nov: 0.246% (prev 0.293%) - Core PCE Unrounded (Y/Y): 3.413% (prev 3.261%) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 532
+    },
+    {
+     "time": "08:41",
+     "text": "US PCE Unrounded (M/M) Nov: 0.056% (prev 0.318%) - PCE Unrounded (Y/Y): 3.750% (prev 3.845%) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 532
+    },
+    {
+     "time": "08:39",
+     "text": "US PCE Supercore (M/M) Nov: 0.362% (prev 0.270%) - PCE Supercore (Y/Y): 3.845% (prev 3.638%) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 532
+    },
+    {
+     "time": "08:39",
+     "text": "The core PCE price index rose 0.25% in November (3% annualized rate), pushing the 12-month reading to 3.4%, a three year high. Another firm month for core services ex-hou https:/",
+     "source": "",
+     "impact": "",
+     "seen": 532
+    },
+    {
+     "time": "08:37",
+     "text": "SEN. WARNER: WILL CONTINUE TO INVESTIGATE NVIDIA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 532
+    },
+    {
+     "time": "08:37",
+     "text": "EMIRATES NBD TO BUY ICD’S ENTIRE HOLDING IN DUBAI ISLAMIC BANK https:/",
+     "source": "",
+     "impact": "",
+     "seen": 532
+    },
+    {
+     "time": "08:34",
+     "text": "Canada Payroll Employment Change - SEPH Oct: 14.4K (prev +9.7K) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 532
+    },
+    {
+     "time": "08:34",
+     "text": "Canada GDP (M/M) Oct: 0.2% (est 0.2%; prev -0.3%) - GDP (Y/Y): 1.9% (est 1.7%; prev 1.3%;prevR 1.4%) - GDP Advanced Estimate (M/M) Nov: -0.1% (prev 0.2%) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 532
+    },
+    {
+     "time": "08:33",
+     "text": "US Durable Goods Orders (M/M) Nov P: -1.6% (est -0.7%; prev 0.2%; prevR 0.1%) - Durables Ex-Transportation (M/M): -0.2% (est 0.4%; prev 0.5%) - Cap Goods Orders Nondef Ex https:/",
+     "source": "",
+     "impact": "",
+     "seen": 532
+    },
+    {
+     "time": "09:05",
+     "text": "Our top 10 things to watch in the stock market Wednesday (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:49",
+     "text": "NASDAQ 100 RISES 0.5% TO SESSION HIGH; S&amp;P 500 GAINS 0.4% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:43",
+     "text": "RUSSIA'S TMK SAYS IT IS IN 'CONSTRUCTIVE' TALKS WITH BANKS ON DEBT RESTRUCTURING https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:32",
+     "text": "DOW JONES UP 66.33 POINTS, OR 0.13 %, AT 49,847.56 AFTER MARKET OPEN S&amp;P 500 DOWN 9.26 POINTS, OR 0.13 PERCENT, AT 7,308.81 AFTER MARKET OPEN NASDAQ DOWN 51.36 POINTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:21",
+     "text": "FINLAND: OBJECT DID NOT FLY OVER ANY POPULATION CENTERS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:20",
+     "text": "FINLAND AIR FORCE: A SINGLE FLYING OBJECT CROSSED FINLAND’S EASTERN BORDER - RADAR IMAGERY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:18",
+     "text": "IRAN ARMY CLAIMS VESSEL CARRYING GAS HIT MINE IN HORMUZ: TASNIM https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:18",
+     "text": "FINLAND: OBJECT WAS EITHER A DRONE OR MISSILE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:04",
+     "text": "US EXPORTERS SELL 120,000 TONS OF SOYBEANS TO UNKNOWN BUYERS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "08:54",
+     "text": "U.S. INFLATION COOLS, BUT CORE PRICE PRESSURES PERSIST November PCE inflation 🔸 Headline MoM: 0.1% (0.1% expected, 0.3% prior) 🔸 Headline YoY: 3.8% (3.9% prior) 🔸 Core https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "10:52",
+     "text": "This consumer stock just went through a dramatic momentum shift. How to trade it from here (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:54",
+     "text": "US HOUSE DEMOCRATIC LEADER JEFFRIES URGES TRUMP TO SIGN BILL LIMITING ADVANCED CHIP EXPORTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:54",
+     "text": "PORTUGUESE PRESIDENT SAID TO SIGN 2027 BUDGET, SEEKS COURT REVIEW https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:37",
+     "text": "OPEN-SOURCE AI GROUPS ORGANIZE TO INFLUENCE INCOMING US CONGRESS - SEMAFOR https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:32",
+     "text": "KUWAIT SAYS IT THWARTED PLANNED ATTACK ON VITAL INSTITUTIONS - KUNA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:30",
+     "text": "#OOTT | US DoE Crude Oil Inventories (W/W) 18-Dec: +828K (est -1.000M; prev -2.074M) - Distillate Inventories (W/W): +1.661M (est +1.000M; prev +637K) - Cushing OK Crude https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:30",
+     "text": "US CRUDE OIL INVENTORIES ROSE 828,000 BARRELS, EIA SAYS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:23",
+     "text": "UAE ‘Spy Sheikh’ Gives Up 49% Trump #Crypto Stake Weeks Before Democrats Gain Power – @CNBC https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:23",
+     "text": "S&amp;P 500 GIVES UP INTRADAY GAIN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:16",
+     "text": "JAPAN EYES MORE RETAIL GOVERNMENT BOND BUYERS WITH $6 MINIMUM, HIGHER RATES – NIKKEI https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:09",
+     "text": "EXPLOSION AT XINJIANG COUNTY FACTORY SITE SPARKS FIRE AND SMOKE - CCTV https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:07",
+     "text": "RENAULT GROUP: NOT BEEN INVOLVED IN, NOT AWARE OF ANY PROJECTS OR DISCUSSIONS REGARDING TOYOTA-NISSAN TIE-UP https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "10:07",
+     "text": "FIRST ROUND OF FRENCH PRESIDENTIAL ELECTION TO TAKE PLACE 11TH APRIL, SECOND ROUND ON 25TH APRIL - ELYSEE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 659
+    },
+    {
+     "time": "11:24",
+     "text": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:42",
+     "text": "US RAMPING UP PLANNING FOR POSSIBLE COVERT STRIKES IN CUBA: NYT https:/",
+     "source": "NYT",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:42",
+     "text": "META SAYS TEEN CHANGES STEM FROM PACT WITH 52 STATE AGS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:42",
+     "text": "META URGES TIKTOK, YOUTUBE TO MATCH TEEN PROTECTIONS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:42",
+     "text": "META TO ADD DEFAULT 2-HR DAILY LIMIT FOR TEEN ACCOUNTS IN FEB https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:42",
+     "text": "META TO ADD LIMITS FOR TEEN ACCOUNTS TO INSTAGRAM IN FEB https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:39",
+     "text": "EXPORTS OF FINISHED MOTOR GASOLINE IN LATEST WEEK FALLS TO LOWEST SINCE AUGUST 2025, EIA SAYS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:39",
+     "text": "VENEZUELAN SHIPPING MAGNATE WILMER RUPERTI SAID VENEZUELA'S PETROLEUM COKE EXPORTS HAVE FALLEN TO 50,000–100,000 TONNES PER MONTH FROM 600,000 TONNES PER MONTH 'WHEN HIS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:36",
+     "text": "US 1YR 10MO FRNS DISCOUNT MARGIN AT 0.075% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:34",
+     "text": "BRITAIN'S FTSE 100 UP 0.96%; GERMANY'S DAX UP 1.44% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "11:34",
+     "text": "FRANCE'S CAC 40 UP 1.05%; SPAIN'S IBEX UP 0.95% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 715
+    },
+    {
+     "time": "12:48",
+     "text": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:47",
+     "text": "We're scooping up more of this unloved consumer staples stock (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:25",
+     "text": "Nissan Turns To Japanese Rivals In Fight For Survival – FT https:/ https:/",
+     "source": "FT",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:21",
+     "text": "North America Credit Outlook Balances AI-Led Growth And Higher Rates - @FitchRatings https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:14",
+     "text": "IRGC: Four Oil Tankers Involved In Unauthorized Oil Transfers Caught Fire After Hitting Mines On Wednesday Near Strait Of Hormuz - State Media https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "12:00",
+     "text": "US EIA NatGas Storage Change (BCF) 18-Dec: -101 (est -101; prev -55) - Salt Dome Cavern NatGas Stocks (BCF): 0 (prev +5) https:/ https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 778
+    },
+    {
+     "time": "13:50",
+     "text": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’ (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:52",
+     "text": "TRUMP TELLS ISRAEL'S N12 NEWS THAT PRIME MINISTER EISENKOT IS ALIGNED WITH BIBI ON IRAN; SAYS THERE IS \"NOTHING URGENT\" REGARDING AN ATTACK ON IRAN. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:41",
+     "text": "CHRISTIAN DIOR - TENDER OFFER TO BE FILED WITH FRANCE'S AMF IN JANUARY 2027, WITH LAUNCH EXPECTED IN THE FIRST QUARTER OF 2027. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:41",
+     "text": "CHRISTIAN DIOR - SHAREHOLDERS TO VOTE ON CONVERSION TO A JOINT-STOCK PARTNERSHIP ON DECEMBER 30, 2026. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:41",
+     "text": "CHRISTIAN DIOR - ARNAULT FAMILY GROUP PROPOSES CASH TENDER OFFER FOR SHARES NOT ALREADY HELD AT €426 PER SHARE, EQUIVALENT TO 95% OF NET ASSET VALUE AS OF AUGUST 31, 2026 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:37",
+     "text": "US Atlanta Fed GDPNow Q4: 0.78% (prev 1.47%) https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:32",
+     "text": "BANK OF CANADA GOVERNING COUNCIL MEMBERS WERE PREPARED TO ASSESS INCOMING DATA BEFORE CONSIDERING FURTHER MONETARY POLICY ADJUSTMENTS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:32",
+     "text": "BoC Governing Council Members No Longer Expected Inflation To Continue Rising In 2026 - Ahead Of Oct Rate Announcement, GC Members Reached A Clear Consensus To Raise Poli https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:31",
+     "text": "BANK OF CANADA GOVERNING COUNCIL MEMBERS DISCUSSED WHETHER TO RAISE RATES AT THE DECEMBER MEETING OR WAIT FOR MORE DATA AHEAD OF THE JANUARY DECISION. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:31",
+     "text": "BANK OF CANADA GOVERNING COUNCIL REACHED A CLEAR CONSENSUS TO RAISE THE POLICY RATE TO 2.75% AHEAD OF ITS OCTOBER 28 ANNOUNCEMENT. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:31",
+     "text": "BANK OF CANADA GOVERNING COUNCIL MEMBERS NO LONGER EXPECT INFLATION TO CONTINUE RISING IN 2026, DELIBERATIONS SHOW. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:29",
+     "text": "S&amp;P 500 EXTENDS GAINS TO 0.5%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:25",
+     "text": "IRAQ CONTINUES OIL EXPORT OPERATIONS THROUGH ITS SOUTHERN TERMINALS DESPITE ATTACKS ON TANKERS, OIL AND PORT SOURCES SAY. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "14:04",
+     "text": "Palo Alto makes another acquisition to bolster its AI-era security toolkit (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 893
+    },
+    {
+     "time": "14:50",
+     "text": "SAUDI-LED COALITION - SAYS IT INTERCEPTED AND DESTROYED FOUR DRONES LAUNCHED BY YEMEN'S HOUTHIS TOWARDS THE RIYADH REGION. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 893
+    },
+    {
+     "time": "14:47",
+     "text": "BRENT CRUDE OIL FUTURES SETTLE AT $90.65/BBL, DOWN $3.25 OR 3.46%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 893
+    },
+    {
+     "time": "14:46",
+     "text": "AFGHANISTAN'S DEFENCE MINISTRY SAYS MOST PEOPLE AT THE LOCATION WERE REPORTEDLY KILLED OR WOUNDED. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 893
+    },
+    {
+     "time": "14:46",
+     "text": "AFGHANISTAN'S DEFENCE MINISTRY CLAIMS AROUND 60 PAKISTANI INTELLIGENCE PERSONNEL, MILITANTS AND MEMBERS OF OTHER GROUPS WERE PRESENT AT THE TARGETED CENTRE. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 893
+    },
+    {
+     "time": "14:46",
+     "text": "AFGHANISTAN'S DEFENCE MINISTRY SAYS ITS FORCES CARRIED OUT AIRSTRIKES AGAINST PAKISTANI INTELLIGENCE AND MILITANT GROUPS IN PAKISTAN'S KHYBER PAKHTUNKHWA PROVINCE. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 893
+    },
+    {
+     "time": "14:38",
+     "text": "ZELENSKIY: UKRAINE HAS PROPOSED TO TRUMP ADMINISTRATION EXTENDING UKRAINE-RUSSIA CEASEFIRE BEYOND JANUARY 8 - AXIOS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 893
+    },
+    {
+     "time": "14:37",
+     "text": "TRUMP SAYS HE ASKED RUSSIA NOT TO ATTACK UKRAINE AND URGED MOSCOW TO AVOID ESCALATION BEFORE CHRISTMAS, AXIOS REPORTS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 893
+    },
+    {
+     "time": "14:35",
+     "text": "SPACEX ACKNOWLEDGES DELIBERATELY CAPPING SPEED OF STARLINK-BASED COMMUNICATIONS IN UKRAINE; SLOWDOWNS CAME IN TWO PHASES DURING THIS FALL - WSJ https:/",
+     "source": "WSJ",
+     "impact": "",
+     "seen": 893
+    },
+    {
+     "time": "14:35",
+     "text": "EROAD LTD - RECEIVED AN UNSOLICITED, CONDITIONAL AND NON-BINDING TAKEOVER PROPOSAL FROM OMEGRO AT NZ$1.05–NZ$1.10 PER SHARE IN EROAD LTD - BOARD SAYS PROPOSAL MATER https:/",
+     "source": "",
+     "impact": "",
+     "seen": 893
+    },
+    {
+     "time": "14:32",
+     "text": "US CRUDE OIL FUTURES SETTLE AT $81.29/BBL, DOWN $3.05 OR 3.62%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 893
+    },
+    {
+     "time": "14:24",
+     "text": "Zelensky Tells @axios He Warned Trump Hours Before Massive Russian Attack https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 893
+    },
+    {
+     "time": "14:10",
+     "text": "$SPCX - SPACEX CONFIRMS STARLINK RESTRICTIONS DISRUPTED UKRAINIAN DRONE OPERATIONS SpaceX says it imposed speed limits on Starlink connections in Ukraine in October, citi https:/",
+     "source": "",
+     "impact": "",
+     "seen": 893
     }
    ]
   }
