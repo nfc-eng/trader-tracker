@@ -13386,7 +13386,7 @@
    "order_type": "market",
    "session": "regular",
    "sleeve": "tactical",
-   "details": "' \"- 2026-12-22 10:09 ET [regular] | step0=HOLD 1 SQQQ (avg=$40.69, bid=$41.30, pnl=+1.50%, stop=$40.08, tp~$41.91; broker_stop=confirmed 1 SQQQ @ $40.08) | eq=$104.16->$47.31 | QQQ=666.09 (666.06/666.10, prev 677.99) TQQQ=51.32/51.33 SQQQ=41.30/41.31 | ruleD=OFF (BEAR rv20=30.7% nfci=+0.0265) |…",
+   "details": "score -0.354; flags no_tactical_overnight; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.55 (9.8 min old) -> size x0.67 TQQQ / x1.14 SQQQ",
    "why": "Adding to the tactical SQQQ position in the regular session as the tactical score deepened to -0.354 with bearish research confirmation (0.55 confidence). Semis are down sharply (SMH -5.7%) on House AI export control news and Dec Consumer Confidence missed at 92.2 vs 101.8 expected",
    "logged": {
     "reason": "score -0.354; flags no_tactical_overnight; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.55 (9.8 min old) -> size x0.67 TQQQ / x1.14 SQQQ",
@@ -13998,7 +13998,7 @@
    "order_type": "limit",
    "session": "regular",
    "sleeve": "tactical",
-   "details": "' \"- 2026-12-23 15:47 ET [regular, core_decision_run, eod_run] | step0=OK (TQQQ 1.268875sh avg $52.50 bid $53.36 +1.64%, stop 1.5% $51.72; open_orders=1 TQQQ sell-stop 1sh@$51.72 id= confirmed -> cancelled & recorded for EOD flatten) | acct=MCP(limited_margin) eq=$104.69->$104.73->$104.73 |…",
+   "details": "[regular, core_decision_run, eod_run] | step0=OK (TQQQ 1.268875sh avg $52.50 bid $53.36 +1.64%, stop 1.5% $51.72; open_orders=1 TQQQ sell-stop 1sh@$51.72 id= confirmed -> cancelled & recorded for EOD flatten) | acct=MCP(limited_margin) eq=$104.69->$104.73->$104.73 | QQQ=675.73 (675.71/675.74,…",
    "why": "Flattening the tactical TQQQ position at the 3:45 PM ET end-of-day run because core rule D is OFF (QQQ in bear trend, NFCI above its 13-week average), locking in an intraday gain rather than holding tactical leverage overnight",
    "logged": {
     "reason": "score +0.647; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias +1 conf 0.55 (53.5 min old) -> size x1.14 TQQQ / x0.67 SQQQ; TACTICAL add-on blocked: <= 105 min to close (late_entry_cutoff)",
@@ -14095,7 +14095,7 @@
    "order_type": "market",
    "session": "regular",
    "sleeve": "tactical",
-   "details": "' \"- 2026-12-23 15:47 ET [regular, core_decision_run, eod_run] | step0=OK (TQQQ 1.268875sh avg $52.50 bid $53.36 +1.64%, stop 1.5% $51.72; open_orders=1 TQQQ sell-stop 1sh@$51.72 id= confirmed -> cancelled & recorded for EOD flatten) | acct=MCP(limited_margin) eq=$104.69->$104.73->$104.73 |…",
+   "details": "[regular, core_decision_run, eod_run] | step0=OK (TQQQ 1.268875sh avg $52.50 bid $53.36 +1.64%, stop 1.5% $51.72; open_orders=1 TQQQ sell-stop 1sh@$51.72 id= confirmed -> cancelled & recorded for EOD flatten) | acct=MCP(limited_margin) eq=$104.69->$104.73->$104.73 | QQQ=675.73 (675.71/675.74,…",
    "why": "Flattening the tactical TQQQ position at the 3:45 PM ET end-of-day run because core rule D is OFF (QQQ in bear trend, NFCI above its 13-week average), locking in an intraday gain rather than holding tactical leverage overnight",
    "logged": {
     "reason": "score +0.647; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias +1 conf 0.55 (53.5 min old) -> size x1.14 TQQQ / x0.67 SQQQ; TACTICAL add-on blocked: <= 105 min to close (late_entry_cutoff)",
@@ -14176,6 +14176,177 @@
     {
      "time": "14:10",
      "text": "$SPCX - SPACEX CONFIRMS STARLINK RESTRICTIONS DISRUPTED UKRAINIAN DRONE OPERATIONS SpaceX says it imposed speed limits on Starlink connections in Ukraine in October, citi https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-24T09:58:48-05:00",
+   "date": "2026-12-24",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 1.0,
+   "price": 54.85,
+   "notional": 54.85,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "' \"- 2026-12-24 09:59 ET [regular, early_close_1300] | step0=OK (flat at start, 0 open orders, 0 open stops) | acct=MCP(limited_margin) eq=$104.75 ubp=$49.88 | QQQ=682.18 (682.17/682.21, prev 677.26, +0.73%) TQQQ=54.84/54.85 SQQQ=37.85/37.86 | ruleD=OFF (BEAR rv20=29.3% nfci=+0.0151 -> core=$0)…",
+   "why": "Bought 1 share of TQQQ in the regular session on a confirmed +0.34 tactical signal backed by strong intraday momentum, 7/8 mega-cap leaders advancing, and a bullish hourly research brief",
+   "logged": {
+    "reason": "score +0.341; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias +1 conf 0.55 (4.9 min old) -> size x1.14 TQQQ / x0.86 SQQQ; TACTICAL entry TQQQ: score +0.34, size x1.00",
+    "plain": "Bought 1 share of TQQQ in the regular session on a confirmed +0.34 tactical signal backed by strong intraday momentum, 7/8 mega-cap leaders advancing, and a bullish hourly research brief",
+    "score": 0.341,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": 0.568,
+     "leaders_breadth": 0.875,
+     "vix9d_vix": 0.816,
+     "trend15m": 0.003,
+     "vwap": 0.001,
+     "orb30": 0,
+     "rsi2_15m": 98.704,
+     "intraday_mom": 0.005
+    },
+    "news": [
+     {
+      "headline": "Our top 10 things to watch in the stock market Thursday",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/24/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
+      "time": "2026-12-24T09:27:06-05:00"
+     },
+     {
+      "headline": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+      "time": "2026-12-24T01:07:43-05:00"
+     },
+     {
+      "headline": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+      "time": "2026-12-24T01:00:02-05:00"
+     },
+     {
+      "headline": "TRUMP ADMIN REPORTS 2.2 MILLION VOLUNTARY DEPORTATIONS SINCE JANUARY 2025",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2136111361835094083",
+      "time": "2026-12-24T14:46:50.000+0"
+     },
+     {
+      "headline": "DOW JONES UP 164.81 POINTS, OR 0.33 %, AT 50,271.27 AFTER MARKET OPEN S&amp;P 500 UP 17.62 POINTS, OR 0.24 PERCENT, AT 7,396.06 AFTER MARKET",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2136107980311711854",
+      "time": "2026-12-24T14:33:24.000+0"
+     },
+     {
+      "headline": "NVIDIA AND SPACEX JOIN FRONTIER MODEL FORUM, RENEWING HOPES FOR SHARED STANDARDS - INFORMATION",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2136101705179881633",
+      "time": "2026-12-24T14:08:28.000+0"
+     }
+    ]
+   },
+   "n": 193,
+   "news": [
+    {
+     "time": "09:15",
+     "text": "ETHIOPIAN PRIME MINISTER: WE REAFFIRM OUR COMMITMENT TO NEUTRALITY REGARDING THE CONFLICT IN SUDAN https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:08",
+     "text": "NVIDIA AND SPACEX JOIN FRONTIER MODEL FORUM, RENEWING HOPES FOR SHARED STANDARDS - INFORMATION https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "09:05",
+     "text": "ORANGE AND MORRISON ARE SIGNING A DEFINITIVE AGREEMENT FOR THEIR DATA CENTRE JOINT VENTURE IN FRANCE https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-24T12:47:44-05:00",
+   "date": "2026-12-24",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 1.0,
+   "price": 54.455,
+   "notional": 54.45,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "[regular, early_close_1300, eod_run, 13m left] | step0=OK (TQQQ 1.0 @ $54.85, bid $54.45 > stop $54.03 [-0.73%]; cancelled sell-stop and recorded) | acct=MCP(limited_margin) pre_eq=$104.33 -> post_eq=$104.34 ubp=$104.34 | QQQ=680.555 (680.53/680.56, prev 677.26, +0.49%) TQQQ=54.44/54.45…",
+   "why": "Flattened the 1-share tactical TQQQ position at the 12:45 PM ET Christmas Eve early-close EOD run because rule D is OFF (BEAR trend, NFCI above its 13-week average), so no tactical position is carried overnight",
+   "logged": {
+    "reason": "score +0.196; flags no_new_tactical; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias +1 conf 0.55 (46.9 min old) -> size x1.14 TQQQ / x0.86 SQQQ",
+    "plain": "Flattened the 1-share tactical TQQQ position at the 12:45 PM ET Christmas Eve early-close EOD run because rule D is OFF (BEAR trend, NFCI above its 13-week average), so no tactical position is carried overnight",
+    "score": 0.196,
+    "signals": {
+     "research_bias": "bullish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "flags": "no_new_tactical",
+     "nq_fut_pct": 0.552,
+     "leaders_breadth": 0.75,
+     "vix9d_vix": 0.783,
+     "trend15m": 0.003,
+     "vwap": -0.003,
+     "orb30": 0,
+     "rsi2_15m": 7.37
+    },
+    "news": [
+     {
+      "headline": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+      "time": "2026-12-24T11:44:04-05:00"
+     },
+     {
+      "headline": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "time": "2026-12-24T11:34:28-05:00"
+     },
+     {
+      "headline": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+      "time": "2026-12-24T01:07:43-05:00"
+     }
+    ]
+   },
+   "n": 194,
+   "result": {
+    "pnl": 1.79,
+    "pnl_pct": 3.4,
+    "rt": 65
+   },
+   "news": [
+    {
+     "time": "11:05",
+     "text": "JAPAN'S NTT TO INSTALL SPEEDIER FIBER-OPTIC CABLES FOR AI DATA CENTERS - NIKKEI https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:00",
+     "text": "Canada Budget Balance (CAD) Oct: -0.47B (est –3.00B, prev –5.14B) - Budget YtD (CAD): -10.97B (prev –10.50B) https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:00",
+     "text": "ARGENTINE PRESIDENT JAVIER MILEI: WITHOUT THE FISCAL ADJUSTMENT, UNCONTROLLED MONEY PRINTING WOULD HAVE LED US TO HYPERINFLATION. https:/",
      "source": "",
      "impact": ""
     }
@@ -15606,15 +15777,37 @@
    "date": "2026-12-23",
    "entry_why": "Added a small $11.85 to the TQQQ position because the engine score rose to +0.66 with Nasdaq up about 3% and all 8 mega-cap leaders higher, plus a bullish research brief. The position stays protected by the 1.5% stop",
    "exit_why": "Flattening the tactical TQQQ position at the 3:45 PM ET end-of-day run because core rule D is OFF (QQQ in bear trend, NFCI above its 13-week average), locking in an intraday gain rather than holding tactical leverage overnight"
+  },
+  {
+   "symbol": "TQQQ",
+   "entry_time": "2026-12-18T11:33:08-05:00",
+   "exit_time": "2026-12-24T12:47:44-05:00",
+   "shares": 1.0,
+   "cost": 52.66,
+   "proceeds": 54.45,
+   "entry_n": [
+    174,
+    187
+   ],
+   "exit_n": [
+    194
+   ],
+   "id": 65,
+   "pnl": 1.79,
+   "pnl_pct": 3.4,
+   "hold_min": 8715,
+   "date": "2026-12-24",
+   "entry_why": "Scaling up the winning tactical TQQQ position (+2.1% from entry) on strong intraday momentum, 8/8 mega-cap leader breadth, and a bullish hourly research brief (tactical score +0.56)",
+   "exit_why": "Flattened the 1-share tactical TQQQ position at the 12:45 PM ET Christmas Eve early-close EOD run because rule D is OFF (BEAR trend, NFCI above its 13-week average), so no tactical position is carried overnight"
   }
  ],
  "open_positions": [
   {
    "symbol": "TQQQ",
    "shares": 1.793978,
-   "avg_price": 52.6559,
-   "cost": 94.46,
-   "since": "2026-12-18T11:33:08-05:00"
+   "avg_price": 53.874,
+   "cost": 96.65,
+   "since": "2026-12-23T11:04:02-05:00"
   }
  ],
  "news": {
@@ -31693,6 +31886,745 @@
      "source": "",
      "impact": "",
      "seen": 893
+    }
+   ]
+  },
+  "2026-12-24": {
+   "bot": [
+    {
+     "time": "01:07",
+     "text": "The controversial Rosebank oil field in Britain highlights a global energy tension (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 360
+    },
+    {
+     "time": "01:00",
+     "text": "AI is accelerating cyberattacks — experts warn of even more damage in 2027 (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 360
+    },
+    {
+     "time": "17:12",
+     "text": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 360
+    },
+    {
+     "time": "16:37",
+     "text": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’ (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 360
+    },
+    {
+     "time": "16:02",
+     "text": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 360
+    },
+    {
+     "time": "11:30",
+     "text": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 360
+    },
+    {
+     "time": "05:52",
+     "text": "SOUTH KOREA NPS REVISES STRATEGIC ASSET ALLOCATION BAND FOR '27 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 360
+    },
+    {
+     "time": "05:40",
+     "text": "S.KOREA NPS TO EXTEND FX SWAP DEAL WITH BOK THROUGH END-2027 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 360
+    },
+    {
+     "time": "05:31",
+     "text": "ECB SAYS BANKS DEPOSITED EU1.8 TLN WITH IT OVERNIGHT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 360
+    },
+    {
+     "time": "05:31",
+     "text": "ECB SAYS BANKS BORROWED EU215.0 MLN AT MARGINAL RATE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 360
+    },
+    {
+     "time": "05:16",
+     "text": "UKMTO SAYS IN UPDATE ON INCIDENT NEAR OMAN'S SHINAS: CORRECT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 360
+    },
+    {
+     "time": "05:12",
+     "text": "UKMTO REPORTS AN INCIDENT NEAR OMAN'S SHINAS IN ITS LATEST UPDATE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 360
+    },
+    {
+     "time": "05:10",
+     "text": "UKMTO: TUG, NOT TANKER, HIT BY PROJECTILE NEAR OMAN’S SHINAS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 360
+    },
+    {
+     "time": "05:09",
+     "text": "PAN AND WU EXCHANGE VIEWS ON DEEPENING CAPITAL MARKET REFORM https:/",
+     "source": "",
+     "impact": "",
+     "seen": 360
+    },
+    {
+     "time": "05:09",
+     "text": "CHINA SAYS IT WILL ACT TO ENSURE LIQUIDITY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 360
+    },
+    {
+     "time": "05:09",
+     "text": "CHINA PLANS TO IMPROVE STOCK MARKET STABILIZATION MECHANISMS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 360
+    },
+    {
+     "time": "05:09",
+     "text": "CHINA SAYS IT WILL WORK TO BETTER PLAY ITS ROLE AS A QUASI-STABILIZATION FUND https:/",
+     "source": "",
+     "impact": "",
+     "seen": 360
+    },
+    {
+     "time": "05:09",
+     "text": "HUIJIN'S ROLE IS SET TO BE PLAYED BETTER, CHINA AIMS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 360
+    },
+    {
+     "time": "15:23",
+     "text": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027 (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "06:53",
+     "text": "NASDAQ 100 FUTURES EXTEND GAINS TO HIT SESSION HIGH OF 0.5% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "06:49",
+     "text": "RUBIO URGES TRUMP TO PLAY LONG GAME ON CUBA: WSJ https:/",
+     "source": "WSJ",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "06:41",
+     "text": "SAUDI ARABIA SAYS DANGER HAS PASSED IN JAZAN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "06:38",
+     "text": "META SAYS IT FUNDAMENTALLY DISAGREES WITH DUTCH COURT FINDINGS -SPOKESPERSON https:/",
+     "source": "",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "06:37",
+     "text": "SAUDI ARABIA ISSUES WARNING OF POTENTIAL DANGER IN JAZAN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "06:24",
+     "text": "KREMLIN: WE ARE TREATING THE ANNOUNCED CEASEFIRES RESPONSIBLY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "06:23",
+     "text": "RUSSIA HAS SUMMONED FORMER UK DEFENSE SECRETARY BEN WALLACE TO A MOSCOW MILITARY COURT ON CHARGES OF “ASSISTING TERRORISM.” https:/",
+     "source": "",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "06:07",
+     "text": "COURT ORDERS A FINE OF 100,000 EUROS PER DAY IF META DOES NOT APPLY RULING STARTING JAN 18 TO A MAXIMUM OF 10 MLN EUROS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "06:05",
+     "text": "COURT ORDERS META TO NOT PROCESS RECORDINGS MADE BY META GLASSES IN NETHERLANDS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "06:01",
+     "text": "VOLUME OF WORLD TRADE ROSE 2% M/M IN OCTOBER: DUTCH CPB https:/",
+     "source": "",
+     "impact": "",
+     "seen": 413
+    },
+    {
+     "time": "07:45",
+     "text": "BELGIUM’S DEFENSE MINISTER APPROVES THE TRANSFER OF 10 F-16 FIGHTER JETS TO UKRAINE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "07:33",
+     "text": "ARES TO BUY XPLR INFRASTRUCTURE FOR $11/UNIT IN CASH https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "07:31",
+     "text": "IRAN’S SUPREME LEADER MOJTABA KHAMENEI IS DIRECTING DECISIONS ON WHEN AND HOW TO WAGE WAR AND NEGOTIATE, PARLIAMENT SPEAKER MOHAMMAD BAGHER GHALIBAF SAID ON THURSDAY, WAR https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "07:19",
+     "text": "UKRAINE PRES ZELENSKIY: MOST OF FRONT LINE REMAINS 'CALM', BUT RUSSIAN VIOLATIONS OF CEASEFIRE HAVE BEEN RECORDED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "07:17",
+     "text": "SPOTIFY: AWARE OF SOME ISSUES RIGHT NOW AND ARE CHECKING THEM OUT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "07:06",
+     "text": "EUROPEAN NATURAL GAS FALLS AS MUCH AS 5.1% TO €63.12/MWH https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "07:00",
+     "text": "BELGIUM TRANSFERS OWNERSHIP OF 10 F-16 JETS TO UKRAINE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "08:56",
+     "text": "IRAN SAYS SHIPPING NORMALITY REQUIRES US TO MEET CONDITIONS FOR TALKS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 541
+    },
+    {
+     "time": "08:51",
+     "text": "US PRESSURE WILL NOT FORCE IRAN TO SURRENDER, FOREIGN MINISTER ARAGHCHI https:/",
+     "source": "",
+     "impact": "",
+     "seen": 541
+    },
+    {
+     "time": "08:39",
+     "text": "RUSSIA'S GAZPROM SAID A FAR EASTERN NATURAL GAS ROUTE TO CHINA WILL BEGIN OPERATING IN A MONTH https:/",
+     "source": "",
+     "impact": "",
+     "seen": 541
+    },
+    {
+     "time": "08:31",
+     "text": "CANADA NOV. WHOLESALE SALES ROSE 1.3% M/M https:/",
+     "source": "",
+     "impact": "",
+     "seen": 541
+    },
+    {
+     "time": "08:22",
+     "text": "ANALYSTS FROM BOSTON CONSULTING GROUP BELIEVE A RECESSION WARNING IN A RISKY PART OF THE US CORPORATE-BOND MARKET MAY NOT BE ACCURATE. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 541
+    },
+    {
+     "time": "08:05",
+     "text": "BYTEDANCE’S FORMER AI HEAD WU YONGHUI TO LEAVE CO: INFORMATION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 541
+    },
+    {
+     "time": "08:05",
+     "text": "ByteDance’s Former AI Head To Leave Company – Information https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 541
+    },
+    {
+     "time": "08:03",
+     "text": "IRAN, FRANCE PRESIDENTS DISCUSS REGIONAL, BILATERAL ISSUES:ISNA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 541
+    },
+    {
+     "time": "08:03",
+     "text": "CONGRESS PRESSING FORWARD ON MORE CHIPS BILLS, VETO OR NOT – POLITICO https:/",
+     "source": "",
+     "impact": "",
+     "seen": 541
+    },
+    {
+     "time": "07:57",
+     "text": "IRAN'S SUPREME LEADER APPOINTS THE COMMANDERS OF THE REVOLUTIONARY GUARDS, AND THE GUARDS PROTECT THE SYSTEM THAT KEEPS HIM IN OFFICE. A WAR AND A SUCCESSION THIS YEAR HA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 541
+    },
+    {
+     "time": "09:27",
+     "text": "Our top 10 things to watch in the stock market Thursday (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:46",
+     "text": "TRUMP ADMIN REPORTS 2.2 MILLION VOLUNTARY DEPORTATIONS SINCE JANUARY 2025. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:33",
+     "text": "DOW JONES UP 164.81 POINTS, OR 0.33 %, AT 50,271.27 AFTER MARKET OPEN S&amp;P 500 UP 17.62 POINTS, OR 0.24 PERCENT, AT 7,396.06 AFTER MARKET OPEN NASDAQ UP 83.25 POINTS, https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:26",
+     "text": "IRAN PRESIDENT PEZESHKIAN: DIPLOMACY CANNOT SUCCEED UNDER THREATS AND SANCTIONS - PRESIDENT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:18",
+     "text": "CALIFORNIA GOV. GAVIN NEWSOM: I THINK THE NEXT NOMINEE OF THE DEMOCRATIC PARTY, SO CHOOSE WISELY, WILL BE THE NEXT PRESIDENT OF THE UNITED STATES. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:15",
+     "text": "ETHIOPIAN PRIME MINISTER: WE REAFFIRM OUR COMMITMENT TO NEUTRALITY REGARDING THE CONFLICT IN SUDAN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:08",
+     "text": "NVIDIA AND SPACEX JOIN FRONTIER MODEL FORUM, RENEWING HOPES FOR SHARED STANDARDS - INFORMATION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:05",
+     "text": "ORANGE AND MORRISON ARE SIGNING A DEFINITIVE AGREEMENT FOR THEIR DATA CENTRE JOINT VENTURE IN FRANCE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "12:10",
+     "text": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 658
+    },
+    {
+     "time": "10:39",
+     "text": "Binance Wallet: Butter Network's Legacy Router V3 Contract Has Been Exploited, Attackers Using Token Approvals Previously Granted By Users To Transfer Assets - None Of Bi https:/",
+     "source": "",
+     "impact": "",
+     "seen": 658
+    },
+    {
+     "time": "10:38",
+     "text": "BINANCE WALLET: CONFIRMED THAT NONE OF BINANCE WALLET'S CROSS-CHAIN VENDORS ROUTE TRANSACTIONS THROUGH THE AFFECTED CONTRACT. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 658
+    },
+    {
+     "time": "10:21",
+     "text": "$SPCX | SpaceX Plans About $250 Bln In Nvidia Chip Purchases In 2027 - BFM https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 658
+    },
+    {
+     "time": "10:16",
+     "text": "ISRAEL’S CHANNEL 12: EISENKOT WILL MEET WITH OPPOSITION LEADER NETANYAHU TO BRIEF HIM ON THE OUTCOME OF THE TRUMP MEETING https:/",
+     "source": "",
+     "impact": "",
+     "seen": 658
+    },
+    {
+     "time": "10:16",
+     "text": "UN HUMAN RIGHTS OFFICE IN GENEVA HAS STRONGLY CRITICIZED US PLANS TO DEPORT SOMALI REFUGEES WHO HAVE NOT OBTAINED PERMANENT RESIDENCE STATUS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 658
+    },
+    {
+     "time": "10:02",
+     "text": "LONDON METAL EXCHANGE: HAS DECIDED TO FURTHER REDUCE THE ALUMINIUM BACKWARDATION CAP AND DELIVERY DEFERRAL MECHANISM BY 50% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 658
+    },
+    {
+     "time": "09:57",
+     "text": "PENTAGON: AI IS ACCELERATING THE SPEED AND SCALE OF CYBERTHREATS - 2026 CYBER STRATEGY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 658
+    },
+    {
+     "time": "11:44",
+     "text": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:34",
+     "text": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:52",
+     "text": "SPACEX IS TARGETING SUNDAY, DECEMBER 27 FOR A FALCON 9 LAUNCH OF THE USSF-494 MISSION FROM SPACE LAUNCH COMPLEX 4E (SLC-4E) AT VANDENBERG SPACE FORCE BASE IN CALIFORNIA. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:37",
+     "text": "US SECRETARY RUBIO SPOKE WITH SOUTH KOREA FOREIGN MINISTER LIM DEC 23 - STATE DEPARTMENT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:29",
+     "text": "FORMER BP BOSS LINED UP AS CHAIR OF TRADING HOUSE MERCURIA – FT https:/",
+     "source": "FT",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:15",
+     "text": "RUSSIA’S PUTIN SAID TAKING CONTROL OF THE REST OF UKRAINE’S DONETSK REGION WOULD BE DIFFICULT FOR RUSSIA AND THAT HE HAD NOT RECEIVED A PROPOSAL TO EXTEND THE HOLIDAY CEA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:14",
+     "text": "PUTIN SAYS THE CEASEFIRE IS BEING RESPECTED IN WHOLE; MINOR VIOLATIONS AREN'T SIGNIFICANT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:06",
+     "text": "PUTIN SAYS RUSSIA SEEKS LASTING PEACE WITH UKRAINE - RBC https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:05",
+     "text": "PUTIN SAYS RUSSIA NEED NOT WITHDRAW TROOPS FROM UKRAINE, AS NONE ARE THERE - VESTI https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:05",
+     "text": "JAPAN'S NTT TO INSTALL SPEEDIER FIBER-OPTIC CABLES FOR AI DATA CENTERS - NIKKEI https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:00",
+     "text": "Canada Budget Balance (CAD) Oct: -0.47B (est –3.00B, prev –5.14B) - Budget YtD (CAD): -10.97B (prev –10.50B) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:00",
+     "text": "ARGENTINE PRESIDENT JAVIER MILEI: WITHOUT THE FISCAL ADJUSTMENT, UNCONTROLLED MONEY PRINTING WOULD HAVE LED US TO HYPERINFLATION. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "12:56",
+     "text": "TRUMP SAYS HE WILL SIGN THE BILL DESPITE THE PROBLEMS IT MAY CAUSE, NBC REPORTS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 777
+    },
+    {
+     "time": "12:56",
+     "text": "UKMTO: RECEIVED REPORT OF INCIDENT 19NM NORTHEAST OF OMAN'S KHASAB https:/",
+     "source": "",
+     "impact": "",
+     "seen": 777
+    },
+    {
+     "time": "12:41",
+     "text": "Trump Will Sign Sweeping Export Controls Bill Despite Reservations – NBC https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 777
+    },
+    {
+     "time": "12:39",
+     "text": "TRUMP SIGNS MEMORANDUM DIRECTING ADMINISTRATION TO IDENTIFY PRESIDENTIAL POWERS TO PROTECT US WHITE-COLLAR JOBS FROM OFFSHORING, WHITE HOUSE SAYS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 777
+    },
+    {
+     "time": "12:19",
+     "text": "TÜRKIYE'S KAAN FIFTH-GENERATION FIGHTER JET COMPLETES FIRST FLIGHT OF NEW P1 PROTOTYPE; AIRCRAFT IS BEING DEVELOPED TO REPLACE THE TURKISH AIR FORCE'S F-16 FLEET. - SOURC https:/",
+     "source": "",
+     "impact": "",
+     "seen": 777
+    },
+    {
+     "time": "12:07",
+     "text": "KUWAIT ARMY SAYS IT IS RESPONDING TO HOSTILE DRONE ATTACKS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 777
+    },
+    {
+     "time": "12:04",
+     "text": "PUTIN: TAKING CONTROL OF THE REST OF DONETSK IS A TOUGH TASK FOR RUSSIA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 777
+    },
+    {
+     "time": "12:02",
+     "text": "US 30-YEAR FIXED MORTGAGE RATE AVERAGES 7.21% IN WEEK TO DEC. 24, UP FROM 7.15%, FREDDIE MAC SAYS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 777
+    },
+    {
+     "time": "12:00",
+     "text": "U.S. 30-YR FIXED RATE MORTGAGE AVERAGES 7.21 PCT IN DEC 24 WEEK VS 7.15 PCT PRIOR WEEK-FREDDIE MAC https:/",
+     "source": "",
+     "impact": "",
+     "seen": 777
+    },
+    {
+     "time": "13:45",
+     "text": "TRUMP: WILL FIGURE OUT CUBA PLAN WITHIN A FEW WEEKS - NBC https:/",
+     "source": "",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:36",
+     "text": "LOWER OIL PRICES EASED INFLATION CONCERNS, WHILE CONTINUED AI INVESTMENT, INCLUDING SK HYNIX’S $10 BILLION COMMITMENT, SUPPORTED TECHNOLOGY SENTIMENT; BITCOIN SURGED 4.8% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:36",
+     "text": "GLOBAL EQUITIES ADVANCED, WITH US STOCKS EXTENDING THEIR AI-LED RECOVERY AS RESILIENT ECONOMIC DATA, EASING OIL PRICES AND THE SIX-MONTH EXTENSION OF THE US-CHINA TRADE T https:/",
+     "source": "",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:33",
+     "text": "US PRESIDENT DONALD TRUMP TOLD NBC NEWS HE PLANS TO SIGN THE EXPORT CONTROLS BILL INTO LAW ONCE IT REACHES HIS DESK, DESPITE WARNING THAT THE MEASURES COULD CREATE SIGNIF https:/",
+     "source": "",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:31",
+     "text": "NEW YORK REQUIRES DATA CENTERS WITH ENERGY CAPACITY OF 20 MW OR MORE TO SOURCE AT LEAST 70% OF THEIR POWER FROM RENEWABLES. GOVERNOR HOCHUL SIGNS LAW EXTENDING THE MORATO https:/",
+     "source": "",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:19",
+     "text": "TRUMP FACES NEW DEADLINE IN US-CANADA TRADE DISPUTE, POLITICO REPORTS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:18",
+     "text": "IRANIAN ARMY CLAIMS ANOTHER TANKER CAUGHT FIRE EAST OF THE STRAIT OF HORMUZ, FARS REPORTS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:18",
+     "text": "1 COUNTERPARTY TAKE $850 MLN AT FED REVERSE REPO (PREV $1.415 BLN, 2 BIDS) https:/",
+     "source": "",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:18",
+     "text": "KPMG GLOBAL BOSSES APPROVE BAILOUT OF SCANDAL-HIT AUSTRALIA BUSINESS – FT https:/",
+     "source": "FT",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:13",
+     "text": "DEATH OF IRANIAN SCIENTIST \"SIGNIFICANTLY DAMAGED IRAN'S CHEMICAL PROGRAM,\" SOURCES TELL JERUSALEM POST. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:10",
+     "text": "NASDAQ UNOFFICIALLY CLOSES UP 146.48 POINTS, OR 0.59%, AT 25,175.44. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "13:09",
+     "text": "S&amp;P 500 UNOFFICIALLY CLOSES UP 47.88 POINTS, OR 0.65%, AT 7,426.32. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 831
+    },
+    {
+     "time": "14:58",
+     "text": "CHINESE EMBASSY IN WASHINGTON URGES US TO STOP \"POLITICIZING AND WEAPONIZING\" TRADE AND TECHNOLOGY ISSUES AND HALT THE LEGISLATIVE PROCESS; WARNS OF \"RESOLUTE COUNTERMEAS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:46",
+     "text": "US TREASURY SECRETARY SCOTT BESSENT SAYS THE WORLD DOES NOT NEED IRANIAN OIL, THE STRAIT OF HORMUZ IS OPEN TO ALL EXCEPT IRAN, AND IRAN'S ONLY MINES ARE UNDERGROUND. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:42",
+     "text": "COPPER ROSE 1.4% TO $12,061/TON ON THE LME AS TIGHT SUPPLIES IN CHINA OFFSET DEMAND CONCERNS, WITH SHANGHAI INVENTORIES NEAR RECORD LOWS AND DOMESTIC SPOT PREMIUMS RISING https:/",
+     "source": "",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:33",
+     "text": "US TREASURY SECRETARY BESSENT SAYS IRAN IS LYING ABOUT TANKERS HITTING MINES IN THE STRAIT OF HORMUZ, WHICH HE SAYS REMAINS OPEN TO ALL EXCEPT IRAN. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:18",
+     "text": "BENJAMIN NETANYAHU SAYS HE WOULD HAVE ACTED ALONE AGAINST IRAN; SAYS AN IMMINENT ATTACK ON IRAN WOULD BE WELCOMED BY ISRAELI CITIZENS, WHILE NO ATTACK WOULD BE \"VERY BAD\" https:/",
+     "source": "",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:18",
+     "text": "BENJAMIN NETANYAHU SAYS ISRAELI LEADERS MUST BE PREPARED TO SAY \"NO\" WHEN NECESSARY, EVEN TO CLOSE ALLIES SUCH AS THE US. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:18",
+     "text": "BENJAMIN NETANYAHU SAYS IRAN IS SEEKING TO RESTORE ITS NUCLEAR CAPABILITIES AND DEVELOP OTHER THREATS TO ISRAEL; SAYS A JOINT OPERATION WAS DECIDED BUT REPEATEDLY POSTPON https:/",
+     "source": "",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:17",
+     "text": "TRUMP SAYS CUBA LACKS THE OIL-RELATED ECONOMIC INCENTIVES THAT VENEZUELA OFFERED FOR US MILITARY INTERVENTION, TELLING WSJ THAT ITS COASTLINE IS LESS VALUABLE THAN OIL. https:/",
+     "source": "WSJ",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:14",
+     "text": "JEFFRIES AND EISENKOT DISCUSSED WEST BANK SETTLER VIOLENCE, HAMAS DISMANTLEMENT AND THE GAZA HUMANITARIAN CRISIS, PUNCHBOWL REPORTS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "13:54",
+     "text": "TRUMP: WE'LL FIGURE OUT IF CUBA IS MAKING WEAPONS - NBC https:/",
+     "source": "",
+     "impact": "",
+     "seen": 900
     }
    ]
   }

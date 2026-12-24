@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "title": "How it trades",
   "summary": "The bot holds TQQQ, SQQQ, or cash. A long-term mode would keep TQQQ for weeks in a calm rising market, and that mode is parked in cash. The mode that is on trades during the day and gets out before the close.",
   "holds": [
@@ -70,7 +70,7 @@
     "signals": {
       "title": "How it decides",
       "nav": "How it decides",
-      "last_updated": "2026-12-23",
+      "last_updated": "2026-12-24",
       "summary": "Two modes. The long-term hold would keep TQQQ for weeks when the market is calm and rising, and it is in cash. Day trading is the mode that is on: it buys TQQQ or SQQQ and is out before the close.",
       "layers": [
         {
@@ -257,7 +257,7 @@
           "status": "watch",
           "status_label": "Watch",
           "lines": [
-            "Only a position the bot already holds, and only when it is up at least 1.5% and the score is still at least 0.40 in that same direction.",
+            "Only a position the bot already holds, and only when it is up at least 0.90% and the score is still at least 0.40 in that same direction.",
             "The add can take the position up to 100% of the 95% day-trading cap."
           ]
         },
@@ -499,6 +499,11 @@
     }
   },
   "changelog": [
+    {
+      "date": "2026-12-24",
+      "title": "Earlier confirmed-winner add-on trigger (+0.90%)",
+      "detail": "Lowered the confirmed-winner add-on trigger from +1.5% to +0.90% unrealized gain (still requiring |score| >= 0.40, capped at 100% of the existing 95% day-trading cap, and blocked on quiet first-hour days and late in the session). On the 81-session replay (Sep 1 to Dec 24, 0.07% cost/side), total return moved from +28.78% to +32.24% (Sharpe 3.27 to 3.44, worst drop unchanged at -5.82%, win rate 43.4% to 43.8%), and with historical research notes from +27.90% to +30.26% (Sharpe 3.17 to 3.27), beating the prior rules across all four cost levels (0.03%, 0.07%, 0.10%, 0.15%)."
+    },
     {
       "date": "2026-12-23",
       "title": "Symmetric research sizing (0.25), full-cap winner add-on (100%), and prior-close fallback",
