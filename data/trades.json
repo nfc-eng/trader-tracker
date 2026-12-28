@@ -14351,6 +14351,171 @@
      "impact": ""
     }
    ]
+  },
+  {
+   "time": "2026-12-28T15:34:08-05:00",
+   "date": "2026-12-28",
+   "symbol": "TQQQ",
+   "side": "buy",
+   "shares": 0.09277,
+   "price": 53.8966,
+   "notional": 5.0,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "[regular] | step0=OK (flat before trade; open_orders=0, open_stops=0) | acct=MCP eq=$104.34 | QQQ=678.28 TQQQ=53.89/53.90 SQQQ=38.53/38.54 | ruleD=OFF (CORE decision run: trend BEAR, rv20 0.281, NFCI above 13w avg -> core $0) | tac_score=0.496 flags=no_new_tactical | FORCED daily trade: BUY TQQQ…",
+   "why": "Forced daily $5 TQQQ buy: no trade yet today by the 3:30 PM ET run, so the rules require a minimum trade. The intraday score leaned bullish (+0.50, QQQ above VWAP and its opening range) though the core trend signal is off",
+   "logged": {
+    "reason": "score +0.496; flags no_new_tactical; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias -1 conf 0.50 (33.9 min old) -> size x0.88 TQQQ / x1.12 SQQQ",
+    "plain": "Forced daily $5 TQQQ buy: no trade yet today by the 3:30 PM ET run, so the rules require a minimum trade. The intraday score leaned bullish (+0.50, QQQ above VWAP and its opening range) though the core trend signal is off",
+    "score": 0.496,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.5,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "flags": "no_new_tactical",
+     "nq_fut_pct": -0.323,
+     "leaders_breadth": 0.25,
+     "vix9d_vix": 0.869,
+     "trend15m": 0.001,
+     "vwap": 0.004,
+     "orb30": 1,
+     "rsi2_15m": 48.583
+    },
+    "news": [
+     {
+      "headline": "The housing market is still struggling, but prices keep rising. Here's why",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+      "time": "2026-12-28T14:56:55-05:00"
+     },
+     {
+      "headline": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "time": "2026-12-28T14:13:57-05:00"
+     },
+     {
+      "headline": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "time": "2026-12-28T12:31:11-05:00"
+     },
+     {
+      "headline": "THE US HOUSE SELECT COMMITTEE ON CHINA RELEASED A REPORT ALLEGING THAT CHINESE LOCAL GOVERNMENTS AND COMMUNIST PARTY BODIES HELPED SMALL COM",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2137624266795569189",
+      "time": "2026-12-28T18:58:34.000+0"
+     }
+    ]
+   },
+   "n": 195,
+   "news": [
+    {
+     "time": "14:28",
+     "text": "SEC EXTENDS ALPINE SECURITIES' FINRA REVIEW DEADLINE BY 90 DAYS TO MARCH 29. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:14",
+     "text": "HOUSE DEMOCRATS TO HOLD VIRTUAL CAUCUS MEETING AT 5 PM TODAY TO DISCUSS CUBA, WSJ REPORTS, CITING AN INVITATION. https:/",
+     "source": "WSJ",
+     "impact": ""
+    },
+    {
+     "time": "13:58",
+     "text": "THE US HOUSE SELECT COMMITTEE ON CHINA RELEASED A REPORT ALLEGING THAT CHINESE LOCAL GOVERNMENTS AND COMMUNIST PARTY BODIES HELPED SMALL COMPANIES PURSUE FRAUDULENT IPOs https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-28T15:45:51-05:00",
+   "date": "2026-12-28",
+   "symbol": "TQQQ",
+   "side": "sell",
+   "shares": 0.09277,
+   "price": 53.69,
+   "notional": 4.98,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "[regular] EOD | step0=OK (TQQQ 0.09277 @53.8966, bid 53.74 > stop 53.09; open_orders=0, open_stops=0) | acct=MCP eq=$104.33 | QQQ=677.71 TQQQ=53.74/53.75 SQQQ=38.63/38.64 | ruleD=OFF (trend BEAR, rv20 0.281, NFCI above 13w avg) | tac_score=0.459 eod_run=true | EOD flatten: SELL TQQQ 0.09277…",
+   "why": "End-of-day flatten: rule D is off and the forced $5 TQQQ test position from 3:34 PM ET isn't held overnight, so the small fractional TQQQ position is sold at market before the close",
+   "logged": {
+    "reason": "score +0.459; flags no_new_tactical; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias -1 conf 0.50 (45.6 min old) -> size x0.88 TQQQ / x1.12 SQQQ",
+    "plain": "End-of-day flatten: rule D is off and the forced $5 TQQQ test position from 3:34 PM ET isn't held overnight, so the small fractional TQQQ position is sold at market before the close",
+    "score": 0.459,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.5,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "flags": "no_new_tactical",
+     "nq_fut_pct": -0.374,
+     "leaders_breadth": 0.125,
+     "vix9d_vix": 0.869,
+     "trend15m": 0.001,
+     "vwap": 0.003,
+     "orb30": 1,
+     "rsi2_15m": 29.158
+    },
+    "news": [
+     {
+      "headline": "The housing market is still struggling, but prices keep rising. Here's why",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+      "time": "2026-12-28T14:56:55-05:00"
+     },
+     {
+      "headline": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "time": "2026-12-28T14:13:57-05:00"
+     },
+     {
+      "headline": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "time": "2026-12-28T12:31:11-05:00"
+     },
+     {
+      "headline": "THE US HOUSE SELECT COMMITTEE ON CHINA RELEASED A REPORT ALLEGING THAT CHINESE LOCAL GOVERNMENTS AND COMMUNIST PARTY BODIES HELPED SMALL COM",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2137624266795569189",
+      "time": "2026-12-28T18:58:34.000+0"
+     }
+    ]
+   },
+   "n": 196,
+   "result": {
+    "pnl": 0.13,
+    "pnl_pct": 2.72,
+    "rt": 66
+   },
+   "news": [
+    {
+     "time": "14:28",
+     "text": "SEC EXTENDS ALPINE SECURITIES' FINRA REVIEW DEADLINE BY 90 DAYS TO MARCH 29. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:14",
+     "text": "HOUSE DEMOCRATS TO HOLD VIRTUAL CAUCUS MEETING AT 5 PM TODAY TO DISCUSS CUBA, WSJ REPORTS, CITING AN INVITATION. https:/",
+     "source": "WSJ",
+     "impact": ""
+    },
+    {
+     "time": "13:58",
+     "text": "THE US HOUSE SELECT COMMITTEE ON CHINA RELEASED A REPORT ALLEGING THAT CHINESE LOCAL GOVERNMENTS AND COMMUNIST PARTY BODIES HELPED SMALL COMPANIES PURSUE FRAUDULENT IPOs https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
   }
  ],
  "round_trips": [
@@ -15799,14 +15964,35 @@
    "date": "2026-12-24",
    "entry_why": "Scaling up the winning tactical TQQQ position (+2.1% from entry) on strong intraday momentum, 8/8 mega-cap leader breadth, and a bullish hourly research brief (tactical score +0.56)",
    "exit_why": "Flattened the 1-share tactical TQQQ position at the 12:45 PM ET Christmas Eve early-close EOD run because rule D is OFF (BEAR trend, NFCI above its 13-week average), so no tactical position is carried overnight"
+  },
+  {
+   "symbol": "TQQQ",
+   "entry_time": "2026-12-23T11:04:02-05:00",
+   "exit_time": "2026-12-28T15:45:51-05:00",
+   "shares": 0.09277,
+   "cost": 4.85,
+   "proceeds": 4.98,
+   "entry_n": [
+    187
+   ],
+   "exit_n": [
+    196
+   ],
+   "id": 66,
+   "pnl": 0.13,
+   "pnl_pct": 2.72,
+   "hold_min": 7482,
+   "date": "2026-12-28",
+   "entry_why": "Opening a tactical TQQQ long ($36.35) as intraday momentum, 15m trend, and VWAP turned positive (score +0.42, confirmed by prior +0.465) with calm VIX (16.7) and no shock headlines",
+   "exit_why": "End-of-day flatten: rule D is off and the forced $5 TQQQ test position from 3:34 PM ET isn't held overnight, so the small fractional TQQQ position is sold at market before the close"
   }
  ],
  "open_positions": [
   {
    "symbol": "TQQQ",
    "shares": 1.793978,
-   "avg_price": 53.874,
-   "cost": 96.65,
+   "avg_price": 53.9583,
+   "cost": 96.8,
    "since": "2026-12-23T11:04:02-05:00"
   }
  ],
@@ -32951,6 +33137,780 @@
      "source": "",
      "impact": "",
      "seen": 601
+    }
+   ]
+  },
+  "2026-12-28": {
+   "bot": [
+    {
+     "time": "23:04",
+     "text": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "22:51",
+     "text": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026 (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "21:29",
+     "text": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "17:30",
+     "text": "2 big things we're watching in the stock market in the week ahead (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "01:00",
+     "text": "China's lookalike cars are forcing Western automakers into a fight on two fronts (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "01:00",
+     "text": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027 (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "05:47",
+     "text": "CHINA AIRCRAFT LEASING: SPDBFL 08 AVIATION LEASING IS PURCHASER https:/",
+     "source": "",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "05:47",
+     "text": "CHINA AIRCRAFT LEASING TO SELL ONE AIRBUS A321NEO JET https:/",
+     "source": "",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "05:38",
+     "text": "AMERICAN AIRLINES SAYS WORKING QUICKLY TO REROUTE FLIGHTS - CNBC https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "05:33",
+     "text": "CUBA SAYS THAT IS AN UNACCEPTABLE ATTACK ON ITS SOVEREIGNTY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "05:29",
+     "text": "CUBA SAYS US ATTACK IS AN UNJUSTIFIED ACT OF AGGRESSION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "05:28",
+     "text": "CUBAN FOREIGN MINISTRY: CUBA POSES NO THREAT, THERE IS NO JUSTIFICATION WHATSOEVER FOR AN ACT OF AGGRESSION AGAINST A PEACEFUL AND SOVEREIGN NATION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "05:24",
+     "text": "CUBAN FOREIGN MINISTRY: US ATTACK ON CUBA IS AN UNJUSTIFIED ACT OF AGGRESSION AND A FLAGRANT VIOLATION OF INTERNATIONAL LAW AND THE CHARTER OF THE UNITED NATIONS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "05:24",
+     "text": "https:/ https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "05:22",
+     "text": "https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "05:20",
+     "text": "LUFTHANSA GROUP SUSPENDS FLIGHTS OVER HAVANA FOR THE TIME BEING, FUNKE MEDIA GROUP REPORTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "05:18",
+     "text": "$NVDA - NVIDIA RESTRUCTURES CHIP TESTING TEAM AS AI GPUS GROW MORE COMPLEX Nvidia is reorganizing its System Level Test (SLT) engineering group, according to a person fam https:/",
+     "source": "",
+     "impact": "",
+     "seen": 357
+    },
+    {
+     "time": "06:44",
+     "text": "MACRON: HOPE US WILL EXERCISE RESTRAINT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:44",
+     "text": "MACRON: US MILITARY ACTION IN CUBA IN VIOLATION OF INTL LAW https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:27",
+     "text": "EU BANS EUROPEAN AIRLINES FROM CUBA FLIGHTS UNTIL JAN 4: AFP https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:26",
+     "text": "FRANCE SAYS PRIORITY MUST BE DE-ESCALATION, RESTRAINT, DIALOGUE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:26",
+     "text": "CUBAN PRESIDENT MIGUEL DÍAZ-CANEL: THE REVOLUTIONARY ARMED FORCES ARE FULLY COMBAT-READY, PREPARED TO REPEL ANY AGGRESSION. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:26",
+     "text": "FRANCE EXPRESSES 'GRAVE CONCERN' OVER US STRIKES ON CUBA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:19",
+     "text": "CUBA REJECTS U.S. STRIKE JUSTIFICATION, PUTS MILITARY ON HIGH ALERT Cuban President Miguel Díaz-Canel denies that Cuba possesses offensive weapons intended to strike U.S. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:18",
+     "text": "CHINA CONDEMNS U.S. STRIKES ON CUBA, DEMANDS IMMEDIATE HALT China has strongly condemned U.S. military strikes on Cuba, calling for an immediate end to American military https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:09",
+     "text": "DIAZ-CANEL: CUBA TO DO ALL IT CAN TO AVOID MILITARY ESCALATION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:03",
+     "text": "CHINA FOREIGN MINISTRY, ON US STRIKE ON CUBA: CHINA STRONGLY CONDEMNS THIS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "08:00",
+     "text": "J&amp;J COMPLETES ACQUISITION OF OLLIN BIOSCIENCES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 482
+    },
+    {
+     "time": "07:54",
+     "text": "BITCOIN EXTENDS DROP BELOW $50,000 AFTER US STRIKE ON CUBA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 482
+    },
+    {
+     "time": "07:41",
+     "text": "US TELLS AMERICANS IN CUBA TO SHELTER IN PLACE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 482
+    },
+    {
+     "time": "07:41",
+     "text": "US TELLS AMERICANS IN CUBA TO 'STAY OUT OF PUBLIC VIEW' https:/",
+     "source": "",
+     "impact": "",
+     "seen": 482
+    },
+    {
+     "time": "07:41",
+     "text": "$SPCX https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 482
+    },
+    {
+     "time": "07:40",
+     "text": "OpenAI Rev Growth Slows As Q4 Results Miss Targets https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 482
+    },
+    {
+     "time": "07:38",
+     "text": "UK GOVERNMENT SPOKESPERSON ON US STRIKES AGAINST CUBA: WE REMAIN FOCUSED ON AVOIDING FURTHER ESCALATION IN THE REGION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 482
+    },
+    {
+     "time": "07:38",
+     "text": "UK GOVERNMENT SPOKESPERSON ON US STRIKES AGAINST CUBA: WE ARE CLEAR THE CUBAN PEOPLE MUST BE FREE TO CHOOSE THEIR GOVERNMENT AND POLITICAL SYSTEM, AND URGE THE GOVERNMENT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 482
+    },
+    {
+     "time": "07:38",
+     "text": "UK GOVERNMENT SPOKESPERSON ON US STRIKES AGAINST CUBA: WE BELIEVE IT IS VITAL TO UPHOLD INTERNATIONAL LAW AND ALL ACTIONS MUST BE JUDGED IN THAT CONTEXT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 482
+    },
+    {
+     "time": "07:38",
+     "text": "UK GOVERNMENT SPOKESPERSON ON US STRIKES AGAINST CUBA: WE WERE NOT INVOLVED IN THE US MILITARY OPERATION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 482
+    },
+    {
+     "time": "07:38",
+     "text": "UK GOVERNMENT SPOKESPERSON ON US STRIKES AGAINST CUBA: GOVERNMENT IS CONCERNED ABOUT DEVELOPMENTS OVERNIGHT IN CUBA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 482
+    },
+    {
+     "time": "07:34",
+     "text": "Trump Says He Won’t Sign Chips Export Control Bill But It Will Become Law Without Him – @AP https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 482
+    },
+    {
+     "time": "08:29",
+     "text": "From AI bets to oil shocks: turbulent 2026 in six charts (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 537
+    },
+    {
+     "time": "08:00",
+     "text": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1 (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 537
+    },
+    {
+     "time": "09:33",
+     "text": "Our top 10 things to watch in the stock market Monday (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 603
+    },
+    {
+     "time": "10:03",
+     "text": "TRUMP: PATIENCE WITH CUBA IS NOT UNLIMITED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 603
+    },
+    {
+     "time": "10:03",
+     "text": "RUBIO: THERE IS AN OPPORTUNITY FOR A BETTER CUBA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 603
+    },
+    {
+     "time": "10:03",
+     "text": "TRUMP: READY TO ATTACK CUBA, BUT DON'T THINK IT'S NECESSARY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 603
+    },
+    {
+     "time": "10:02",
+     "text": "TRUMP ON CUBA: WILLING TO TALK TO THEM FOR SHORT WHILE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 603
+    },
+    {
+     "time": "10:01",
+     "text": "TRUMP: WE'RE NOT FIGHTING NOW WITH IRAN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 603
+    },
+    {
+     "time": "10:00",
+     "text": "TRUMP: IRAN IS IN FINAL PERIOD https:/",
+     "source": "",
+     "impact": "",
+     "seen": 603
+    },
+    {
+     "time": "10:00",
+     "text": "TRUMP: IRAN IS IN ITS FINAL PERIOD, WE'RE NOT FIGHTING WITH IRAN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 603
+    },
+    {
+     "time": "10:00",
+     "text": "TRUMP: IRAN WANTS TO TALK, BUT EVERY TIME THEY BREAK PROMISES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 603
+    },
+    {
+     "time": "10:00",
+     "text": "TRUMP ON CUBA: WILLING TO TALK TO THEM FOR A SHORT PERIOD OF TIME https:/",
+     "source": "",
+     "impact": "",
+     "seen": 603
+    },
+    {
+     "time": "09:59",
+     "text": "TRUMP: THIS WASN'T A THEORETICAL DANGER, IT WAS NEARBY THREAT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 603
+    },
+    {
+     "time": "09:59",
+     "text": "TRUMP: CUBA WAS A DIRECT THREAT TO OUR HOMELAND https:/",
+     "source": "",
+     "impact": "",
+     "seen": 603
+    },
+    {
+     "time": "09:59",
+     "text": "TRUMP: CUBA WAS LOOKING AROUND WORLD TO FIND MORE WEAPONS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 603
+    },
+    {
+     "time": "11:02",
+     "text": "TRUMP: IRAN WAR WAS, I GUESS, UNPOPULAR https:/",
+     "source": "",
+     "impact": "",
+     "seen": 663
+    },
+    {
+     "time": "11:00",
+     "text": "CUBA ENVOY TO THE UN: CUBA DOES NOT POSE A THREAT TO THE US https:/",
+     "source": "",
+     "impact": "",
+     "seen": 663
+    },
+    {
+     "time": "11:00",
+     "text": "CUBA ENVOY TO THE UN: CATEGORICALLY DENY THERE ARE ANY CONVERSATIONS WITH US GOVERNMENT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 663
+    },
+    {
+     "time": "10:37",
+     "text": "TRUMP ON CUBA: PHASE ONE STARTS NOW, BUT IT'S NOT THE END https:/",
+     "source": "",
+     "impact": "",
+     "seen": 663
+    },
+    {
+     "time": "10:35",
+     "text": "TRUMP: PHASE ONE STARTS NOW, BUT IT'S NOT THE END https:/",
+     "source": "",
+     "impact": "",
+     "seen": 663
+    },
+    {
+     "time": "10:33",
+     "text": "TRUMP, ASKED ON CUBA REGIME REPLACEMENT: TALKING TO PEOPLE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 663
+    },
+    {
+     "time": "10:33",
+     "text": "TRUMP ON CUBA: WE ARE NOT FINISHED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 663
+    },
+    {
+     "time": "10:33",
+     "text": "TRUMP ON CUBA: US VP VANCE DID NOT OPPOSE STRIKES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 663
+    },
+    {
+     "time": "10:30",
+     "text": "TRUMP: HAVEN'T SEEN ACTIVITY AT IRAN'S PICKAXE MOUNTAIN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 663
+    },
+    {
+     "time": "10:30",
+     "text": "TRUMP: HAVE SEEN NO ACTIVITY AT PICKAXE MOUNTAIN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 663
+    },
+    {
+     "time": "10:30",
+     "text": "TRUMP, ON DEADLINE FOR CUBA REGIME LEAVING: DONT DO DEADLINES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 663
+    },
+    {
+     "time": "10:30",
+     "text": "TRUMP: NO DEADLINE ON CUBA TRUMP: I DON'T DO DEADLINES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 663
+    },
+    {
+     "time": "11:59",
+     "text": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:39",
+     "text": "We’re starting positions in what Jim Cramer calls two generational stocks (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:51",
+     "text": "UKMTO: ONE CREW-MEMBER IS REPORTED TO HAVE BEEN INJURED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:51",
+     "text": "UKMTO: TANKER TRANSITING STRAIT OF HORMUZ STRUCK ON DEC. 28 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:48",
+     "text": "UKMTO: RECEIVED TIME-LATE REPORT OF AN INCIDENT 9NM EAST OF KUMZAR, OMAN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:35",
+     "text": "US NATURAL GAS PLUNGES 15% ON WARM WEATHER, MOST SINCE FEBRUARY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:33",
+     "text": "US 2Y NOTES DRAW 4.864% VS 4.86% PRE-SALE WHEN-ISSUED YIELD https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:33",
+     "text": "FRANCE'S CAC 40 UP 0.13%; SPAIN'S IBEX DOWN 0.01% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:33",
+     "text": "GERMANY'S DAX UP 0.52% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:19",
+     "text": "PUTIN: RUSSIAN AN-124 AIRCRAFT WAS FLYING ALONG ITS ROUTE AND ENTERED FINNISH AIRSPACE FOR THREE MINUTES OVER THE GULF OF FINLAND - RIA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:19",
+     "text": "PUTIN SAID RUSSIA RECOGNISES ITS RESPONSIBILITY AND SERIOUSNESS OF INCIDENT - IFX https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:19",
+     "text": "PUTIN SAID INCIDENT WAS DUE TO TECHICAL MALFUNCTION - IFX https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:19",
+     "text": "PUTIN SAID INCIDENT WAS UNINTENTIONAL - IFX https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "11:19",
+     "text": "PUTIN SAID HE REGRETS RUSSIAN MISSILE VIOLATED FINNISH AIRSPACE - IFX https:/",
+     "source": "",
+     "impact": "",
+     "seen": 721
+    },
+    {
+     "time": "12:59",
+     "text": "LEGAL EXPERTS SAY THE US AIRSTRIKES ON CUBA ALMOST CERTAINLY VIOLATED INTERNATIONAL LAW, AS WASHINGTON HAS NOT PROVIDED EVIDENCE OF AN ACTUAL OR IMMINENT ATTACK TO JUSTIF https:/",
+     "source": "",
+     "impact": "",
+     "seen": 780
+    },
+    {
+     "time": "12:57",
+     "text": "CELLNEX - COMPLETES SHARE BUYBACK, ACQUIRING 500,000 TREASURY SHARES FOR €13.2 MILLION, REPRESENTING 0.08% OF SHARE CAPITAL. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 780
+    },
+    {
+     "time": "12:35",
+     "text": "SCHUMER DEMANDS IMMEDIATE BRIEFING FOR ALL SENATORS ON CUBA; SAYS DEMOCRATS WILL FILE A WAR POWERS RESOLUTION AND FORCE RUBIO, HEGSETH AND OTHERS TO TESTIFY PUBLICLY. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 780
+    },
+    {
+     "time": "12:22",
+     "text": "THIN TRADING AHEAD OF JANUARY CONTRACT EXPIRATION MAY HAVE AMPLIFIED THE DECLINE, BUT THE FEBRUARY CONTRACT ALSO FELL ABOUT 12%, SIGNALING BROADER BEARISH SENTIMENT AND E https:/",
+     "source": "",
+     "impact": "",
+     "seen": 780
+    },
+    {
+     "time": "12:22",
+     "text": "US NATURAL GAS FUTURES PLUNGED 15%, THE BIGGEST DROP SINCE EARLY FEBRUARY, AS WARMER WEATHER FORECASTS REDUCED HEATING-DEMAND EXPECTATIONS DURING PEAK WINTER, WITH STORAG https:/",
+     "source": "",
+     "impact": "",
+     "seen": 780
+    },
+    {
+     "time": "12:20",
+     "text": "IRANIAN AND OMANI FOREIGN MINISTERS DISCUSS REGIONAL DEVELOPMENTS IN MONDAY'S CALL, IRIB REPORTS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 780
+    },
+    {
+     "time": "12:19",
+     "text": "SENATOR COONS SAYS HE WILL CALL RUBIO TO TESTIFY BEFORE A SENATE PANEL IN JANUARY. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 780
+    },
+    {
+     "time": "12:14",
+     "text": "US NATURAL GAS PRICES TUMBLE 15% AS WARM WEATHER WEIGHS, POSTING THEIR STEEPEST DROP SINCE FEBRUARY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 780
+    },
+    {
+     "time": "13:35",
+     "text": "The housing market is still struggling, but prices keep rising. Here's why (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 833
+    },
+    {
+     "time": "11:54",
+     "text": "Cuba strike, chip stocks, and initiations — it's a busy Monday for investors (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 833
+    },
+    {
+     "time": "13:35",
+     "text": "CUBA'S DIAZ-CANEL: CUBA WILLING TO ESTABLISH CONSTRUCTIVE DIALOGUE WITH US https:/",
+     "source": "",
+     "impact": "",
+     "seen": 833
+    },
+    {
+     "time": "13:34",
+     "text": "US CENTRAL APPALACHIAN COAL PRICES UNCHANGED AT $89.50/TON; NORTHERN APPALACHIAN PRICES UNCHANGED AT $69.00/TON FOR WEEK ENDED DECEMBER 25. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 833
+    },
+    {
+     "time": "13:34",
+     "text": "US ILLINOIS BASIN COAL PRICES RISE $0.50 TO $56.50/TON; POWDER RIVER BASIN PRICES UNCHANGED AT $14.75/TON FOR WEEK ENDED DECEMBER 25. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 833
+    },
+    {
+     "time": "13:27",
+     "text": "@kkmaway @JustinBloesch Yes, that's where I was headed as well. If firms only learned demand was less elastic than they thought, perhaps that's a one-time move in markups https:/",
+     "source": "",
+     "impact": "",
+     "seen": 833
+    },
+    {
+     "time": "13:17",
+     "text": "US TREASURY SELLS $95 BILLION OF 3-MONTH BILLS AT 4.365% HIGH YIELD; BID-TO-COVER RATIO AT 2.92, WITH 4.86% OF BIDS AWARDED AT HIGH. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 833
+    },
+    {
+     "time": "13:16",
+     "text": "US TREASURY SELLS $70 BILLION OF 5-YEAR NOTES AT 4.888% HIGH YIELD, 0.8BP TAIL; BID-TO-COVER RATIO AT 2.26. PRIMARY DEALERS AWARDED 9.83%, DIRECT BIDDERS 28.79% AND INDIR https:/",
+     "source": "",
+     "impact": "",
+     "seen": 833
+    },
+    {
+     "time": "13:00",
+     "text": "US SEASONALLY ADJUSTED COMMERCIAL PAPER OUTSTANDING FALLS $26.6 BILLION IN THE WEEK ENDED DECEMBER 23; NON-SEASONALLY ADJUSTED OUTSTANDING DECLINES $5.6 BILLION, INCLUDIN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 833
+    },
+    {
+     "time": "14:13",
+     "text": "U.S. investors double down on domestic prediction markets after regulatory losses in India (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:55",
+     "text": "CUBAN PRESIDENT DIAZ-CANEL DENIES THAT CUBA IS HOLDING TALKS WITH THE US. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:54",
+     "text": "BRENT CRUDE OIL FUTURES SETTLE AT $90.15/BBL, DOWN 65 CENTS OR 0.72%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:53",
+     "text": "CUBAN PRESIDENT DIAZ-CANEL REJECTS CLAIMS THAT CUBA IS DEVELOPING WEAPONS TO ATTACK THE US. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:51",
+     "text": "CUBAN PRESIDENT DIAZ-CANEL SAYS CUBA HAS NEVER POSED A THREAT TO THE US. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:47",
+     "text": "US TURNED AWAY A BULK CARRIER HEADED FOR CUBA BEFORE STRIKES, WSJ REPORTS, CITING A US OFFICIAL AND SHIP-TRACKING DATA. https:/",
+     "source": "WSJ",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:35",
+     "text": "JEFFRIES: US HOUSE DEMOCRATS WILL IMMEDIATELY ADVANCE A WAR POWERS RESOLUTION TO CEASE ALL MILITARY HOSTILITIES FROM TAKING PLACE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:32",
+     "text": "US CRUDE OIL FUTURES SETTLE AT $79.89/BBL, DOWN $1.04 OR 1.29%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:31",
+     "text": "COOKS COFFEE COMPANY - CEO AIDEN KEEGAN TO LEAVE HIS ROLE; KEITH JACKSON TO ASSUME CEO RESPONSIBILITIES FOLLOWING THE BOARD'S DECISION TO COMBINE THE EXECUTIVE CHAIRMAN A https:/",
+     "source": "",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:29",
+     "text": "HOUSE DEMOCRATS TO ADVANCE WAR POWERS RESOLUTION TO HALT US MILITARY HOSTILITIES, JEFFRIES SAYS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:28",
+     "text": "SEC EXTENDS ALPINE SECURITIES' FINRA REVIEW DEADLINE BY 90 DAYS TO MARCH 29. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "14:14",
+     "text": "HOUSE DEMOCRATS TO HOLD VIRTUAL CAUCUS MEETING AT 5 PM TODAY TO DISCUSS CUBA, WSJ REPORTS, CITING AN INVITATION. https:/",
+     "source": "WSJ",
+     "impact": "",
+     "seen": 900
+    },
+    {
+     "time": "13:58",
+     "text": "THE US HOUSE SELECT COMMITTEE ON CHINA RELEASED A REPORT ALLEGING THAT CHINESE LOCAL GOVERNMENTS AND COMMUNIST PARTY BODIES HELPED SMALL COMPANIES PURSUE FRAUDULENT IPOs https:/",
+     "source": "",
+     "impact": "",
+     "seen": 900
     }
    ]
   }

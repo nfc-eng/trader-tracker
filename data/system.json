@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-28",
   "title": "How it trades",
   "summary": "The bot holds TQQQ, SQQQ, or cash. A long-term mode would keep TQQQ for weeks in a calm rising market, and that mode is parked in cash. The mode that is on trades during the day and gets out before the close.",
   "holds": [
@@ -328,11 +328,11 @@
     "backtesting": {
       "title": "How changes are tested",
       "nav": "How it is tested",
-      "last_updated": "2026-12-23",
+      "last_updated": "2026-12-28",
       "summary": "Before a change risks real money, past market days are replayed with the same decisions the live bot makes. The replay charges realistic trading costs and checks rising, falling, and sideways markets. A change has to pass clearly before it goes live. The Dec 23 rules together replay at +28.66% over 80 sessions (+27.77% with historical research notes), and the worst drop along the way is 5.82%. A replay is not a promise about the next day.",
       "archive": {
-        "detail": "Saved prices are only added, never rewritten, so a replay sees only what was known that day.",
-        "sessions_15m": 80,
+        "detail": "Saved prices are only added, never rewritten, so a replay sees only what was known that day. Since Dec 28, the end-of-day archive sync also pulls fresh closing prices, so a price snapshot saved in the middle of the session cannot stay as that day's daily bar.",
+        "sessions_15m": 82,
         "sessions_daily": 769
       },
       "slippage_bp": [
@@ -499,6 +499,11 @@
     }
   },
   "changelog": [
+    {
+      "date": "2026-12-28",
+      "title": "Archive sync refreshes closing prices",
+      "detail": "The saved price history is now refreshed from the price source whenever it is synced at the end of the day. Before, the sync could copy a snapshot saved mid-session: on Dec 28 the saved daily bar for QQQ showed a close of 675.69 instead of the official 678.67, and the last few minutes of intraday prices were missing. Trading rules did not change. On the 82-session replay (Sep 1 to Dec 28, 0.07% cost/side) results are unchanged at +32.23% (+30.26% with historical research notes), worst drop -5.82%."
+    },
     {
       "date": "2026-12-24",
       "title": "Earlier confirmed-winner add-on trigger (+0.90%)",
