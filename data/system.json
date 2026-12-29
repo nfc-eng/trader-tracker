@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "title": "How it trades",
   "summary": "The bot holds TQQQ, SQQQ, or cash. A long-term mode would keep TQQQ for weeks in a calm rising market, and that mode is parked in cash. The mode that is on trades during the day and gets out before the close.",
   "holds": [
@@ -70,7 +70,7 @@
     "signals": {
       "title": "How it decides",
       "nav": "How it decides",
-      "last_updated": "2026-12-24",
+      "last_updated": "2026-12-29",
       "summary": "Two modes. The long-term hold would keep TQQQ for weeks when the market is calm and rising, and it is in cash. Day trading is the mode that is on: it buys TQQQ or SQQQ and is out before the close.",
       "layers": [
         {
@@ -257,7 +257,7 @@
           "status": "watch",
           "status_label": "Watch",
           "lines": [
-            "Only a position the bot already holds, and only when it is up at least 0.90% and the score is still at least 0.40 in that same direction.",
+            "Only a position the bot already holds, and only when it is up at least 0.55% and the score is still at least 0.40 in that same direction.",
             "The add can take the position up to 100% of the 95% day-trading cap."
           ]
         },
@@ -328,11 +328,11 @@
     "backtesting": {
       "title": "How changes are tested",
       "nav": "How it is tested",
-      "last_updated": "2026-12-28",
-      "summary": "Before a change risks real money, past market days are replayed with the same decisions the live bot makes. The replay charges realistic trading costs and checks rising, falling, and sideways markets. A change has to pass clearly before it goes live. The Dec 23 rules together replay at +28.66% over 80 sessions (+27.77% with historical research notes), and the worst drop along the way is 5.82%. A replay is not a promise about the next day.",
+      "last_updated": "2026-12-29",
+      "summary": "Before a change risks real money, past market days are replayed with the same decisions the live bot makes. The replay charges realistic trading costs and checks rising, falling, and sideways markets. A change has to pass clearly before it goes live. The Dec 29 rules together replay at +29.58% over 83 sessions (+28.97% with historical research notes), and the worst drop along the way is 5.82%. A replay is not a promise about the next day.",
       "archive": {
         "detail": "Saved prices are only added, never rewritten, so a replay sees only what was known that day. Since Dec 28, the end-of-day archive sync also pulls fresh closing prices, so a price snapshot saved in the middle of the session cannot stay as that day's daily bar.",
-        "sessions_15m": 82,
+        "sessions_15m": 83,
         "sessions_daily": 769
       },
       "slippage_bp": [
@@ -349,7 +349,7 @@
       "methods": [
         {
           "name": "Replay the saved days",
-          "detail": "Archived prices run through the same decisions the live bot uses."
+          "detail": "Archived prices run through the same decisions the live bot uses. Since Dec 29, a simulated full close sells the entire position, so a tiny rounding remainder cannot carry an old purchase price into a later trade."
         },
         {
           "name": "Replay the live window",
@@ -400,6 +400,11 @@
           "name": "Dec 17 rules together",
           "result": "watch",
           "detail": "Reported at +16.33%. Worst drop 3.03%."
+        },
+        {
+          "name": "Adding to winners sooner",
+          "result": "watch",
+          "detail": "On the corrected replay, lowering the add-on trigger from 0.90% to 0.55% moved the result from +28.00% to +29.58%. Worst drop unchanged at 5.82%."
         }
       ],
       "gaps": [
@@ -499,6 +504,13 @@
     }
   },
   "changelog": [
+    {
+      "date": "2026-12-29",
+      "title": "Corrected replay closes and earlier winner add-on (+0.55%)",
+      "status": "watch",
+      "status_label": "Watch",
+      "detail": "Fixed the historical replay so closing a position sells all of it. Previously, rounding could leave a tiny simulated remainder and carry an old purchase price into later trades, causing false stop-losses. This changed only the test, not live trading. On the 83-session replay (Sep 1 to Dec 29, 0.07% cost/side), the correction moved reported return from +32.22% to +28.00% (+30.26% to +27.51% with historical research notes). The bot will now add to a winning position at +0.55% unrealized gain instead of +0.90%, still requiring a score of at least 0.40 in the same direction, with the same position caps and entry pauses. On the corrected replay this moved return to +29.58% (+28.97% with historical research notes); worst drop stayed at -5.82%. Both the earlier and later halves improved at the standard cost, and the new trigger did better at all four tested cost levels."
+    },
     {
       "date": "2026-12-28",
       "title": "Archive sync refreshes closing prices",

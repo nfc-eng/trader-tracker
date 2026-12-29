@@ -14516,6 +14516,183 @@
      "impact": ""
     }
    ]
+  },
+  {
+   "time": "2026-12-29T15:31:33-05:00",
+   "date": "2026-12-29",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.127697,
+   "price": 39.155,
+   "notional": 5.0,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "[regular] CORE RUN | step0=OK (flat; open_orders=0, open_stops=0) | eq=$104.32 cash | QQQ=674.6900 SQQQ=39.1600/39.1700 | ruleD=OFF (BEAR trend, rv20 28.0%, NFCI +0.015 vs 13w avg) core target $0 | tac_score=-0.523 | FORCED $5 trade: BUY SQQQ $5 market -> filled 0.127697 @ 39.155 APPROVED,…",
+   "why": "Forced daily minimum trade: no trade yet today by the 3:30 PM ET run, so I bought $5 of SQQQ in line with the bearish tactical score (-0.52) on a weak Nasdaq day (NQ futures -0.6%, 0 of 8 mega-caps up). It will be sold by 3:50 PM ET because SQQQ is never held overnight",
+   "logged": {
+    "reason": "score -0.523; flags no_new_tactical; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias -1 conf 0.55 (33.3 min old) -> size x0.86 TQQQ / x1.14 SQQQ",
+    "plain": "Forced daily minimum trade: no trade yet today by the 3:30 PM ET run, so I bought $5 of SQQQ in line with the bearish tactical score (-0.52) on a weak Nasdaq day (NQ futures -0.6%, 0 of 8 mega-caps up). It will be sold by 3:50 PM ET because SQQQ is never held overnight",
+    "score": -0.523,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "flags": "no_new_tactical",
+     "nq_fut_pct": -0.597,
+     "leaders_breadth": 0,
+     "vix9d_vix": 0.845,
+     "trend15m": -0.001,
+     "vwap": -0.003,
+     "orb30": -1,
+     "rsi2_15m": 79.492
+    },
+    "news": [
+     {
+      "headline": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "time": "2026-12-29T14:44:35-05:00"
+     },
+     {
+      "headline": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
+      "time": "2026-12-29T11:56:12-05:00"
+     },
+     {
+      "headline": "Amazon shares are doing something unusual",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+      "time": "2026-12-29T11:55:33-05:00"
+     },
+     {
+      "headline": "THE TRUMP ADMINISTRATION CRITICIZED THE EU DEFORESTATION REGULATION, WARNING THAT STRICT TRACEABILITY AND COMPLIANCE REQUIREMENTS COULD RAIS",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2137982440576794982",
+      "time": "2026-12-29T18:41:50.000+0"
+     },
+     {
+      "headline": "US STOCKS EXTEND LOSSES; S&amp;P 500 FALLS 0.42%, NASDAQ DROPS 0.54% AND DOW JONES SLIPS 0.16%",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2137973563303047513",
+      "time": "2026-12-29T18:06:33.000+0"
+     }
+    ]
+   },
+   "n": 197,
+   "news": [
+    {
+     "time": "14:41",
+     "text": "UKRAINE'S ZELENSKIY SAYS IT IS \"CYNICAL\" AND \"ABSURD\" FOR RUSSIA TO PROCLAIM SOLIDARITY WITH CUBA WHILE PREPARING DEADLY STRIKES AGAINST UKRAINE, AND CRITICIZES THOSE NOW https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:34",
+     "text": "US FDA - BOSTON SCIENTIFIC ISSUES URGENT REMOVAL OF WATCHMAN FLX LAAC DEVICE LOTS DUE TO DELIVERY SHEATH ANOMALY. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:32",
+     "text": "US CRUDE OIL FUTURES SETTLE AT $78.93/BARREL, DOWN 96 CENTS OR 1.20%. https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-29T15:48:06-05:00",
+   "date": "2026-12-29",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 0.127697,
+   "price": 39.175,
+   "notional": 5.0,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "[regular] EOD RUN | step0=OK (SQQQ 0.127697 @39.16, bid 39.18; open_orders=0, open_stops=0) | engine orders: SELL SQQQ close (SQQQ never overnight) | APPROVED, | SELL SQQQ 0.127697 market -> filled @39.175 recorded tactical, pnl +$0.003 | eq=$104.32 flat overnight | ruleD=OFF | day: 2 trades…",
+   "why": "End-of-day flatten: sold the small SQQQ position from today's forced trade because SQQQ is never held overnight. It closed roughly flat",
+   "logged": {
+    "reason": "score -0.480; flags no_new_tactical; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias -1 conf 0.55 (49.9 min old) -> size x0.86 TQQQ / x1.14 SQQQ",
+    "plain": "End-of-day flatten: sold the small SQQQ position from today's forced trade because SQQQ is never held overnight. It closed roughly flat",
+    "score": -0.48,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "flags": "no_new_tactical",
+     "nq_fut_pct": -0.542,
+     "leaders_breadth": 0,
+     "vix9d_vix": 0.845,
+     "trend15m": -0.001,
+     "vwap": -0.002,
+     "orb30": -1,
+     "rsi2_15m": 74.631
+    },
+    "news": [
+     {
+      "headline": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "time": "2026-12-29T14:44:35-05:00"
+     },
+     {
+      "headline": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
+      "time": "2026-12-29T11:56:12-05:00"
+     },
+     {
+      "headline": "Amazon shares are doing something unusual",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+      "time": "2026-12-29T11:55:33-05:00"
+     },
+     {
+      "headline": "THE TRUMP ADMINISTRATION CRITICIZED THE EU DEFORESTATION REGULATION, WARNING THAT STRICT TRACEABILITY AND COMPLIANCE REQUIREMENTS COULD RAIS",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2137982440576794982",
+      "time": "2026-12-29T18:41:50.000+0"
+     },
+     {
+      "headline": "US STOCKS EXTEND LOSSES; S&amp;P 500 FALLS 0.42%, NASDAQ DROPS 0.54% AND DOW JONES SLIPS 0.16%",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2137973563303047513",
+      "time": "2026-12-29T18:06:33.000+0"
+     }
+    ]
+   },
+   "n": 198,
+   "result": {
+    "pnl": 0.0,
+    "pnl_pct": 0.05,
+    "rt": 67
+   },
+   "news": [
+    {
+     "time": "14:41",
+     "text": "UKRAINE'S ZELENSKIY SAYS IT IS \"CYNICAL\" AND \"ABSURD\" FOR RUSSIA TO PROCLAIM SOLIDARITY WITH CUBA WHILE PREPARING DEADLY STRIKES AGAINST UKRAINE, AND CRITICIZES THOSE NOW https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:34",
+     "text": "US FDA - BOSTON SCIENTIFIC ISSUES URGENT REMOVAL OF WATCHMAN FLX LAAC DEVICE LOTS DUE TO DELIVERY SHEATH ANOMALY. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:32",
+     "text": "US CRUDE OIL FUTURES SETTLE AT $78.93/BARREL, DOWN 96 CENTS OR 1.20%. https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
   }
  ],
  "round_trips": [
@@ -15985,6 +16162,27 @@
    "date": "2026-12-28",
    "entry_why": "Opening a tactical TQQQ long ($36.35) as intraday momentum, 15m trend, and VWAP turned positive (score +0.42, confirmed by prior +0.465) with calm VIX (16.7) and no shock headlines",
    "exit_why": "End-of-day flatten: rule D is off and the forced $5 TQQQ test position from 3:34 PM ET isn't held overnight, so the small fractional TQQQ position is sold at market before the close"
+  },
+  {
+   "symbol": "SQQQ",
+   "entry_time": "2026-12-29T15:31:33-05:00",
+   "exit_time": "2026-12-29T15:48:06-05:00",
+   "shares": 0.127697,
+   "cost": 5.0,
+   "proceeds": 5.0,
+   "entry_n": [
+    197
+   ],
+   "exit_n": [
+    198
+   ],
+   "id": 67,
+   "pnl": 0.0,
+   "pnl_pct": 0.05,
+   "hold_min": 17,
+   "date": "2026-12-29",
+   "entry_why": "Forced daily minimum trade: no trade yet today by the 3:30 PM ET run, so I bought $5 of SQQQ in line with the bearish tactical score (-0.52) on a weak Nasdaq day (NQ futures -0.6%, 0 of 8 mega-caps up). It will be sold by 3:50 PM ET because SQQQ is never held overnight",
+   "exit_why": "End-of-day flatten: sold the small SQQQ position from today's forced trade because SQQQ is never held overnight. It closed roughly flat"
   }
  ],
  "open_positions": [
@@ -33911,6 +34109,752 @@
      "source": "",
      "impact": "",
      "seen": 900
+    }
+   ]
+  },
+  "2026-12-29": {
+   "bot": [
+    {
+     "time": "04:23",
+     "text": "Treasury yields rise as investors await Fed Minutes (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "01:20",
+     "text": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "23:42",
+     "text": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "17:02",
+     "text": "U.S. investors double down on domestic prediction markets after regulatory losses in India (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "14:56",
+     "text": "The housing market is still struggling, but prices keep rising. Here's why (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "11:59",
+     "text": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "05:48",
+     "text": "CHINA STATE PLANNER: TO USE ULTRA-LONG SPECIAL TREASURY BONDS TO FUND 2027 EQUIPMENT UPGRADES AND TRADE-IN PROGRAMME - STATEMENT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "05:48",
+     "text": "CHINA STATE PLANNER: TO SUPPORT INDIVIDUALS SCRAPPING OR REPLACING CARS TO BUY NEW-ENERGY PASSENGER VEHICLES AND PICKUP TRUCKS - STATEMENT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "05:48",
+     "text": "CHINA STATE PLANNER: TO SUPPORT REPLACEMENT OF OLD OPERATING TRUCKS WITH NEW-ENERGY TRUCKS, UPDATE NEW-ENERGY CITY BUSES AND BATTERIES - STATEMENT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "05:42",
+     "text": "SAUDI ARABIA TO REMOVE MINIMUM CAPITAL RULE FOR BROKERAGE FIRMS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "05:34",
+     "text": "CHINA TO GUIDE STATE-OWNED LISTED COS IN BOOSTING SHARE BUYBACK https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "05:22",
+     "text": "MEDINSKY SAYS UKRAINE AND RUSSIA WILL EACH SWAP 700 PRISONERS OF WAR ON DEC 30-31 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "04:41",
+     "text": "IMMIGRATION WEBSITE HACKS LEAKED PERSONAL DATA OF 398,000 FOREIGNERS, SOUTH KOREA'S JUSTICE MINISTRY SAYS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "04:21",
+     "text": "KREMLIN SAYS TRUMP DID NOT TELL PUTIN ABOUT PLANS TO ATTACK CUBA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "04:21",
+     "text": "KREMLIN SAYS IT BELIEVES ALL ISSUES SHOULD BE SETTLED THROUGH DIALOGUE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "04:10",
+     "text": "DEATH TOLL FROM MOCHA ATTACK RISES TO 28, INCLUDING THREE CHILDREN, HOUTHI-RUN HEALTH MINISTRY SPOKESPERSON SAYS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "04:02",
+     "text": "RUSSIAN ATTACK ON UKRAINE'S ZAPORIZHZHIA ON TUESDAY LEAVES AT LEAST THREE DEAD, GOVERNOR SAYS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "03:43",
+     "text": "SPOT PLATINUM RISES 5% TO $1,444.45 AN OUNCE, EXTENDING ITS GAINS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 359
+    },
+    {
+     "time": "12:16",
+     "text": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:55",
+     "text": "UKMTO: NO DAMAGE, CASUALTIES OR ENVIRONMENTAL IMPACT REPORTED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:55",
+     "text": "UKMTO: TANKER REPORTED UNKNOWN PROJECTILE EXPLODING https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:55",
+     "text": "UKMTO GETS REPORT OF INCIDENT 42NM SOUTH OF AL FAW, IRAQ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:34",
+     "text": "AI RACED AHEAD IN 2026 DESPITE DOOMSDAY WARNINGS AND OPPOSITION TO DATA CENTRES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:34",
+     "text": "CIVIL SERVICE NUMBERS HIT 21-YEAR HIGH DESPITE LABOUR’S VOW OF CUTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:18",
+     "text": "TUSK: POLAND IS READY TO HOST US BASE ANYTIME https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:11",
+     "text": "POLAND TO SHARE EVIDENCE OF DRONE INCIDENT WITH RUSSIA: TUSK https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:11",
+     "text": "POLAND TUSK SAYS DRONE THAT CRASHED IN POLAND WAS RUSSIAN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:06",
+     "text": "TURKISH BANKING SECTOR LOANS 29.70 TRILLION LIRA AT END-NOVEMBER - BANKING WATCHDOG https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "06:02",
+     "text": "SINGAPORE’S SEATRIUM BAGS OVER US$2.3 BILLION CONTRACT FOR MEXICO LNG PROJECT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 419
+    },
+    {
+     "time": "07:47",
+     "text": "CHILE DISTINGUISHES BETWEEN NEW SPILLS AND ONGOING SEEPAGE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 476
+    },
+    {
+     "time": "07:43",
+     "text": "CHILE SAYS THERE HAVE BEEN NO NEW SPILLS AT ANGLO COPPER MINE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 476
+    },
+    {
+     "time": "07:37",
+     "text": "BRITAIN EXTENDS LICENSES FOR COOPERATION WITH RUSSIAN OIL COMPANIES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 476
+    },
+    {
+     "time": "07:31",
+     "text": "CHINA EXTENDS LOAN INTEREST SUBSIDY PLANS THROUGH 2027 TO BOOST DEMAND, INVESTMENT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 476
+    },
+    {
+     "time": "07:23",
+     "text": "POLAND EXTENDS FUEL PRICE CAP INTO 2027 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 476
+    },
+    {
+     "time": "07:21",
+     "text": "POLISH PM DONALD TUSK: THERE IS CLEARLY A DIFFERENCE IN HOW RUSSIA HAS TREATED THE DANGEROUS INCIDENTS IN FINLAND AND POLAND. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 476
+    },
+    {
+     "time": "07:21",
+     "text": "MEXICO’S CENTRAL BANK IS LOSING ITS MOST OUTSPOKEN HAWK AT A TIME WHEN INVESTORS ARE QUESTIONING POLICYMAKERS’ COMMITMENT TO BRINGING INFLATION BACK TO TARGET https:/",
+     "source": "",
+     "impact": "",
+     "seen": 476
+    },
+    {
+     "time": "07:12",
+     "text": "ITALY'S SENATE APPROVES 2027 BUDGET LAW https:/",
+     "source": "",
+     "impact": "",
+     "seen": 476
+    },
+    {
+     "time": "07:11",
+     "text": "RUSSIAN COURT SENTENCES FORMER DEPUTY DEFENCE MINISTER TIMUR IVANOV TO 13.5 YEARS IN JAIL - TASS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 476
+    },
+    {
+     "time": "07:04",
+     "text": "5 AIRSTRIKES ON HOUTHI POSITIONS IN AL-FAKHER, NORTHWEST OF AL-DHALE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 476
+    },
+    {
+     "time": "08:09",
+     "text": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "15:02",
+     "text": "Stocks are hit with a double-whammy — plus, our Anthropic investment case (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "08:56",
+     "text": "US EXTENDS BAN ON AMERICAN FLIGHTS OVER CUBA UNTIL 7PM GMT: AFP https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "08:46",
+     "text": "UK AND OTHER ALLIES ARE ANGRED BY TRUMP'S CUBA MOVE. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "08:36",
+     "text": "UAE PREDICTS NEARLY 20% GROWTH IN HYDROCARBON GDP NEXT YEAR DUE TO RISING CRUDE OIL PRODUCTION AND INFRASTRUCTURE INITIATIVES, SAYS CENTRAL BANK. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "08:24",
+     "text": "RUSSIAN FOREIGN MINISTRY: 18 RUSSIANS KILLED AND 125 INJURED IN UKRAINIAN ATTACKS OVER THE PAST WEEK https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "08:24",
+     "text": "RUSSIA HAS SENT A LIQUEFIED NATURAL GAS TANKER EASTWARD THROUGH ARCTIC WATERS IN A RARE WINTER VOYAGE, HIGHLIGHTING THE CHALLENGES OF REDIRECTING ITS FUEL EXPORTS TO ASIA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "08:12",
+     "text": "CHINA 2027 PASSENGER CAR SALES MAY RISE 3%, PCA'S CUI SAYS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "07:58",
+     "text": "UKMTO GETS REPORT OF INCIDENT IN HORMUZ ON DEC. 28 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 538
+    },
+    {
+     "time": "09:51",
+     "text": "2026 was a pivotal year for prediction markets. What awaits them in 2027 (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:16",
+     "text": "Our top 10 things to watch in the stock market Tuesday (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:46",
+     "text": "PUTIN GAVE A PRINCIPLED ASSESSMENT OF THE US' FORCEFUL ACTION, WHICH WAS CARRIED OUT IN VIOLATION OF INTERNATIONAL LAW - IFAX https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:46",
+     "text": "PUTIN SPEAKS BY PHONE WITH PRESIDENT OF CUBA - TASS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:33",
+     "text": "NASDAQ DOWN 19.66 POINTS, OR 0.08 PERCENT, AT 25,070.97 AFTER MARKET OPEN DOW JONES DOWN 2.19 POINTS, OR 0.00 PERCENT, AT 50,479.73 AFTER MARKET OPEN S&amp;P 500 DOWN 6.4 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:29",
+     "text": "TRUMP: WE ARE ON THE ONE YARD LINE WITH IRAN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:23",
+     "text": "TRUMP: I EXPECT BOTH SIDES TO FULLY HONOR THEIR COMMITMENTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:23",
+     "text": "TRUMP: NEW YEAR'S RUSSIA-UKRAINE CEASEFIRE WILL BEGIN DEC 31 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:22",
+     "text": "TRUMP: FINAL 1,400 WAR PRISONERS WILL BE EXCHANGED IN BELARUS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:16",
+     "text": "GOOGLE: ATTACKER EXPLOITED EMPLOYEE CREDENTIAL VULNERABILITY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:16",
+     "text": "GOOGLE SAW INTRUSION IN GEMINI CLOUD HOSTING TEST ENVIRONMENT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:16",
+     "text": "GOOGLE: NO INDICATION PERPETRATOR ACCESSED OUR OTHER MODELS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:16",
+     "text": "GOOGLE SAYS NO CUSTOMER OR TRAINING DATA ACCESSED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "09:16",
+     "text": "GOOGLE: UNAUTHORIZED EXFILTRATION FROM A TESTING ENVIRONMENT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 600
+    },
+    {
+     "time": "10:51",
+     "text": "VANCE TO MEET ISRAELI NATIONAL SECURITY ADVISER TUES: AXIOS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "10:51",
+     "text": "IRAQ SEEKS TO HAVE WEAPONS UNDER STATE CONTROL BY JUNE-END: INA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "10:42",
+     "text": "DEMOCRATIC SENATORS WRITE TO TRUMP DEMANDING ANSWERS ON CUBA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "10:39",
+     "text": "MUSK, ALTMAN, AMODEI TO APPEAR FOR HOUSE HEARING ON FEB. 9 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "10:38",
+     "text": "MODERNA AVOIDS $1.3B LOSS IN COVID VACCINE PATENT CASE: BLAW https:/",
+     "source": "",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "10:20",
+     "text": "SPACEX EXTENDS GAIN TO 2%, SESSION HIGH https:/",
+     "source": "",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "10:15",
+     "text": "SPACEX EXTENDS GAIN TO 1.1% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "10:15",
+     "text": "S&amp;P 500, NASDAQ 100 EXTEND DROP TO SESSION LOWS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "10:02",
+     "text": "TREASURIES FALL AS CUBA ATTACK STIRS FISCAL, INFLATION ANGST https:/",
+     "source": "",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "10:01",
+     "text": "MEXICO INTERNATIONAL RESERVES $256.34B IN DEC. 24 WEEK https:/",
+     "source": "",
+     "impact": "",
+     "seen": 652
+    },
+    {
+     "time": "11:16",
+     "text": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:11",
+     "text": "Google says attacker stole code of Gemini AI models in cyber breach (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:35",
+     "text": "BRITAIN'S FTSE 100 UP 0.07%; GERMANY'S DAX UP 0.22% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:32",
+     "text": "SPOT GOLD FALLS OVER 1% TO $3,555.36/OZ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:29",
+     "text": "US ENVOY TO THE UN: WE'LL NOT TOLERATE OFFENSIVE MILITARY CAPABILITY RIGHT OFF OUR SHORES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:29",
+     "text": "IRAN, UAE FOREIGN MINISTERS DISCUSS REGIONAL DEVELOPMENTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:16",
+     "text": "US ENVOY TO THE UN: STRIKES AIMED TO DESTROY MILITARY FACILITIES AT HEART OF CUBAN OFFENSIVE DRONE AND MISSILE PROGRAM https:/",
+     "source": "",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:14",
+     "text": "US ENVOY TO THE UN: US STRIKES WERE CONDUCTED IN A WAY TO AVOID CIVILIAN CASUALTIES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:13",
+     "text": "US ENVOY TO THE UN ON CUBA STRIKES: TRUMP DID HIS DUTY TO PROTECT THE AMERICAN HOMELAND FROM A GROWING OFFENSIVE MILITARY THREAT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:11",
+     "text": "SPACEX SAYS LUNARLINK TO PROVIDE COMMS BETWEEN EARTH AND MOON https:/",
+     "source": "",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:11",
+     "text": "SPACEX SAYS DEVELOPING LUNARLINK https:/",
+     "source": "",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "10:57",
+     "text": "TRUMP STILL WEIGHING COMBAT OPS IN IRAN IN NEXT FEW WEEKS:AXIOS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 714
+    },
+    {
+     "time": "11:56",
+     "text": "If you trade on prediction markets, avoid these 4 types of wagers, experts say (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 771
+    },
+    {
+     "time": "11:55",
+     "text": "Amazon shares are doing something unusual (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 771
+    },
+    {
+     "time": "12:46",
+     "text": "UN SECRETARY-GENERAL GUTERRES SAYS CUBA'S PEOPLE ARE ALREADY FACING SEVERE ECONOMIC AND HUMANITARIAN DIFFICULTIES AND SHOULD NOT BEAR THE CONSEQUENCES OF AN EXPANDING MIL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 771
+    },
+    {
+     "time": "12:46",
+     "text": "UN SECRETARY-GENERAL GUTERRES CONDEMNS US MILITARY STRIKES ON CUBA AS A VIOLATION OF INTERNATIONAL LAW, SAYING THE UN CHARTER PROHIBITS THE THREAT OR USE OF FORCE AGAINST https:/",
+     "source": "",
+     "impact": "",
+     "seen": 771
+    },
+    {
+     "time": "12:33",
+     "text": "US VICE PRESIDENT VANCE TO MEET ISRAELI NATIONAL SECURITY ADVISER ALON ON TUESDAY TO DISCUSS THE WAY FORWARD IN THE IRAN WAR, AXIOS REPORTS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 771
+    },
+    {
+     "time": "12:27",
+     "text": "PETROBRAS SAYS MERO FIELD PRODUCTION HAS EXCEEDED 800,000 BARRELS PER DAY. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 771
+    },
+    {
+     "time": "12:26",
+     "text": "US CDC REPORTS 9,934 CONFIRMED MEASLES CASES IN 2026 AS OF DECEMBER 28, WITH 23 MEASLES-ASSOCIATED DEATHS REPORTED FOR THE YEAR. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 771
+    },
+    {
+     "time": "13:53",
+     "text": "GOOGLE IN FOCUS – CYBERSECURITY BREACH HACKER BREACHES GOOGLE'S CLOUD-TESTING ENVIRONMENT AND STEALS SOURCE CODE FROM GEMINI AI MODELS. STOLEN CODE INCLUDES VERSIONS OF G https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:41",
+     "text": "THE RULES TAKE EFFECT DEC. 30 FOR LARGE AND MEDIUM-SIZED COMPANIES, REQUIRING PROOF THAT KEY COMMODITIES WERE NOT PRODUCED ON RECENTLY DEFORESTED LAND; UNCERTAINTY OVER I https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:41",
+     "text": "THE TRUMP ADMINISTRATION CRITICIZED THE EU DEFORESTATION REGULATION, WARNING THAT STRICT TRACEABILITY AND COMPLIANCE REQUIREMENTS COULD RAISE COSTS AND DISRUPT BILLIONS O https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:17",
+     "text": "EURO FALLS TO $1.0624, LOWEST SINCE MARCH 2025. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:17",
+     "text": "US DOLLAR INDEX RISES TO 106.75, HIGHEST SINCE MARCH 2025. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:06",
+     "text": "US STOCKS EXTEND LOSSES; S&amp;P 500 FALLS 0.42%, NASDAQ DROPS 0.54% AND DOW JONES SLIPS 0.16%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:05",
+     "text": "US TREASURY SELLS $44 BILLION OF 7-YEAR NOTES AT 4.985% HIGH YIELD, A 1.5BP TAIL; BID-TO-COVER RATIO AT 2.30, WITH 88.76% AWARDED AT HIGH, PRIMARY DEALERS TAKING 15.46%, https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "12:59",
+     "text": "JAPAN-CHINA DIPLOMATIC TENSIONS – NIKKEI JAPAN WITHHOLDS APPROVAL OF CHINA'S NEW ENVOY TO OSAKA AMID DIPLOMATIC STANDOFF. CHINA HAS SUBMITTED AN APPLICATION TO APPOINT A https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "12:57",
+     "text": "$ZN $TLT - TRADERS PLACE $9.4 MILLION BET ON U.S. TREASURY RALLY A trader purchased nearly 50,000 February 2027 call options on 10-year Treasury futures for approximately https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "14:57",
+     "text": "SAUDI CIVIL DEFENCE ISSUES AN ALERT OF POTENTIAL DANGER IN JAZAN. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 898
+    },
+    {
+     "time": "14:47",
+     "text": "BRENT CRUDE FUTURES SETTLE AT $89.37 PER BARREL, DOWN 78 CENTS, OR 0.87%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 898
+    },
+    {
+     "time": "14:41",
+     "text": "UKRAINE'S ZELENSKIY SAYS INTELLIGENCE CONFIRMS IMPENDING RUSSIAN STRIKES, AND THE NEXT NIGHT AND DAY COULD BE \"EXTREMELY DIFFICULT.\" https:/",
+     "source": "",
+     "impact": "",
+     "seen": 898
+    },
+    {
+     "time": "14:41",
+     "text": "UKRAINE'S ZELENSKIY SAYS IT IS \"CYNICAL\" AND \"ABSURD\" FOR RUSSIA TO PROCLAIM SOLIDARITY WITH CUBA WHILE PREPARING DEADLY STRIKES AGAINST UKRAINE, AND CRITICIZES THOSE NOW https:/",
+     "source": "",
+     "impact": "",
+     "seen": 898
+    },
+    {
+     "time": "14:34",
+     "text": "US FDA - BOSTON SCIENTIFIC ISSUES URGENT REMOVAL OF WATCHMAN FLX LAAC DEVICE LOTS DUE TO DELIVERY SHEATH ANOMALY. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 898
+    },
+    {
+     "time": "14:32",
+     "text": "US CRUDE OIL FUTURES SETTLE AT $78.93/BARREL, DOWN 96 CENTS OR 1.20%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 898
     }
    ]
   }
