@@ -14693,6 +14693,195 @@
      "impact": ""
     }
    ]
+  },
+  {
+   "time": "2026-12-30T15:31:39-05:00",
+   "date": "2026-12-30",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.124514,
+   "price": 40.1561,
+   "notional": 5.0,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "[regular] | CORE run: rule D OFF (BEAR, rv20 27.5%) -> core $0 | step0=OK (flat before; open_orders=0, open_stops=0) | eq=$104.32 | QQQ=668.80 TQQQ=51.59/51.60 SQQQ=40.20/40.21 | tac_score=-0.644 flags no_new_tactical (fhr_narrow) | FORCED daily trade: BUY SQQQ $5.00 market id filled 0.124514 @…",
+   "why": "Forced minimum daily trade: buying $5 of SQQQ at the 3:30 PM ET run because no trade happened today and the tactical score is bearish (-0.64) after hawkish Fed minutes with Nasdaq futures down about 1.2%. SQQQ is sold again by 3:50 PM ET and is never held overnight",
+   "logged": {
+    "reason": "score -0.644; flags no_new_tactical; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias -1 conf 0.55 (32.4 min old) -> size x0.86 TQQQ / x1.14 SQQQ",
+    "plain": "Forced minimum daily trade: buying $5 of SQQQ at the 3:30 PM ET run because no trade happened today and the tactical score is bearish (-0.64) after hawkish Fed minutes with Nasdaq futures down about 1.2%. SQQQ is sold again by 3:50 PM ET and is never held overnight",
+    "score": -0.644,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "flags": "no_new_tactical",
+     "nq_fut_pct": -1.151,
+     "leaders_breadth": 0.125,
+     "vix9d_vix": 0.895,
+     "trend15m": -0.003,
+     "vwap": -0.003,
+     "orb30": -1,
+     "rsi2_15m": 83.666
+    },
+    "news": [
+     {
+      "headline": "Prediction market traders are split on rate outlook for 2027",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "time": "2026-12-30T14:47:49-05:00"
+     },
+     {
+      "headline": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "time": "2026-12-30T14:43:41-05:00"
+     },
+     {
+      "headline": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+      "time": "2026-12-30T14:43:26-05:00"
+     },
+     {
+      "headline": "US DOLLAR INDEX RISES 0.15% TO 106.93 AFTER FED MINUTES; EURO FALLS 0.22% TO $1.0602, STERLING SLIPS 0.18% TO $1.2706 AND DOLLAR/YEN DROPS 0",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138352355460739075",
+      "time": "2026-12-30T19:11:44.000+0"
+     },
+     {
+      "headline": "SPOT GOLD DOWN 0.4% AT $3,527.53/OZ AFTER FED MINUTES",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138352142511677922",
+      "time": "2026-12-30T19:10:54.000+0"
+     },
+     {
+      "headline": "US STOCKS HOLD LOSSES AFTER FED MINUTES; S&amp;P 500 DOWN 0.96%",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138352103341125689",
+      "time": "2026-12-30T19:10:44.000+0"
+     }
+    ]
+   },
+   "n": 199,
+   "news": [
+    {
+     "time": "14:10",
+     "text": "US STOCKS HOLD LOSSES AFTER FED MINUTES; S&amp;P 500 DOWN 0.96%. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:07",
+     "text": "FOMC minutes: “Several participants discussed the best way of communicating what the Committee had learned from the data received over the intermeeting period and observe https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:02",
+     "text": "FED MINUTES: FURTHER RATE HIKES LIKELY APPROPRIATE AS INFLATION PROGRESS STALLS ALL FED PARTICIPANTS SUPPORTED A 25-BPS RATE HIKE AT THE DECEMBER 8–9 MEETING. ALMOST ALL https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-30T15:49:10-05:00",
+   "date": "2026-12-30",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 0.124514,
+   "price": 40.025,
+   "notional": 4.98,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "[regular] EOD | step0=OK (SQQQ 0.124514 bid 40.02 > stop 39.56; no stops/orders) | eq=$104.30 | QQQ=669.77 | tac_score=-0.575 eod_run=true -> SELL SQQQ 0.124514 market (SQQQ flat by 15:50; APPROVED, ) id filled @ 40.025 ($4.98, P&L -$0.02) | rule D OFF (BEAR) -> flat overnight | NQ fut -1.151%…",
+   "why": "Closed today's small forced SQQQ trade at the 3:45 PM ET end-of-day run, because SQQQ is never held overnight. Rule D stays in cash going into tomorrow",
+   "logged": {
+    "reason": "score -0.575; flags no_new_tactical; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias -1 conf 0.55 (50.0 min old) -> size x0.86 TQQQ / x1.14 SQQQ",
+    "plain": "Closed today's small forced SQQQ trade at the 3:45 PM ET end-of-day run, because SQQQ is never held overnight. Rule D stays in cash going into tomorrow",
+    "score": -0.575,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "flags": "no_new_tactical",
+     "nq_fut_pct": -1.151,
+     "leaders_breadth": 0.125,
+     "vix9d_vix": 0.878,
+     "trend15m": -0.002,
+     "vwap": -0.002,
+     "orb30": -1,
+     "rsi2_15m": 89.75
+    },
+    "news": [
+     {
+      "headline": "Prediction market traders are split on rate outlook for 2027",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "time": "2026-12-30T14:47:49-05:00"
+     },
+     {
+      "headline": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "time": "2026-12-30T14:43:41-05:00"
+     },
+     {
+      "headline": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+      "time": "2026-12-30T14:43:26-05:00"
+     },
+     {
+      "headline": "US DOLLAR INDEX RISES 0.15% TO 106.93 AFTER FED MINUTES; EURO FALLS 0.22% TO $1.0602, STERLING SLIPS 0.18% TO $1.2706 AND DOLLAR/YEN DROPS 0",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138352355460739075",
+      "time": "2026-12-30T19:11:44.000+0"
+     },
+     {
+      "headline": "SPOT GOLD DOWN 0.4% AT $3,527.53/OZ AFTER FED MINUTES",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138352142511677922",
+      "time": "2026-12-30T19:10:54.000+0"
+     },
+     {
+      "headline": "US STOCKS HOLD LOSSES AFTER FED MINUTES; S&amp;P 500 DOWN 0.96%",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138352103341125689",
+      "time": "2026-12-30T19:10:44.000+0"
+     }
+    ]
+   },
+   "n": 200,
+   "result": {
+    "pnl": -0.02,
+    "pnl_pct": -0.33,
+    "rt": 68
+   },
+   "news": [
+    {
+     "time": "14:10",
+     "text": "US STOCKS HOLD LOSSES AFTER FED MINUTES; S&amp;P 500 DOWN 0.96%. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:07",
+     "text": "FOMC minutes: “Several participants discussed the best way of communicating what the Committee had learned from the data received over the intermeeting period and observe https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:02",
+     "text": "FED MINUTES: FURTHER RATE HIKES LIKELY APPROPRIATE AS INFLATION PROGRESS STALLS ALL FED PARTICIPANTS SUPPORTED A 25-BPS RATE HIKE AT THE DECEMBER 8–9 MEETING. ALMOST ALL https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
   }
  ],
  "round_trips": [
@@ -16183,6 +16372,27 @@
    "date": "2026-12-29",
    "entry_why": "Forced daily minimum trade: no trade yet today by the 3:30 PM ET run, so I bought $5 of SQQQ in line with the bearish tactical score (-0.52) on a weak Nasdaq day (NQ futures -0.6%, 0 of 8 mega-caps up). It will be sold by 3:50 PM ET because SQQQ is never held overnight",
    "exit_why": "End-of-day flatten: sold the small SQQQ position from today's forced trade because SQQQ is never held overnight. It closed roughly flat"
+  },
+  {
+   "symbol": "SQQQ",
+   "entry_time": "2026-12-30T15:31:39-05:00",
+   "exit_time": "2026-12-30T15:49:10-05:00",
+   "shares": 0.124514,
+   "cost": 5.0,
+   "proceeds": 4.98,
+   "entry_n": [
+    199
+   ],
+   "exit_n": [
+    200
+   ],
+   "id": 68,
+   "pnl": -0.02,
+   "pnl_pct": -0.33,
+   "hold_min": 18,
+   "date": "2026-12-30",
+   "entry_why": "Forced minimum daily trade: buying $5 of SQQQ at the 3:30 PM ET run because no trade happened today and the tactical score is bearish (-0.64) after hawkish Fed minutes with Nasdaq futures down about 1.2%. SQQQ is sold again by 3:50 PM ET and is never held overnight",
+   "exit_why": "Closed today's small forced SQQQ trade at the 3:45 PM ET end-of-day run, because SQQQ is never held overnight. Rule D stays in cash going into tomorrow"
   }
  ],
  "open_positions": [
@@ -34855,6 +35065,717 @@
      "source": "",
      "impact": "",
      "seen": 898
+    }
+   ]
+  },
+  "2026-12-30": {
+   "bot": [
+    {
+     "time": "05:15",
+     "text": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "01:23",
+     "text": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "23:51",
+     "text": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027 (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "16:08",
+     "text": "Google says attacker stole code of Gemini AI models in cyber breach (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "11:56",
+     "text": "If you trade on prediction markets, avoid these 4 types of wagers, experts say (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "11:55",
+     "text": "Amazon shares are doing something unusual (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "05:52",
+     "text": "AGBANK SAYS CHINA'S MOF BOOSTS STAKE TO 37.78% FROM 35.29% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "05:46",
+     "text": "KREMLIN ON NORTH KOREA'S KIM PLEDGING MILITARY SUPPORT TO RUSSIA'S WAR IN UKRAINE: WE ATTACH GREAT IMPORTANCE TO DEVELOPING RELATIONS WITH DPRK https:/",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "05:35",
+     "text": "UKMTO GETS REPORT OF INCIDENT OFF THE COAST OF DURDURA, SOMALIA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "05:30",
+     "text": "TWO KILLED, SIX INJURED IN UKRAINIAN ATTACK ON RUSSIAN-CONTROLLED LUHANSK REGION - RUSSIAN-INSTALLED OFFICIAL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "05:28",
+     "text": "ECB DATA SHOW BANKS TAPPED EU174.0 MILLION AT THE MARGINAL LENDING RATE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "05:27",
+     "text": "https:/ https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "05:26",
+     "text": "https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "05:17",
+     "text": "$GOOGL - GOOGLE GEMINI CODE THEFT RAISES FEARS OF MAJOR AI SECURITY BREACH Google confirmed that a hacker stole code from its Gemini 4 Hydrogen and Carbon AI models after https:/",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "05:02",
+     "text": "JAPAN'S MINISTRY OF FINANCE SAYS IT MADE NO YEN-BUYING OR YEN-SELLING CURRENCY INTERVENTION FROM NOV. 27 TO DEC. 28 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "04:56",
+     "text": "BINANCE MOVING FUNDS FROM PREVIOUSLY AFFECTED HOT WALLETS INTO NEWLY DESIGNATED WALLETS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "04:42",
+     "text": "ZELENSKIY SAYS RUSSIA FIRED 55 MISSILES AND ROUGHLY 350 DRONES IN AN ATTACK TARGETING UKRAINE'S ENERGY INFRASTRUCTURE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "04:41",
+     "text": "RUSSIA'S WESTERN-PORT OIL EXPORTS IN JANUARY EXPECTED TO FALL 10% FROM DECEMBER, TWO TRADERS SAY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 356
+    },
+    {
+     "time": "16:31",
+     "text": "What Trump’s Cuba strike could mean for China’s Taiwan plans (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 418
+    },
+    {
+     "time": "06:52",
+     "text": "AIR EUROPA SUSPENDS ALL FLIGHTS TO CUBA UNTIL JANUARY 4. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 418
+    },
+    {
+     "time": "06:41",
+     "text": "CHINA ISSUES NEW REGULATIONS FOR COUNTERESPIONAGE LAW https:/",
+     "source": "",
+     "impact": "",
+     "seen": 418
+    },
+    {
+     "time": "06:41",
+     "text": "SENIOR IRANIAN OFFICIALS SAY THE UNITED STATES STRUCK CUBA TO MAKE UP FOR WHAT THEY CALL ITS FAILURE IN THE WAR WITH IRAN, TURNING AN ATTACK ON ONE OF TEHRAN'S FEW REMAIN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 418
+    },
+    {
+     "time": "06:26",
+     "text": "UKRAINE SEES NO TIMELINE FOR BLACK SEA REOPENING: MINISTER https:/",
+     "source": "",
+     "impact": "",
+     "seen": 418
+    },
+    {
+     "time": "06:26",
+     "text": "ECB'S KOCHER: CUTTING DEFICITS PRIMARY SOLUTION TO BOND JITTERS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 418
+    },
+    {
+     "time": "06:17",
+     "text": "ECB'S KOCHER: OVER LONGER TERM, FRENCH GOVERNMENT DEFICIT NEEDS TO BE REDUCED - ORF RADIO https:/",
+     "source": "",
+     "impact": "",
+     "seen": 418
+    },
+    {
+     "time": "06:03",
+     "text": "SENATOR JOHNSON BELIEVES A DEBT CRISIS COULD BE NECESSARY TO ENCOURAGE REFORM, ACCORDING TO THE FINANCIAL TIMES. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 418
+    },
+    {
+     "time": "06:03",
+     "text": "SEN. JOHNSON SAYS DEBT CRISIS MAY BE NEEDED TO FORCE REFORM: FT https:/",
+     "source": "FT",
+     "impact": "",
+     "seen": 418
+    },
+    {
+     "time": "07:51",
+     "text": "RUSSIA, UKRAINE BEGIN PRISONER SWAP: TASS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 475
+    },
+    {
+     "time": "07:50",
+     "text": "CUBA’S PRESIDENT SAYS HE WILL NOT ‘KNEEL BEFORE THE EMPIRE’ AFTER US STRIKES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 475
+    },
+    {
+     "time": "07:50",
+     "text": "TESLA’S CHINA-MADE EV PRODUCTION EXCEEDS 1 MLN VEHICLES IN 2026 - XINHUA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 475
+    },
+    {
+     "time": "07:38",
+     "text": "SAUDI CENTRAL BANK LICENSES ALWASEEL FOR FINANCE AGGREGATION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 475
+    },
+    {
+     "time": "07:37",
+     "text": "CHINA ACCUSES TAIWAN OF BETRAYING ITS OWN INTERESTS REGARDING THE US CHIP BILL. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 475
+    },
+    {
+     "time": "07:20",
+     "text": "CUBA HOLDS STRATEGIC NICKEL AND COBALT RESERVES CRITICAL TO GLOBAL SUPPLY CHAINS Cuba possesses an estimated 5.5 million tonnes of nickel reserves and 500,000 tonnes of c https:/",
+     "source": "",
+     "impact": "",
+     "seen": 475
+    },
+    {
+     "time": "07:18",
+     "text": "TWO KILLED IN UKRAINIAN ATTACK ON RUSSIA'S BRYANSK REGION - GOVERNOR https:/",
+     "source": "",
+     "impact": "",
+     "seen": 475
+    },
+    {
+     "time": "07:12",
+     "text": "NASDAQ 100 FUTURES GAIN TO HIT SESSION HIGH OF 0.5% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 475
+    },
+    {
+     "time": "07:11",
+     "text": "CHINA BARS PLATFORMS SHIFTING SUBSIDY COSTS TO MERCHANTS: CCTV https:/",
+     "source": "",
+     "impact": "",
+     "seen": 475
+    },
+    {
+     "time": "07:06",
+     "text": "SHARON AI FINANCING FOR FIRST 80 MW AT ALBURY TECHNOLOGY PARK https:/",
+     "source": "",
+     "impact": "",
+     "seen": 475
+    },
+    {
+     "time": "07:02",
+     "text": "$PANW $CRWD $FTNT - AI CRYPTOGRAPHY THREAT TRIGGERS SURGE IN CYBERSECURITY SPENDING Newly discovered cryptographic weaknesses identified by OpenAI and Anthropic models ar https:/",
+     "source": "",
+     "impact": "",
+     "seen": 475
+    },
+    {
+     "time": "09:17",
+     "text": "Our top 10 things to watch in the stock market Wednesday (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:53",
+     "text": "IDF: STRUCK WEAPONS SHIPMENT IN TRIPOLI AREA OF LEBANON https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:46",
+     "text": "FRANCE WARNS OF UNPRECEDENTED AI-POWERED CYBERATTACKS French Prime Minister Sébastien Lecornu warns France is facing cyberattacks of unprecedented scale and intensity, in https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:46",
+     "text": "US DEC. MNI CHICAGO REPORT BUSINESS INDEX AT 53.9; EST 56.0 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:37",
+     "text": "UKRAINE, RUSSIA AGREE TO SWAP 500 MORE PEOPLE IN EARLY JANUARY - UKRAINE'S TOP PEACE NEGOTIATOR https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:31",
+     "text": "DOW JONES DOWN 18.27 POINTS, OR 0.04 PERCENT, AT 50,437.67 AFTER MARKET OPEN NASDAQ UP 52.92 POINTS, OR 0.21 PERCENT, AT 24,989.25 AFTER MARKET OPEN S&amp;P 500 UP 5.83 P https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:21",
+     "text": "FRANCE HEALTH AUTHORITY ISSUES FAVORABLE OPINION FOR RASONQUE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:11",
+     "text": "INTEL PREVIOUSLY DISCUSSED INVESTING IN ROSAICLABS: INFORMATION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "09:11",
+     "text": "INTEL TO GIVE ROSAICLABS ACCESS TO UNDERLYING TECH: INFORMATION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "08:52",
+     "text": "TRUMP SAYS RUSSIA, UKRAINE TO SWAP ADDITIONAL 1,404 PRISONERS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "08:51",
+     "text": "TRUMP: EUROPEAN LEADERS WOULD LIKE TO SEE PEACE - THAT IS A POWERFUL COMBINATION https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "08:51",
+     "text": "TRUMP: I GET STRONG FEELING THAT PRESIDENT PUTIN WOULD LIKE TO END WAR, AND SEE PEACE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "08:50",
+     "text": "TRUMP: I JUST SPOKE TO PRESIDENT VLADIMIR PUTIN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 599
+    },
+    {
+     "time": "10:49",
+     "text": "FOUR WEEK AVERAGE OF US FIELD PRODUCTION OF CRUDE OIL RISES IN LATEST WEEK TO RECORD HIGH - EIA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 653
+    },
+    {
+     "time": "10:42",
+     "text": "ANGLO SETS UP $100 MILLION FUND FOR VICTIMS OF CHILE MINE SPILL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 653
+    },
+    {
+     "time": "10:42",
+     "text": "YEMEN'S HOUTHIS SAY THEY ATTACKED POWER STATION IN RIYADH, JEDDAH PORT, JAZAN 'ECONOMIC' PORT AND ABHA AIRPORT IN SAUDI ARABIA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 653
+    },
+    {
+     "time": "10:40",
+     "text": "SPACEX RESTRICTED STAFF FROM USING OPENAI MODELS INTERNALLY:NYT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 653
+    },
+    {
+     "time": "10:37",
+     "text": "SPACEX AT TIMES UPLOADED ANTHROPIC MODEL ANSWERS INTO GROK: NYT https:/",
+     "source": "NYT",
+     "impact": "",
+     "seen": 653
+    },
+    {
+     "time": "10:37",
+     "text": "SPACEX COMPARED GROK ANSWERS WITH ANTHROPIC'S MODELS': NYT https:/",
+     "source": "NYT",
+     "impact": "",
+     "seen": 653
+    },
+    {
+     "time": "10:37",
+     "text": "SPACEX STAFF USED ANTHROPIC MODELS VIA PERSONAL ACCOUNTS: NYT https:/",
+     "source": "NYT",
+     "impact": "",
+     "seen": 653
+    },
+    {
+     "time": "10:34",
+     "text": "SPACEX COVERTLY USED ANTHROPIC'S AI TO TRAIN GROK: NYT https:/",
+     "source": "NYT",
+     "impact": "",
+     "seen": 653
+    },
+    {
+     "time": "10:33",
+     "text": "US CRUDE OIL INVENTORIES ROSE 4.96 MLN BARRELS, EIA SAYS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 653
+    },
+    {
+     "time": "10:26",
+     "text": "SAUDI CIVIL DEFENSE: DANGER HAS PASSED IN NAJRAN AND JAZAN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 653
+    },
+    {
+     "time": "10:17",
+     "text": "KREMLIN: RUSSIA'S AIM IS NOT A SHORT-TERM CEASEFIRE, BUT A COMPREHENSIVE SETTLEMENT https:/",
+     "source": "",
+     "impact": "",
+     "seen": 653
+    },
+    {
+     "time": "10:17",
+     "text": "KREMLIN: WITKOFF AND KUSHNER WILL WORK TO ORGANISE NEW ROUND OF TALKS IN ABU DHABI AS EARLY AS JANUARY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 653
+    },
+    {
+     "time": "11:56",
+     "text": "SOBERON GUZMAN: NONE OF CUBA'S LEADERS ARE CONSIDERING EXILE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:53",
+     "text": "WAREHOUSES ATTACKED BY US BELONGED TO CUBAN MILITARY: ENVOY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:52",
+     "text": "US HASN'T PRESENTED ANY EVIDENCE OF CUBA'S THREAT: ENVOY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:51",
+     "text": "CUBA WANTS CONSTRUCTIVE RELATIONSHIP WITH US: SOBERON GUZMAN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:50",
+     "text": "CUBA HAS A RIGHT TO DEFEND ITSELF, SOBERON GUZMAN SAYS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:50",
+     "text": "CUBA HAS NEVER ACQUIRED WEAPONS TO ATTACK THE US: ENVOY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:50",
+     "text": "CUBA WON'T NEGOTIATE WITH US UNDER PRESSURE: SOBERON GUZMAN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:49",
+     "text": "CUBA'S UN AMBASSADOR SAYS NO TALKS WITH US HAPPENING https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:37",
+     "text": "SAUDI-LED COALITION SAYS HOUTHI PROJECTILE FELL IN JAZAN REGION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:32",
+     "text": "FRANCE'S CAC 40 UP 0.07%; SPAIN'S IBEX UP 0.06% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:32",
+     "text": "BRITAIN'S FTSE 100 UP 0.09%; GERMANY'S DAX UP 0.35% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:29",
+     "text": "RODRIGUEZ: VENEZUELA BRINGS CAF DEBT OBLIGATIONS UP TO DATE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "12:20",
+     "text": "Google says the Gemini hack was material. It hasn’t said why (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 777
+    },
+    {
+     "time": "11:35",
+     "text": "How Trump is wielding Venezuela's oil to push for regime change in Cuba (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 777
+    },
+    {
+     "time": "12:54",
+     "text": "S&amp;P 500 AND NASDAQ 100 EXTEND LOSSES, FALLING AS MUCH AS 0.9%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 777
+    },
+    {
+     "time": "12:52",
+     "text": "CODELCO'S ANDINA MINE RESUMES NORMAL OUTPUT AFTER WEATHER DISRUPTIONS CAUSED BY SNOWMELT, BUT LOST 20,000 TONNES OF COPPER, UNION SAYS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 777
+    },
+    {
+     "time": "12:48",
+     "text": "FAA REPORTS 30- TO 60-MINUTE DELAYS AT SAN FRANCISCO AIRPORT DUE TO STAFFING. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 777
+    },
+    {
+     "time": "12:39",
+     "text": "US-CUBA – TRUMP SEEKS LEADERSHIP CHANGE, BUT SUCCESSOR REMAINS UNCLEAR TRUMP HINTS AT A POSSIBLE LEADERSHIP CHANGE IN CUBA, SAYING DEVELOPMENTS COULD UNFOLD QUICKLY. US O https:/",
+     "source": "",
+     "impact": "",
+     "seen": 777
+    },
+    {
+     "time": "12:24",
+     "text": "US INTELLIGENCE ASSESSES CUBA'S REGIME REMAINS DEEPLY ENTRENCHED, CNN REPORTS. https:/",
+     "source": "CNN",
+     "impact": "",
+     "seen": 777
+    },
+    {
+     "time": "12:18",
+     "text": "SOUTH AFRICA GRANTS CONDITIONAL APPROVAL FOR CAPITEC'S ACQUISITION OF WALLETDOC https:/",
+     "source": "",
+     "impact": "",
+     "seen": 777
+    },
+    {
+     "time": "13:14",
+     "text": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:41",
+     "text": "HACKERS UNSUCCESSFULLY ATTEMPTED TO COMPROMISE ANTHROPIC AROUND THE SAME TIME AS GOOGLE'S BREACH, SOURCE SAYS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:21",
+     "text": "MUSK SAYS TESLA SIGNED A LONG-TERM ANTHROPIC USAGE AGREEMENT LAST WEEK, ADDING THAT THE RELATIONSHIP IS NOW VERY POSITIVE. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:21",
+     "text": "MUSK SAYS THE DISPUTE WAS QUICKLY RESOLVED AND ACCESS WAS RESTORED WITHIN DAYS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:21",
+     "text": "MUSK SAYS HE BRIEFLY SUSPENDED ANTHROPIC ACCESS AT SPACEX AND TESLA OVER A DISPUTE INVOLVING WHAT HE CALLED \"TAINTED DATA\". https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:08",
+     "text": "US OIL RIG COUNT UNCHANGED AT 477: BAKER HUGHES US OIL RIG COUNT: UNCHANGED AT 477 GAS RIG COUNT: UNCHANGED AT 127 TOTAL RIG COUNT: UNCHANGED AT 614 PERMIAN BASIN: UNCHAN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "13:02",
+     "text": "US GAS RIG COUNT UNCHANGED AT 127 AND OIL RIG COUNT AT 477; TOTAL RIG COUNT AT 614, BAKER HUGHES SAYS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 836
+    },
+    {
+     "time": "14:47",
+     "text": "Prediction market traders are split on rate outlook for 2027 (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 899
+    },
+    {
+     "time": "14:43",
+     "text": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 899
+    },
+    {
+     "time": "14:43",
+     "text": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 899
+    },
+    {
+     "time": "14:23",
+     "text": "Treasury yields inch lower as investors assess Fed minutes (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 899
+    },
+    {
+     "time": "14:47",
+     "text": "BRENT CRUDE FUTURES SETTLE AT $87.03/BBL, DOWN $2.34 OR 2.62%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 899
+    },
+    {
+     "time": "14:32",
+     "text": "US CRUDE OIL FUTURES SETTLE AT $76.36/BBL, DOWN $2.57 OR 3.26%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 899
+    },
+    {
+     "time": "14:11",
+     "text": "US DOLLAR INDEX RISES 0.15% TO 106.93 AFTER FED MINUTES; EURO FALLS 0.22% TO $1.0602, STERLING SLIPS 0.18% TO $1.2706 AND DOLLAR/YEN DROPS 0.25% TO 162.36. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 899
+    },
+    {
+     "time": "14:10",
+     "text": "SPOT GOLD DOWN 0.4% AT $3,527.53/OZ AFTER FED MINUTES. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 899
+    },
+    {
+     "time": "14:10",
+     "text": "US STOCKS HOLD LOSSES AFTER FED MINUTES; S&amp;P 500 DOWN 0.96%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 899
+    },
+    {
+     "time": "14:07",
+     "text": "FOMC minutes: “Several participants discussed the best way of communicating what the Committee had learned from the data received over the intermeeting period and observe https:/",
+     "source": "",
+     "impact": "",
+     "seen": 899
+    },
+    {
+     "time": "14:02",
+     "text": "FED MINUTES: FURTHER RATE HIKES LIKELY APPROPRIATE AS INFLATION PROGRESS STALLS ALL FED PARTICIPANTS SUPPORTED A 25-BPS RATE HIKE AT THE DECEMBER 8–9 MEETING. ALMOST ALL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 899
     }
    ]
   }
