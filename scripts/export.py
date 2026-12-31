@@ -201,7 +201,8 @@ def parse_log():
         eq = re.search(r"[Ee]quity(?:/cash)?\s*[:=]?\s*~?\$?(\d{2,4}(?:\.\d+)?)", l)
         if not eq:
             # newer log format writes the account value as "eq=$104.57"
-            eq = re.search(r"\beq\s*=\s*\$(\d{2,4}(?:\.\d+)?)", l)
+            # also accepts approximate values such as "eq~$106.91"
+            eq = re.search(r"\beq\s*[=~]\s*~?\s*\$?(\d{2,4}(?:\.\d+)?)", l)
         if not (tm and eq):
             continue
         v = float(eq.group(1))

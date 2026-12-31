@@ -14882,6 +14882,824 @@
      "impact": ""
     }
    ]
+  },
+  {
+   "time": "2026-12-31T08:19:25-05:00",
+   "date": "2026-12-31",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 1.0,
+   "price": 40.88,
+   "notional": 40.88,
+   "order_type": "limit",
+   "session": "pre-market",
+   "sleeve": "tactical",
+   "details": "[premarket] | step0=OK (flat; open_orders=0, open_stops=0) | eq=$104.3 | QQQ=665.49 SQQQ=40.88/40.89 | tac_score=-0.395 (>= 0.35 premarket) -> TACTICAL entry SQQQ (bear trend + bear intraday), conviction 0.45 -> 1 sh | NQ fut -0.783% VIX=18.07 | no events today | APPROVED, review OK | PLACED buy…",
+   "why": "Bought 1 SQQQ share premarket with a limit order: the engine score turned bearish at -0.40 (QQQ below its 200-day band, a premarket gap-down and a falling 15-minute trend), and Nasdaq futures were down about 0.8%",
+   "logged": {
+    "reason": "score -0.395; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.55 (27.1 min old) -> size x0.86 TQQQ / x1.14 SQQQ; PREMARKET session: tactical only, whole-share limit orders (extended_hours); core unchanged",
+    "plain": "Bought 1 SQQQ share premarket with a limit order: the engine score turned bearish at -0.40 (QQQ below its 200-day band, a premarket gap-down and a falling 15-minute trend), and Nasdaq futures were down about 0.8%",
+    "score": -0.395,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -0.783,
+     "leaders_breadth": 0.125,
+     "vix9d_vix": 0.819,
+     "trend15m": -0.002,
+     "rsi2_15m": 43.633,
+     "premarket_gap": -0.006,
+     "premarket_trend": -0.002,
+     "premarket_reaction": 0
+    },
+    "news": [
+     {
+      "headline": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "time": "2026-12-31T05:34:24-05:00"
+     },
+     {
+      "headline": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+      "time": "2026-12-31T01:00:01-05:00"
+     },
+     {
+      "headline": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "time": "2026-12-31T00:39:43-05:00"
+     },
+     {
+      "headline": "COPPER PRICES RISE SHARPLY AS TRUMP INTRODUCES UNEXPECTED TARIFFS, CAUSING CONCERNS OF A GLOBAL SHORTAGE",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138612494398828877",
+      "time": "2026-12-31T12:25:26.000+0"
+     },
+     {
+      "headline": "TRUMP SIGNS AVIATION SAFETY BILL, WHITE HOUSE SAYS",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138606314276463016",
+      "time": "2026-12-31T12:00:53.000+0"
+     }
+    ]
+   },
+   "n": 201,
+   "news": [
+    {
+     "time": "07:18",
+     "text": "META IS INVESTING IN ITS CONSUMER AI AGENT MUSE TO REDEFINE HOW PEOPLE INTERACT ONLINE. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "07:18",
+     "text": "CALIFORNIA HAS INITIATED EVACUATIONS AND SHUT DOWN HIGHWAYS AND FAMOUS TOURIST SITES DUE TO EL NIÑO-RELATED STORMS AFFECTING THE AREA. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "07:00",
+     "text": "TRUMP SIGNS AVIATION SAFETY BILL, WHITE HOUSE SAYS https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-31T09:37:17-05:00",
+   "date": "2026-12-31",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 1.0,
+   "price": 40.825,
+   "notional": 40.83,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "[regular] | step0=OK (SQQQ 1 @ 40.88, bid 40.83 > stop 40.27; open_orders=0, open_stops=0) | eq=$104.22 | QQQ=665.75 (current move -0.58% vs prev close 669.63) SQQQ=40.83/40.84 | tac_score=-0.622 -> engine add-on SQQQ $58.17 | NQ fut -0.426% leaders_up 0/8 VIX=17.53 | research bias -1 conf 0.55…",
+   "why": "Adding to the SQQQ position: the engine's bearish score (-0.62) strengthened after the open as Nasdaq slipped with all 8 mega-cap leaders down and the 10-year yield jumping ~12bp to 5.17%",
+   "logged": {
+    "reason": "score -0.622; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.55 (44.7 min old) -> size x0.86 TQQQ / x1.14 SQQQ",
+    "plain": "Adding to the SQQQ position: the engine's bearish score (-0.62) strengthened after the open as Nasdaq slipped with all 8 mega-cap leaders down and the 10-year yield jumping ~12bp to 5.17%",
+    "score": -0.622,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -0.426,
+     "leaders_breadth": 0,
+     "vix9d_vix": 0.844,
+     "trend15m": -0.002,
+     "vwap": -0.002,
+     "orb30": 0,
+     "rsi2_15m": 91.935,
+     "intraday_mom": -0.004
+    },
+    "news": [
+     {
+      "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "time": "2026-12-31T08:11:15-05:00"
+     },
+     {
+      "headline": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "time": "2026-12-31T08:02:21-05:00"
+     },
+     {
+      "headline": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+      "time": "2026-12-31T01:00:01-05:00"
+     },
+     {
+      "headline": "COPPER PRICES RISE SHARPLY AS TRUMP INTRODUCES UNEXPECTED TARIFFS, CAUSING CONCERNS OF A GLOBAL SHORTAGE",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138612494398828877",
+      "time": "2026-12-31T12:25:26.000+0"
+     }
+    ]
+   },
+   "n": 202,
+   "news": [
+    {
+     "time": "08:14",
+     "text": "STOCK FUTURES DROPPED THURSDAY MORNING AS INVESTORS EVALUATED NEW INFLATION CONCERNS. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "08:04",
+     "text": "MEXICAN OFFICIALS URGENTLY MET IN SECRET AS CONCERNS GREW ABOUT A POSSIBLE INCLUSION ON A GLOBAL WATCHLIST FOR DIRTY MONEY. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "07:59",
+     "text": "ISRAEL PREPARES SECURITY MEETING AS U.S. WEIGHS RENEWED STRIKES ON IRAN Israel’s security cabinet will meet Thursday amid concerns over a renewed military confrontation w https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-31T09:37:58-05:00",
+   "date": "2026-12-31",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.424792,
+   "price": 40.7964,
+   "notional": 17.33,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "[regular] | step0=OK (SQQQ 1 @ 40.88, bid 40.83 > stop 40.27; open_orders=0, open_stops=0) | eq=$104.22 | QQQ=665.75 (current move -0.58% vs prev close 669.63) SQQQ=40.83/40.84 | tac_score=-0.622 -> engine add-on SQQQ $58.17 | NQ fut -0.426% leaders_up 0/8 VIX=17.53 | research bias -1 conf 0.55…",
+   "why": "Adding to the SQQQ position: the engine's bearish score (-0.62) strengthened after the open as Nasdaq slipped with all 8 mega-cap leaders down and the 10-year yield jumping ~12bp to 5.17%",
+   "logged": {
+    "reason": "score -0.622; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.55 (44.7 min old) -> size x0.86 TQQQ / x1.14 SQQQ",
+    "plain": "Adding to the SQQQ position: the engine's bearish score (-0.62) strengthened after the open as Nasdaq slipped with all 8 mega-cap leaders down and the 10-year yield jumping ~12bp to 5.17%",
+    "score": -0.622,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -0.426,
+     "leaders_breadth": 0,
+     "vix9d_vix": 0.844,
+     "trend15m": -0.002,
+     "vwap": -0.002,
+     "orb30": 0,
+     "rsi2_15m": 91.935,
+     "intraday_mom": -0.004
+    },
+    "news": [
+     {
+      "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "time": "2026-12-31T08:11:15-05:00"
+     },
+     {
+      "headline": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "time": "2026-12-31T08:02:21-05:00"
+     },
+     {
+      "headline": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+      "time": "2026-12-31T01:00:01-05:00"
+     },
+     {
+      "headline": "COPPER PRICES RISE SHARPLY AS TRUMP INTRODUCES UNEXPECTED TARIFFS, CAUSING CONCERNS OF A GLOBAL SHORTAGE",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138612494398828877",
+      "time": "2026-12-31T12:25:26.000+0"
+     }
+    ]
+   },
+   "n": 203,
+   "news": [
+    {
+     "time": "08:14",
+     "text": "STOCK FUTURES DROPPED THURSDAY MORNING AS INVESTORS EVALUATED NEW INFLATION CONCERNS. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "08:04",
+     "text": "MEXICAN OFFICIALS URGENTLY MET IN SECRET AS CONCERNS GREW ABOUT A POSSIBLE INCLUSION ON A GLOBAL WATCHLIST FOR DIRTY MONEY. https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "07:59",
+     "text": "ISRAEL PREPARES SECURITY MEETING AS U.S. WEIGHS RENEWED STRIKES ON IRAN Israel’s security cabinet will meet Thursday amid concerns over a renewed military confrontation w https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-31T12:33:36-05:00",
+   "date": "2026-12-31",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 1.0,
+   "price": 42.085,
+   "notional": 42.09,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "[regular] | step0=OK (SQQQ 2.424792 @ 40.84, bid 42.07 > stop 40.23) | eq~$107.27 | QQQ=658.81 SQQQ=42.07/42.08 | tac_score=-0.659 -> TACTICAL take-profit trim (SQQQ +3.02% >= 3.00%) | cancelled sell-stop (recorded) -> SELL SQQQ 1 lmt 42.07 filled @42.085 + SELL SQQQ 0.212359 mkt filled…",
+   "why": "Take-profit trim: SQQQ reached +3% over its $40.84 entry while QQQ kept sliding, so half the position was sold to lock in gains; the rest stays on with a stop",
+   "logged": {
+    "reason": "score -0.659; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.55 (33.1 min old) -> size x0.86 TQQQ / x1.14 SQQQ; TACTICAL take-profit trim: SQQQ +3.02% >= 3.00%",
+    "plain": "Take-profit trim: SQQQ reached +3% over its $40.84 entry while QQQ kept sliding, so half the position was sold to lock in gains; the rest stays on with a stop",
+    "score": -0.659,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -1.529,
+     "leaders_breadth": 0.125,
+     "vix9d_vix": 0.908,
+     "trend15m": -0.005,
+     "vwap": -0.005,
+     "orb30": -1,
+     "rsi2_15m": 54.648,
+     "intraday_mom": -0.014
+    },
+    "news": [
+     {
+      "headline": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "time": "2026-12-31T11:59:59-05:00"
+     },
+     {
+      "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "time": "2026-12-31T11:59:16-05:00"
+     },
+     {
+      "headline": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "time": "2026-12-31T11:52:54-05:00"
+     },
+     {
+      "headline": "HOUSE DEMOCRATS WILL PUNT DECISION ON CHINA PANEL: PUNCHBOWL",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138673107296727247",
+      "time": "2026-12-31T16:26:18.000+0"
+     },
+     {
+      "headline": "HOUSE DEMS WON'T REAUTHORIZE CHINA PANEL IN RULE PKG:PUNCHBOWL",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138673088862761320",
+      "time": "2026-12-31T16:26:13.000+0"
+     },
+     {
+      "headline": "US TREASURY 2-YEAR YIELD RISES TO 4.96%, HIGHEST SINCE MAY 2024",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138666729534570981",
+      "time": "2026-12-31T16:00:57.000+0"
+     }
+    ]
+   },
+   "n": 204,
+   "result": {
+    "pnl": 1.47,
+    "pnl_pct": 2.97,
+    "rt": 69
+   },
+   "news": [
+    {
+     "time": "11:22",
+     "text": "BT TO MAKE CALLS WITHIN UK FROM PHONE BOXES FREE https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:22",
+     "text": "EDF HAS UNPLANNED OUTAGE AT CHOOZ 2 FRENCH REACTOR https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:10",
+     "text": "PAKISTAN ARMY: DURING INTENSE FIRE EXCHANGE IN SOUTH WAZIRISTAN DISTICT, FIVE PAKISTANI SOLDIERS DIED https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-31T12:33:58-05:00",
+   "date": "2026-12-31",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 0.212359,
+   "price": 42.0821,
+   "notional": 8.94,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "[regular] | step0=OK (SQQQ 2.424792 @ 40.84, bid 42.07 > stop 40.23) | eq~$107.27 | QQQ=658.81 SQQQ=42.07/42.08 | tac_score=-0.659 -> TACTICAL take-profit trim (SQQQ +3.02% >= 3.00%) | cancelled sell-stop (recorded) -> SELL SQQQ 1 lmt 42.07 filled @42.085 + SELL SQQQ 0.212359 mkt filled…",
+   "why": "Take-profit trim: SQQQ reached +3% over its $40.84 entry while QQQ kept sliding, so half the position was sold to lock in gains; the rest stays on with a stop",
+   "logged": {
+    "reason": "score -0.659; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.55 (33.1 min old) -> size x0.86 TQQQ / x1.14 SQQQ; TACTICAL take-profit trim: SQQQ +3.02% >= 3.00%",
+    "plain": "Take-profit trim: SQQQ reached +3% over its $40.84 entry while QQQ kept sliding, so half the position was sold to lock in gains; the rest stays on with a stop",
+    "score": -0.659,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -1.529,
+     "leaders_breadth": 0.125,
+     "vix9d_vix": 0.908,
+     "trend15m": -0.005,
+     "vwap": -0.005,
+     "orb30": -1,
+     "rsi2_15m": 54.648,
+     "intraday_mom": -0.014
+    },
+    "news": [
+     {
+      "headline": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "time": "2026-12-31T11:59:59-05:00"
+     },
+     {
+      "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "time": "2026-12-31T11:59:16-05:00"
+     },
+     {
+      "headline": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "time": "2026-12-31T11:52:54-05:00"
+     },
+     {
+      "headline": "HOUSE DEMOCRATS WILL PUNT DECISION ON CHINA PANEL: PUNCHBOWL",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138673107296727247",
+      "time": "2026-12-31T16:26:18.000+0"
+     },
+     {
+      "headline": "HOUSE DEMS WON'T REAUTHORIZE CHINA PANEL IN RULE PKG:PUNCHBOWL",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138673088862761320",
+      "time": "2026-12-31T16:26:13.000+0"
+     },
+     {
+      "headline": "US TREASURY 2-YEAR YIELD RISES TO 4.96%, HIGHEST SINCE MAY 2024",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138666729534570981",
+      "time": "2026-12-31T16:00:57.000+0"
+     }
+    ]
+   },
+   "n": 205,
+   "result": {
+    "pnl": 1.47,
+    "pnl_pct": 2.97,
+    "rt": 69
+   },
+   "news": [
+    {
+     "time": "11:22",
+     "text": "BT TO MAKE CALLS WITHIN UK FROM PHONE BOXES FREE https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:22",
+     "text": "EDF HAS UNPLANNED OUTAGE AT CHOOZ 2 FRENCH REACTOR https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:10",
+     "text": "PAKISTAN ARMY: DURING INTENSE FIRE EXCHANGE IN SOUTH WAZIRISTAN DISTICT, FIVE PAKISTANI SOLDIERS DIED https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-31T12:45:27-05:00",
+   "date": "2026-12-31",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 1.0,
+   "price": 42.32,
+   "notional": 42.32,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "[regular] | step0=OK (SQQQ 1.212433, bid 42.38 > stop 40.23) | cancelled unfilled add-on (1 lmt 42.16, ask ran to 42.39; recorded) | signals: tac_score=-0.659, pnl +3.73% -> winner scale-up add-on $48.64 | BUY SQQQ 1 lmt 42.32 filled @42.32 + BUY SQQQ $6.27 mkt filled 0.148229 @42.2992;…",
+   "why": "Add-on: SQQQ is up over 3% with a strongly bearish score (-0.66) as QQQ slides about 1.7% on the day, so the engine rebuilt the position toward its full tactical size after the take-profit trim",
+   "logged": {
+    "reason": "score -0.659; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.55 (36.3 min old) -> size x0.86 TQQQ / x1.14 SQQQ",
+    "plain": "Add-on: SQQQ is up over 3% with a strongly bearish score (-0.66) as QQQ slides about 1.7% on the day, so the engine rebuilt the position toward its full tactical size after the take-profit trim",
+    "score": -0.659,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -1.529,
+     "leaders_breadth": 0,
+     "vix9d_vix": 0.909,
+     "trend15m": -0.005,
+     "vwap": -0.006,
+     "orb30": -1,
+     "rsi2_15m": 54.648,
+     "intraday_mom": -0.015
+    },
+    "news": [
+     {
+      "headline": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "time": "2026-12-31T11:59:59-05:00"
+     },
+     {
+      "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "time": "2026-12-31T11:59:16-05:00"
+     },
+     {
+      "headline": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "time": "2026-12-31T11:52:54-05:00"
+     },
+     {
+      "headline": "HOUSE DEMOCRATS WILL PUNT DECISION ON CHINA PANEL: PUNCHBOWL",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138673107296727247",
+      "time": "2026-12-31T16:26:18.000+0"
+     },
+     {
+      "headline": "HOUSE DEMS WON'T REAUTHORIZE CHINA PANEL IN RULE PKG:PUNCHBOWL",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138673088862761320",
+      "time": "2026-12-31T16:26:13.000+0"
+     },
+     {
+      "headline": "US TREASURY 2-YEAR YIELD RISES TO 4.96%, HIGHEST SINCE MAY 2024",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138666729534570981",
+      "time": "2026-12-31T16:00:57.000+0"
+     }
+    ]
+   },
+   "n": 206,
+   "news": [
+    {
+     "time": "11:22",
+     "text": "BT TO MAKE CALLS WITHIN UK FROM PHONE BOXES FREE https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:22",
+     "text": "EDF HAS UNPLANNED OUTAGE AT CHOOZ 2 FRENCH REACTOR https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:10",
+     "text": "PAKISTAN ARMY: DURING INTENSE FIRE EXCHANGE IN SOUTH WAZIRISTAN DISTICT, FIVE PAKISTANI SOLDIERS DIED https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-31T12:45:43-05:00",
+   "date": "2026-12-31",
+   "symbol": "SQQQ",
+   "side": "buy",
+   "shares": 0.148229,
+   "price": 42.2992,
+   "notional": 6.27,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "[regular] | step0=OK (SQQQ 1.212433, bid 42.38 > stop 40.23) | cancelled unfilled add-on (1 lmt 42.16, ask ran to 42.39; recorded) | signals: tac_score=-0.659, pnl +3.73% -> winner scale-up add-on $48.64 | BUY SQQQ 1 lmt 42.32 filled @42.32 + BUY SQQQ $6.27 mkt filled 0.148229 @42.2992;…",
+   "why": "Add-on: SQQQ is up over 3% with a strongly bearish score (-0.66) as QQQ slides about 1.7% on the day, so the engine rebuilt the position toward its full tactical size after the take-profit trim",
+   "logged": {
+    "reason": "score -0.659; CORE holds $0.00 (changes only at the 3:30 PM ET run; rule D now OFF); RESEARCH brief: bias -1 conf 0.55 (36.3 min old) -> size x0.86 TQQQ / x1.14 SQQQ",
+    "plain": "Add-on: SQQQ is up over 3% with a strongly bearish score (-0.66) as QQQ slides about 1.7% on the day, so the engine rebuilt the position toward its full tactical size after the take-profit trim",
+    "score": -0.659,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -1.529,
+     "leaders_breadth": 0,
+     "vix9d_vix": 0.909,
+     "trend15m": -0.005,
+     "vwap": -0.006,
+     "orb30": -1,
+     "rsi2_15m": 54.648,
+     "intraday_mom": -0.015
+    },
+    "news": [
+     {
+      "headline": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "time": "2026-12-31T11:59:59-05:00"
+     },
+     {
+      "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "time": "2026-12-31T11:59:16-05:00"
+     },
+     {
+      "headline": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "time": "2026-12-31T11:52:54-05:00"
+     },
+     {
+      "headline": "HOUSE DEMOCRATS WILL PUNT DECISION ON CHINA PANEL: PUNCHBOWL",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138673107296727247",
+      "time": "2026-12-31T16:26:18.000+0"
+     },
+     {
+      "headline": "HOUSE DEMS WON'T REAUTHORIZE CHINA PANEL IN RULE PKG:PUNCHBOWL",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138673088862761320",
+      "time": "2026-12-31T16:26:13.000+0"
+     },
+     {
+      "headline": "US TREASURY 2-YEAR YIELD RISES TO 4.96%, HIGHEST SINCE MAY 2024",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138666729534570981",
+      "time": "2026-12-31T16:00:57.000+0"
+     }
+    ]
+   },
+   "n": 207,
+   "news": [
+    {
+     "time": "11:22",
+     "text": "BT TO MAKE CALLS WITHIN UK FROM PHONE BOXES FREE https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:22",
+     "text": "EDF HAS UNPLANNED OUTAGE AT CHOOZ 2 FRENCH REACTOR https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "11:10",
+     "text": "PAKISTAN ARMY: DURING INTENSE FIRE EXCHANGE IN SOUTH WAZIRISTAN DISTICT, FIVE PAKISTANI SOLDIERS DIED https:/",
+     "source": "",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-31T15:48:31-05:00",
+   "date": "2026-12-31",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 2.0,
+   "price": 41.5416,
+   "notional": 83.08,
+   "order_type": "limit",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "[regular] EOD | step0=OK (SQQQ 2.360662 bid 41.53 > stop 40.94) | eod_run=true tac_score=-0.236 -> SQQQ flat by 15:50 | cancelled sell-stop (confirmed cancelled, recorded) -> SELL SQQQ 2 lmt 41.54 filled @41.5416 + SELL SQQQ 0.360662 mkt filled 0.360662 @41.5441, APPROVED, recorded | flat | rule…",
+   "why": "End-of-day exit: SQQQ is never held overnight, so the protective stop was cancelled and the whole SQQQ position was sold before 3:50 PM ET",
+   "logged": {
+    "reason": "score -0.236; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias -1 conf 0.55 (47.1 min old) -> size x0.86 TQQQ / x1.14 SQQQ; SQQQ must be flat by 3:50 PM ET — never overnight",
+    "plain": "End-of-day exit: SQQQ is never held overnight, so the protective stop was cancelled and the whole SQQQ position was sold before 3:50 PM ET",
+    "score": -0.236,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -1.321,
+     "leaders_breadth": 0.125,
+     "vix9d_vix": 0.879,
+     "trend15m": -0.0,
+     "vwap": 0.002,
+     "orb30": -1,
+     "rsi2_15m": 47.357,
+     "intraday_mom": -0.01
+    },
+    "news": [
+     {
+      "headline": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+      "time": "2026-12-31T14:29:07-05:00"
+     },
+     {
+      "headline": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "time": "2026-12-31T14:21:31-05:00"
+     },
+     {
+      "headline": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+      "time": "2026-12-31T13:06:35-05:00"
+     },
+     {
+      "headline": "TRUMP TELLS NBC NEWS HE WAS BRIEFED ON ISRAELI INTELLIGENCE THAT CUBAN DRONES COULD TARGET HIS MAR-A-LAGO ESTATE",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138720506966913205",
+      "time": "2026-12-31T19:34:39.000+0"
+     },
+     {
+      "headline": "TRUMP TELLS NBC NEWS HIS ADMINISTRATION IS WORKING TO GET AMERICANS STRANDED IN CUBA OUT",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138712331093713121",
+      "time": "2026-12-31T19:02:09.000+0"
+     },
+     {
+      "headline": "TRUMP TELLS NBC NEWS HIS ADMINISTRATION IS WORKING TO GET AMERICANS STRANDED IN CUBA OUT",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138710433477616044",
+      "time": "2026-12-31T18:54:37.000+0"
+     }
+    ]
+   },
+   "n": 208,
+   "result": {
+    "pnl": -0.01,
+    "pnl_pct": -0.01,
+    "rt": 70
+   },
+   "news": [
+    {
+     "time": "14:26",
+     "text": "WSJ: FAA DEAL GIVES US GOVERNMENT WARRANT TO ACQUIRE UP TO 10% OF AIR SPACE INTELLIGENCE, VALUED AT $3 BILLION, AT A PREDETERMINED PRICE; AGREEMENT EXPECTED TO BE ANNOUNC https:/",
+     "source": "WSJ",
+     "impact": ""
+    },
+    {
+     "time": "14:20",
+     "text": "$GLD $SLV - GOLD AND SILVER SUFFER HISTORIC LOSSES IN 2026 Gold and silver ended 2026 among the year's worst-performing major assets, despite reaching record highs earlie https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:01",
+     "text": "WSJ REPORTS FAA FINALIZED DEAL GRANTING US GOVERNMENT A WARRANT TO ACQUIRE UP TO 10% STAKE IN BOSTON-BASED AI STARTUP AIR SPACE INTELLIGENCE. https:/",
+     "source": "WSJ",
+     "impact": ""
+    }
+   ]
+  },
+  {
+   "time": "2026-12-31T15:48:55-05:00",
+   "date": "2026-12-31",
+   "symbol": "SQQQ",
+   "side": "sell",
+   "shares": 0.360662,
+   "price": 41.5441,
+   "notional": 14.98,
+   "order_type": "market",
+   "session": "regular",
+   "sleeve": "tactical",
+   "details": "[regular] EOD | step0=OK (SQQQ 2.360662 bid 41.53 > stop 40.94) | eod_run=true tac_score=-0.236 -> SQQQ flat by 15:50 | cancelled sell-stop (confirmed cancelled, recorded) -> SELL SQQQ 2 lmt 41.54 filled @41.5416 + SELL SQQQ 0.360662 mkt filled 0.360662 @41.5441, APPROVED, recorded | flat | rule…",
+   "why": "End-of-day exit: SQQQ is never held overnight, so the protective stop was cancelled and the whole SQQQ position was sold before 3:50 PM ET",
+   "logged": {
+    "reason": "score -0.236; CORE decision run: rule D OFF -> core target $0.00; RESEARCH brief: bias -1 conf 0.55 (47.1 min old) -> size x0.86 TQQQ / x1.14 SQQQ; SQQQ must be flat by 3:50 PM ET — never overnight",
+    "plain": "End-of-day exit: SQQQ is never held overnight, so the protective stop was cancelled and the whole SQQQ position was sold before 3:50 PM ET",
+    "score": -0.236,
+    "signals": {
+     "research_bias": "bearish",
+     "research_conf": 0.55,
+     "stop_pct": 1.5,
+     "tp_pct": 3,
+     "nq_fut_pct": -1.321,
+     "leaders_breadth": 0.125,
+     "vix9d_vix": 0.879,
+     "trend15m": -0.0,
+     "vwap": 0.002,
+     "orb30": -1,
+     "rsi2_15m": 47.357,
+     "intraday_mom": -0.01
+    },
+    "news": [
+     {
+      "headline": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+      "time": "2026-12-31T14:29:07-05:00"
+     },
+     {
+      "headline": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "time": "2026-12-31T14:21:31-05:00"
+     },
+     {
+      "headline": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+      "time": "2026-12-31T13:06:35-05:00"
+     },
+     {
+      "headline": "TRUMP TELLS NBC NEWS HE WAS BRIEFED ON ISRAELI INTELLIGENCE THAT CUBAN DRONES COULD TARGET HIS MAR-A-LAGO ESTATE",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138720506966913205",
+      "time": "2026-12-31T19:34:39.000+0"
+     },
+     {
+      "headline": "TRUMP TELLS NBC NEWS HIS ADMINISTRATION IS WORKING TO GET AMERICANS STRANDED IN CUBA OUT",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138712331093713121",
+      "time": "2026-12-31T19:02:09.000+0"
+     },
+     {
+      "headline": "TRUMP TELLS NBC NEWS HIS ADMINISTRATION IS WORKING TO GET AMERICANS STRANDED IN CUBA OUT",
+      "source": "X wire",
+      "url": "https://x.com/i/status/2138710433477616044",
+      "time": "2026-12-31T18:54:37.000+0"
+     }
+    ]
+   },
+   "n": 209,
+   "result": {
+    "pnl": -0.01,
+    "pnl_pct": -0.01,
+    "rt": 70
+   },
+   "news": [
+    {
+     "time": "14:26",
+     "text": "WSJ: FAA DEAL GIVES US GOVERNMENT WARRANT TO ACQUIRE UP TO 10% OF AIR SPACE INTELLIGENCE, VALUED AT $3 BILLION, AT A PREDETERMINED PRICE; AGREEMENT EXPECTED TO BE ANNOUNC https:/",
+     "source": "WSJ",
+     "impact": ""
+    },
+    {
+     "time": "14:20",
+     "text": "$GLD $SLV - GOLD AND SILVER SUFFER HISTORIC LOSSES IN 2026 Gold and silver ended 2026 among the year's worst-performing major assets, despite reaching record highs earlie https:/",
+     "source": "",
+     "impact": ""
+    },
+    {
+     "time": "14:01",
+     "text": "WSJ REPORTS FAA FINALIZED DEAL GRANTING US GOVERNMENT A WARRANT TO ACQUIRE UP TO 10% STAKE IN BOSTON-BASED AI STARTUP AIR SPACE INTELLIGENCE. https:/",
+     "source": "WSJ",
+     "impact": ""
+    }
+   ]
   }
  ],
  "round_trips": [
@@ -16393,6 +17211,54 @@
    "date": "2026-12-30",
    "entry_why": "Forced minimum daily trade: buying $5 of SQQQ at the 3:30 PM ET run because no trade happened today and the tactical score is bearish (-0.64) after hawkish Fed minutes with Nasdaq futures down about 1.2%. SQQQ is sold again by 3:50 PM ET and is never held overnight",
    "exit_why": "Closed today's small forced SQQQ trade at the 3:45 PM ET end-of-day run, because SQQQ is never held overnight. Rule D stays in cash going into tomorrow"
+  },
+  {
+   "symbol": "SQQQ",
+   "entry_time": "2026-12-31T08:19:25-05:00",
+   "exit_time": "2026-12-31T12:33:36-05:00",
+   "shares": 1.212359,
+   "cost": 49.55,
+   "proceeds": 51.02,
+   "entry_n": [
+    201,
+    202
+   ],
+   "exit_n": [
+    204,
+    205
+   ],
+   "id": 69,
+   "pnl": 1.47,
+   "pnl_pct": 2.97,
+   "hold_min": 254,
+   "date": "2026-12-31",
+   "entry_why": "Bought 1 SQQQ share premarket with a limit order: the engine score turned bearish at -0.40 (QQQ below its 200-day band, a premarket gap-down and a falling 15-minute trend), and Nasdaq futures were down about 0.8%",
+   "exit_why": "Take-profit trim: SQQQ reached +3% over its $40.84 entry while QQQ kept sliding, so half the position was sold to lock in gains; the rest stays on with a stop"
+  },
+  {
+   "symbol": "SQQQ",
+   "entry_time": "2026-12-31T09:37:17-05:00",
+   "exit_time": "2026-12-31T15:48:31-05:00",
+   "shares": 2.360662,
+   "cost": 98.08,
+   "proceeds": 98.07,
+   "entry_n": [
+    202,
+    203,
+    206,
+    207
+   ],
+   "exit_n": [
+    208,
+    209
+   ],
+   "id": 70,
+   "pnl": -0.01,
+   "pnl_pct": -0.01,
+   "hold_min": 371,
+   "date": "2026-12-31",
+   "entry_why": "Adding to the SQQQ position: the engine's bearish score (-0.62) strengthened after the open as Nasdaq slipped with all 8 mega-cap leaders down and the 10-year yield jumping ~12bp to 5.17%",
+   "exit_why": "End-of-day exit: SQQQ is never held overnight, so the protective stop was cancelled and the whole SQQQ position was sold before 3:50 PM ET"
   }
  ],
  "open_positions": [
@@ -35776,6 +36642,752 @@
      "source": "",
      "impact": "",
      "seen": 899
+    }
+   ]
+  },
+  "2026-12-31": {
+   "bot": [
+    {
+     "time": "05:34",
+     "text": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "01:00",
+     "text": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "00:39",
+     "text": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "14:47",
+     "text": "Prediction market traders are split on rate outlook for 2027 (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "14:43",
+     "text": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "14:43",
+     "text": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "05:49",
+     "text": "RUSSIA AND UKRAINE EXCHANGE 350 PRISONERS OF WAR EACH IN THE FINAL PHASE OF A U.S.-MEDIATED SWAP, THE RUSSIAN DEFENSE MINISTRY SAYS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "05:49",
+     "text": "\"UKRAINIAN ARMED FORCES CONTINUE TO FIRE ARTILLERY AND ATTACK OUR TROOPS' POSITIONS WITH DRONES IN SOME SECTORS,\" RUSSIA'S DEFENSE MINISTRY SAYS, CLAIMING TO HAVE RECORDE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "05:33",
+     "text": "CANADA'S AUTO SECTOR REMAINS CAUTIOUSLY HOPEFUL AS TRUMP'S TARIFF INCREASE APPROACHES. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "05:33",
+     "text": "US TREASURY BENCHMARK YIELD WILL CLOSE ABOVE 5% THIS YEAR FOR THE FIRST TIME SINCE 2001. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "05:26",
+     "text": "ZELENSKIY SAYS 350 UKRAINIAN PRISONERS OF WAR RETURNED IN FOURTH STAGE OF LARGE-SCALE SWAP WITH RUSSIA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "05:21",
+     "text": "BRENT CRUDE FUTURES RISE 6% TO $89.42 A BARREL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "04:55",
+     "text": "BMW TO RECALL 499,555 VEHICLES MADE IN CHINA https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "04:37",
+     "text": "FOREIGN MINISTERS OF QATAR AND OMAN TALK OVER DIPLOMATIC EFFORTS TO EASE REGIONAL TENSIONS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "04:33",
+     "text": "ARAGHCHI SAYS THERE IS A PATH TO ENDING THE WAR IF THE US IS WILLING AND SERIOUS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "04:32",
+     "text": "ARAGHCHI SAYS IRAN IS MORE PREPARED FOR WAR THAN EVER https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "04:31",
+     "text": "XI SAYS CHINA WILL BETTER COORDINATE DEVELOPMENT AND SECURITY IN 2027 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "04:28",
+     "text": "XI SAYS CHINA HAS ACHIEVED ITS 2026 ECONOMIC DEVELOPMENT GOAL, XINHUA REPORTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 351
+    },
+    {
+     "time": "06:55",
+     "text": "AMERICAN AIR SHARES FALL 2.2%, UNITED AIRLINES IS 2.1% LOWER https:/",
+     "source": "",
+     "impact": "",
+     "seen": 416
+    },
+    {
+     "time": "06:47",
+     "text": "ELI LILLY - FOUNDAYO 2.5 MG AND 5.5 MG DOSES AVAILABLE AT $149 AND $199 PER MONTH THROUGH MAR 31, 2027 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 416
+    },
+    {
+     "time": "06:47",
+     "text": "ELI LILLY - OFFERS FOUNDAYO AT $149 PER MONTH FOR FIRST TWO DOSES FOR SELF-PAY PATIENTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 416
+    },
+    {
+     "time": "06:47",
+     "text": "ELI LILLY - OFFERS $100 SAVINGS ON FIRST TWO ZEPBOUND FILLS FOR SELF-PAY PATIENTS JAN 1-MAR 31, 2027 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 416
+    },
+    {
+     "time": "06:47",
+     "text": "ELI LILLY - REGULAR PRICE FOR ZEPBOUND IS $299 FOR 2.5 MG AND $399 FOR 5 MG https:/",
+     "source": "",
+     "impact": "",
+     "seen": 416
+    },
+    {
+     "time": "06:42",
+     "text": "CHINA STATE COUNCIL REVIEWS SOCIAL INSURANCE FOR GIG WORKERS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 416
+    },
+    {
+     "time": "06:42",
+     "text": "CHINA TO ACCELERATE MAJOR PROJECT CONSTRUCTION: CCTV https:/",
+     "source": "",
+     "impact": "",
+     "seen": 416
+    },
+    {
+     "time": "06:27",
+     "text": "WHO: NO SECONDARY CASES HAVE BEEN REPORTED AMONG CONTACTS WHO HAVE COMPLETED FOLLOW-UP https:/",
+     "source": "",
+     "impact": "",
+     "seen": 416
+    },
+    {
+     "time": "06:27",
+     "text": "WHO: MERS-COV NEUTRALIZING ANTIBODY TESTING HAD IDENTIFIED A SINGLE POSITIVE RESULT IN AN ASYMPTOMATIC HOUSEHOLD MEMBER OF ONE OF THE CONFIRMED CASES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 416
+    },
+    {
+     "time": "06:27",
+     "text": "WHO: NO EPIDEMIOLOGICAL LINKS HAVE BEEN IDENTIFIED AMONG THE THREE CONFIRMED CASES TO DATE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 416
+    },
+    {
+     "time": "06:27",
+     "text": "WHO ON MERS-COV CASES IN CHINA: NONE OF THE THREE CONFIRMED CASES HAD TRAVELLED INTERNATIONALLY DURING THE 14 DAYS PRECEDING SYMPTOM ONSET https:/",
+     "source": "",
+     "impact": "",
+     "seen": 416
+    },
+    {
+     "time": "06:11",
+     "text": "XI SAYS SUMMIT WITH TRUMP, PUTIN POSITIVE FOR GLOBAL STABILITY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 416
+    },
+    {
+     "time": "07:48",
+     "text": "TESLA'S SALES RELY HEAVILY ON THE HIGHLY SUCCESSFUL MODEL Y CROSSOVER SUV. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "07:43",
+     "text": "TURKEY TO ALLOW DUTY-FREE IMPORTS OF SOME UKRAINIAN FARM GOODS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "07:37",
+     "text": "GERMAN CHANCELLOR FRIEDRICH MERZ'S PARTY IS LOOKING TO THE COUNTRY'S FOOTBALL GREATS FOR TIPS ON HOW TO MOULD A SUCCESSFUL TEAM https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "07:25",
+     "text": "RUSSIA'S GOVERNMENT SPENT 4.5 TRILLION RUBLES ($55 BILLION) ABOVE THE INITIAL BUDGET IN 2026, MAINLY DUE TO DEFENSE AND SECURITY EXPENSES, ACCORDING TO FINANCE MINISTER A https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "07:25",
+     "text": "COPPER PRICES RISE SHARPLY AS TRUMP INTRODUCES UNEXPECTED TARIFFS, CAUSING CONCERNS OF A GLOBAL SHORTAGE. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "07:18",
+     "text": "META IS INVESTING IN ITS CONSUMER AI AGENT MUSE TO REDEFINE HOW PEOPLE INTERACT ONLINE. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "07:18",
+     "text": "CALIFORNIA HAS INITIATED EVACUATIONS AND SHUT DOWN HIGHWAYS AND FAMOUS TOURIST SITES DUE TO EL NIÑO-RELATED STORMS AFFECTING THE AREA. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "07:00",
+     "text": "TRUMP SIGNS AVIATION SAFETY BILL, WHITE HOUSE SAYS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 472
+    },
+    {
+     "time": "08:11",
+     "text": "Copper prices surge as Trump puts 15% tariff on refined product (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 532
+    },
+    {
+     "time": "08:31",
+     "text": "US CONTINUING CLAIMS 1.637M IN DEC. 19 WEEK; EST. 1.655M https:/",
+     "source": "",
+     "impact": "",
+     "seen": 532
+    },
+    {
+     "time": "08:31",
+     "text": "US JOBLESS CLAIMS 188,000 IN DEC. 26 WEEK; EST. 190K https:/",
+     "source": "",
+     "impact": "",
+     "seen": 532
+    },
+    {
+     "time": "08:26",
+     "text": "PREMIER PETER MAGYAR URGED HUNGARIANS TO REMAIN CALM AFTER A NINE-YEAR-OLD ROMA GIRL WAS KILLED BY A NEIGHBOR WHO HAD PREVIOUSLY SHARED RACIST THREATS ONLINE. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 532
+    },
+    {
+     "time": "08:14",
+     "text": "STOCK FUTURES DROPPED THURSDAY MORNING AS INVESTORS EVALUATED NEW INFLATION CONCERNS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 532
+    },
+    {
+     "time": "08:04",
+     "text": "MEXICAN OFFICIALS URGENTLY MET IN SECRET AS CONCERNS GREW ABOUT A POSSIBLE INCLUSION ON A GLOBAL WATCHLIST FOR DIRTY MONEY. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 532
+    },
+    {
+     "time": "07:59",
+     "text": "ISRAEL PREPARES SECURITY MEETING AS U.S. WEIGHS RENEWED STRIKES ON IRAN Israel’s security cabinet will meet Thursday amid concerns over a renewed military confrontation w https:/",
+     "source": "",
+     "impact": "",
+     "seen": 532
+    },
+    {
+     "time": "09:07",
+     "text": "Our top 10 things to watch in the stock market Thursday (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:52",
+     "text": "ARMED MILITARY VEHICLES SEEN AT HAVANA'S PLAZA DE LA REVOLUCION, WESTERN SUBURBS OF HAVANA - REUTERS WITNESS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:51",
+     "text": "SPOT PLATINUM EXTENDS GAINS, UP NEARLY 7% AT $1,471.89/OZ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:48",
+     "text": "S&amp;P 1500 AIRLINES INDEX FALLS NEARLY 4% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:39",
+     "text": "FED SIGNALS MORE RATE HIKES IN 2027 AS INFLATION REMAINS STICKY Nearly all Fed officials expect further monetary tightening in 2027, with core PCE inflation still elevate https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:33",
+     "text": "CRYPTO STOCKS RALLY AS BITCOIN GAINS 4.1% Crypto stocks 🔸 Strategy: +6.9% 🔸 Circle: +5.8% 🔸 Coinbase: +5.2% 🔸 Robinhood: +2.3% 🔸 Riot Platforms: +2.2% Bitcoin ETFs � https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:32",
+     "text": "YIELD ON 10-YEAR TREASURY NOTE RISES TO 5.175%, HIGHEST SINCE OCT 14, LAST UP 11.9 BASIS POINTS AT 5.17% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:32",
+     "text": "DOW JONES DOWN 162.34 POINTS, OR 0.32 %, AT 49,800.17 AFTER MARKET OPEN S&amp;P 500 DOWN 14.21 POINTS, OR 0.19 PERCENT, AT 7,317.23 AFTER MARKET OPEN NASDAQ DOWN 43.58 PO https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:28",
+     "text": "US TREASURY 5- AND 7-YEAR YIELDS RISE 10 BASIS POINTS ON DAY https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:25",
+     "text": "$SPY $QQQ - S&amp;P 500 FACES FIRST FOUR-MONTH LOSING STREAK SINCE 1941 BTIG's Jonathan Krinsky warns that an S&amp;P 500 close below 7,344 today would mark four consecut https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:24",
+     "text": "U.S. JOBLESS CLAIMS HOLD NEAR HISTORIC LOWS AT 188,000 Initial jobless claims rose by 6,000 to 188,000 in the week ended December 26, remaining near levels last seen in t https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "09:16",
+     "text": "XCEL ENERGY HAS ENTERED A 20-YEAR AGREEMENT WITH AN UNKNOWN HYPERSCALER TO SUPPLY POWER TO A DATA CENTER, REQUIRING AROUND $8 BILLION IN CAPITAL INVESTMENT. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 593
+    },
+    {
+     "time": "10:27",
+     "text": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 662
+    },
+    {
+     "time": "11:00",
+     "text": "US TREASURY 2-YEAR YIELD RISES TO 4.96%, HIGHEST SINCE MAY 2024 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 662
+    },
+    {
+     "time": "10:49",
+     "text": "TREASURY 2-YEAR YIELD RISES 10 BASIS POINTS ON DAY TO 4.95% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 662
+    },
+    {
+     "time": "10:41",
+     "text": "FRANCE SHUTS DOWN NATIONAL ID DOCUMENT WEBSITE AFTER CYBERATTACK France has suspended its France Titres–ANTS website following a cyberattack that may have compromised per https:/",
+     "source": "",
+     "impact": "",
+     "seen": 662
+    },
+    {
+     "time": "10:38",
+     "text": "NASDAQ 100 FALLS 1.1% TO SESSION LOW; S&amp;P 500 DOWN 0.9% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 662
+    },
+    {
+     "time": "10:37",
+     "text": "US TREASURY 2- TO 5-YEAR YIELDS EXTEND CLIMB, REACH DAY'S HIGHS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 662
+    },
+    {
+     "time": "10:35",
+     "text": "U.S. STOCKS EXTEND FALL, NASDAQ DOWN 1.00% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 662
+    },
+    {
+     "time": "10:31",
+     "text": "EIA SAYS US NATURAL-GAS STOCKPILES FELL 79 BCF LAST WEEK https:/",
+     "source": "",
+     "impact": "",
+     "seen": 662
+    },
+    {
+     "time": "10:16",
+     "text": "HASSETT: CEOS' MAIN CYBERSECURITY CONCERNS SEEM TO BE COSTS https:/",
+     "source": "",
+     "impact": "",
+     "seen": 662
+    },
+    {
+     "time": "10:16",
+     "text": "HASSETT: RISKS NOW SEEM LOWER THAN WHEN MYTHOS FIRST POSED RISK https:/",
+     "source": "",
+     "impact": "",
+     "seen": 662
+    },
+    {
+     "time": "10:16",
+     "text": "HASSETT: WE'RE ADVISING A MOVE TO POST-QUANTUM ENCRYPTION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 662
+    },
+    {
+     "time": "10:15",
+     "text": "HASSETT, ON CYBERSECURITY: WE'RE FOLLOWING AS CLOSELY AS WE CAN https:/",
+     "source": "",
+     "impact": "",
+     "seen": 662
+    },
+    {
+     "time": "10:15",
+     "text": "US HASSETT: TRUMP HAS FAITH THAT WARSH CAN HERD CATS AT THE FED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 662
+    },
+    {
+     "time": "11:15",
+     "text": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027 (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "12:00",
+     "text": "U.S. 30-YR FIXED RATE MORTGAGE AVERAGES 7.25 PCT IN DEC 31 WEEK VS 7.21 PCT PRIOR WEEK-FREDDIE MAC https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:58",
+     "text": "$ANT - ANTHROPIC SHARES HIT ITS LOWEST LEVEL IN OVER A WEEK; LAST DOWN 7.1% https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:26",
+     "text": "HOUSE DEMOCRATS WILL PUNT DECISION ON CHINA PANEL: PUNCHBOWL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:26",
+     "text": "HOUSE DEMS WON'T REAUTHORIZE CHINA PANEL IN RULE PKG:PUNCHBOWL https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:22",
+     "text": "BT TO MAKE CALLS WITHIN UK FROM PHONE BOXES FREE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:22",
+     "text": "EDF HAS UNPLANNED OUTAGE AT CHOOZ 2 FRENCH REACTOR https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "11:10",
+     "text": "PAKISTAN ARMY: DURING INTENSE FIRE EXCHANGE IN SOUTH WAZIRISTAN DISTICT, FIVE PAKISTANI SOLDIERS DIED https:/",
+     "source": "",
+     "impact": "",
+     "seen": 720
+    },
+    {
+     "time": "12:42",
+     "text": "DATADOG SHARES FALL 4% AFTER REPORT OF HACKERS BREACHING INTERNAL SYSTEMS AND ACCESSING PARTNER DATA, THE INFORMATION REPORTS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "12:39",
+     "text": "HACKERS BREACH DATADOG SYSTEM, ACCESS PARTNER DATA: THE INFORMATION UNAUTHORIZED PARTY ACCESSED A PARTNER'S DATADOG ORGANISATION DETAILS AND SETTINGS. EXPOSED INFORMATION https:/",
+     "source": "",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "12:37",
+     "text": "DATADOG HACKERS BREACHED ITS SYSTEMS AND ACCESSED PARTNER ORGANISATION DETAILS, SETTINGS AND USER NAMES AND EMAIL ADDRESSES; UNAUTHORISED ACCESS HAS BEEN REMOVED AND INVO https:/",
+     "source": "",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "12:34",
+     "text": "$DDOG - HACKERS BREACHED DATADOG SYSTEM, ACCESSED PARTNER DATA - THE INFORMATION DATADOG HAS SINCE REMOVED UNAUTHORIZED ACCESS TO CO'S SYSTEM THROUGH WHICH BREACH OCCURRE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "12:28",
+     "text": "US 30-YR FIXED RATE MORTGAGE AVERAGES 7.25% IN DEC 31 WEEK VS 7.21% PRIOR WEEK - FREDDIE MAC https:/",
+     "source": "",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "12:05",
+     "text": "$SPCX $AMZN - AMAZON LEO - TO LAUNCH 24 SATELLITES ON FALCON 9 WITH SPACEX ON JAN 7 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "12:01",
+     "text": "U.S. MORTGAGE RATES CLIMB TO 7.25% 🔸 30-year fixed rate: 7.25% (7.21% last week, 6.15% a year ago) 🔸 15-year fixed rate: 6.63% (6.59% last week, 5.44% a year ago) Both https:/",
+     "source": "",
+     "impact": "",
+     "seen": 772
+    },
+    {
+     "time": "13:54",
+     "text": "TRUMP TELLS NBC NEWS HIS ADMINISTRATION IS WORKING TO GET AMERICANS STRANDED IN CUBA OUT. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "13:53",
+     "text": "TRUMP SIGNED THE CONNECTED VEHICLE SECURITY ACT, BANNING THE IMPORT, SALE AND MANUFACTURE OF VEHICLES LINKED TO CHINA, RUSSIA, IRAN AND NORTH KOREA, ALONG WITH CERTAIN RE https:/",
+     "source": "",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "13:50",
+     "text": "TRUMP SAYS CUBAN DRONES ARE NOT DANGEROUS IF THE US KNOWS ABOUT THEM, NBC REPORTS. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "13:48",
+     "text": "#OOTT https:/ https:/",
+     "source": "",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "13:36",
+     "text": "SPOT PLATINUM SET TO FALL 29% AND PALLADIUM MORE THAN 40%, BOTH HEADING FOR THEIR WORST YEARS SINCE 2008. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "13:36",
+     "text": "SPOT SILVER SET TO DROP MORE THAN 40%, ITS WORST YEAR ON RECORD SINCE 1983 https:/",
+     "source": "",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "13:36",
+     "text": "SPOT GOLD SET TO FALL MORE THAN 16% IN 2026, ITS WORST YEAR SINCE 2013. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "13:15",
+     "text": "TRUMP SAYS NO DECISION HAS BEEN MADE ON NEW STRIKES AGAINST IRAN, AXIOS REPORTS, CITING A PHONE CALL WITH THE PRESIDENT. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "12:57",
+     "text": "TRUMP SAYS NO DECISION MADE ON NEW IRAN STRIKES AS OIL PRICES SURGE President Trump told Axios he has not decided whether to launch another major military campaign agains https:/",
+     "source": "Axios",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "12:56",
+     "text": "TRUMP TO AXIOS: \"WE HAVEN'T MADE A DECISION\" ON NEW IRAN STRIKES https:/",
+     "source": "",
+     "impact": "",
+     "seen": 839
+    },
+    {
+     "time": "14:29",
+     "text": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 901
+    },
+    {
+     "time": "14:21",
+     "text": "Copper prices jump the most since July 2025 after Trump’s 15% tariff (CNBC) https:/",
+     "source": "CNBC",
+     "impact": "",
+     "seen": 901
+    },
+    {
+     "time": "14:49",
+     "text": "BRENT CRUDE FUTURES RISE ABOUT 48% IN 2026, THEIR BIGGEST ANNUAL GAIN SINCE 2021. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 901
+    },
+    {
+     "time": "14:49",
+     "text": "BRENT CRUDE FUTURES SETTLE AT $90.33/BBL, UP $6.01 OR 7.13%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 901
+    },
+    {
+     "time": "14:38",
+     "text": "US CRUDE OIL FUTURES RISE ABOUT 41% IN 2026, THEIR BIGGEST ANNUAL GAIN SINCE 2021. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 901
+    },
+    {
+     "time": "14:34",
+     "text": "TRUMP TELLS NBC NEWS HE WAS BRIEFED ON ISRAELI INTELLIGENCE THAT CUBAN DRONES COULD TARGET HIS MAR-A-LAGO ESTATE. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 901
+    },
+    {
+     "time": "14:33",
+     "text": "US NATURAL GAS FUTURES FALL AROUND 27% IN 2026, THEIR WORST ANNUAL PERFORMANCE SINCE 2023. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 901
+    },
+    {
+     "time": "14:32",
+     "text": "US CRUDE OIL FUTURES SETTLE AT $80.87/BBL, UP $4.51 OR 5.91%. https:/",
+     "source": "",
+     "impact": "",
+     "seen": 901
+    },
+    {
+     "time": "14:26",
+     "text": "WSJ: FAA DEAL GIVES US GOVERNMENT WARRANT TO ACQUIRE UP TO 10% OF AIR SPACE INTELLIGENCE, VALUED AT $3 BILLION, AT A PREDETERMINED PRICE; AGREEMENT EXPECTED TO BE ANNOUNC https:/",
+     "source": "WSJ",
+     "impact": "",
+     "seen": 901
+    },
+    {
+     "time": "14:20",
+     "text": "$GLD $SLV - GOLD AND SILVER SUFFER HISTORIC LOSSES IN 2026 Gold and silver ended 2026 among the year's worst-performing major assets, despite reaching record highs earlie https:/",
+     "source": "",
+     "impact": "",
+     "seen": 901
+    },
+    {
+     "time": "14:01",
+     "text": "WSJ REPORTS FAA FINALIZED DEAL GRANTING US GOVERNMENT A WARRANT TO ACQUIRE UP TO 10% STAKE IN BOSTON-BASED AI STARTUP AIR SPACE INTELLIGENCE. https:/",
+     "source": "WSJ",
+     "impact": "",
+     "seen": 901
     }
    ]
   }

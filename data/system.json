@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "title": "How it trades",
   "summary": "The bot holds TQQQ, SQQQ, or cash. A long-term mode would keep TQQQ for weeks in a calm rising market, and that mode is parked in cash. The mode that is on trades during the day and gets out before the close.",
   "holds": [
@@ -70,7 +70,7 @@
     "signals": {
       "title": "How it decides",
       "nav": "How it decides",
-      "last_updated": "2026-12-30",
+      "last_updated": "2026-12-31",
       "summary": "Two modes. The long-term hold would keep TQQQ for weeks when the market is calm and rising, and it is in cash. Day trading is the mode that is on: it buys TQQQ or SQQQ and is out before the close.",
       "layers": [
         {
@@ -167,7 +167,7 @@
               },
               {
                 "name": "Interest rates",
-                "role": "A falling rate on the 10-year Treasury leans a little toward TQQQ. A sharp rise makes a TQQQ trade smaller."
+                "role": "Since Dec 31, the 10-year Treasury rate is only background information. It no longer changes the trading signal or the size of a trade."
               },
               {
                 "name": "Money at the Fed",
@@ -276,7 +276,7 @@
           "status_label": "Live",
           "lines": [
             "Once a trade is up by twice the loss limit, sell half. With a 1.5% limit, that is a 3% gain. This can happen only once per position.",
-            "What remains follows the loss limit and the exit rule. Adding more shares does not set up another half sale."
+            "What remains follows the loss limit and the exit rule. Adding more shares does not set up another half sale. Since Dec 31, the bot does not add more shares to that position from 1:00 pm ET after selling half."
           ]
         },
         {
@@ -328,11 +328,11 @@
     "backtesting": {
       "title": "How changes are tested",
       "nav": "How it is tested",
-      "last_updated": "2026-12-30",
-      "summary": "Before a change risks real money, past market days are replayed with the same decisions the live bot makes. The replay charges realistic trading costs and checks rising, falling, and sideways markets. A change has to pass clearly before it goes live. The Dec 30 rules together replay at +31.84% over 84 sessions (+31.37% with historical research notes), and the worst drop along the way is 5.84%. A replay is not a promise about the next day.",
+      "last_updated": "2026-12-31",
+      "summary": "Before a change risks real money, past market days are replayed with the same decisions the live bot makes. The replay charges realistic trading costs and checks rising, falling, and sideways markets. A change has to pass clearly before it goes live. The Dec 31 rules together replay at +34.65% over 85 sessions (+34.03% with historical research notes), and the worst drop along the way is 5.82%. A replay is not a promise about the next day.",
       "archive": {
-        "detail": "Saved prices are only added, never rewritten, so a replay sees only what was known that day. Since Dec 28, the end-of-day archive sync also pulls fresh closing prices, so a price snapshot saved in the middle of the session cannot stay as that day's daily bar.",
-        "sessions_15m": 84,
+        "detail": "Saved prices are only added, never rewritten, so a replay sees only what was known that day. Since Dec 28, the end-of-day archive sync also pulls fresh closing prices, so a price snapshot saved in the middle of the session cannot stay as that day's daily bar. Since Dec 31, an older price snapshot cannot replace prices saved later in the archive.",
+        "sessions_15m": 85,
         "sessions_daily": 769
       },
       "slippage_bp": [
@@ -410,6 +410,16 @@
           "name": "Quiet-first-hour pause only on clearly quiet days",
           "result": "watch",
           "detail": "Pausing only when the first hour is below 70% (was 85%) of its usual range moved the 84-session replay from +29.56% to +31.84%; worst drop 5.82% -> 5.84%. Both halves improved. The gain comes mostly from two days, so it is on a 5-day live watch."
+        },
+        {
+          "name": "Interest rates as background only",
+          "result": "watch",
+          "detail": "Removing the 10-year Treasury overlay moved the 85-session replay from +33.31% to +33.81%; worst drop 5.84% -> 5.82%. The gain is small, so it is on a 5-day live watch."
+        },
+        {
+          "name": "No afternoon buying back after selling half",
+          "result": "watch",
+          "detail": "Stopping add-on purchases from 1:00 pm ET after selling half moved the 85-session replay from +33.31% to +34.14%; worst drop unchanged at 5.84%. Most of the gain is from one day, so it is on a 5-day live watch."
         }
       ],
       "gaps": [
@@ -509,6 +519,13 @@
     }
   },
   "changelog": [
+    {
+      "date": "2026-12-31",
+      "title": "Interest rates become background only; no afternoon add-ons after taking profit",
+      "status": "watch",
+      "status_label": "Watch",
+      "detail": "The 10-year Treasury overlay no longer affects signals or trade size. From 1:00 pm ET, the bot also stops buying back shares of a position after it has sold half to lock in a gain. On Dec 31 the bot sold half of its SQQQ near the top, bought more, and that later purchase lost money. Replaying Sep 1 to Dec 31 (85 sessions, 0.07% cost/side), both changes together moved the result from +33.31% to +34.65% (+32.89% to +34.03% with historical research notes); worst drop 5.84% -> 5.82%. The earlier half was essentially unchanged and the later half improved. Replays also now keep the newer saved prices when an older midday snapshot would otherwise replace them."
+    },
     {
       "date": "2026-12-30",
       "title": "Quiet-first-hour pause now needs a clearly quiet open (70%)",
